@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:53:22Z",
+ "updated": "2026-12-26T17:12:28Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-26T16:53:21Z",
+   "last_seen": "2026-12-26T17:12:28Z",
    "job": "Children play outside, groups of 2 to 5 talk, small random moments",
    "branch": "",
    "helpers": 0,
@@ -170,7 +170,7 @@
    "account": "Gemini",
    "name": "Art: people and 3D scripts",
    "state": "working",
-   "last_seen": "2026-12-26T16:53:08Z",
+   "last_seen": "2026-12-26T16:54:10Z",
    "job": "Works on cars (drawings)",
    "branch": "",
    "helpers": 1,
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-26T16:53:15Z"
+   "2026-12-26T16:54:10Z"
   ],
   [
    "Log",
@@ -1512,5 +1512,5 @@
   ]
  ],
  "by": "AUTO",
- "mark": "396c68feaf0e"
+ "mark": "69aca67d5b5d"
 }
