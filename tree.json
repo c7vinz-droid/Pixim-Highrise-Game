@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:05:50Z",
+ "updated": "2026-12-26T15:49:55Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-26T15:05:49Z",
+   "last_seen": "2026-12-26T15:49:55Z",
    "job": "Children play outside, groups of 2 to 5 talk, small random moments",
    "branch": "",
    "helpers": 0,
@@ -19,25 +19,25 @@
    "account": "Claude 1",
    "name": "Lead builder",
    "state": "idle",
-   "last_seen": "2026-12-26T14:54:08Z",
+   "last_seen": "2026-12-26T15:49:07Z",
    "job": "Ultra as standard and the blue evening handed over, rests until Wednesday",
    "branch": "",
    "helpers": null,
    "reserve": 0,
-   "state_at": "2026-12-26T14:55:12Z",
+   "state_at": "2026-12-26T15:49:55Z",
    "helper_jobs": null
   },
   {
    "id": "SENIOR-DEV-2",
    "account": "Claude 1",
    "name": "Joins all parts into one game",
-   "state": "working",
-   "last_seen": "2026-12-26T15:01:07Z",
-   "job": "joining Gemini's moves, clothes checked again",
+   "state": "idle",
+   "last_seen": "2026-12-26T15:49:07Z",
+   "job": "Joins a bundle of 15 Gemini pieces next",
    "branch": "",
    "helpers": null,
    "reserve": 0,
-   "state_at": "2026-12-26T14:55:12Z",
+   "state_at": "2026-12-26T15:49:55Z",
    "helper_jobs": null
   },
   {
@@ -45,12 +45,12 @@
    "account": "Claude 1",
    "name": "Cars, bikes, 3D trees",
    "state": "idle",
-   "last_seen": "2026-12-26T14:54:08Z",
+   "last_seen": "2026-12-26T15:49:07Z",
    "job": "Train scene is finished and handed over, rests until Wednesday",
    "branch": "",
    "helpers": null,
    "reserve": 0,
-   "state_at": "2026-12-26T14:55:12Z",
+   "state_at": "2026-12-26T15:49:55Z",
    "helper_jobs": null
   },
   {
@@ -58,12 +58,12 @@
    "account": "Claude 1",
    "name": "Clothes",
    "state": "idle",
-   "last_seen": "2026-12-26T14:54:08Z",
+   "last_seen": "2026-12-26T15:49:07Z",
    "job": "Final clothes check, hoods lie flat now",
    "branch": "",
    "helpers": null,
    "reserve": 0,
-   "state_at": "2026-12-26T14:55:12Z",
+   "state_at": "2026-12-26T15:49:55Z",
    "helper_jobs": null
   },
   {
@@ -71,12 +71,12 @@
    "account": "Claude 1",
    "name": "Streets and stairs",
    "state": "idle",
-   "last_seen": "2026-12-26T14:54:08Z",
+   "last_seen": "2026-12-26T15:49:07Z",
    "job": "Invisible walls are gone; road crossings and river come next",
    "branch": "",
    "helpers": null,
    "reserve": 0,
-   "state_at": "2026-12-26T14:55:12Z",
+   "state_at": "2026-12-26T15:49:55Z",
    "helper_jobs": null
   },
   {
@@ -84,12 +84,12 @@
    "account": "Claude 1",
    "name": "City view and camera",
    "state": "idle",
-   "last_seen": "2026-12-26T14:54:08Z",
+   "last_seen": "2026-12-26T15:49:07Z",
    "job": "City view handed over, rests until Wednesday",
    "branch": "",
    "helpers": null,
    "reserve": 0,
-   "state_at": "2026-12-26T14:55:12Z",
+   "state_at": "2026-12-26T15:49:55Z",
    "helper_jobs": null
   },
   {
@@ -97,12 +97,12 @@
    "account": "Claude 1",
    "name": "Missions, trains, phone",
    "state": "idle",
-   "last_seen": "2026-12-26T14:54:08Z",
+   "last_seen": "2026-12-26T15:49:07Z",
    "job": "Going from the menu into the game takes 60 seconds: finding out why",
    "branch": "",
    "helpers": null,
    "reserve": 0,
-   "state_at": "2026-12-26T14:55:12Z",
+   "state_at": "2026-12-26T15:49:55Z",
    "helper_jobs": null
   },
   {
@@ -122,7 +122,7 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-26T14:33:46Z",
+   "last_seen": "2026-12-26T15:38:29Z",
    "job": "Walls and roofs of the story places; then one rule for bare surfaces",
    "branch": "",
    "helpers": 0,
@@ -134,7 +134,7 @@
    "account": "Gemini",
    "name": "Chat 1: missions",
    "state": "working",
-   "last_seen": "2026-12-26T14:48:53Z",
+   "last_seen": "2026-12-26T15:45:50Z",
    "job": "Works on city view and animals, one rule for places, one rule for all road crossings",
    "branch": "",
    "helpers": 4,
@@ -146,7 +146,7 @@
    "account": "Gemini",
    "name": "Chat 2: moves and rooms",
    "state": "working",
-   "last_seen": "2026-12-26T14:55:14Z",
+   "last_seen": "2026-12-26T15:21:03Z",
    "job": "Works on story scenes",
    "branch": "",
    "helpers": 3,
@@ -158,7 +158,7 @@
    "account": "Gemini",
    "name": "Chat 3: tests and polish",
    "state": "working",
-   "last_seen": "2026-12-26T14:50:15Z",
+   "last_seen": "2026-12-26T15:06:57Z",
    "job": "Works on one script for all missions, finding what isn't connected, the joining script",
    "branch": "",
    "helpers": 3,
@@ -170,8 +170,8 @@
    "account": "Gemini",
    "name": "Art: people and 3D scripts",
    "state": "working",
-   "last_seen": "2026-12-26T14:56:58Z",
-   "job": "Works on the random player, one rule for places, the joining script",
+   "last_seen": "2026-12-26T15:24:31Z",
+   "job": "Works on cars (drawings)",
    "branch": "",
    "helpers": 1,
    "reserve": 6,
@@ -1302,6 +1302,14 @@
    "kind": "check",
    "issue": 6,
    "text": "Known faults: 52 fixed in the game, 48 fixed and waiting, 83 open"
+  },
+  {
+   "time": "2026-12-26T15:08:36Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: cars (drawings)"
   }
  ],
  "phases": [
@@ -1484,7 +1492,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-26T14:54:54Z",
+ "counted": "2026-12-26T15:49:40Z",
  "ages": [
   [
    "Game parts",
@@ -1492,17 +1500,17 @@
   ],
   [
    "Builders",
-   "2026-12-26T15:01:07Z"
+   "2026-12-26T15:49:07Z"
   ],
   [
    "Gemini",
-   "2026-12-26T14:56:58Z"
+   "2026-12-26T15:45:50Z"
   ],
   [
    "Log",
-   "2026-12-26T14:54:08Z"
+   "2026-12-26T15:08:36Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "d38732ab3990"
+ "mark": "051d5e7209ca"
 }
