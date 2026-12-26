@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:53:00Z",
+ "updated": "2026-12-26T20:52:55Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-26T19:52:59Z",
+   "last_seen": "2026-12-26T20:52:55Z",
    "job": "Children play outside, groups of 2 to 5 talk, small random moments",
    "branch": "",
    "helpers": 0,
@@ -125,7 +125,7 @@
    "last_seen": "2026-12-26T17:37:48Z",
    "job": "Walls and roofs of the story places; then one rule for bare surfaces",
    "branch": "",
-   "helpers": 0,
+   "helpers": null,
    "reserve": 0,
    "helper_jobs": null
   },
@@ -134,7 +134,7 @@
    "account": "Gemini",
    "name": "Chat 1: missions",
    "state": "working",
-   "last_seen": "2026-12-26T19:43:49Z",
+   "last_seen": "2026-12-26T20:46:09Z",
    "job": "Works on one rule for places, one rule for all road crossings",
    "branch": "",
    "helpers": null,
@@ -146,7 +146,7 @@
    "account": "Gemini",
    "name": "Chat 2: moves and rooms",
    "state": "working",
-   "last_seen": "2026-12-26T19:31:09Z",
+   "last_seen": "2026-12-26T20:49:05Z",
    "job": "Works on talk bugs, story scenes",
    "branch": "",
    "helpers": 2,
@@ -158,10 +158,10 @@
    "account": "Gemini",
    "name": "Chat 3: tests and polish",
    "state": "working",
-   "last_seen": "2026-12-26T15:06:57Z",
-   "job": "Works on one script for all missions, finding what isn't connected, the joining script",
+   "last_seen": "2026-12-26T20:41:14Z",
+   "job": "Works on the random player, a bundle of finished pieces, trains and travel",
    "branch": "",
-   "helpers": null,
+   "helpers": 2,
    "reserve": 8,
    "helper_jobs": null
   },
@@ -170,7 +170,7 @@
    "account": "Gemini",
    "name": "Art: people and 3D scripts",
    "state": "working",
-   "last_seen": "2026-12-26T19:49:26Z",
+   "last_seen": "2026-12-26T20:50:29Z",
    "job": "Works on cars (drawings)",
    "branch": "",
    "helpers": null,
@@ -191,70 +191,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T05:25:00Z",
-   "from": "SENIOR-DEV-4",
-   "to": "CLAUDE-A1",
-   "kind": "ready",
-   "issue": 6,
-   "text": "Play screen after your marks, and the slimmer neck"
-  },
-  {
-   "time": "2026-12-26T05:29:00Z",
-   "from": "CLAUDE-A1",
-   "to": "SENIOR-DEV-4",
-   "kind": "pass",
-   "issue": 6,
-   "text": "Play screen 9, slimmer neck 8.5"
-  },
-  {
-   "time": "2026-12-26T05:30:00Z",
-   "from": "owner",
-   "to": "github",
-   "kind": "order",
-   "issue": 7,
-   "text": "3 of 10 Gemini helpers stay free for urgent things"
-  },
-  {
-   "time": "2026-12-26T05:31:00Z",
-   "from": "owner",
-   "to": "SENIOR-DEV-4",
-   "kind": "order",
-   "issue": 6,
-   "text": "Clothes still show through each other, like the scarf"
-  },
-  {
-   "time": "2026-12-26T05:33:00Z",
-   "from": "owner",
-   "to": "SENIOR-DEV-4",
-   "kind": "order",
-   "issue": 6,
-   "text": "A system that prevents it for every piece"
-  },
-  {
-   "time": "2026-12-26T05:35:00Z",
-   "from": "SENIOR-DEV-3",
-   "to": "CLAUDE-A1",
-   "kind": "ready",
-   "issue": 6,
-   "text": "Sun and a tunnel in the opening train; no van in the river"
-  },
-  {
-   "time": "2026-12-26T05:39:00Z",
-   "from": "CLAUDE-A1",
-   "to": "SENIOR-DEV-3",
-   "kind": "pass",
-   "issue": 6,
-   "text": "Train light 8.5, vans and parked cars 9"
-  },
-  {
-   "time": "2026-12-26T05:46:00Z",
-   "from": "GOOGLE",
-   "to": "CLAUDE-A1",
-   "kind": "claim",
-   "issue": 7,
-   "text": "Back at work: 28 more love voices, 7 helpers and 3 in reserve"
-  },
   {
    "time": "2026-12-26T05:54:00Z",
    "from": "owner",
@@ -1302,6 +1238,70 @@
    "kind": "done",
    "issue": 7,
    "text": "Built, waits for a check: play features"
+  },
+  {
+   "time": "2026-12-26T20:00:55Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: city view and animals, a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-26T20:05:58Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: a bundle of finished pieces, bugs that stop the release"
+  },
+  {
+   "time": "2026-12-26T20:33:35Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: picture bugs, one rule for all road crossings"
+  },
+  {
+   "time": "2026-12-26T20:34:31Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: the random player, a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-26T20:41:14Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-26T20:43:43Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-26T20:49:05Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: talk bugs"
+  },
+  {
+   "time": "2026-12-26T20:52:52Z",
+   "from": "CLAUDE-A1",
+   "to": "owner",
+   "kind": "check",
+   "issue": 6,
+   "text": "Known faults: 52 fixed in the game, 52 fixed and waiting, 81 open"
   }
  ],
  "phases": [
@@ -1484,7 +1484,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-26T19:52:58Z",
+ "counted": "2026-12-26T20:52:53Z",
  "ages": [
   [
    "Game parts",
@@ -1496,13 +1496,13 @@
   ],
   [
    "Gemini",
-   "2026-12-26T19:49:26Z"
+   "2026-12-26T20:50:29Z"
   ],
   [
    "Log",
-   "2026-12-26T19:12:47Z"
+   "2026-12-26T20:52:52Z"
   ]
  ],
  "by": "AUTO",
- "mark": "89cb2b57a716"
+ "mark": "b177badb7c51"
 }
