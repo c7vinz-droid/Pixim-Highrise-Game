@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:12:28Z",
+ "updated": "2026-12-26T17:53:13Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-26T17:12:28Z",
+   "last_seen": "2026-12-26T17:53:12Z",
    "job": "Children play outside, groups of 2 to 5 talk, small random moments",
    "branch": "",
    "helpers": 0,
@@ -122,7 +122,7 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-26T16:33:49Z",
+   "last_seen": "2026-12-26T17:37:48Z",
    "job": "Walls and roofs of the story places; then one rule for bare surfaces",
    "branch": "",
    "helpers": 0,
@@ -146,7 +146,7 @@
    "account": "Gemini",
    "name": "Chat 2: moves and rooms",
    "state": "working",
-   "last_seen": "2026-12-26T16:53:15Z",
+   "last_seen": "2026-12-26T17:42:31Z",
    "job": "Works on a bundle of finished pieces",
    "branch": "",
    "helpers": 2,
@@ -161,7 +161,7 @@
    "last_seen": "2026-12-26T15:06:57Z",
    "job": "Works on one script for all missions, finding what isn't connected, the joining script",
    "branch": "",
-   "helpers": 3,
+   "helpers": null,
    "reserve": 8,
    "helper_jobs": null
   },
@@ -170,7 +170,7 @@
    "account": "Gemini",
    "name": "Art: people and 3D scripts",
    "state": "working",
-   "last_seen": "2026-12-26T16:54:10Z",
+   "last_seen": "2026-12-26T17:48:38Z",
    "job": "Works on cars (drawings)",
    "branch": "",
    "helpers": 1,
@@ -182,7 +182,7 @@
    "account": "Gemini",
    "name": "Art 2: 3D workshop",
    "state": "working",
-   "last_seen": "2026-12-26T16:39:07Z",
+   "last_seen": "2026-12-26T17:36:20Z",
    "job": "Works on city view and animals, cars (drawings), trees",
    "branch": "",
    "helpers": 2,
@@ -191,46 +191,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T04:44:00Z",
-   "from": "owner",
-   "to": "GOOGLE-CODE-3",
-   "kind": "order",
-   "issue": 7,
-   "text": "Bug hunt: every known bug in one list before the release"
-  },
-  {
-   "time": "2026-12-26T04:45:00Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "test",
-   "issue": 7,
-   "text": "First game test in Gemini's cloud: 64,501 checks, none wrong"
-  },
-  {
-   "time": "2026-12-26T04:48:00Z",
-   "from": "owner",
-   "to": "GOOGLE-2",
-   "kind": "yes",
-   "issue": 7,
-   "text": "3D workshop: trees get built in the cloud"
-  },
-  {
-   "time": "2026-12-26T04:52:00Z",
-   "from": "CLAUDE-A1",
-   "to": "CLAUDE-C1",
-   "kind": "pass",
-   "issue": 6,
-   "text": "New walls and roofs at your street corner"
-  },
-  {
-   "time": "2026-12-26T04:54:00Z",
-   "from": "GOOGLE",
-   "to": "CLAUDE-A1",
-   "kind": "ready",
-   "issue": 7,
-   "text": "Voices of the first five love stories"
-  },
   {
    "time": "2026-12-26T04:55:00Z",
    "from": "CLAUDE-A1",
@@ -1310,6 +1270,46 @@
    "kind": "check",
    "issue": 6,
    "text": "Known faults: 52 fixed in the game, 48 fixed and waiting, 85 open"
+  },
+  {
+   "time": "2026-12-26T17:30:07Z",
+   "from": "GOOGLE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: city view and animals, cars (drawings)"
+  },
+  {
+   "time": "2026-12-26T17:36:20Z",
+   "from": "GOOGLE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: city view and animals, cars (drawings)"
+  },
+  {
+   "time": "2026-12-26T17:42:31Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: city view and animals"
+  },
+  {
+   "time": "2026-12-26T17:53:09Z",
+   "from": "CLAUDE-A1",
+   "to": "owner",
+   "kind": "check",
+   "issue": 6,
+   "text": "Known faults: 52 fixed in the game, 50 fixed and waiting, 83 open"
+  },
+  {
+   "time": "2026-12-26T17:53:09Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-CODE",
+   "kind": "back",
+   "issue": 6,
+   "text": "Silent for more than an hour: Gemini, Chat 1: missions"
   }
  ],
  "phases": [
@@ -1492,7 +1492,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-26T16:53:20Z",
+ "counted": "2026-12-26T17:53:10Z",
  "ages": [
   [
    "Game parts",
@@ -1500,17 +1500,17 @@
   ],
   [
    "Builders",
-   "2026-12-26T16:33:49Z"
+   "2026-12-26T17:37:48Z"
   ],
   [
    "Gemini",
-   "2026-12-26T16:54:10Z"
+   "2026-12-26T17:48:38Z"
   ],
   [
    "Log",
-   "2026-12-26T16:53:19Z"
+   "2026-12-26T17:53:09Z"
   ]
  ],
  "by": "AUTO",
- "mark": "69aca67d5b5d"
+ "mark": "b67e55448fdf"
 }
