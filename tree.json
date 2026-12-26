@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:57:52Z",
+ "updated": "2026-12-26T21:52:56Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-26T20:57:52Z",
+   "last_seen": "2026-12-26T21:52:56Z",
    "job": "Children play outside, groups of 2 to 5 talk, small random moments",
    "branch": "",
    "helpers": 0,
@@ -134,8 +134,8 @@
    "account": "Gemini",
    "name": "Chat 1: missions",
    "state": "working",
-   "last_seen": "2026-12-26T20:56:25Z",
-   "job": "Works on a bundle of finished pieces, natural sitting and standing, the random player",
+   "last_seen": "2026-12-26T21:50:53Z",
+   "job": "Works on a bundle of finished pieces, the random player, one script for all missions",
    "branch": "",
    "helpers": null,
    "reserve": 9,
@@ -146,7 +146,7 @@
    "account": "Gemini",
    "name": "Chat 2: moves and rooms",
    "state": "working",
-   "last_seen": "2026-12-26T20:57:51Z",
+   "last_seen": "2026-12-26T21:43:02Z",
    "job": "Works on talk bugs, story scenes",
    "branch": "",
    "helpers": 2,
@@ -158,8 +158,8 @@
    "account": "Gemini",
    "name": "Chat 3: tests and polish",
    "state": "working",
-   "last_seen": "2026-12-26T20:41:14Z",
-   "job": "Works on the random player, a bundle of finished pieces, trains and travel",
+   "last_seen": "2026-12-26T21:51:24Z",
+   "job": "Works on one rule for all road crossings, a bundle of finished pieces, the random player",
    "branch": "",
    "helpers": 2,
    "reserve": 8,
@@ -170,7 +170,7 @@
    "account": "Gemini",
    "name": "Art: people and 3D scripts",
    "state": "working",
-   "last_seen": "2026-12-26T20:54:34Z",
+   "last_seen": "2026-12-26T21:46:48Z",
    "job": "Works on rent near the stations",
    "branch": "",
    "helpers": null,
@@ -191,94 +191,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T05:57:00Z",
-   "from": "GOOGLE-2",
-   "to": "CLAUDE-A1",
-   "kind": "ready",
-   "issue": 7,
-   "text": "Stone, metal, tiles, wear and rain; eight faults found in our own pictures"
-  },
-  {
-   "time": "2026-12-26T06:00:00Z",
-   "from": "CLAUDE-A1",
-   "to": "GOOGLE-2",
-   "kind": "pass",
-   "issue": 7,
-   "text": "Materials 8.5 to 9; it now checks every picture before you see it"
-  },
-  {
-   "time": "2026-12-26T06:03:00Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "claim",
-   "issue": 7,
-   "text": "Back: bug hunt, clothes check, cars and trees"
-  },
-  {
-   "time": "2026-12-26T06:04:00Z",
-   "from": "SENIOR-DEV-4",
-   "to": "CLAUDE-A1",
-   "kind": "ready",
-   "issue": 6,
-   "text": "Mission signs show the next part and its hour"
-  },
-  {
-   "time": "2026-12-26T06:06:00Z",
-   "from": "CLAUDE-A1",
-   "to": "SENIOR-DEV-4",
-   "kind": "pass",
-   "issue": 6,
-   "text": "Mission signs, lamps and rooms, 9"
-  },
-  {
-   "time": "2026-12-26T06:08:00Z",
-   "from": "CLAUDE-C1",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 6,
-   "text": "Joints, rain stains, pipes and air conditioners on the houses"
-  },
-  {
-   "time": "2026-12-26T06:10:00Z",
-   "from": "GOOGLE",
-   "to": "CLAUDE-A1",
-   "kind": "ready",
-   "issue": 7,
-   "text": "Voices of the last 28 love stories"
-  },
-  {
-   "time": "2026-12-26T06:14:00Z",
-   "from": "CLAUDE-A1",
-   "to": "GOOGLE",
-   "kind": "pass",
-   "issue": 7,
-   "text": "All 34 love voices, 9.5"
-  },
-  {
-   "time": "2026-12-26T06:16:00Z",
-   "from": "owner",
-   "to": "github",
-   "kind": "order",
-   "issue": 7,
-   "text": "Half of the Gemini helpers work, half wait for urgent things"
-  },
-  {
-   "time": "2026-12-26T06:19:00Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "ready",
-   "issue": 7,
-   "text": "First bug count: 169 found, 34 mended, 38 stop the release"
-  },
-  {
-   "time": "2026-12-26T06:21:00Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "start",
-   "issue": 7,
-   "text": "New Gemini chat 1 is at work"
-  },
   {
    "time": "2026-12-26T06:22:00Z",
    "from": "GOOGLE-CODE-2",
@@ -1302,6 +1214,94 @@
    "kind": "done",
    "issue": 7,
    "text": "Built, waits for a check: story scenes"
+  },
+  {
+   "time": "2026-12-26T20:58:38Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: rent near the stations"
+  },
+  {
+   "time": "2026-12-26T21:13:10Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: trains and travel, a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-26T21:15:01Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: one rule for places, one rule for all road crossings"
+  },
+  {
+   "time": "2026-12-26T21:15:28Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-26T21:26:19Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: walking bugs, a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-26T21:32:38Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: story scenes, a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-26T21:32:46Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: natural sitting and standing, a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-26T21:43:02Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: walking bugs, a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-26T21:50:53Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-26T21:51:24Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: one rule for all road crossings"
+  },
+  {
+   "time": "2026-12-26T21:52:53Z",
+   "from": "CLAUDE-A1",
+   "to": "owner",
+   "kind": "check",
+   "issue": 6,
+   "text": "Known faults: 52 fixed in the game, 52 fixed and waiting, 82 open"
   }
  ],
  "phases": [
@@ -1484,7 +1484,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-26T20:52:53Z",
+ "counted": "2026-12-26T21:52:54Z",
  "ages": [
   [
    "Game parts",
@@ -1496,13 +1496,13 @@
   ],
   [
    "Gemini",
-   "2026-12-26T20:57:51Z"
+   "2026-12-26T21:51:24Z"
   ],
   [
    "Log",
-   "2026-12-26T20:57:51Z"
+   "2026-12-26T21:52:53Z"
   ]
  ],
  "by": "AUTO",
- "mark": "63a3193f97e7"
+ "mark": "8958625d9a9e"
 }
