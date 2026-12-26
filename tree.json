@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:52:55Z",
+ "updated": "2026-12-26T20:57:52Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-26T20:52:55Z",
+   "last_seen": "2026-12-26T20:57:52Z",
    "job": "Children play outside, groups of 2 to 5 talk, small random moments",
    "branch": "",
    "helpers": 0,
@@ -134,8 +134,8 @@
    "account": "Gemini",
    "name": "Chat 1: missions",
    "state": "working",
-   "last_seen": "2026-12-26T20:46:09Z",
-   "job": "Works on one rule for places, one rule for all road crossings",
+   "last_seen": "2026-12-26T20:56:25Z",
+   "job": "Works on a bundle of finished pieces, natural sitting and standing, the random player",
    "branch": "",
    "helpers": null,
    "reserve": 9,
@@ -146,7 +146,7 @@
    "account": "Gemini",
    "name": "Chat 2: moves and rooms",
    "state": "working",
-   "last_seen": "2026-12-26T20:49:05Z",
+   "last_seen": "2026-12-26T20:57:51Z",
    "job": "Works on talk bugs, story scenes",
    "branch": "",
    "helpers": 2,
@@ -170,8 +170,8 @@
    "account": "Gemini",
    "name": "Art: people and 3D scripts",
    "state": "working",
-   "last_seen": "2026-12-26T20:50:29Z",
-   "job": "Works on cars (drawings)",
+   "last_seen": "2026-12-26T20:54:34Z",
+   "job": "Works on rent near the stations",
    "branch": "",
    "helpers": null,
    "reserve": 6,
@@ -191,14 +191,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T05:54:00Z",
-   "from": "owner",
-   "to": "GOOGLE-CODE-3",
-   "kind": "order",
-   "issue": 7,
-   "text": "Continue"
-  },
   {
    "time": "2026-12-26T05:57:00Z",
    "from": "GOOGLE-2",
@@ -1302,6 +1294,14 @@
    "kind": "check",
    "issue": 6,
    "text": "Known faults: 52 fixed in the game, 52 fixed and waiting, 81 open"
+  },
+  {
+   "time": "2026-12-26T20:57:51Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: story scenes"
   }
  ],
  "phases": [
@@ -1496,13 +1496,13 @@
   ],
   [
    "Gemini",
-   "2026-12-26T20:50:29Z"
+   "2026-12-26T20:57:51Z"
   ],
   [
    "Log",
-   "2026-12-26T20:52:52Z"
+   "2026-12-26T20:57:51Z"
   ]
  ],
  "by": "AUTO",
- "mark": "b177badb7c51"
+ "mark": "63a3193f97e7"
 }
