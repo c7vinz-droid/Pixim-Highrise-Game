@@ -23,7 +23,7 @@ jobs:
           GH_TOKEN: ${{ secrets.STATUS_READ_KEY }}
         run: |
           say() { echo "$1"; exit "${2:-1}"; }
-          [ -n "$GH_TOKEN" ] || say "The key is not there or has another name."
+          [ -n "$GH_TOKEN" ] || say "The key is not there or has another name." 0
           P=https://github.com/c7vinz-droid; R=repos/c7vinz-droid/Pixim-Highrise
           gh api "$R" --silent >/dev/null 2>&1 || say "The key does not open the project."
           gh api "$R/issues/comments?per_page=1" --silent >/dev/null 2>&1 || say "The key may not read Issues."
