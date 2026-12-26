@@ -1,0 +1,302 @@
+[
+ {
+  "id": "parks",
+  "time": "2026-12-26T01:31:00Z",
+  "from": "GOOGLE",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Park with a small shrine, day and night",
+  "w": 400,
+  "h": 395
+ },
+ {
+  "id": "materials",
+  "time": "2026-12-26T01:49:00Z",
+  "from": "GOOGLE",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Walls and roofs with real materials",
+  "w": 400,
+  "h": 204
+ },
+ {
+  "id": "ab",
+  "time": "2026-12-26T02:26:00Z",
+  "from": "SENIOR-DEV-4",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "A and B on every screen, each with its word",
+  "w": 400,
+  "h": 869
+ },
+ {
+  "id": "pause",
+  "time": "2026-12-26T02:26:00Z",
+  "from": "SENIOR-DEV-4",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Pause, and 1x, 2x, 3x at the clock",
+  "w": 400,
+  "h": 92
+ },
+ {
+  "id": "dolls",
+  "time": "2026-12-26T02:34:00Z",
+  "from": "SENIOR-DEV-3",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Every rider is a real person now, no more dolls on bikes",
+  "w": 400,
+  "h": 130
+ },
+ {
+  "id": "hats",
+  "time": "2026-12-26T03:01:00Z",
+  "from": "SENIOR-DEV-4",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Hats fit every hairstyle, nothing pokes through clothes",
+  "w": 400,
+  "h": 160
+ },
+ {
+  "id": "metro",
+  "time": "2026-12-26T03:21:00Z",
+  "from": "SENIOR-DEV-6",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "The whole city from far: same houses, shadows and street light as near. Before left, now right",
+  "w": 400,
+  "h": 411
+ },
+ {
+  "id": "play_screen",
+  "time": "2026-12-26T03:49:00Z",
+  "from": "SENIOR-DEV-4",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "The new play screen",
+  "w": 400,
+  "h": 871
+ },
+ {
+  "id": "house_game",
+  "time": "2026-12-26T04:06:00Z",
+  "from": "SENIOR-DEV-2",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "The new Hoshino House in the game: noon, first evening, and its three floors",
+  "w": 400,
+  "h": 267
+ },
+ {
+  "id": "sharp",
+  "time": "2026-12-26T04:27:00Z",
+  "from": "SENIOR-DEV",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Close up the street is twice as sharp: before on the left, now on the right",
+  "w": 400,
+  "h": 455
+ },
+ {
+  "id": "light",
+  "time": "2026-12-26T04:28:00Z",
+  "from": "SENIOR-DEV",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "The new light, morning to night: before above, now below",
+  "w": 400,
+  "h": 184
+ },
+ {
+  "id": "corner",
+  "time": "2026-12-26T04:52:00Z",
+  "from": "CLAUDE-C1",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Your street corner with real walls and roofs: before and now",
+  "w": 400,
+  "h": 432
+ },
+ {
+  "id": "play2",
+  "time": "2026-12-26T05:29:00Z",
+  "from": "SENIOR-DEV-4",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "The play screen after your marks",
+  "w": 400,
+  "h": 868
+ },
+ {
+  "id": "rain",
+  "time": "2026-12-26T05:57:00Z",
+  "from": "GOOGLE-2",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Ground after rain and worn road marks",
+  "w": 400,
+  "h": 400
+ },
+ {
+  "id": "windows12",
+  "time": "2026-12-26T06:22:00Z",
+  "from": "GOOGLE",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Twelve windows, by day and lit in the evening",
+  "w": 400,
+  "h": 211
+ },
+ {
+  "id": "aircon",
+  "time": "2026-12-26T06:22:00Z",
+  "from": "GOOGLE",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Air conditioner, inside and outside",
+  "w": 400,
+  "h": 211
+ },
+ {
+  "id": "bustaxi",
+  "time": "2026-12-26T06:32:00Z",
+  "from": "GOOGLE",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Bus stops, city bus and taxi",
+  "w": 400,
+  "h": 144
+ },
+ {
+  "id": "tunnelunder",
+  "time": "2026-12-26T06:50:00Z",
+  "from": "GOOGLE",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Underpass under a big road (drawing)",
+  "w": 400,
+  "h": 225
+ },
+ {
+  "id": "tunnelhill",
+  "time": "2026-12-26T06:51:00Z",
+  "from": "GOOGLE",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Walking through the hill tunnel (drawing)",
+  "w": 400,
+  "h": 225
+ },
+ {
+  "id": "clothesfit",
+  "time": "2026-12-26T06:59:00Z",
+  "from": "SENIOR-DEV-4",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Clothes lie on each other now, before and after",
+  "w": 400,
+  "h": 357
+ },
+ {
+  "id": "moods",
+  "time": "2026-12-26T07:00:00Z",
+  "from": "GOOGLE-2",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Twelve room moods",
+  "w": 400,
+  "h": 400
+ },
+ {
+  "id": "parks3",
+  "time": "2026-12-26T07:10:00Z",
+  "from": "GOOGLE",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Pond garden, forest with fireflies and riverside park (drawings)",
+  "w": 400,
+  "h": 400
+ },
+ {
+  "id": "trainfeet",
+  "time": "2026-12-26T07:14:00Z",
+  "from": "SENIOR-DEV-3",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Sitting in the train, feet on the floor",
+  "w": 400,
+  "h": 400
+ },
+ {
+  "id": "smallcar",
+  "time": "2026-12-26T07:34:00Z",
+  "from": "GOOGLE-2",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "New small car, with all its parts (drawing)",
+  "w": 400,
+  "h": 400
+ },
+ {
+  "id": "trainads",
+  "time": "2026-12-26T07:34:00Z",
+  "from": "GOOGLE-2",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Train ads: bathhouse, dry cleaner, water heater",
+  "w": 400,
+  "h": 400
+ },
+ {
+  "id": "bluedusk",
+  "time": "2026-12-26T07:38:00Z",
+  "from": "SENIOR-DEV",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Blue evening at 19:30 and night at 21:00",
+  "w": 400,
+  "h": 341
+ },
+ {
+  "id": "ninedogs",
+  "time": "2026-12-26T11:24:00Z",
+  "from": "GOOGLE-2",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Nine dogs, each one different (drawing)",
+  "w": 400,
+  "h": 404
+ },
+ {
+  "id": "gomaline",
+  "time": "2026-12-26T11:25:00Z",
+  "from": "GOOGLE-2",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Goma's glowing outline: before on the left, now on the right",
+  "w": 400,
+  "h": 260
+ },
+ {
+  "id": "trainads12",
+  "time": "2026-12-26T12:11:00Z",
+  "from": "GOOGLE-2",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "All twelve train ads (drawings)",
+  "w": 400,
+  "h": 302
+ },
+ {
+  "id": "sedan",
+  "time": "2026-12-26T12:12:00Z",
+  "from": "GOOGLE-2",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "New sedan with all its parts (drawing)",
+  "w": 400,
+  "h": 134
+ }
+]

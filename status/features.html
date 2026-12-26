@@ -1,0 +1,189 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pixim Highrise: features to Godot</title><style>body{font:14px system-ui;background:#0f1424;color:#e8e6df;margin:12px}h1{font-size:19px;color:#e9c46a}h2{font-size:16px;color:#e9c46a;margin-top:20px}table{border-collapse:collapse;width:100%;font-size:12.5px}th,td{border-bottom:1px solid #2a3150;padding:5px 4px;text-align:left;vertical-align:top}th{color:#9aa3c0}.r{color:#ff8a80;font-weight:600}.n{color:#ffb74d;font-weight:600}.f{color:#8ecae6}.a{color:#9be29b}a{color:#e9c46a}</style></head><body><p><a href="index.html">Back to team status</a></p><h1>Pixim Highrise: which web features move to Godot</h1>
+<p>AS IS 87 · WITH FIX 32 · RISK 10 · NO MAP 8  (137 features)</p>
+<p>Approved = one of Owner&#x27;s approved changes; needs OK = developer proposal or open question.</p>
+<p>Marks: AS IS = ports 1:1. WITH FIX = ports with a change. RISK = can&#x27;t port cleanly yet. NO MAP = no port map covers it yet. From the developers&#x27; port maps and the web source, 2026-12-23 09:45Z; not yet checked in a running Godot build.</p>
+<h2>Director picks under &quot;fix everything&quot; (Owner 09:40Z), Owner can overrule</h2>
+<p>Web faults get fixed in Godot, not copied. Build mode and zoom stay first; each fix ships with its system&#x27;s port.</p>
+<table><tr><th>Fault in web</th><th>Fix in Godot</th><th>Why</th></tr>
+<tr><td class="">Romance has no way in; partner and marriage unreachable</td><td class=""><b>Owner 09:46Z: 2-4 romance characters in every ward, boys and girls balanced, so the player explores to meet them</b> (about 32-64 across 16 wards). Keep the 10, add new ones in the same style, all adults, put together from existing character and portrait parts (no new art). Each lives, works or hangs out in its ward. Stages: friend, dating, partner, marriage; a partner can move in</td><td class="">Owner rule + Sims-style</td></tr>
+<tr><td class="">Meter fade unclear</td><td class="">Slow fade after several days without contact, never below acquaintance</td><td class="">Sims-style, not punishing</td></tr>
+<tr><td class="">Hidden talk options</td><td class="">All options visible (GOOGLE-G3, GD4-3)</td><td class="">Owner 09:39Z</td></tr>
+<tr><td class="">Weather not tied to the clock</td><td class="">Weather follows clock and season</td><td class="">Realism</td></tr>
+<tr><td class="">Side-story choices have no lasting effect; full reward on skip</td><td class="">Choices change later lines and relationships. <b>Owner 09:48Z: &quot;No side story finished no reward&quot;</b>: reward only when finished; skipped or unfinished pays nothing</td><td class="">Owner rule</td></tr>
+<tr><td class="">Driving at running speed; all vehicles same speed; lights always green</td><td class="">Car about 3x running, bike about 1.5x; vehicle speeds differ; lights cycle</td><td class="">Realism</td></tr>
+<tr><td class="">Animals ignore season</td><td class="">Animals follow the calendar</td><td class="">Realism</td></tr>
+<tr><td class="">Custom rooms with no door or window</td><td class="">Custom room needs a door and a window to save</td><td class="">Project Highrise room rules</td></tr>
+<tr><td class="">Two-seed tap bug</td><td class="">Fixed (one seed per tap)</td><td class="">Bug</td></tr>
+<tr><td class="">Owned plots saved without their ward</td><td class="">Save stores the ward; web saves migrate</td><td class="">Bug</td></tr>
+<tr><td class="">All-ocean wards</td><td class="">Every ward has land and at least 5 empty lots</td><td class="">Owner 09:04Z</td></tr>
+<tr><td class="">Stackable pieces with no height range</td><td class="">Height ranges added</td><td class="">Bug</td></tr>
+<tr><td class="">Custom Studio cost mismatch, wrong finish names, delete with no question</td><td class="">Charge what&#x27;s shown, right names, delete asks first</td><td class="">Bug</td></tr>
+<tr><td class="">&#x27;8 angles (Experimental)&#x27; option</td><td class="">Removed; Live has the 8-view follow camera</td><td class="">No job left</td></tr>
+<tr><td class="">Test tools reachable by players</td><td class="">Hidden in release builds</td><td class="">Bug</td></tr>
+<tr><td class="">UI overlaps, tap targets under 44 px, avatar creator landscape layout</td><td class="">Fixed to 44 px minimum, no overlaps</td><td class="">Bug</td></tr>
+<tr><td class="">Fixed English in menus, notebook, A/B</td><td class="">Moved into the string table, Japanese everywhere</td><td class="">Bug</td></tr>
+<tr><td class="">Glass UI 30% vs 50%</td><td class="">50% (Owner&#x27;s UI standard, 2026-12-19)</td><td class="">Owner rule</td></tr>
+</table>
+<p>Still Owner&#x27;s call (new gameplay, not a fix): extreme weather damage and repair loop; mega-lots that show nothing in the city; train layout.</p>
+<h2>Risks first</h2>
+<table><tr><th>Feature</th><th>Area</th><th>Mark</th><th>Why / fix</th><th>Map</th></tr>
+<tr><td class="">Six lessons covering all 72 build tools, replay from Settings</td><td class="">Guide</td><td class="n">NO MAP</td><td class="">lessons.js list/texts not mapped (card is); likely AS IS</td><td class="">-</td></tr>
+<tr><td class="">Diagonal 45 deg walls</td><td class="">Build</td><td class="r">RISK</td><td class="">in save and rules but web has no tool, no drawing, no price; look must be made new (walls 0/45 approved)</td><td class="">render-look, modules-catalog</td></tr>
+<tr><td class="">Building look (tiles, walls, windows, roofs, one light upper left)</td><td class="">Render</td><td class="r">RISK</td><td class="">code-drawn in art.js; must bake PNG atlases by running web painters, tool not built yet</td><td class="">render-look</td></tr>
+<tr><td class="">Avatar walk: tap or stick, doors, stairs, inside buildings</td><td class="">Live</td><td class="n">NO MAP</td><td class="">live-avatar map is a stub (camera only); likely AS IS</td><td class="">-</td></tr>
+<tr><td class="">Avatar needs (4), eat/sleep/rest actions, mood, need alerts</td><td class="">Live</td><td class="n">NO MAP</td><td class="">rules in live.js unmapped (only rings UI mapped); likely AS IS</td><td class="">-</td></tr>
+<tr><td class="">Train travel between wards</td><td class="">Live</td><td class="r">RISK</td><td class="">train layout and stations in new city still open with Owner</td><td class="">city-world, traffic-transit</td></tr>
+<tr><td class="">Tokyo street plans: curved roads, alleys, pedestrian and market streets</td><td class="">City</td><td class="r">RISK</td><td class="">approved but new generator from scratch; OSM licence to confirm; road art from refs</td><td class="">city-world, city_tokyo_stats</td></tr>
+<tr><td class="">Terrain height</td><td class="">City</td><td class="r">RISK</td><td class="">approved; web only painted it on maps; slopes vs build grid unknown</td><td class="">city-world</td></tr>
+<tr><td class="">Parks, river and banks, shrine grounds, station square, street trees, flower beds</td><td class="">City</td><td class="n">NO MAP</td><td class="">landscape.js not in any map; must be re-laid in new city (likely WITH FIX)</td><td class="">-</td></tr>
+<tr><td class="">Mega-lots 40F++ Mega-Project</td><td class="">City</td><td class="r">RISK</td><td class="">web only adds a record, nothing stands in the city; keep or drop open</td><td class="">city-world</td></tr>
+<tr><td class="">Code-drawn sprites (people, cars, riders, animals)</td><td class="">Art</td><td class="r">RISK</td><td class="">drawn in code (chars.js, carSheet, faunaSheet); must bake to sprite sheets</td><td class="">traffic-transit, art-atlases</td></tr>
+<tr><td class="">Late-game portfolio sim, Hotel/Resort/Mall modes, property managers</td><td class="">Economy</td><td class="n">NO MAP</td><td class="">metagame.js owner unclear (economy map has only manager costs); likely AS IS</td><td class="">-</td></tr>
+<tr><td class="">Hourly prestige and leaderboard (Ranks tab)</td><td class="">Meta</td><td class="n">NO MAP</td><td class="">hourlyPrestigeTick owner unclear; tab UI mapped</td><td class="">-</td></tr>
+<tr><td class="">Beauty award (6 scores, prestige multiplier)</td><td class="">Meta</td><td class="n">NO MAP</td><td class="">score rules in metagame.js unmapped; tab UI mapped</td><td class="">-</td></tr>
+<tr><td class="">Japan season calendar (40-day year) and season events</td><td class="">Meta</td><td class="n">NO MAP</td><td class="">only its strings mapped; likely AS IS</td><td class="">-</td></tr>
+<tr><td class="">Romance: 10 characters, hearts, events, festivals</td><td class="">Social</td><td class="r">RISK</td><td class="">how they enter the world unknown; Chiharu 28 vs Momo 21; partner/marriage unreachable</td><td class="">social-romance</td></tr>
+<tr><td class="">Extreme weather: snow depth, typhoon, lightning, damage + repair loop</td><td class="">Weather</td><td class="r">RISK</td><td class="">spec only, not playable in web (sounds only); adds new gameplay - needs OK</td><td class="">weather</td></tr>
+<tr><td class="">Code-drawn NPC / animal busts (portraits.js)</td><td class="">Art</td><td class="r">RISK</td><td class="">2,700 lines of drawing code; needs bake to images</td><td class="">art-atlases</td></tr>
+</table>
+<h2>All features</h2>
+<table><tr><th>Feature</th><th>Area</th><th>Mark</th><th>Why / fix</th><th>Map</th></tr>
+<tr><td class="">Opening film + Tap for Sound</td><td class="">Menus</td><td class="a">AS IS</td><td class="">Owner&#x27;s files copied byte for byte</td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Main menu (Story / Sandbox / Continue)</td><td class="">Menus</td><td class="a">AS IS</td><td class="">same layout and art</td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Loading screen</td><td class="">Menus</td><td class="a">AS IS</td><td class=""></td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Avatar creator</td><td class="">Menus</td><td class="f">WITH FIX</td><td class="">landscape layout near unusable in web (19 px option area); fix layout - needs OK</td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Custom Studio (modules, tenants, NPCs, share)</td><td class="">Menus</td><td class="f">WITH FIX</td><td class="">web rooms get no door/window, shown cost differs from charged cost, finish names wrong, delete has no question - fix or copy, needs OK</td><td class="">modules-catalog, ui-menus-hud</td></tr>
+<tr><td class="">Settings screen (main menu and in game)</td><td class="">Settings</td><td class="f">WITH FIX</td><td class="">one shared scene; Japanese everywhere and glass 30% vs 50% - needs OK</td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Graphics presets Low-Ultra + 8 sliders</td><td class="">Settings</td><td class="f">WITH FIX</td><td class="">old WebGL switch dropped (approved); presets drive Godot draw caps</td><td class="">ui-menus-hud, core-save</td></tr>
+<tr><td class="">Sound / music / SFX volumes, haptics on-off</td><td class="">Settings</td><td class="a">AS IS</td><td class="">same keys and ranges</td><td class="">sound, core-save</td></tr>
+<tr><td class="">Gameplay options: walk Stick/Tap, hints, spooks, animations off</td><td class="">Settings</td><td class="a">AS IS</td><td class=""></td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">&#x27;8 angles (Experimental)&#x27; option</td><td class="">Settings</td><td class="f">WITH FIX</td><td class="">no job left once Live has 8-view follow camera; remove or make it turn follow off - needs OK</td><td class="">camera-zoom-turn</td></tr>
+<tr><td class="">Test tools a player can reach (Stress Test, Tick +1 Hour, Creator money, demo lots)</td><td class="">UI</td><td class="f">WITH FIX</td><td class="">hide in release build? needs OK</td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Save, backups, autosave, repair, newer-version guard</td><td class="">Save</td><td class="a">AS IS</td><td class="">already ported (GD0-5)</td><td class="">core-save</td></tr>
+<tr><td class="">Story / Sandbox slots, held save, Old Save</td><td class="">Save</td><td class="a">AS IS</td><td class="">port with main menu (GD4-4)</td><td class="">core-save</td></tr>
+<tr><td class="">Export / import save text; old web saves load</td><td class="">Save</td><td class="a">AS IS</td><td class="">Save.import_web done</td><td class="">core-save</td></tr>
+<tr><td class="">First minutes with Uncle Genzo (move, zoom, bed, tenant, rent)</td><td class="">Guide</td><td class="a">AS IS</td><td class="">card and steps mapped</td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Six lessons covering all 72 build tools, replay from Settings</td><td class="">Guide</td><td class="n">NO MAP</td><td class="">lessons.js list/texts not mapped (card is); likely AS IS</td><td class="">-</td></tr>
+<tr><td class="">Floors B1-40F, floor bar - / +, raise lot</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">build-tools, ui-menus-hud</td></tr>
+<tr><td class="">Odd-shaped lots, grid inside, buildable cells shown</td><td class="">Build</td><td class="f">WITH FIX</td><td class="">lot becomes a cell mask, edges 0/45 deg - approved</td><td class="">build-tools, modules-catalog</td></tr>
+<tr><td class="">Rooms: draw, move, stretch handles</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">build-tools</td></tr>
+<tr><td class="">Walls, half walls, rails, materials, paint, thick/thin</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">modules-catalog, render-look</td></tr>
+<tr><td class="">Diagonal 45 deg walls</td><td class="">Build</td><td class="r">RISK</td><td class="">in save and rules but web has no tool, no drawing, no price; look must be made new (walls 0/45 approved)</td><td class="">render-look, modules-catalog</td></tr>
+<tr><td class="">Doors and windows (types, carved into wall)</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">modules-catalog, render-look</td></tr>
+<tr><td class="">Floor tiles (11 kinds), slabs</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">render-look</td></tr>
+<tr><td class="">Stairs: straight, L, U, landing; styles; drag start-finish; width; rail</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">build-tools</td></tr>
+<tr><td class="">Car ramp, entrance steps</td><td class="">Build</td><td class="a">AS IS</td><td class="">stair styles</td><td class="">build-tools</td></tr>
+<tr><td class="">Lifts</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">build-tools, modules-catalog</td></tr>
+<tr><td class="">Furniture and pieces (494): place, pick up, nudge, fine edit, turn</td><td class="">Build</td><td class="a">AS IS</td><td class="">golden replay test 8,345 steps</td><td class="">build-tools, modules-catalog</td></tr>
+<tr><td class="">Piece height rule (22 pieces have no height range, can stack)</td><td class="">Build</td><td class="f">WITH FIX</td><td class="">web bug: e.g. two solar rows on one spot; fix - needs OK</td><td class="">modules-catalog</td></tr>
+<tr><td class="">Modules (28) Residential / Commerce / Office, preview + OK/X, stack on floors</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">modules-catalog, build-tools</td></tr>
+<tr><td class="">Whole buildings (35) and building designs</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">modules-catalog, city-world</td></tr>
+<tr><td class="">My modules / stamps (save a selection, name it)</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">build-tools, core-save</td></tr>
+<tr><td class="">Curtain walls and panels</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">build-tools</td></tr>
+<tr><td class="">Roofs (styles incl. red-circle roof)</td><td class="">Build</td><td class="a">AS IS</td><td class="">repaint and roofs free in web; kept unless Owner says</td><td class="">modules-catalog, render-look</td></tr>
+<tr><td class="">Signs, billboards, advertisers pay rent</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">build-tools, modules-catalog</td></tr>
+<tr><td class="">Bulldoze: select then confirm</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">build-tools</td></tr>
+<tr><td class="">Undo / redo (60 steps)</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">build-tools</td></tr>
+<tr><td class="">Build prices and building value</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">modules-catalog, economy</td></tr>
+<tr><td class="">Zone height limit on player lot</td><td class="">Build</td><td class="f">WITH FIX</td><td class="">web low/mid/high replaced by the 6 zones (approved); start-lot height 40F vs 3F open</td><td class="">build-tools, city-world, zoning</td></tr>
+<tr><td class="">Wall views (4), ghost floors, Top view, Hide</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">render-look, ui-menus-hud</td></tr>
+<tr><td class="">Room / lot / sign cards, need ticks, income details</td><td class="">Build</td><td class="a">AS IS</td><td class=""></td><td class="">build-tools, ui-menus-hud</td></tr>
+<tr><td class="">Generated home and shop interiors (auto-furnish)</td><td class="">Build</td><td class="a">AS IS</td><td class="">same seed = same pieces</td><td class="">modules-catalog</td></tr>
+<tr><td class="">Build HUD: tools panel, dock, category rows, action bars</td><td class="">UI</td><td class="a">AS IS</td><td class="">rects measured at 390x844</td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Building look (tiles, walls, windows, roofs, one light upper left)</td><td class="">Render</td><td class="r">RISK</td><td class="">code-drawn in art.js; must bake PNG atlases by running web painters, tool not built yet</td><td class="">render-look</td></tr>
+<tr><td class="">8 moods, colour grade, night window glow, vignette</td><td class="">Render</td><td class="f">WITH FIX</td><td class="">rewritten as Godot shader; old WebGL path not ported - approved</td><td class="">render-look, weather</td></tr>
+<tr><td class="">See-through cutaway near avatar</td><td class="">Render</td><td class="f">WITH FIX</td><td class="">extend to all buildings and 8 views, blockers fade (approved); wall test on own lot too - needs OK</td><td class="">render-look, camera-zoom-turn</td></tr>
+<tr><td class="">Draw order / no clipping in every view</td><td class="">Render</td><td class="f">WITH FIX</td><td class="">hard audit fail (approved); custom sort key, not Godot Y-sort</td><td class="">render-look, modules-catalog</td></tr>
+<tr><td class="">Preview / ghost opacity</td><td class="">Render</td><td class="a">AS IS</td><td class="">web 80% kept vs plan 40% - question open</td><td class="">render-look</td></tr>
+<tr><td class="">Ground, street edge, shadows, roof props</td><td class="">Render</td><td class="a">AS IS</td><td class=""></td><td class="">render-look</td></tr>
+<tr><td class="">Zoom stages Close to Medium</td><td class="">Camera</td><td class="a">AS IS</td><td class="">open: free zoom closer than Medium?</td><td class="">camera-zoom-turn</td></tr>
+<tr><td class="">Seamless zoom past Medium into 4x4 city map</td><td class="">Camera</td><td class="f">WITH FIX</td><td class="">approved; layer ranges are guesses, tune on phone</td><td class="">camera-zoom-turn</td></tr>
+<tr><td class="">Locked wards gray with city silhouette</td><td class="">Camera</td><td class="f">WITH FIX</td><td class="">approved; whole ward grayed, not just buildings</td><td class="">camera-zoom-turn</td></tr>
+<tr><td class="">Pinch, pan, tap, pan limits, back button</td><td class="">Camera</td><td class="a">AS IS</td><td class=""></td><td class="">camera-zoom-turn</td></tr>
+<tr><td class="">Build mode 4 views, smooth turn</td><td class="">Camera</td><td class="f">WITH FIX</td><td class="">approved 4 views; turn blend rebuilt (2 SubViewports)</td><td class="">camera-zoom-turn</td></tr>
+<tr><td class="">Live follow camera: 8 views, turns behind avatar after 2 s</td><td class="">Camera</td><td class="f">WITH FIX</td><td class="">approved; stick-trap fix and Live not freezing during turn - needs OK</td><td class="">camera-zoom-turn, live-avatar</td></tr>
+<tr><td class="">45 deg views of shopfronts, signs, trees, furniture, cars</td><td class="">Camera</td><td class="f">WITH FIX</td><td class="">missing in web at 45 deg; fill from existing 5+3 flip art, no new art - approved</td><td class="">art-atlases, traffic-transit</td></tr>
+<tr><td class="">Rotation blur / low-res while turning</td><td class="">Camera</td><td class="a">AS IS</td><td class="">Owner rule</td><td class="">camera-zoom-turn</td></tr>
+<tr><td class="">Talk and story scene close-ups</td><td class="">Camera</td><td class="a">AS IS</td><td class=""></td><td class="">camera-zoom-turn, story-stage</td></tr>
+<tr><td class="">Avatar walk: tap or stick, doors, stairs, inside buildings</td><td class="">Live</td><td class="n">NO MAP</td><td class="">live-avatar map is a stub (camera only); likely AS IS</td><td class="">-</td></tr>
+<tr><td class="">Avatar needs (4), eat/sleep/rest actions, mood, need alerts</td><td class="">Live</td><td class="n">NO MAP</td><td class="">rules in live.js unmapped (only rings UI mapped); likely AS IS</td><td class="">-</td></tr>
+<tr><td class="">Live HUD: needs rings, area pill, minimap, clock + season, live dock, stick</td><td class="">UI</td><td class="a">AS IS</td><td class=""></td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">A / B buttons</td><td class="">UI</td><td class="a">AS IS</td><td class=""></td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Phone: Tasks, Mail, Contacts, Books, Finance, Map</td><td class="">Live</td><td class="a">AS IS</td><td class=""></td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Bag, items, outfits / wardrobe</td><td class="">Live</td><td class="a">AS IS</td><td class=""></td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Life goal, daily wants with one swap</td><td class="">Live</td><td class="a">AS IS</td><td class="">screen mapped; logic with story notebook</td><td class="">ui-menus-hud, story-stage</td></tr>
+<tr><td class="">Shops: buy food and goods</td><td class="">Live</td><td class="a">AS IS</td><td class=""></td><td class="">city-world</td></tr>
+<tr><td class="">Shift small game</td><td class="">Live</td><td class="a">AS IS</td><td class="">look read from code only</td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Fishing</td><td class="">Live</td><td class="a">AS IS</td><td class=""></td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Garden: plant, water, harvest</td><td class="">Live</td><td class="a">AS IS</td><td class=""></td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Hidden artifacts + auction house</td><td class="">Live</td><td class="a">AS IS</td><td class=""></td><td class="">city-world</td></tr>
+<tr><td class="">Enter any city building, furnished interiors</td><td class="">Live</td><td class="a">AS IS</td><td class=""></td><td class="">city-world, modules-catalog</td></tr>
+<tr><td class="">Buy room / building / land, permits, merge or separate</td><td class="">Live</td><td class="a">AS IS</td><td class=""></td><td class="">economy, city-world</td></tr>
+<tr><td class="">SALE lots, half-price sale call</td><td class="">Live</td><td class="a">AS IS</td><td class=""></td><td class="">city-world</td></tr>
+<tr><td class="">Driving: car key, kei car, scooter, bike, route home</td><td class="">Live</td><td class="a">AS IS</td><td class=""></td><td class="">traffic-transit</td></tr>
+<tr><td class="">Ward travel on foot, border signs</td><td class="">Live</td><td class="a">AS IS</td><td class=""></td><td class="">city-world, traffic-transit</td></tr>
+<tr><td class="">Train travel between wards</td><td class="">Live</td><td class="r">RISK</td><td class="">train layout and stations in new city still open with Owner</td><td class="">city-world, traffic-transit</td></tr>
+<tr><td class="">4x4 metropolis, 16 wards, names, biomes, unlock by rank</td><td class="">City</td><td class="a">AS IS</td><td class=""></td><td class="">city-world</td></tr>
+<tr><td class="">Ward size 500 m, city 2 km</td><td class="">City</td><td class="f">WITH FIX</td><td class="">approved</td><td class="">city-world, camera-zoom-turn</td></tr>
+<tr><td class="">Tokyo street plans: curved roads, alleys, pedestrian and market streets</td><td class="">City</td><td class="r">RISK</td><td class="">approved but new generator from scratch; OSM licence to confirm; road art from refs</td><td class="">city-world, city_tokyo_stats</td></tr>
+<tr><td class="">Terrain height</td><td class="">City</td><td class="r">RISK</td><td class="">approved; web only painted it on maps; slopes vs build grid unknown</td><td class="">city-world</td></tr>
+<tr><td class="">&gt;=5 empty lots per ward, odd shapes, S/M/L/XL</td><td class="">City</td><td class="f">WITH FIX</td><td class="">approved (web: 3 rectangles)</td><td class="">city-world, zoning</td></tr>
+<tr><td class="">6 zones, no overlay, no rezoning</td><td class="">City</td><td class="f">WITH FIX</td><td class="">approved; replaces 5 districts</td><td class="">zoning, city-world</td></tr>
+<tr><td class="">Realistic walking distances (konbini ~5 min, station 10-15 min)</td><td class="">City</td><td class="f">WITH FIX</td><td class="">approved; numbers proposed</td><td class="">city-world, live-avatar</td></tr>
+<tr><td class="">Building kits, landmarks to 40F, 25F cap, 60% enterable, 10% for sale</td><td class="">City</td><td class="a">AS IS</td><td class=""></td><td class="">city-world</td></tr>
+<tr><td class="">City buildings made with the building engine</td><td class="">City</td><td class="a">AS IS</td><td class=""></td><td class="">city-world, modules-catalog</td></tr>
+<tr><td class="">Parks, river and banks, shrine grounds, station square, street trees, flower beds</td><td class="">City</td><td class="n">NO MAP</td><td class="">landscape.js not in any map; must be re-laid in new city (likely WITH FIX)</td><td class="">-</td></tr>
+<tr><td class="">Start lot in Hoshino-ku</td><td class="">City</td><td class="f">WITH FIX</td><td class="">web shows own lot in every ward; Godot once only - needs OK; height open</td><td class="">city-world</td></tr>
+<tr><td class="">Mega-lots 40F++ Mega-Project</td><td class="">City</td><td class="r">RISK</td><td class="">web only adds a record, nothing stands in the city; keep or drop open</td><td class="">city-world</td></tr>
+<tr><td class="">Pedestrians: named people + passers-by, draw caps</td><td class="">Traffic</td><td class="f">WITH FIX</td><td class="">move to new road graph; caps vs &#x27;very realistic&#x27; density undecided - needs OK</td><td class="">traffic-transit</td></tr>
+<tr><td class="">Cars, buses, taxis, bikes, traffic lights, crossings</td><td class="">Traffic</td><td class="f">WITH FIX</td><td class="">web bug: all vehicles same speed, always green - fix needs OK</td><td class="">traffic-transit</td></tr>
+<tr><td class="">Street life drawn at 45 deg views</td><td class="">Traffic</td><td class="f">WITH FIX</td><td class="">missing in web; add - approved</td><td class="">traffic-transit</td></tr>
+<tr><td class="">Animals: cats, dogs, birds, koi, ducks, boats, insects</td><td class="">Traffic</td><td class="f">WITH FIX</td><td class="">ignore calendar season in web - fix needs OK</td><td class="">traffic-transit</td></tr>
+<tr><td class="">Code-drawn sprites (people, cars, riders, animals)</td><td class="">Art</td><td class="r">RISK</td><td class="">drawn in code (chars.js, carSheet, faunaSheet); must bake to sprite sheets</td><td class="">traffic-transit, art-atlases</td></tr>
+<tr><td class="">WebGL city renderer and GPU instancing</td><td class="">Render</td><td class="f">WITH FIX</td><td class="">not ported; Godot renderer replaces it - approved</td><td class="">art-atlases, camera-zoom-turn</td></tr>
+<tr><td class="">Money Z, points, permits, prices</td><td class="">Economy</td><td class="a">AS IS</td><td class=""></td><td class="">economy</td></tr>
+<tr><td class="">Rent day every 60 s, all owned buildings pay, city rent x1.6</td><td class="">Economy</td><td class="a">AS IS</td><td class=""></td><td class="">economy</td></tr>
+<tr><td class="">Time: pause / 1x / 2x / 3x</td><td class="">Economy</td><td class="a">AS IS</td><td class=""></td><td class="">economy, ui-menus-hud</td></tr>
+<tr><td class="">Debt, selling property, buyer phone calls</td><td class="">Economy</td><td class="a">AS IS</td><td class=""></td><td class="">economy</td></tr>
+<tr><td class="">Coin pop, rent and undo toasts</td><td class="">UI</td><td class="a">AS IS</td><td class=""></td><td class="">sound, ui-menus-hud</td></tr>
+<tr><td class="">Late-game portfolio sim, Hotel/Resort/Mall modes, property managers</td><td class="">Economy</td><td class="n">NO MAP</td><td class="">metagame.js owner unclear (economy map has only manager costs); likely AS IS</td><td class="">-</td></tr>
+<tr><td class="">Hourly prestige and leaderboard (Ranks tab)</td><td class="">Meta</td><td class="n">NO MAP</td><td class="">hourlyPrestigeTick owner unclear; tab UI mapped</td><td class="">-</td></tr>
+<tr><td class="">Beauty award (6 scores, prestige multiplier)</td><td class="">Meta</td><td class="n">NO MAP</td><td class="">score rules in metagame.js unmapped; tab UI mapped</td><td class="">-</td></tr>
+<tr><td class="">Japan season calendar (40-day year) and season events</td><td class="">Meta</td><td class="n">NO MAP</td><td class="">only its strings mapped; likely AS IS</td><td class="">-</td></tr>
+<tr><td class="">47 tenants, demand &#x27;!&#x27;, pick tenant, lease / evict</td><td class="">Tenants</td><td class="a">AS IS</td><td class=""></td><td class="">tenants-people</td></tr>
+<tr><td class="">Tenant needs (bathroom, toilet...), tick / cross</td><td class="">Tenants</td><td class="a">AS IS</td><td class=""></td><td class="">tenants-people</td></tr>
+<tr><td class="">Tenants auto-decorate rooms</td><td class="">Tenants</td><td class="a">AS IS</td><td class=""></td><td class="">tenants-people</td></tr>
+<tr><td class="">Satisfaction, requests, rent asks, late rent</td><td class="">Tenants</td><td class="a">AS IS</td><td class=""></td><td class="">tenants-people</td></tr>
+<tr><td class="">Which tenants a lot gets</td><td class="">Tenants</td><td class="f">WITH FIX</td><td class="">6 zones decide categories - approved</td><td class="">tenants-people, zoning</td></tr>
+<tr><td class="">Talk to anyone: up to 6 options, friendship / romance meters, labels</td><td class="">Social</td><td class="a">AS IS</td><td class=""></td><td class="">social-romance</td></tr>
+<tr><td class="">Meter fade</td><td class="">Social</td><td class="f">WITH FIX</td><td class="">brief says fade, later list says zero decay - needs OK</td><td class="">social-romance</td></tr>
+<tr><td class="">Gifts, memory lines, small talk, people chat among themselves</td><td class="">Social</td><td class="a">AS IS</td><td class=""></td><td class="">social-romance</td></tr>
+<tr><td class="">Contacts: call, invite, find</td><td class="">Social</td><td class="a">AS IS</td><td class=""></td><td class="">social-romance, ui-menus-hud</td></tr>
+<tr><td class="">Romance: 10 characters, hearts, events, festivals</td><td class="">Social</td><td class="r">RISK</td><td class="">how they enter the world unknown; Chiharu 28 vs Momo 21; partner/marriage unreachable</td><td class="">social-romance</td></tr>
+<tr><td class="">Dialogue box, frameless portraits, hearts</td><td class="">UI</td><td class="a">AS IS</td><td class=""></td><td class="">ui-menus-hud, social-romance</td></tr>
+<tr><td class="">Story mode: 7 main parts, goals, rewards, hidden Masayoshi</td><td class="">Story</td><td class="a">AS IS</td><td class=""></td><td class="">story-stage</td></tr>
+<tr><td class="">35 staged scenes + 8 Cozy versions, actors, cues</td><td class="">Story</td><td class="a">AS IS</td><td class="">export as data, never retype</td><td class="">story-stage</td></tr>
+<tr><td class="">Side stories (14+) and spooky time gates</td><td class="">Story</td><td class="a">AS IS</td><td class="">start from Notebook as in web</td><td class="">story-stage</td></tr>
+<tr><td class="">Notebook: Story, Missions, Awards, Ranks</td><td class="">Story</td><td class="a">AS IS</td><td class=""></td><td class="">story-stage, ui-menus-hud</td></tr>
+<tr><td class="">Looping prestige missions, ranks</td><td class="">Story</td><td class="a">AS IS</td><td class=""></td><td class="">story-stage</td></tr>
+<tr><td class="">Rain, puddles, wet-street reflections</td><td class="">Weather</td><td class="a">AS IS</td><td class="">Godot shaders / particles, same look</td><td class="">weather</td></tr>
+<tr><td class="">Season particles: sakura, sparkles, momiji, snow</td><td class="">Weather</td><td class="a">AS IS</td><td class=""></td><td class="">weather</td></tr>
+<tr><td class="">Extreme weather: snow depth, typhoon, lightning, damage + repair loop</td><td class="">Weather</td><td class="r">RISK</td><td class="">spec only, not playable in web (sounds only); adds new gameplay - needs OK</td><td class="">weather</td></tr>
+<tr><td class="">OST loops with crossfade, menu theme, 5 scene tracks</td><td class="">Sound</td><td class="a">AS IS</td><td class=""></td><td class="">sound</td></tr>
+<tr><td class="">One sound per tap, phone haptics</td><td class="">Sound</td><td class="a">AS IS</td><td class=""></td><td class="">sound</td></tr>
+<tr><td class="">45 talk-blip voices</td><td class="">Sound</td><td class="a">AS IS</td><td class=""></td><td class="">sound</td></tr>
+<tr><td class="">Season, city, transport, shop and weather ambience</td><td class="">Sound</td><td class="a">AS IS</td><td class=""></td><td class="">sound</td></tr>
+<tr><td class="">Silence until first tap, pause in background</td><td class="">Sound</td><td class="a">AS IS</td><td class=""></td><td class="">sound</td></tr>
+<tr><td class="">Strings EN / JA, Japanese signs, pixel JP font</td><td class="">Text</td><td class="f">WITH FIX</td><td class="">fixed English in menus, notebook, A/B must move into table; Japanese everywhere - needs OK</td><td class="">strings-jp, ui-menus-hud</td></tr>
+<tr><td class="">Never show &#x27;Chapter&#x27; / &#x27;Tutorial&#x27;</td><td class="">Text</td><td class="a">AS IS</td><td class="">audit rule</td><td class="">strings-jp</td></tr>
+<tr><td class="">Nano Banana atlases + C37 catalog art</td><td class="">Art</td><td class="a">AS IS</td><td class="">export exact bytes</td><td class="">art-atlases, gemini_assets</td></tr>
+<tr><td class="">Illustrated portraits (WebP)</td><td class="">Art</td><td class="a">AS IS</td><td class=""></td><td class="">art-atlases</td></tr>
+<tr><td class="">Code-drawn NPC / animal busts (portraits.js)</td><td class="">Art</td><td class="r">RISK</td><td class="">2,700 lines of drawing code; needs bake to images</td><td class="">art-atlases</td></tr>
+<tr><td class="">Line icons</td><td class="">Art</td><td class="a">AS IS</td><td class="">to SVG</td><td class="">art-atlases, ui-menus-hud</td></tr>
+<tr><td class="">Owner&#x27;s 6 official files</td><td class="">Art</td><td class="a">AS IS</td><td class="">hash-checked</td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Glass UI look (blur, tint)</td><td class="">UI</td><td class="f">WITH FIX</td><td class="">blur costly on phone: shared blur + plain fallback on Low - needs OK</td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Web UI overlaps and targets under 44 px</td><td class="">UI</td><td class="f">WITH FIX</td><td class="">copy as is or fix - needs OK</td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Notifications, alerts queue, hints</td><td class="">UI</td><td class="a">AS IS</td><td class=""></td><td class="">ui-menus-hud</td></tr>
+<tr><td class="">Portrait and landscape layouts</td><td class="">UI</td><td class="a">AS IS</td><td class=""></td><td class="">ui-menus-hud</td></tr>
+</table>
+<p>Note for the social-romance map owner: romance cast rule above (Owner 09:46Z) replaces the web&#x27;s 10-in-one-place setup.</p></body></html>

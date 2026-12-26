@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Pixim Highrise team status</title>
+<meta name="claude:search" content="A live status page for the Pixim Highrise game team, drawn as a glowing tree. The owner is at the top, then the director, the head, GitHub, and the Claude and Gemini accounts with their builders and helpers. Light runs along the branches when orders and work move. Below are the log with photos, the progress count and open choices. Dark, made for a phone.">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d1420;--panel:#151f30;--line:#2c3a52;--ink:#eef3fb;--dim:#9fb0c9;--down:#ffd27a;--up:#6fe3d0;--rest:#5b6b86;--bad:#ff8f7d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(900px 600px at 30% 0,#1b2c47 0,var(--bg) 70%) no-repeat var(--bg);color:var(--ink);font:16px/1.45 'Hanken Grotesk',system-ui,sans-serif;overflow-x:clip}
+main{max-width:1180px;margin:auto;padding:16px 14px 48px}
+h1{font-size:30px;line-height:1.05;margin:4px 0 6px;font-weight:700}h2{font-size:20px;margin:30px 0 10px}
+.dim{color:var(--dim)}small,.dim{font-size:14px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:14px 0 8px}.nums b{display:block;font-size:clamp(19px,5.6vw,30px);line-height:1.1;white-space:nowrap}.nums span{font-size:13px;color:var(--dim)}
+#now{position:sticky;top:0;z-index:5;background:#101a2a;border-block:1px solid var(--line);margin:0 -14px;padding:9px 14px;min-height:66px;font-size:15px}#now b{color:var(--down)}#now.up b{color:var(--up)}
+.cols{display:grid;gap:8px 44px}@media(min-width:940px){.cols{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}#now{position:static}}
+#tree{position:relative;padding-top:12px}#tree svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.n{position:relative;display:block;width:100%;text-align:start;border:0;background:none;color:inherit;font:inherit;padding:9px 4px 9px calc(46px + var(--d)*30px);min-height:52px;cursor:pointer;border-radius:12px}
+.n:focus-visible{outline:2px solid var(--up)}.n.on{background:#ffffff0d}
+.n i{position:absolute;left:calc(8px + var(--d)*30px);top:14px;width:22px;height:22px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px var(--bg),0 0 16px 2px var(--c)}
+.n.big i{border-radius:7px;width:26px;height:26px;left:calc(6px + var(--d)*30px);top:12px}
+.n.resting i,.n.quiet i,.n.limit i,.n.off i{box-shadow:0 0 0 4px var(--bg);background:var(--bg);border:3px solid var(--rest)}.n.limit i{border-color:var(--bad)}
+.n.off{opacity:.6}.n strong{font-weight:700;margin-inline-end:8px}.n em{font-style:normal;font-size:13px;color:var(--dim);white-space:nowrap}.n.working em{color:var(--up)}.n.limit em{color:var(--bad)}
+.n p{margin:2px 0 0;font-size:14px;color:#c9d5e8;overflow-wrap:anywhere}.n .more{display:none;font-size:14px;color:var(--dim)}.n.on .more{display:block}
+.h{display:flex;gap:5px;align-items:center;margin-top:5px;font-size:13px;color:var(--dim)}.h u{width:9px;height:9px;border-radius:50%;background:var(--up);animation:b 2.4s infinite;text-decoration:none}.h u:nth-child(2){animation-delay:.5s}.h u:nth-child(3){animation-delay:1s}@keyframes b{50%{opacity:.25}}
+path{fill:none;stroke-linecap:round;stroke-linejoin:round}.w{stroke:#33445f;stroke-width:3}.w.off{stroke:#222e42;stroke-dasharray:2 8}
+.f{stroke-width:3.5;stroke-dasharray:16 1000}.f.dn{stroke:var(--down)}.f.upp{stroke:var(--up)}
+#spark{filter:drop-shadow(0 0 7px #fff)}
+#log{list-style:none;margin:0;padding:0}#log li{display:grid;grid-template-columns:50px minmax(0,1fr);gap:8px;padding:9px 8px;border-bottom:1px solid #1f2b3f;border-radius:8px;cursor:pointer;font-size:15px}#log li.on{background:#ffffff12}#log time{color:var(--dim);font-size:14px}#log span{display:block;font-size:13px;color:var(--up)}#log .down span{color:var(--down)}#log .stop span{color:var(--bad)}
+.btn{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:22px;min-height:44px;padding:0 18px;font:inherit}
+.stack{display:flex;height:26px;border-radius:13px;overflow:hidden;background:#22304a}.stack div{height:100%}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;margin:10px 0;font-size:14px}.key u{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;text-decoration:none}
+.ph{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-size:14px;margin:8px 0}.ph .stack{height:12px}
+#log img{display:block;margin-top:7px;width:min(100%,400px);height:auto;border-radius:10px;border:1px solid var(--line);cursor:zoom-in}
+.pick{display:flex;gap:8px;margin:0 0 6px}.btn[aria-pressed=true]{background:#24405c;border-color:var(--up)}
+#big{border:0;padding:0;margin:auto;background:none;color:var(--ink);max-width:min(1200px,100vw);width:100%}#big::backdrop{background:#060a12f2}#big img{display:block;width:100%;height:auto;max-height:78vh;object-fit:contain}#big p{margin:10px 14px 12px}#big .btn{margin:0 14px 14px}
+ul.wait{padding-inline-start:20px;margin:0}a{color:var(--up)}.top{display:flex;gap:12px;align-items:center;justify-content:space-between}#upd{display:block}.oldnews,#upd.late,#upd.bad{color:var(--down);font-weight:700}#re{flex:none;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:72px;min-height:60px;padding:8px 10px 6px;border-radius:18px;font-size:13px;cursor:pointer}#re svg{width:26px;height:26px;stroke:var(--up);stroke-width:2.4;fill:none}#re.go svg{animation:t .8s linear infinite}#re:focus-visible{outline:2px solid var(--up)}@keyframes t{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.h u{animation:none}.f,#spark{display:none}}
+</style></head><body><main>
+<h1>Pixim Highrise team status</h1><div class="top"><div class="dim" id="upd" aria-live="polite">Loading the team…</div><button class="btn" id="re" aria-label="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 3v5h-5"/></svg><span id="ret">Refresh</span></button></div><div class="dim" id="ages"></div>
+<div class="nums" id="nums"></div>
+<div id="now"></div>
+<div class="cols"><section><div id="tree"></div>
+<div class="key dim"><span><u style="background:var(--down)"></u>orders go down</span><span><u style="background:var(--up)"></u>finished work goes up</span></div></section>
+<section><h2>Log</h2><div class="pick"><button class="btn" id="all" aria-pressed="true">Everything</button><button class="btn" id="pics" aria-pressed="false">Photos</button></div><ul id="log"></ul><p><button class="btn" id="more">Show older</button></p></section></div>
+<h2>Game parts</h2><div id="parts"></div>
+<h2>Waiting for you</h2><ul class="wait" id="wait"></ul>
+<p class="dim">Tap a line in the log to watch it travel. Tap a name for its branch and last sign of life. More: <a href="features.html">web features moving to Godot</a> · <a href="optimization.html">speed plan</a></p>
+<dialog id="big"><img id="bigi" alt=""><p id="bigt"></p><button class="btn" id="bigx">Close</button></dialog></main><script>{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),NS='http://www.w3.org/2000/svg';
+const NAME={owner:['Owner','Decides'],duet:['Director','Claude Duet: ideas, story, sound, checks'],'CLAUDE-A1':['Head','Gives orders and checks parts'],github:['GitHub','Shared rules, claims, code and pictures']};
+const COL={owner:'#ffffff',duet:'#ffb3a7','CLAUDE-A1':'#ffd27a',github:'#b9a8ff'},AC=['#6fe3d0','#7fb8ff','#ffb870','#f59ad1'];
+const ST={working:'working',resting:'resting',limit:'usage limit',off:'off',idle:'resting',quiet:'no news'};
+const jak=t=>new Date(t).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
+const old=t=>{const f=x=>new Date(x).toLocaleDateString('en-GB',{day:'numeric',month:'short'});return f(t)===f(Date.now())?'':f(t)+' '};
+const ago=t=>{const m=Math.round((Date.now()-new Date(t))/6e4);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'};
+const PEOPLE={'SENIOR-DEV':'Lead builder','SENIOR-DEV-2':'City and light builder','SENIOR-DEV-3':'Music and weather builder','SENIOR-DEV-4':'Story and money builder','SENIOR-DEV-5':'Ward builder','CLAUDE-D1':'Tenants and wards builder','CLAUDE-C1':'Art and cooking builder',GOOGLE:'Artist','GOOGLE-CODE':'Game code'};
+const norm=d=>{const id=x=>/^github$/i.test(x)?'github':/^(calvin|owner)$/i.test(x)?'owner':/^duet$/i.test(x)?'duet':x,acc=a=>a.replace(/ \(.*/,'');
+ d.workers=d.workers.map(w=>({...w,state:quiet(w,d.updated),account:acc(w.account),seen:w.seen||w.last_seen,name:w.name||PEOPLE[w.id]||w.id}));
+ d.accounts=[...new Set(d.workers.map(w=>w.account))].map(a=>({id:a,name:a}));
+ d.log=d.log.map(l=>({...l,t:l.t||l.time,from:id(l.from),to:id(l.to)}));
+ d.phases=(d.phases||[]).map(p=>({...p,check:p.to_check||p.waiting||0,back:p.sent_back||0,work:p.in_work||0,todo:p.not_started??Math.max(0,p.total-p.passed-(p.sent_back||0)-(p.to_check||0)-(p.in_work||0))}));
+ d.counts={};for(const k of ['passed','check','back','work','todo'])d.counts[k]=d.phases.reduce((s,p)=>s+p[k],0);return d};
+const LATE=45*6e4,late=()=>Date.now()-new Date(D.updated)>LATE,quiet=(w,u)=>w.state==='working'&&w.id!=='CLAUDE-A1'&&w.last_seen&&new Date(u)-new Date(w.last_seen)>LATE?'quiet':w.state;
+let D,all=[],N={},P={},W={},shown=12,cur=-1,timer,anim;
+const seg=(n,c,k)=>`<div style="width:${n}%;background:${c}" title="${k}"></div>`;
+const C5=[['passed','#6fe3d0','passed'],['check','#ffd27a','built, waits for a check'],['back','#ff8f7d','sent back for fixes'],['work','#7fb8ff','in work'],['todo','#22304a','not built yet']];
+function build(){
+ const seen=[];const add=(id,parent,o)=>{N[id]={id,parent,...o};seen.push(id)};
+ add('owner',null,{d:0,state:'working',big:1});add('duet','owner',{d:0,state:'working',helpers:null,job:D.director||NAME.duet[1],seen:D.updated});
+ const a1=D.workers.find(w=>w.id==='CLAUDE-A1');add('CLAUDE-A1','duet',{d:0,...a1});add('github','CLAUDE-A1',{d:0,state:'working',big:1});
+ D.accounts.forEach((a,i)=>{COL[a.id]=AC[i%4];const ws=D.workers.filter(w=>w.account===a.id&&w.id!=='CLAUDE-A1');
+  const st=ws.some(w=>w.state==='working')?'working':ws.some(w=>w.state==='limit')?'limit':ws.some(w=>w.state==='quiet')?'quiet':'resting';
+  const nw=ws.filter(w=>w.state==='working').length;
+  NAME[a.id]=[a.name,a.note||''];add(a.id,'github',{d:1,big:1,state:st,count:nw});
+  ws.forEach(w=>{COL[w.id]=AC[i%4];NAME[w.id]=[w.name||w.id,''];add(w.id,a.id,{d:2,...w})})});
+ $('tree').innerHTML='<svg aria-hidden="true"><g id="g"></g><circle id="spark" r="7" fill="#fff" opacity="0"></circle></svg>'+seen.map(id=>{const n=N[id],m=NAME[id]||[id,''];
+  const s=n.d===1?(n.state==='working'?n.count+(/gemini/i.test(id)?(n.count===1?' chat':' chats'):n.count===1?' builder':' builders')+(late()?' at '+jak(D.updated):' working'):ST[n.state]):id==='owner'||id==='github'?'':n.state==='quiet'?'no news since '+jak(n.seen):n.state==='working'&&late()?'was working at '+jak(D.updated):(ST[n.state]||'');
+  const h=n.helpers>0?`<div class="h">${'<u></u>'.repeat(Math.min(n.helpers,6))}<span>${n.helpers} ${n.helpers===1?'helper':'helpers'}${n.reserve?', '+n.reserve+' in reserve':''}</span></div>`:'';
+  const ex=[n.d===2||id==='CLAUDE-A1'?'Name on GitHub: '+id:'',n.branch?'Branch: '+n.branch:'',n.seen?'Last seen '+ago(n.seen):'',n.d===2&&n.helpers==null&&n.state==='working'?'Has not said how many helpers it uses':''].filter(Boolean).concat(n.helper_jobs?.length?['Helpers now:',...n.helper_jobs.map(j=>'• '+j)]:[]);
+  return `<button class="n ${n.state} ${n.big?'big':''}" style="--d:${n.d};--c:${COL[id]}" data-id="${esc(id)}"><i></i><strong>${esc(m[0])}</strong><em>${esc(s)}</em>${n.job||m[1]?`<p>${esc(n.job||m[1])}</p>`:''}${h}${ex.length?`<span class="more">${ex.map(esc).join('<br>')}</span>`:''}</button>`}).join('');
+ document.querySelectorAll('.n').forEach(b=>b.onclick=()=>{b.classList.toggle('on');draw()});
+ const act=D.workers.filter(w=>w.state==='working'),gem=w=>/gemini/i.test(w.account),bld=D.workers.filter(w=>w.id!=='CLAUDE-A1'&&w.state!=='off'),of=f=>bld.filter(w=>f(w)&&w.state==='working').length+' / '+bld.filter(f).length,k=D.counts;
+ $('nums').innerHTML=[[of(w=>!gem(w)),'Claude builders at work'],[of(gem),'Gemini chats at work'],[act.reduce((s,w)=>s+(w.helpers||0),0)+' + '+act.reduce((s,w)=>s+(w.reserve||0),0),'helpers + reserve'],[(k.passed+k.check+k.back)+' / '+C5.reduce((s,x)=>s+(k[x[0]]||0),0),'game parts built']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+ const c=D.counts,tot=C5.reduce((s,k)=>s+(c[k[0]]||0),0);
+ const bar=o=>{const t=C5.reduce((s,k)=>s+(o[k[0]]||0),0)||1;return '<div class="stack">'+C5.map(k=>seg((o[k[0]]||0)/t*100,k[1],k[2])).join('')+'</div>'};
+ $('parts').innerHTML=`<p style="margin:0 0 10px"><b style="font-size:26px">${c.passed+c.check+c.back} of ${tot} parts are built</b>, ${c.passed} passed every check.</p>${bar(c)}<div class="key">${C5.filter(k=>c[k[0]]).map(k=>`<span><u style="background:${k[1]}"></u>${c[k[0]]||0} ${k[2]}</span>`).join('')}</div>`+(D.phases||[]).map(p=>`<div class="ph"><span>${esc(p.name)}</span>${bar(p)}<span>${p.passed} / ${C5.reduce((s,k)=>s+(p[k[0]]||0),0)}</span></div>`).join('');
+ $('wait').innerHTML=(D.waiting||[]).map(w=>`<li>${esc(w)}</li>`).join('')||'<li>Nothing right now.</li>';
+ D.log.sort((a,b)=>new Date(b.t)-new Date(a.t));all=D.log;logs();draw();
+}
+const nm=id=>(NAME[id]||[id==='all'?'everybody':id])[0];
+const down=l=>l.kind==='order'||l.kind==='choice';
+function pics(on){D.log=on?all.filter(l=>l.kind==='photo'):all;$('pics').setAttribute('aria-pressed',on);$('all').setAttribute('aria-pressed',!on);shown=12;cur=-1;logs()}
+function logs(){$('log').innerHTML=D.log.slice(0,shown).map((l,i)=>`<li data-i="${i}" class="${down(l)?'down':l.kind==='limit'?'stop':''}"><time>${old(l.t)}${jak(l.t)}</time><div><span>${esc(nm(l.from))} to ${esc(nm(l.to))}</span>${esc(l.text)}${l.id?`<img src="photos/${esc(l.id)}_s.jpg" width="${+l.w}" height="${+l.h}" loading="lazy" alt="${esc(l.text)}">`:''}</div></li>`).join('');$('more').hidden=shown>=D.log.length;
+ document.querySelectorAll('#log li').forEach(li=>li.onclick=e=>{if(e.target.tagName==='IMG'){const l=D.log[+li.dataset.i];$('bigi').src='photos/'+l.id+'.jpg';$('bigi').alt=l.text;$('bigt').textContent=jak(l.t)+' · '+l.text;$('big').showModal();return}play(+li.dataset.i);clearInterval(timer);timer=setInterval(next,9000)})}
+function draw(){
+ const box=$('tree').getBoundingClientRect(),g=$('g');if(!g)return;g.innerHTML='';P={};
+ document.querySelectorAll('.n').forEach(b=>{const r=b.querySelector('i').getBoundingClientRect();P[b.dataset.id]=[r.left-box.left+r.width/2,r.top-box.top+r.height/2]});
+ Object.values(N).sort((a,b)=>(a.state==='working')-(b.state==='working')).forEach((n,i)=>{if(!n.parent)return;const [x0,y0]=P[n.parent],[x,y]=P[n.id],r=14;
+  const d=Math.abs(x-x0)<4?`M${x0} ${y0}V${y}`:`M${x0} ${y0}V${y-r}Q${x0} ${y} ${x0+r} ${y}H${x}`;
+  const mk=(cls)=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('class',cls);g.append(p);return p};
+  const base=mk('w '+(n.state==='working'?'':'off'));W[n.id]=base;
+  if(n.state==='working'&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const L=base.getTotalLength(),du=Math.max(1500,L*9);
+   [['f dn',16,-L],['f upp',-L,16]].forEach(([c,a,b],k)=>{const f=mk(c);f.animate([{strokeDashoffset:a,opacity:0},{opacity:.95,offset:.15},{opacity:.95,offset:.85},{strokeDashoffset:b,opacity:0}],{duration:du,iterations:Infinity,delay:-(i*613+k*du/2),easing:'linear'})})}
+ })}
+const chain=id=>{const a=[];while(id&&N[id]){a.push(id);id=N[id].parent}return a};
+function play(i){const l=D.log[i];if(!l)return;cur=i;document.querySelectorAll('#log li').forEach(li=>li.classList.toggle('on',+li.dataset.i===i));
+ $('now').className=down(l)?'':'up';$('now').innerHTML=`<b>${jak(l.t)} · ${esc(nm(l.from))} to ${esc(nm(l.to))}</b><br>${esc(l.text)}`;
+ const A=chain(N[l.from]?l.from:'github'),B=chain(N[l.to]?l.to:'github'),m=A.find(x=>B.includes(x));
+ const route=[...A.slice(0,A.indexOf(m)).map(x=>[x,-1]),...B.slice(0,B.indexOf(m)).reverse().map(x=>[x,1])],s=$('spark');cancelAnimationFrame(anim);
+ if(!route.length||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const Ls=route.map(([x])=>W[x].getTotalLength()),T=Ls.reduce((a,b)=>a+b,0),t0=performance.now(),du=Math.min(3800,900+T*3);s.setAttribute('fill',down(l)?'#ffe6b0':'#c8fff5');
+ (function f(t){let q=Math.min(1,Math.max(0,(t-t0)/du)),z=q*T,k=0;while(k<Ls.length-1&&z>Ls[k])z-=Ls[k++];const [id,dir]=route[k],p=W[id].getPointAtLength(dir>0?z:Ls[k]-z);s.setAttribute('cx',p.x);s.setAttribute('cy',p.y);s.setAttribute('opacity',q<1?1:0);if(q<1)anim=requestAnimationFrame(f)})(t0)}
+const next=()=>play((cur+1)%Math.min(shown,D.log.length));
+$('all').onclick=()=>pics(false);$('pics').onclick=()=>pics(true);$('bigx').onclick=()=>$('big').close();$('big').onclick=e=>{if(e.target.id!=='bigt')$('big').close()};
+$('more').onclick=()=>{shown+=20;logs()};
+let last=0,busy=false,word='';
+const ages=()=>{const e=$('ages');e.textContent='';(D.ages||[]).filter(a=>a[1]).forEach((a,i)=>{const s=document.createElement('span'),l=Date.now()-new Date(a[1])>36e5;s.textContent=(i?' · ':'News from: ')+a[0]+' '+old(a[1])+jak(a[1])+(l?' ('+ago(a[1])+')':'');if(l)s.className='oldnews';e.append(s)})};
+const tick=()=>{if(!D)return;const m=(Date.now()-new Date(D.updated))/6e4;$('upd').className='dim'+(word?' bad':m>35?' late':'');$('upd').textContent=(word?word+' ':'')+'Updated '+old(D.updated)+jak(D.updated)+' · '+ago(D.updated);ages()};
+// The team's news lives on a branch of its own and is read straight from GitHub, so a new line needs no new page. GitHub gives each phone 60 looks an hour; after that the second address, up to 5 minutes old.
+const NEWS=['https://api.github.com/repos/c7vinz-droid/Pixim-Highrise-game/contents/tree.json?ref=status-data','https://raw.githubusercontent.com/c7vinz-droid/Pixim-Highrise-game/status-data/tree.json'];
+const one=(u,h)=>fetch(u,{cache:'no-store',headers:h||{}}).then(r=>{if(!r.ok)throw r.status;return r.json()});
+const get=f=>f==='tree.json'?one(NEWS[0],{Accept:'application/vnd.github.raw+json'}).catch(()=>one(NEWS[1]+'?t='+Date.now())):one(f+'?t='+Date.now());
+async function load(tap){if(busy)return;busy=true;$('re').classList.add('go');const t0=Date.now(),was=D?.updated;
+ try{const [d,ph]=await Promise.all([get('tree.json'),get('photos.json')]);last=Date.now();word='';
+  if(d.updated!==was){d.log=d.log.concat(ph);const open=[...document.querySelectorAll('.n.on')].map(b=>b.dataset.id),pic=$('pics').getAttribute('aria-pressed')==='true';N={};W={};D=norm(d);build();open.forEach(i=>document.querySelector('.n[data-id="'+i+'"]')?.classList.add('on'));if(pic)pics(true);draw();play(0);clearInterval(timer);timer=setInterval(next,6500)}
+ }catch(e){word=D?'No connection, this is the last news.':'';if(!D)$('upd').textContent='The team news did not load. Tap Refresh to try again.'}
+ if(tap)await new Promise(r=>setTimeout(r,Math.max(0,700-(Date.now()-t0))));
+ $('re').classList.remove('go');busy=false;tick();if(tap){$('ret').textContent=word||!D?'Try again':D.updated===was?'Newest':'New';setTimeout(()=>$('ret').textContent='Refresh',4000)}}
+$('re').onclick=()=>load(true);
+const back=()=>{if(document.visibilityState==='visible'){tick();if(Date.now()-last>15e3)load()}};
+document.addEventListener('visibilitychange',back);addEventListener('pageshow',back);addEventListener('focus',back);addEventListener('online',back);
+new ResizeObserver(()=>D&&draw()).observe($('tree'));document.fonts?.ready.then(()=>D&&draw());setInterval(tick,15e3);setInterval(()=>{if(document.visibilityState==='visible')load()},12e4);load();
+}</script></body></html>
