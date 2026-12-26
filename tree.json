@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:49:55Z",
+ "updated": "2026-12-26T16:07:55Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-26T15:49:55Z",
+   "last_seen": "2026-12-26T16:07:55Z",
    "job": "Children play outside, groups of 2 to 5 talk, small random moments",
    "branch": "",
    "helpers": 0,
@@ -170,7 +170,7 @@
    "account": "Gemini",
    "name": "Art: people and 3D scripts",
    "state": "working",
-   "last_seen": "2026-12-26T15:24:31Z",
+   "last_seen": "2026-12-26T15:58:21Z",
    "job": "Works on cars (drawings)",
    "branch": "",
    "helpers": 1,
@@ -182,7 +182,7 @@
    "account": "Gemini",
    "name": "Art 2: 3D workshop",
    "state": "working",
-   "last_seen": "2026-12-26T14:56:04Z",
+   "last_seen": "2026-12-26T15:51:34Z",
    "job": "Works on the cherry tree, city view and animals",
    "branch": "",
    "helpers": 2,
@@ -191,22 +191,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T04:28:00Z",
-   "from": "owner",
-   "to": "GOOGLE",
-   "kind": "yes",
-   "issue": 7,
-   "text": "Love lines for all 33 other people"
-  },
-  {
-   "time": "2026-12-26T04:28:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "yes",
-   "issue": 7,
-   "text": "Three small stories go in"
-  },
   {
    "time": "2026-12-26T04:33:00Z",
    "from": "owner",
@@ -1310,6 +1294,22 @@
    "kind": "claim",
    "issue": 7,
    "text": "Works on: cars (drawings)"
+  },
+  {
+   "time": "2026-12-26T15:58:21Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: cars (drawings)"
+  },
+  {
+   "time": "2026-12-26T16:07:54Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-CODE-3",
+   "kind": "back",
+   "issue": 6,
+   "text": "Silent for more than an hour: Gemini, Chat 3: tests and polish"
   }
  ],
  "phases": [
@@ -1496,7 +1496,7 @@
  "ages": [
   [
    "Game parts",
-   "2026-12-26T12:24:22Z"
+   "2026-12-26T15:06:08Z"
   ],
   [
    "Builders",
@@ -1504,13 +1504,13 @@
   ],
   [
    "Gemini",
-   "2026-12-26T15:45:50Z"
+   "2026-12-26T15:58:21Z"
   ],
   [
    "Log",
-   "2026-12-26T15:08:36Z"
+   "2026-12-26T16:07:54Z"
   ]
  ],
- "by": "HOURLY",
- "mark": "051d5e7209ca"
+ "by": "AUTO",
+ "mark": "0129a18df990"
 }
