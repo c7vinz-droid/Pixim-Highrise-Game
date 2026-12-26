@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:53:24Z",
+ "updated": "2026-12-26T19:53:00Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-26T18:53:24Z",
+   "last_seen": "2026-12-26T19:52:59Z",
    "job": "Children play outside, groups of 2 to 5 talk, small random moments",
    "branch": "",
    "helpers": 0,
@@ -134,10 +134,10 @@
    "account": "Gemini",
    "name": "Chat 1: missions",
    "state": "working",
-   "last_seen": "2026-12-26T18:48:44Z",
+   "last_seen": "2026-12-26T19:43:49Z",
    "job": "Works on one rule for places, one rule for all road crossings",
    "branch": "",
-   "helpers": 4,
+   "helpers": null,
    "reserve": 9,
    "helper_jobs": null
   },
@@ -146,8 +146,8 @@
    "account": "Gemini",
    "name": "Chat 2: moves and rooms",
    "state": "working",
-   "last_seen": "2026-12-26T18:41:20Z",
-   "job": "Works on story scenes, talk bugs",
+   "last_seen": "2026-12-26T19:31:09Z",
+   "job": "Works on talk bugs, story scenes",
    "branch": "",
    "helpers": 2,
    "reserve": 8,
@@ -170,10 +170,10 @@
    "account": "Gemini",
    "name": "Art: people and 3D scripts",
    "state": "working",
-   "last_seen": "2026-12-26T18:48:42Z",
+   "last_seen": "2026-12-26T19:49:26Z",
    "job": "Works on cars (drawings)",
    "branch": "",
-   "helpers": 1,
+   "helpers": null,
    "reserve": 6,
    "helper_jobs": null
   },
@@ -185,20 +185,12 @@
    "last_seen": "2026-12-26T17:36:20Z",
    "job": "Works on city view and animals, cars (drawings), trees",
    "branch": "",
-   "helpers": 2,
+   "helpers": null,
    "reserve": 5,
    "helper_jobs": null
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T05:21:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "Status page: refresh button, newest news every time you open it"
-  },
   {
    "time": "2026-12-26T05:25:00Z",
    "from": "SENIOR-DEV-4",
@@ -1302,6 +1294,14 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Art 2: 3D workshop"
+  },
+  {
+   "time": "2026-12-26T19:12:47Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: play features"
   }
  ],
  "phases": [
@@ -1484,7 +1484,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-26T18:53:22Z",
+ "counted": "2026-12-26T19:52:58Z",
  "ages": [
   [
    "Game parts",
@@ -1496,13 +1496,13 @@
   ],
   [
    "Gemini",
-   "2026-12-26T18:48:44Z"
+   "2026-12-26T19:49:26Z"
   ],
   [
    "Log",
-   "2026-12-26T18:53:21Z"
+   "2026-12-26T19:12:47Z"
   ]
  ],
  "by": "AUTO",
- "mark": "b38d1780bdd0"
+ "mark": "89cb2b57a716"
 }
