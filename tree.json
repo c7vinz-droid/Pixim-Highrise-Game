@@ -1,0 +1,1508 @@
+{
+ "updated": "2026-12-26T15:05:50Z",
+ "note": "helpers = null: nobody outside that session can see the number",
+ "workers": [
+  {
+   "id": "CLAUDE-A1",
+   "account": "Claude 1 (Duet)",
+   "name": "Head",
+   "state": "working",
+   "last_seen": "2026-12-26T15:05:49Z",
+   "job": "Children play outside, groups of 2 to 5 talk, small random moments",
+   "branch": "",
+   "helpers": 0,
+   "reserve": 0,
+   "helper_jobs": null
+  },
+  {
+   "id": "SENIOR-DEV",
+   "account": "Claude 1",
+   "name": "Lead builder",
+   "state": "idle",
+   "last_seen": "2026-12-26T14:54:08Z",
+   "job": "Ultra as standard and the blue evening handed over, rests until Wednesday",
+   "branch": "",
+   "helpers": null,
+   "reserve": 0,
+   "state_at": "2026-12-26T14:55:12Z",
+   "helper_jobs": null
+  },
+  {
+   "id": "SENIOR-DEV-2",
+   "account": "Claude 1",
+   "name": "Joins all parts into one game",
+   "state": "working",
+   "last_seen": "2026-12-26T15:01:07Z",
+   "job": "joining Gemini's moves, clothes checked again",
+   "branch": "",
+   "helpers": null,
+   "reserve": 0,
+   "state_at": "2026-12-26T14:55:12Z",
+   "helper_jobs": null
+  },
+  {
+   "id": "SENIOR-DEV-3",
+   "account": "Claude 1",
+   "name": "Cars, bikes, 3D trees",
+   "state": "idle",
+   "last_seen": "2026-12-26T14:54:08Z",
+   "job": "Train scene is finished and handed over, rests until Wednesday",
+   "branch": "",
+   "helpers": null,
+   "reserve": 0,
+   "state_at": "2026-12-26T14:55:12Z",
+   "helper_jobs": null
+  },
+  {
+   "id": "SENIOR-DEV-4",
+   "account": "Claude 1",
+   "name": "Clothes",
+   "state": "idle",
+   "last_seen": "2026-12-26T14:54:08Z",
+   "job": "Final clothes check, hoods lie flat now",
+   "branch": "",
+   "helpers": null,
+   "reserve": 0,
+   "state_at": "2026-12-26T14:55:12Z",
+   "helper_jobs": null
+  },
+  {
+   "id": "SENIOR-DEV-5",
+   "account": "Claude 1",
+   "name": "Streets and stairs",
+   "state": "idle",
+   "last_seen": "2026-12-26T14:54:08Z",
+   "job": "Invisible walls are gone; road crossings and river come next",
+   "branch": "",
+   "helpers": null,
+   "reserve": 0,
+   "state_at": "2026-12-26T14:55:12Z",
+   "helper_jobs": null
+  },
+  {
+   "id": "SENIOR-DEV-6",
+   "account": "Claude 1",
+   "name": "City view and camera",
+   "state": "idle",
+   "last_seen": "2026-12-26T14:54:08Z",
+   "job": "City view handed over, rests until Wednesday",
+   "branch": "",
+   "helpers": null,
+   "reserve": 0,
+   "state_at": "2026-12-26T14:55:12Z",
+   "helper_jobs": null
+  },
+  {
+   "id": "SENIOR-DEV-7",
+   "account": "Claude 1",
+   "name": "Missions, trains, phone",
+   "state": "idle",
+   "last_seen": "2026-12-26T14:54:08Z",
+   "job": "Going from the menu into the game takes 60 seconds: finding out why",
+   "branch": "",
+   "helpers": null,
+   "reserve": 0,
+   "state_at": "2026-12-26T14:55:12Z",
+   "helper_jobs": null
+  },
+  {
+   "id": "CLAUDE-D1",
+   "account": "Claude 2",
+   "name": "Wards and tenants",
+   "state": "off",
+   "last_seen": "2026-12-24T07:29:37Z",
+   "job": "Not started again yet",
+   "branch": "",
+   "helpers": 0,
+   "reserve": 0,
+   "helper_jobs": null
+  },
+  {
+   "id": "CLAUDE-C1",
+   "account": "Claude 3",
+   "name": "Materials and shops inside",
+   "state": "working",
+   "last_seen": "2026-12-26T14:33:46Z",
+   "job": "Walls and roofs of the story places; then one rule for bare surfaces",
+   "branch": "",
+   "helpers": 0,
+   "reserve": 0,
+   "helper_jobs": null
+  },
+  {
+   "id": "GOOGLE-CODE",
+   "account": "Gemini",
+   "name": "Chat 1: missions",
+   "state": "working",
+   "last_seen": "2026-12-26T14:48:53Z",
+   "job": "Works on city view and animals, one rule for places, one rule for all road crossings",
+   "branch": "",
+   "helpers": 4,
+   "reserve": 9,
+   "helper_jobs": null
+  },
+  {
+   "id": "GOOGLE-CODE-2",
+   "account": "Gemini",
+   "name": "Chat 2: moves and rooms",
+   "state": "working",
+   "last_seen": "2026-12-26T14:55:14Z",
+   "job": "Works on story scenes",
+   "branch": "",
+   "helpers": 3,
+   "reserve": 8,
+   "helper_jobs": null
+  },
+  {
+   "id": "GOOGLE-CODE-3",
+   "account": "Gemini",
+   "name": "Chat 3: tests and polish",
+   "state": "working",
+   "last_seen": "2026-12-26T14:50:15Z",
+   "job": "Works on one script for all missions, finding what isn't connected, the joining script",
+   "branch": "",
+   "helpers": 3,
+   "reserve": 8,
+   "helper_jobs": null
+  },
+  {
+   "id": "GOOGLE",
+   "account": "Gemini",
+   "name": "Art: people and 3D scripts",
+   "state": "working",
+   "last_seen": "2026-12-26T14:56:58Z",
+   "job": "Works on the random player, one rule for places, the joining script",
+   "branch": "",
+   "helpers": 1,
+   "reserve": 6,
+   "helper_jobs": null
+  },
+  {
+   "id": "GOOGLE-2",
+   "account": "Gemini",
+   "name": "Art 2: 3D workshop",
+   "state": "working",
+   "last_seen": "2026-12-26T14:56:04Z",
+   "job": "Works on the cherry tree, city view and animals",
+   "branch": "",
+   "helpers": 2,
+   "reserve": 5,
+   "helper_jobs": null
+  }
+ ],
+ "log": [
+  {
+   "time": "2026-12-26T04:28:00Z",
+   "from": "owner",
+   "to": "GOOGLE",
+   "kind": "yes",
+   "issue": 7,
+   "text": "Love lines for all 33 other people"
+  },
+  {
+   "time": "2026-12-26T04:28:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "yes",
+   "issue": 7,
+   "text": "Three small stories go in"
+  },
+  {
+   "time": "2026-12-26T04:33:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "idea",
+   "issue": 7,
+   "text": "Trees change with the seasons"
+  },
+  {
+   "time": "2026-12-26T04:35:00Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "ready",
+   "issue": 7,
+   "text": "Ten sound jobs: steps, building, birds, music"
+  },
+  {
+   "time": "2026-12-26T04:35:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "idea",
+   "issue": 7,
+   "text": "Mushrooms, bugs and a pond in the forest, better rods throw farther"
+  },
+  {
+   "time": "2026-12-26T04:37:00Z",
+   "from": "owner",
+   "to": "SENIOR-DEV-4",
+   "kind": "yes",
+   "issue": 6,
+   "text": "Slimmer neck for everybody"
+  },
+  {
+   "time": "2026-12-26T04:40:00Z",
+   "from": "owner",
+   "to": "SENIOR-DEV-3",
+   "kind": "order",
+   "issue": 6,
+   "text": "No van in the river any more"
+  },
+  {
+   "time": "2026-12-26T04:41:00Z",
+   "from": "owner",
+   "to": "SENIOR-DEV",
+   "kind": "order",
+   "issue": 6,
+   "text": "Ultra is the start setting"
+  },
+  {
+   "time": "2026-12-26T04:44:00Z",
+   "from": "owner",
+   "to": "GOOGLE-CODE-3",
+   "kind": "order",
+   "issue": 7,
+   "text": "Bug hunt: every known bug in one list before the release"
+  },
+  {
+   "time": "2026-12-26T04:45:00Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "test",
+   "issue": 7,
+   "text": "First game test in Gemini's cloud: 64,501 checks, none wrong"
+  },
+  {
+   "time": "2026-12-26T04:48:00Z",
+   "from": "owner",
+   "to": "GOOGLE-2",
+   "kind": "yes",
+   "issue": 7,
+   "text": "3D workshop: trees get built in the cloud"
+  },
+  {
+   "time": "2026-12-26T04:52:00Z",
+   "from": "CLAUDE-A1",
+   "to": "CLAUDE-C1",
+   "kind": "pass",
+   "issue": 6,
+   "text": "New walls and roofs at your street corner"
+  },
+  {
+   "time": "2026-12-26T04:54:00Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "ready",
+   "issue": 7,
+   "text": "Voices of the first five love stories"
+  },
+  {
+   "time": "2026-12-26T04:55:00Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE",
+   "kind": "pass",
+   "issue": 7,
+   "text": "First five love voices, 28 more follow"
+  },
+  {
+   "time": "2026-12-26T04:55:00Z",
+   "from": "owner",
+   "to": "CLAUDE-C1",
+   "kind": "idea",
+   "issue": 6,
+   "text": "Air conditioner: indoor and outdoor unit together, tenants are happier"
+  },
+  {
+   "time": "2026-12-26T05:07:00Z",
+   "from": "GOOGLE",
+   "to": "GOOGLE-2",
+   "kind": "ready",
+   "issue": 7,
+   "text": "Four plant scripts: every tree knows how much ground it needs"
+  },
+  {
+   "time": "2026-12-26T05:12:00Z",
+   "from": "SENIOR-DEV-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 6,
+   "text": "Five parts joined into the game"
+  },
+  {
+   "time": "2026-12-26T05:15:00Z",
+   "from": "CLAUDE-C1",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 6,
+   "text": "No plain house walls left in Hoshino-ku and Chuo-Sky"
+  },
+  {
+   "time": "2026-12-26T05:21:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Status page: refresh button, newest news every time you open it"
+  },
+  {
+   "time": "2026-12-26T05:25:00Z",
+   "from": "SENIOR-DEV-4",
+   "to": "CLAUDE-A1",
+   "kind": "ready",
+   "issue": 6,
+   "text": "Play screen after your marks, and the slimmer neck"
+  },
+  {
+   "time": "2026-12-26T05:29:00Z",
+   "from": "CLAUDE-A1",
+   "to": "SENIOR-DEV-4",
+   "kind": "pass",
+   "issue": 6,
+   "text": "Play screen 9, slimmer neck 8.5"
+  },
+  {
+   "time": "2026-12-26T05:30:00Z",
+   "from": "owner",
+   "to": "github",
+   "kind": "order",
+   "issue": 7,
+   "text": "3 of 10 Gemini helpers stay free for urgent things"
+  },
+  {
+   "time": "2026-12-26T05:31:00Z",
+   "from": "owner",
+   "to": "SENIOR-DEV-4",
+   "kind": "order",
+   "issue": 6,
+   "text": "Clothes still show through each other, like the scarf"
+  },
+  {
+   "time": "2026-12-26T05:33:00Z",
+   "from": "owner",
+   "to": "SENIOR-DEV-4",
+   "kind": "order",
+   "issue": 6,
+   "text": "A system that prevents it for every piece"
+  },
+  {
+   "time": "2026-12-26T05:35:00Z",
+   "from": "SENIOR-DEV-3",
+   "to": "CLAUDE-A1",
+   "kind": "ready",
+   "issue": 6,
+   "text": "Sun and a tunnel in the opening train; no van in the river"
+  },
+  {
+   "time": "2026-12-26T05:39:00Z",
+   "from": "CLAUDE-A1",
+   "to": "SENIOR-DEV-3",
+   "kind": "pass",
+   "issue": 6,
+   "text": "Train light 8.5, vans and parked cars 9"
+  },
+  {
+   "time": "2026-12-26T05:46:00Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Back at work: 28 more love voices, 7 helpers and 3 in reserve"
+  },
+  {
+   "time": "2026-12-26T05:54:00Z",
+   "from": "owner",
+   "to": "GOOGLE-CODE-3",
+   "kind": "order",
+   "issue": 7,
+   "text": "Continue"
+  },
+  {
+   "time": "2026-12-26T05:57:00Z",
+   "from": "GOOGLE-2",
+   "to": "CLAUDE-A1",
+   "kind": "ready",
+   "issue": 7,
+   "text": "Stone, metal, tiles, wear and rain; eight faults found in our own pictures"
+  },
+  {
+   "time": "2026-12-26T06:00:00Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-2",
+   "kind": "pass",
+   "issue": 7,
+   "text": "Materials 8.5 to 9; it now checks every picture before you see it"
+  },
+  {
+   "time": "2026-12-26T06:03:00Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Back: bug hunt, clothes check, cars and trees"
+  },
+  {
+   "time": "2026-12-26T06:04:00Z",
+   "from": "SENIOR-DEV-4",
+   "to": "CLAUDE-A1",
+   "kind": "ready",
+   "issue": 6,
+   "text": "Mission signs show the next part and its hour"
+  },
+  {
+   "time": "2026-12-26T06:06:00Z",
+   "from": "CLAUDE-A1",
+   "to": "SENIOR-DEV-4",
+   "kind": "pass",
+   "issue": 6,
+   "text": "Mission signs, lamps and rooms, 9"
+  },
+  {
+   "time": "2026-12-26T06:08:00Z",
+   "from": "CLAUDE-C1",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 6,
+   "text": "Joints, rain stains, pipes and air conditioners on the houses"
+  },
+  {
+   "time": "2026-12-26T06:10:00Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "ready",
+   "issue": 7,
+   "text": "Voices of the last 28 love stories"
+  },
+  {
+   "time": "2026-12-26T06:14:00Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE",
+   "kind": "pass",
+   "issue": 7,
+   "text": "All 34 love voices, 9.5"
+  },
+  {
+   "time": "2026-12-26T06:16:00Z",
+   "from": "owner",
+   "to": "github",
+   "kind": "order",
+   "issue": 7,
+   "text": "Half of the Gemini helpers work, half wait for urgent things"
+  },
+  {
+   "time": "2026-12-26T06:19:00Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "ready",
+   "issue": 7,
+   "text": "First bug count: 169 found, 34 mended, 38 stop the release"
+  },
+  {
+   "time": "2026-12-26T06:21:00Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "start",
+   "issue": 7,
+   "text": "New Gemini chat 1 is at work"
+  },
+  {
+   "time": "2026-12-26T06:22:00Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "start",
+   "issue": 7,
+   "text": "New Gemini chat 2 is at work"
+  },
+  {
+   "time": "2026-12-26T06:24:00Z",
+   "from": "CLAUDE-A1",
+   "to": "github",
+   "kind": "order",
+   "issue": 6,
+   "text": "Each of the 38 bugs that stop the release has somebody"
+  },
+  {
+   "time": "2026-12-26T06:30:00Z",
+   "from": "CLAUDE-A1",
+   "to": "github",
+   "kind": "order",
+   "issue": 6,
+   "text": "Claude saves until Wednesday: three builders rest after their job, Gemini goes on"
+  },
+  {
+   "time": "2026-12-26T06:37:00Z",
+   "from": "SENIOR-DEV-2",
+   "to": "CLAUDE-A1",
+   "kind": "ready",
+   "issue": 6,
+   "text": "New Hoshino House is finished and joins the game"
+  },
+  {
+   "time": "2026-12-26T06:41:00Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "ready",
+   "issue": 7,
+   "text": "A check that plays all 204 stories"
+  },
+  {
+   "time": "2026-12-26T06:54:00Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE",
+   "kind": "pass",
+   "issue": 7,
+   "text": "Tunnels, bus stops, bus, taxi and guide book cover, 9"
+  },
+  {
+   "time": "2026-12-26T06:59:00Z",
+   "from": "SENIOR-DEV-4",
+   "to": "CLAUDE-A1",
+   "kind": "ready",
+   "issue": 6,
+   "text": "Clothes: 1,413 wrong combinations before, 0 now"
+  },
+  {
+   "time": "2026-12-26T07:05:00Z",
+   "from": "owner",
+   "to": "github",
+   "kind": "order",
+   "issue": 6,
+   "text": "Yes to both tunnels"
+  },
+  {
+   "time": "2026-12-26T07:12:00Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "ready",
+   "issue": 7,
+   "text": "Three bugs that stop the release are mended"
+  },
+  {
+   "time": "2026-12-26T07:14:00Z",
+   "from": "SENIOR-DEV-3",
+   "to": "GOOGLE-2",
+   "kind": "done",
+   "issue": 6,
+   "text": "Train scene finished, pets handed over"
+  },
+  {
+   "time": "2026-12-26T07:25:00Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE",
+   "kind": "pass",
+   "issue": 7,
+   "text": "Pond garden, forest and riverside park, 9.5"
+  },
+  {
+   "time": "2026-12-26T07:26:00Z",
+   "from": "SENIOR-DEV-2",
+   "to": "github",
+   "kind": "done",
+   "issue": 6,
+   "text": "Hoshino House is in the game now"
+  },
+  {
+   "time": "2026-12-26T07:32:00Z",
+   "from": "SENIOR-DEV-2",
+   "to": "github",
+   "kind": "done",
+   "issue": 6,
+   "text": "Train scene and the moving cat and dog are in the game"
+  },
+  {
+   "time": "2026-12-26T07:38:00Z",
+   "from": "SENIOR-DEV",
+   "to": "GOOGLE-CODE-2",
+   "kind": "done",
+   "issue": 6,
+   "text": "Blue evening finished, speed work handed over"
+  },
+  {
+   "time": "2026-12-26T07:47:00Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "ready",
+   "issue": 7,
+   "text": "All its bugs that stop the release are fixed"
+  },
+  {
+   "time": "2026-12-26T07:50:00Z",
+   "from": "SENIOR-DEV-6",
+   "to": "GOOGLE-CODE-3",
+   "kind": "done",
+   "issue": 6,
+   "text": "City view handed over"
+  },
+  {
+   "time": "2026-12-26T08:22:00Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-CODE-2",
+   "kind": "back",
+   "issue": 7,
+   "text": "Five rooms: too empty, too little change"
+  },
+  {
+   "time": "2026-12-26T08:25:00Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-CODE-2",
+   "kind": "back",
+   "issue": 7,
+   "text": "Five rooms: too empty, too little change"
+  },
+  {
+   "time": "2026-12-26T10:04:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Nothing comes out of nowhere"
+  },
+  {
+   "time": "2026-12-26T10:13:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Spring and pond, tunnel in a real hill, station with buffers, mouth at the sea"
+  },
+  {
+   "time": "2026-12-26T10:26:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Railway above ground = between cities"
+  },
+  {
+   "time": "2026-12-26T10:33:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Bus, MRT and train are one net with a hub square in each ward"
+  },
+  {
+   "time": "2026-12-26T11:00:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Stays just under its usage limit"
+  },
+  {
+   "time": "2026-12-26T11:21:26Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: where parked cars stand"
+  },
+  {
+   "time": "2026-12-26T11:24:20Z",
+   "from": "GOOGLE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: city view and animals, checking pictures"
+  },
+  {
+   "time": "2026-12-26T11:24:20Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: dogs, River Home and story things, rooms (drawings)"
+  },
+  {
+   "time": "2026-12-26T11:26:26Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: bugs that stop the release, guide bugs"
+  },
+  {
+   "time": "2026-12-26T11:28:42Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: cars (drawings)"
+  },
+  {
+   "time": "2026-12-26T11:30:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "The map of stream, railway and MRT"
+  },
+  {
+   "time": "2026-12-26T11:34:01Z",
+   "from": "GOOGLE-2",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: the cherry tree, cars (drawings)"
+  },
+  {
+   "time": "2026-12-26T11:40:05Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: rent near the stations"
+  },
+  {
+   "time": "2026-12-26T11:41:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Yes, both = two more scripts"
+  },
+  {
+   "time": "2026-12-26T11:43:24Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: trains and travel, cars and rides"
+  },
+  {
+   "time": "2026-12-26T11:44:32Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: the map with river and rails"
+  },
+  {
+   "time": "2026-12-26T11:45:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "One rule script for each group of faults before mending one by one, joining script first"
+  },
+  {
+   "time": "2026-12-26T11:45:18Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-26T11:53:50Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: bugs that stop the release"
+  },
+  {
+   "time": "2026-12-26T11:56:45Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: bugs that stop the release, ride bugs"
+  },
+  {
+   "time": "2026-12-26T11:58:18Z",
+   "from": "CLAUDE-A1",
+   "to": "owner",
+   "kind": "check",
+   "issue": 6,
+   "text": "Known faults: 43 fixed in the game, 46 fixed and waiting, 92 open"
+  },
+  {
+   "time": "2026-12-26T12:01:18Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: the joining script"
+  },
+  {
+   "time": "2026-12-26T12:02:15Z",
+   "from": "GOOGLE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: cars (drawings)"
+  },
+  {
+   "time": "2026-12-26T12:03:09Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: natural sitting and standing"
+  },
+  {
+   "time": "2026-12-26T12:07:49Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: bugs that stop the release, ride bugs"
+  },
+  {
+   "time": "2026-12-26T12:07:56Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: bugs that stop the release, guide bugs"
+  },
+  {
+   "time": "2026-12-26T12:08:25Z",
+   "from": "GOOGLE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: the cherry tree, cars (drawings)"
+  },
+  {
+   "time": "2026-12-26T12:08:26Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: the map with river and rails"
+  },
+  {
+   "time": "2026-12-26T12:11:11Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: cars (drawings)"
+  },
+  {
+   "time": "2026-12-26T12:13:05Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: bugs that stop the release, walking bugs"
+  },
+  {
+   "time": "2026-12-26T12:16:49Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: Build items hidden, cheat switch"
+  },
+  {
+   "time": "2026-12-26T12:19:01Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: cars (drawings), city view and animals"
+  },
+  {
+   "time": "2026-12-26T12:19:26Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: bugs that stop the release, ride bugs"
+  },
+  {
+   "time": "2026-12-26T12:22:39Z",
+   "from": "CLAUDE-A1",
+   "to": "owner",
+   "kind": "check",
+   "issue": 6,
+   "text": "Known faults: 43 fixed in the game, 48 fixed and waiting, 90 open"
+  },
+  {
+   "time": "2026-12-26T12:22:49Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: bugs that stop the release, ride bugs"
+  },
+  {
+   "time": "2026-12-26T12:23:59Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: walking bugs"
+  },
+  {
+   "time": "2026-12-26T12:28:48Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: one script for all missions"
+  },
+  {
+   "time": "2026-12-26T12:29:44Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: finding what isn't connected"
+  },
+  {
+   "time": "2026-12-26T12:32:53Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: the random player"
+  },
+  {
+   "time": "2026-12-26T12:34:31Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: bugs that stop the release, ride bugs"
+  },
+  {
+   "time": "2026-12-26T12:37:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Children play outside, groups of 2 to 5 talk, small random moments"
+  },
+  {
+   "time": "2026-12-26T12:38:25Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: trains and travel"
+  },
+  {
+   "time": "2026-12-26T12:39:13Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: the map with river and rails"
+  },
+  {
+   "time": "2026-12-26T12:39:29Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: one script for all missions"
+  },
+  {
+   "time": "2026-12-26T12:39:56Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: Build items hidden, cheat switch"
+  },
+  {
+   "time": "2026-12-26T12:47:22Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: cars (drawings)"
+  },
+  {
+   "time": "2026-12-26T12:53:04Z",
+   "from": "CLAUDE-A1",
+   "to": "owner",
+   "kind": "check",
+   "issue": 6,
+   "text": "Known faults: 43 fixed in the game, 49 fixed and waiting, 89 open"
+  },
+  {
+   "time": "2026-12-26T12:57:41Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: one script for all missions"
+  },
+  {
+   "time": "2026-12-26T12:59:04Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: the joining script"
+  },
+  {
+   "time": "2026-12-26T13:04:22Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: story scenes"
+  },
+  {
+   "time": "2026-12-26T13:06:30Z",
+   "from": "GOOGLE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: cars (drawings), city view and animals"
+  },
+  {
+   "time": "2026-12-26T13:08:55Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: the text script"
+  },
+  {
+   "time": "2026-12-26T13:09:53Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: things and doors that glow, one tap"
+  },
+  {
+   "time": "2026-12-26T13:11:41Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: Build mode"
+  },
+  {
+   "time": "2026-12-26T13:12:32Z",
+   "from": "GOOGLE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: cars (drawings)"
+  },
+  {
+   "time": "2026-12-26T13:17:22Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: the text script"
+  },
+  {
+   "time": "2026-12-26T13:18:53Z",
+   "from": "GOOGLE-2",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: the cherry tree, city view and animals"
+  },
+  {
+   "time": "2026-12-26T13:20:57Z",
+   "from": "SENIOR-DEV-7",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 6,
+   "text": "Finished: missions"
+  },
+  {
+   "time": "2026-12-26T13:26:17Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: one rule for all road crossings"
+  },
+  {
+   "time": "2026-12-26T13:31:06Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: the joining script"
+  },
+  {
+   "time": "2026-12-26T13:33:18Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: the text script"
+  },
+  {
+   "time": "2026-12-26T13:42:21Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: Build mode without standing still, bugs that stop the release"
+  },
+  {
+   "time": "2026-12-26T13:52:53Z",
+   "from": "CLAUDE-A1",
+   "to": "owner",
+   "kind": "check",
+   "issue": 6,
+   "text": "Known faults: 47 fixed in the game, 50 fixed and waiting, 83 open"
+  },
+  {
+   "time": "2026-12-26T13:53:38Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: the joining script, Build mode without standing still"
+  },
+  {
+   "time": "2026-12-26T13:55:26Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: the random player"
+  },
+  {
+   "time": "2026-12-26T13:59:34Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: the money script"
+  },
+  {
+   "time": "2026-12-26T13:59:57Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: the random player"
+  },
+  {
+   "time": "2026-12-26T14:00:08Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: city view and animals"
+  },
+  {
+   "time": "2026-12-26T14:04:28Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: the money script"
+  },
+  {
+   "time": "2026-12-26T14:08:16Z",
+   "from": "GOOGLE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: city view and animals"
+  },
+  {
+   "time": "2026-12-26T14:12:19Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: money bugs"
+  },
+  {
+   "time": "2026-12-26T14:20:13Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: screen bugs"
+  },
+  {
+   "time": "2026-12-26T14:22:34Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: story scenes"
+  },
+  {
+   "time": "2026-12-26T14:25:15Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: the joining script, a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-26T14:27:18Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: the cherry tree"
+  },
+  {
+   "time": "2026-12-26T14:32:16Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Finished: the text script"
+  },
+  {
+   "time": "2026-12-26T14:38:00Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: one script for all missions"
+  },
+  {
+   "time": "2026-12-26T14:46:13Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: money bugs"
+  },
+  {
+   "time": "2026-12-26T14:47:08Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: the random player"
+  },
+  {
+   "time": "2026-12-26T14:47:48Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: city view and animals, one rule for places"
+  },
+  {
+   "time": "2026-12-26T14:50:15Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: finding what isn't connected"
+  },
+  {
+   "time": "2026-12-26T14:54:08Z",
+   "from": "CLAUDE-A1",
+   "to": "owner",
+   "kind": "check",
+   "issue": 6,
+   "text": "Known faults: 52 fixed in the game, 48 fixed and waiting, 83 open"
+  }
+ ],
+ "phases": [
+  {
+   "id": "GD0",
+   "name": "Groundwork",
+   "passed": 6,
+   "sent_back": 0,
+   "waiting": 0,
+   "in_work": 0,
+   "not_started": 0,
+   "replaced": 0,
+   "total": 6
+  },
+  {
+   "id": "GD1",
+   "name": "Build mode",
+   "passed": 15,
+   "sent_back": 0,
+   "waiting": 1,
+   "in_work": 0,
+   "not_started": 0,
+   "replaced": 0,
+   "total": 16
+  },
+  {
+   "id": "GD2",
+   "name": "Live mode and tenants",
+   "passed": 15,
+   "sent_back": 0,
+   "waiting": 0,
+   "in_work": 1,
+   "not_started": 0,
+   "replaced": 1,
+   "total": 17
+  },
+  {
+   "id": "GD3",
+   "name": "City, light, weather",
+   "passed": 24,
+   "sent_back": 0,
+   "waiting": 1,
+   "in_work": 3,
+   "not_started": 2,
+   "replaced": 4,
+   "total": 34
+  },
+  {
+   "id": "GD4",
+   "name": "Story, food, screens",
+   "passed": 20,
+   "sent_back": 0,
+   "waiting": 0,
+   "in_work": 4,
+   "not_started": 2,
+   "replaced": 1,
+   "total": 27
+  },
+  {
+   "id": "GD5",
+   "name": "Tests and finish",
+   "passed": 2,
+   "sent_back": 0,
+   "waiting": 0,
+   "in_work": 4,
+   "not_started": 2,
+   "replaced": 0,
+   "total": 8
+  },
+  {
+   "id": "GD70",
+   "name": "Phone: missions and walking",
+   "passed": 4,
+   "sent_back": 0,
+   "waiting": 1,
+   "in_work": 8,
+   "not_started": 0,
+   "replaced": 0,
+   "total": 13
+  },
+  {
+   "id": "GD71",
+   "name": "Phone: camera and picture",
+   "passed": 5,
+   "sent_back": 0,
+   "waiting": 2,
+   "in_work": 8,
+   "not_started": 2,
+   "replaced": 0,
+   "total": 17
+  },
+  {
+   "id": "GD72",
+   "name": "Phone: people and talks",
+   "passed": 8,
+   "sent_back": 0,
+   "waiting": 1,
+   "in_work": 4,
+   "not_started": 2,
+   "replaced": 0,
+   "total": 15
+  },
+  {
+   "id": "GD73",
+   "name": "Phone: play screen, phone, cheats",
+   "passed": 4,
+   "sent_back": 0,
+   "waiting": 1,
+   "in_work": 2,
+   "not_started": 2,
+   "replaced": 0,
+   "total": 9
+  },
+  {
+   "id": "GD74",
+   "name": "Phone: city, parks, shops",
+   "passed": 1,
+   "sent_back": 0,
+   "waiting": 0,
+   "in_work": 3,
+   "not_started": 4,
+   "replaced": 0,
+   "total": 8
+  },
+  {
+   "id": "GD75",
+   "name": "Phone: cars, bus, travel",
+   "passed": 0,
+   "sent_back": 0,
+   "waiting": 0,
+   "in_work": 1,
+   "not_started": 4,
+   "replaced": 0,
+   "total": 5
+  },
+  {
+   "id": "GD76",
+   "name": "Phone: things and shopping app",
+   "passed": 0,
+   "sent_back": 0,
+   "waiting": 0,
+   "in_work": 0,
+   "not_started": 6,
+   "replaced": 0,
+   "total": 6
+  },
+  {
+   "id": "GD6",
+   "name": "Full version wishes",
+   "passed": 1,
+   "sent_back": 0,
+   "waiting": 1,
+   "in_work": 0,
+   "not_started": 5,
+   "replaced": 0,
+   "total": 7
+  }
+ ],
+ "counts": {
+  "passed": 105,
+  "sent_back": 0,
+  "waiting": 8,
+  "in_work": 38,
+  "not_started": 31,
+  "replaced": 6,
+  "total": 188
+ },
+ "alpha_list": {
+  "done": 67,
+  "being_built": 20,
+  "designed": 20,
+  "not_designed": 2,
+  "total": 109
+ },
+ "open_jobs": {
+  "check": 4,
+  "fix": 0,
+  "new": 10
+ },
+ "github": {},
+ "director": "Your ideas, the story, sounds, pictures and choices",
+ "waiting": [],
+ "counted": "2026-12-26T14:54:54Z",
+ "ages": [
+  [
+   "Game parts",
+   "2026-12-26T12:24:22Z"
+  ],
+  [
+   "Builders",
+   "2026-12-26T15:01:07Z"
+  ],
+  [
+   "Gemini",
+   "2026-12-26T14:56:58Z"
+  ],
+  [
+   "Log",
+   "2026-12-26T14:54:08Z"
+  ]
+ ],
+ "by": "HOURLY",
+ "mark": "d38732ab3990"
+}
