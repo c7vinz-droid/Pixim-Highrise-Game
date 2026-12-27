@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:53:11Z",
+ "updated": "2026-12-27T04:53:06Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T03:53:10Z",
+   "last_seen": "2026-12-27T04:53:06Z",
    "job": "No more percent from machines without a graphics chip, his phone measures first",
    "branch": "",
    "helpers": 0,
@@ -123,10 +123,10 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T03:37:29Z",
+   "last_seen": "2026-12-27T04:35:19Z",
    "job": "Walls and roofs of the story places; then one rule for bare surfaces",
    "branch": "",
-   "helpers": 1,
+   "helpers": 3,
    "reserve": 0,
    "helper_jobs": null
   },
@@ -192,14 +192,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T11:45:18Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: a bundle of finished pieces"
-  },
   {
    "time": "2026-12-26T11:53:50Z",
    "from": "GOOGLE-CODE-3",
@@ -1493,7 +1485,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T03:53:09Z",
+ "counted": "2026-12-27T04:53:04Z",
  "ages": [
   [
    "Game parts",
@@ -1501,7 +1493,7 @@
   ],
   [
    "Builders",
-   "2026-12-27T03:37:29Z"
+   "2026-12-27T04:35:19Z"
   ],
   [
    "Gemini",
@@ -1513,5 +1505,5 @@
   ]
  ],
  "by": "AUTO",
- "mark": "879af00d25fe"
+ "mark": "815250220f0d"
 }
