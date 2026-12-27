@@ -1,15 +1,5 @@
 [
  {
-  "id": "aircon",
-  "time": "2026-12-26T06:22:00Z",
-  "from": "GOOGLE",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Air conditioner, inside and outside",
-  "w": 400,
-  "h": 211
- },
- {
   "id": "bustaxi",
   "time": "2026-12-26T06:32:00Z",
   "from": "GOOGLE",
@@ -298,5 +288,15 @@
   "text": "One day of traffic counted by script: every dot is a fault to mend",
   "w": 400,
   "h": 448
+ },
+ {
+  "id": "openfloor",
+  "time": "2026-12-27T12:44:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Open floors: high ceilings for a living room, a cafe and an office (sketch)",
+  "w": 400,
+  "h": 179
  }
 ]
