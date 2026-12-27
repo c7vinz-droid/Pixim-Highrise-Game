@@ -1,15 +1,5 @@
 [
  {
-  "id": "bluedusk",
-  "time": "2026-12-26T07:38:00Z",
-  "from": "SENIOR-DEV",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Blue evening at 19:30 and night at 21:00",
-  "w": 400,
-  "h": 341
- },
- {
   "id": "ninedogs",
   "time": "2026-12-26T11:24:00Z",
   "from": "GOOGLE-2",
@@ -298,5 +288,15 @@
   "text": "All roads in Hoshino-ku connect now, by rule (map)",
   "w": 400,
   "h": 416
+ },
+ {
+  "id": "roadparts",
+  "time": "2026-12-27T22:16:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "How road parts snap together at a crossing (drawing)",
+  "w": 400,
+  "h": 812
  }
 ]
