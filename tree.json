@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:53:20Z",
+ "updated": "2026-12-27T21:55:12Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T21:53:19Z",
+   "last_seen": "2026-12-27T21:55:11Z",
    "job": "All three engines finished by Monday at 7 in the morning",
    "branch": "",
    "helpers": 0,
@@ -33,11 +33,11 @@
    "name": "Claude 1, builder 2",
    "state": "working",
    "last_seen": "2026-12-27T21:45:27Z",
-   "job": "Joined into the game: the landlord round",
+   "job": "Joined into the game: parts of the city engine",
    "branch": "",
    "helpers": null,
    "reserve": 0,
-   "job_at": "2026-12-27T21:02:27Z",
+   "job_at": "2026-12-27T21:45:27Z",
    "state_at": "2026-12-27T05:48:07Z",
    "helper_jobs": null
   },
@@ -192,14 +192,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T13:42:21Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: Build mode without standing still, bugs that stop the release"
-  },
   {
    "time": "2026-12-26T13:52:53Z",
    "from": "CLAUDE-A1",
@@ -1289,12 +1281,20 @@
    "text": "All three engines finished by Monday at 7 in the morning"
   },
   {
-   "time": "2026-12-27T21:02:27Z",
+   "time": "2026-12-27T21:18:38Z",
    "from": "SENIOR-DEV-2",
    "to": "CLAUDE-A1",
    "kind": "done",
    "issue": 6,
-   "text": "Joined into the game: the landlord round"
+   "text": "Joined into the game: parts of the mission engine, parts of the people engine, parts of the behavior engine, parts of the city engine"
+  },
+  {
+   "time": "2026-12-27T21:45:27Z",
+   "from": "SENIOR-DEV-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 6,
+   "text": "Joined into the game: parts of the city engine"
   }
  ],
  "phases": [
@@ -1504,15 +1504,15 @@
   ],
   [
    "Log",
-   "2026-12-27T21:02:27Z"
+   "2026-12-27T21:45:27Z"
   ],
   [
    "Working now",
-   "2026-12-27T21:53:20Z"
+   "2026-12-27T21:55:12Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "a0635c6d64be",
+ "mark": "7e5de37cbc4e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1564,7 +1564,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T21:53:20Z",
+  "at": "2026-12-27T21:55:12Z",
   "rows": [
    {
     "job": "Behavior engine, core 3: patterns for street and homes in Hoshino-ku, few think, all follow",
@@ -1904,7 +1904,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-27T21:53:20Z",
+  "at": "2026-12-27T21:55:12Z",
   "to_check": 0,
   "accounts": [
    {
