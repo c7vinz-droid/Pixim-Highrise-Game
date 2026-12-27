@@ -1,25 +1,5 @@
 [
  {
-  "id": "parks3",
-  "time": "2026-12-26T07:10:00Z",
-  "from": "GOOGLE",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Pond garden, forest with fireflies and riverside park (drawings)",
-  "w": 400,
-  "h": 400
- },
- {
-  "id": "trainfeet",
-  "time": "2026-12-26T07:14:00Z",
-  "from": "SENIOR-DEV-3",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Sitting in the train, feet on the floor",
-  "w": 400,
-  "h": 400
- },
- {
   "id": "smallcar",
   "time": "2026-12-26T07:34:00Z",
   "from": "GOOGLE-2",
@@ -298,5 +278,25 @@
   "text": "Market streets, one with a closed roof and one open (sketch)",
   "w": 400,
   "h": 696
+ },
+ {
+  "id": "hillsteps",
+  "time": "2026-12-27T14:32:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Hills in steps of half a floor: one building, two entrances (sketch)",
+  "w": 400,
+  "h": 556
+ },
+ {
+  "id": "lookinside",
+  "time": "2026-12-27T14:38:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Look inside: every floor open, every tenant at home (sketch)",
+  "w": 400,
+  "h": 519
  }
 ]
