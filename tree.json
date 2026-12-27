@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:54:55Z",
+ "updated": "2026-12-27T22:56:20Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T22:54:54Z",
+   "last_seen": "2026-12-27T22:56:19Z",
    "job": "Zoning joins the city engine: the road decides what may be built beside it",
    "branch": "",
    "helpers": 0,
@@ -1265,6 +1265,14 @@
    "text": "City engine: one complete crossing like a real Japanese street by 17:00 today, without mistakes"
   },
   {
+   "time": "2026-12-27T22:35:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "The interior engine starts now on Claude 3, a new agent with four helpers"
+  },
+  {
    "time": "2026-12-27T22:50:00Z",
    "from": "owner",
    "to": "CLAUDE-A1",
@@ -1464,7 +1472,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T22:25:14Z",
+ "counted": "2026-12-27T22:55:59Z",
  "ages": [
   [
    "Game parts",
@@ -1484,11 +1492,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T22:54:55Z"
+   "2026-12-27T22:56:20Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "b6d519299bfb",
+ "mark": "0b693273fedc",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1540,7 +1548,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T22:54:55Z",
+  "at": "2026-12-27T22:56:20Z",
   "rows": [
    {
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
@@ -1904,7 +1912,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-27T22:54:55Z",
+  "at": "2026-12-27T22:56:20Z",
   "to_check": 0,
   "accounts": [
    {
