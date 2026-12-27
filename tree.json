@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:53:21Z",
+ "updated": "2026-12-27T16:54:54Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T16:53:19Z",
-   "job": "Side by side, each up to 3 helpers",
+   "last_seen": "2026-12-27T16:54:52Z",
+   "job": "When a better way comes, the old jobs stop and everybody switches to it",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -124,7 +124,7 @@
    "name": "Materials and shops inside",
    "state": "working",
    "last_seen": "2026-12-27T16:49:37Z",
-   "job": "Walls once more, missions, shops, lamps and bushes",
+   "job": "List of a ward: add and take plants and decoration, every entry is asked first, and 3 more",
    "branch": "",
    "helpers": 4,
    "reserve": 0,
@@ -197,30 +197,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T13:11:41Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: Build mode"
-  },
-  {
-   "time": "2026-12-26T13:12:32Z",
-   "from": "GOOGLE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: cars (drawings)"
-  },
-  {
-   "time": "2026-12-26T13:17:22Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: the text script"
-  },
   {
    "time": "2026-12-26T13:18:53Z",
    "from": "GOOGLE-2",
@@ -1308,6 +1284,30 @@
    "kind": "order",
    "issue": 6,
    "text": "Side by side, each up to 3 helpers"
+  },
+  {
+   "time": "2026-12-27T16:40:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Three more workers for Claude 3, side by side, each with up to three helpers"
+  },
+  {
+   "time": "2026-12-27T16:42:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Workers 2 and 3 do only the city engine until it is finished"
+  },
+  {
+   "time": "2026-12-27T16:49:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "When a better way comes, the old jobs stop and everybody switches to it"
   }
  ],
  "phases": [
@@ -1517,15 +1517,15 @@
   ],
   [
    "Log",
-   "2026-12-27T16:40:00Z"
+   "2026-12-27T16:49:00Z"
   ],
   [
    "Working now",
-   "2026-12-27T16:53:20Z"
+   "2026-12-27T16:54:53Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "0580d8826c93",
+ "mark": "93f6a64e7e28",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1601,7 +1601,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T16:53:20Z",
+  "at": "2026-12-27T16:54:53Z",
   "rows": [
    {
     "job": "Never held at a car or a pole, he walks out by himself",
