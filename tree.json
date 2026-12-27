@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:50:04Z",
+ "updated": "2026-12-27T18:49:21Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T17:50:03Z",
+   "last_seen": "2026-12-27T18:49:19Z",
    "job": "The status page must be right and show the work in real time",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-27T17:23:54Z",
+   "last_seen": "2026-12-27T18:41:02Z",
    "job": "List of a ward: add and take plants and decoration, every entry is asked first, and 2 more",
    "branch": "",
    "helpers": 2,
@@ -192,14 +192,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T13:31:06Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: the joining script"
-  },
   {
    "time": "2026-12-26T13:33:18Z",
    "from": "GOOGLE-CODE-2",
@@ -1225,14 +1217,6 @@
    "text": "The part of the city engine that Gemini needs comes first, with more helpers"
   },
   {
-   "time": "2026-12-27T15:36:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "One behavior script for everybody: tenants, guests, the street and animals"
-  },
-  {
    "time": "2026-12-27T15:38:00Z",
    "from": "owner",
    "to": "CLAUDE-A1",
@@ -1496,7 +1480,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T17:26:01Z",
+ "counted": "2026-12-27T18:49:17Z",
  "ages": [
   [
    "Game parts",
@@ -1504,7 +1488,7 @@
   ],
   [
    "Builders",
-   "2026-12-27T17:23:54Z"
+   "2026-12-27T18:41:02Z"
   ],
   [
    "Gemini",
@@ -1516,11 +1500,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T17:50:03Z"
+   "2026-12-27T18:49:20Z"
   ]
  ],
- "by": "HOURLY",
- "mark": "6a96fbf2139d",
+ "by": "AUTO",
+ "mark": "5b016af4bc9a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1553,24 +1537,6 @@
    "how": "only pieces were played"
   },
   {
-   "part": "Walking against everything that stands",
-   "why": "changed 1 times since its check",
-   "last": "2026-12-27T06:20:00Z",
-   "how": "61 holes found, being mended"
-  },
-  {
-   "part": "Train ride and train scene",
-   "why": "changed 1 times since its check",
-   "last": "2026-12-27T06:20:00Z",
-   "how": "78 looked at, 0 wrong"
-  },
-  {
-   "part": "Sitting and standing up",
-   "why": "changed 1 times since its check",
-   "last": "2026-12-27T06:20:00Z",
-   "how": "833 looked at, 0 wrong"
-  },
-  {
    "part": "Love stories",
    "why": "changed 1 times since its check",
    "last": "2026-12-27T06:40:00Z",
@@ -1578,70 +1544,45 @@
   },
   {
    "part": "Build from above",
-   "why": "changed 1 times since its check",
+   "why": "changed 2 times since its check",
    "last": "2026-12-27T06:49:00Z",
    "how": "script and picture"
-  },
-  {
-   "part": "Rain, snow, clouds",
-   "why": "changed 1 times since its check",
-   "last": "2026-12-27T06:55:00Z",
-   "how": "scripts green, cloud shadows too hard, being mended"
-  },
-  {
-   "part": "Cars, buses and bikes of the city in Hoshino-ku",
-   "why": "changed 1 times since its check",
-   "last": "2026-12-27T07:30:00Z",
-   "how": "one whole day by script, faults found, being mended"
-  },
-  {
-   "part": "Landlord round with homes",
-   "why": "changed 1 times since its check",
-   "last": "2026-12-27T07:58:00Z",
-   "how": "by script, first tenant to the tenth, faults found"
-  },
-  {
-   "part": "Cars, buses and bikes in Chuo-Sky",
-   "why": "changed 1 times since its check",
-   "last": "2026-12-27T08:38:04Z",
-   "how": "one whole day by script, faults found, being mended"
   }
  ],
  "now": {
-  "at": "2026-12-27T17:50:03Z",
+  "at": "2026-12-27T18:49:20Z",
   "rows": [
    {
-    "job": "City engine, core: ends that fit, every road reached, green yellow red",
+    "job": "Mission engine, core 1: every step of the main story read as a piece by rule, a step without its thing is refused",
+    "who": "Claude 1, worker M",
+    "state": "building",
+    "since": "2026-12-27T18:35:51Z",
+    "alive": "2026-12-27T18:35:51Z",
+    "delivered": "2026-12-27T18:34:36Z",
+    "until": null,
+    "tools": [
+     "Mission engine"
+    ]
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 3, worker C",
     "state": "building",
-    "since": "2026-12-27T17:01:53Z",
-    "alive": "2026-12-27T17:36:38Z",
-    "delivered": "2026-12-27T17:36:35Z",
+    "since": "2026-12-27T18:48:42Z",
+    "alive": "2026-12-27T18:48:42Z",
+    "delivered": "2026-12-27T18:48:39Z",
     "until": null,
     "tools": [
      "City engine"
     ]
    },
    {
-    "job": "List of a ward: add and take plants and decoration, every entry is asked first",
-    "who": "Claude 3, worker W1",
-    "state": "testing",
-    "since": "2026-12-27T16:49:34Z",
-    "alive": "2026-12-27T17:37:07Z",
-    "delivered": "2026-12-27T17:23:17Z",
-    "until": "2026-12-27T18:30:00Z",
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "City engine: cards of all things by script",
-    "who": "Claude 3, worker W2",
-    "state": "building",
-    "since": "2026-12-27T16:49:35Z",
-    "alive": "2026-12-27T17:14:33Z",
-    "delivered": "2026-12-27T17:14:25Z",
+    "job": "City engine: one command to set a rule, check and see it, one page how",
+    "who": "Head",
+    "state": "checking",
+    "since": "2026-12-27T18:19:14Z",
+    "alive": "2026-12-27T18:35:49Z",
+    "delivered": "2026-12-27T18:17:39Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1650,32 +1591,21 @@
   ],
   "built": [
    {
-    "job": "City engine: checks on the written plan, in seconds",
-    "who": "Claude 3, worker W3",
-    "state": "check",
+    "job": "City engine: one command to set a rule, check and see it, one page how",
+    "who": "Claude 3, worker W1",
+    "state": "checking",
     "tools": [
-     "City engine",
-     "Test script"
+     "City engine"
     ],
     "tokens": null,
     "why": "not readable"
    },
    {
-    "job": "City engine: table of rules, what decorates which kind of place",
-    "who": "Claude 3, worker W3",
+    "job": "City engine: a ward is loaded from a list of things",
+    "who": "Claude 3, worker C",
     "state": "check",
     "tools": [
      "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "One list of faults for the whole game, green yellow red",
-    "who": "Claude 3, worker W3",
-    "state": "check",
-    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -1708,6 +1638,17 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
+   },
+   {
+    "job": "List of a ward: add and take plants and decoration, every entry is asked first",
+    "who": "Claude 3, worker D, Claude 3, worker W1",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "job": "Bushes stand still at the foot",
@@ -1745,20 +1686,26 @@
     "why": "not readable"
    },
    {
-    "job": "One round of checks, six faults mended",
-    "who": "Claude 3, worker R",
-    "state": "joined",
-    "tools": null,
+    "job": "City engine, core: ends that fit, every road reached, green yellow red",
+    "who": "Claude 3, worker C",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": "not counted"
+    "why": "not readable"
    },
    {
-    "job": "Word list anew, weak words out",
-    "who": "Claude 3, worker R",
-    "state": "joined",
-    "tools": null,
+    "job": "City engine: checks on the written plan, in seconds",
+    "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": "not counted"
+    "why": "not readable"
    }
   ]
  },
@@ -1961,8 +1908,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-27T17:50:04Z",
-  "to_check": 3,
+  "at": "2026-12-27T18:49:20Z",
+  "to_check": 1,
   "accounts": [
    {
     "name": "Claude 1",
@@ -1986,10 +1933,21 @@
     "id": "CLAUDE-A1",
     "account": "Claude 1",
     "who": "Head",
-    "state": "working",
-    "job": "Gave out 4 new jobs",
+    "state": "checking",
+    "job": "City engine: one command to set a rule, check and see it, one page how",
     "more": 0,
-    "sign": "2026-12-27T17:45:46Z",
+    "sign": "2026-12-27T18:35:49Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-A1-M",
+    "account": "Claude 1",
+    "who": "Claude 1, worker M",
+    "state": "working",
+    "job": "Mission engine, core 1: every step of the main story read as a piece by rule, a step without its thing is refused",
+    "more": 0,
+    "sign": "2026-12-27T18:35:51Z",
     "until": null,
     "helpers": []
    },
@@ -2088,7 +2046,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-27T17:09:44Z",
+    "sign": "2026-12-27T18:45:36Z",
     "until": null,
     "helpers": []
    },
@@ -2097,9 +2055,9 @@
     "account": "Claude 3",
     "who": "Claude 3, worker C",
     "state": "working",
-    "job": "City engine, core: ends that fit, every road reached, green yellow red",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-27T17:36:38Z",
+    "sign": "2026-12-27T18:48:42Z",
     "until": null,
     "helpers": []
    },
@@ -2108,7 +2066,7 @@
     "account": "Claude 3",
     "who": "Claude 3, worker D",
     "state": "finished",
-    "job": "61 drawn things one walks through",
+    "job": "List of a ward: add and take plants and decoration, every entry is asked first",
     "more": 0,
     "sign": "2026-12-27T14:04:12Z",
     "until": null,
@@ -2121,7 +2079,7 @@
     "state": "finished",
     "job": "Top view in Build without breaking the zoom",
     "more": 0,
-    "sign": "2026-12-27T14:06:39Z",
+    "sign": "2026-12-27T13:33:46Z",
     "until": null,
     "helpers": []
    },
@@ -2143,7 +2101,7 @@
     "state": "finished",
     "job": "Any closed room can be let, tap opens the tenant",
     "more": 0,
-    "sign": "2026-12-27T13:25:32Z",
+    "sign": "2026-12-27T13:25:31Z",
     "until": null,
     "helpers": []
    },
@@ -2162,19 +2120,19 @@
     "id": "CLAUDE-C1-W1",
     "account": "Claude 3",
     "who": "Claude 3, worker W1",
-    "state": "testing",
-    "job": "List of a ward: add and take plants and decoration, every entry is asked first",
+    "state": "waits",
+    "job": "City engine: one command to set a rule, check and see it, one page how",
     "more": 0,
-    "sign": "2026-12-27T17:37:07Z",
-    "until": "2026-12-27T18:30:00Z",
+    "sign": "2026-12-27T18:41:00Z",
+    "until": null,
     "helpers": []
    },
    {
     "id": "CLAUDE-C1-W2",
     "account": "Claude 3",
     "who": "Claude 3, worker W2",
-    "state": "working",
-    "job": "City engine: cards of all things by script",
+    "state": "none",
+    "job": null,
     "more": 0,
     "sign": "2026-12-27T17:14:33Z",
     "until": null,
@@ -2184,9 +2142,9 @@
     "id": "CLAUDE-C1-W3",
     "account": "Claude 3",
     "who": "Claude 3, worker W3",
-    "state": "waits",
+    "state": "finished",
     "job": "One list of faults for the whole game, green yellow red",
-    "more": 2,
+    "more": 0,
     "sign": "2026-12-27T17:17:07Z",
     "until": null,
     "helpers": []
