@@ -1,35 +1,5 @@
 [
  {
-  "id": "bustaxi",
-  "time": "2026-12-26T06:32:00Z",
-  "from": "GOOGLE",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Bus stops, city bus and taxi",
-  "w": 400,
-  "h": 144
- },
- {
-  "id": "tunnelunder",
-  "time": "2026-12-26T06:50:00Z",
-  "from": "GOOGLE",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Underpass under a big road (drawing)",
-  "w": 400,
-  "h": 225
- },
- {
-  "id": "tunnelhill",
-  "time": "2026-12-26T06:51:00Z",
-  "from": "GOOGLE",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Walking through the hill tunnel (drawing)",
-  "w": 400,
-  "h": 225
- },
- {
   "id": "clothesfit",
   "time": "2026-12-26T06:59:00Z",
   "from": "SENIOR-DEV-4",
@@ -298,5 +268,35 @@
   "text": "Open floors: high ceilings for a living room, a cafe and an office (sketch)",
   "w": 400,
   "h": 179
+ },
+ {
+  "id": "citylayers",
+  "time": "2026-12-27T13:21:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "City engine: six layers, each one is built on the one before (sketch)",
+  "w": 400,
+  "h": 556
+ },
+ {
+  "id": "citymode",
+  "time": "2026-12-27T13:22:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "City engine: a road that ends at a wall turns red (sketch)",
+  "w": 400,
+  "h": 578
+ },
+ {
+  "id": "citypacked",
+  "time": "2026-12-27T13:24:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "City engine: no empty space, but every path stays free (sketch)",
+  "w": 400,
+  "h": 578
  }
 ]
