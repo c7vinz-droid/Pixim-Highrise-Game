@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:59:20Z",
+ "updated": "2026-12-27T13:01:22Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T12:59:16Z",
+   "last_seen": "2026-12-27T13:01:18Z",
    "job": "Every wish of 27 December belongs into the full version, he rather waits",
    "branch": "",
    "helpers": 0,
@@ -120,10 +120,10 @@
   },
   {
    "id": "CLAUDE-C1",
-   "account": "Claude C1",
+   "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T12:58:45Z",
+   "last_seen": "2026-12-27T13:00:08Z",
    "job": "Walls once more, missions, shops, lamps and bushes",
    "branch": "",
    "helpers": 6,
@@ -1519,7 +1519,7 @@
   ],
   [
    "Builders",
-   "2026-12-27T12:58:45Z"
+   "2026-12-27T13:00:08Z"
   ],
   [
    "Gemini",
@@ -1531,11 +1531,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T12:59:17Z"
+   "2026-12-27T13:01:19Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "ada5b57ce2cf",
+ "mark": "616cd36e9d05",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1581,11 +1581,11 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T12:59:17Z",
+  "at": "2026-12-27T13:01:19Z",
   "rows": [
    {
     "job": "Narrow lot exit and Genzo's tour",
-    "who": "Claude C1, helper C",
+    "who": "Claude 3, helper C",
     "state": "testing",
     "since": "2026-12-27T11:23:36Z",
     "alive": "2026-12-27T12:38:10Z",
@@ -1594,16 +1594,16 @@
    },
    {
     "job": "Reader for the dress list of a ward",
-    "who": "Claude C1, helper D",
+    "who": "Claude 3, helper D",
     "state": "building",
     "since": "2026-12-27T12:49:05Z",
-    "alive": "2026-12-27T12:50:41Z",
-    "delivered": "2026-12-27T12:48:55Z",
+    "alive": "2026-12-27T13:00:08Z",
+    "delivered": "2026-12-27T13:00:05Z",
     "until": null
    },
    {
     "job": "Top view in Build without breaking the zoom",
-    "who": "Claude C1, helper F",
+    "who": "Claude 3, helper F",
     "state": "building",
     "since": "2026-12-27T11:23:40Z",
     "alive": "2026-12-27T12:36:30Z",
@@ -1612,7 +1612,7 @@
    },
    {
     "job": "Landlord check, demand per ward",
-    "who": "Claude C1, helper K",
+    "who": "Claude 3, helper K",
     "state": "testing",
     "since": "2026-12-27T11:23:30Z",
     "alive": "2026-12-27T12:58:45Z",
@@ -1621,7 +1621,7 @@
    },
    {
     "job": "Any closed room can be let, tap opens the tenant",
-    "who": "Claude C1, helper L",
+    "who": "Claude 3, helper L",
     "state": "testing",
     "since": "2026-12-27T11:23:32Z",
     "alive": "2026-12-27T12:34:40Z",
@@ -1630,7 +1630,7 @@
    },
    {
     "job": "One round of checks, six faults mended",
-    "who": "Claude C1, helper R",
+    "who": "Claude 3, helper R",
     "state": "testing",
     "since": "2026-12-27T11:23:34Z",
     "alive": "2026-12-27T12:28:08Z",
@@ -1641,14 +1641,14 @@
   "built": [
    {
     "job": "61 drawn things one walks through",
-    "who": "Claude C1, helper D",
+    "who": "Claude 3, helper D",
     "state": "check",
     "tokens": null,
     "why": "not counted"
    },
    {
     "job": "Bushes stand still at the foot (WIND-1)",
-    "who": "Claude C1",
+    "who": "Claude 3",
     "state": "check",
     "tokens": null,
     "why": "not counted"
@@ -1665,24 +1665,24 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "what": "head, builders, our chat",
    "read": "2026-12-27T11:19:42Z",
    "stop_at": 90,
+   "stopped": false,
    "rests": null,
    "week": {
-    "used": 74.0,
+    "used": 74,
     "full": "2026-12-30T08:00:00Z"
    },
    "five": {
-    "used": 3.0,
+    "used": 3,
     "full": "2026-12-27T15:40:00Z"
    }
   },
   {
-   "ai": "Claude C1",
-   "what": "",
+   "ai": "Claude 3",
    "read": "2026-12-27T11:24:22Z",
    "stop_at": 95,
+   "stopped": false,
    "rests": null,
    "week": {
     "used": 0,
@@ -1695,12 +1695,22 @@
   },
   {
    "ai": "Gemini",
-   "what": "all chats",
    "read": null,
    "stop_at": 95,
+   "stopped": false,
    "rests": "2026-12-28T13:15:00Z",
    "week": null,
    "five": null
   }
- ]
+ ],
+ "per_order": {
+  "long_chat": {
+   "orders": 0,
+   "middle_million": null
+  },
+  "fresh_helper": {
+   "orders": 0,
+   "middle_million": null
+  }
+ }
 }
