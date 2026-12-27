@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:16:07Z",
+ "updated": "2026-12-27T22:22:12Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T22:16:05Z",
+   "last_seen": "2026-12-27T22:22:11Z",
    "job": "The status page must be right and show the work in real time",
    "branch": "",
    "helpers": 0,
@@ -1508,11 +1508,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T22:16:06Z"
+   "2026-12-27T22:22:12Z"
   ]
  ],
  "by": "AUTO",
- "mark": "5b343fab5d49",
+ "mark": "0beeff3ecf09",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1564,15 +1564,15 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T22:16:06Z",
+  "at": "2026-12-27T22:22:12Z",
   "rows": [
    {
     "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
     "who": "Claude 3, worker W5",
     "state": "building",
     "since": "2026-12-27T22:03:51Z",
-    "alive": "2026-12-27T22:11:47Z",
-    "delivered": null,
+    "alive": "2026-12-27T22:19:21Z",
+    "delivered": "2026-12-27T22:19:18Z",
     "until": null,
     "tools": [
      "People engine"
@@ -1918,7 +1918,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-27T22:16:06Z",
+  "at": "2026-12-27T22:22:12Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2177,7 +2177,7 @@
     "state": "working",
     "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
     "more": 0,
-    "sign": "2026-12-27T22:11:47Z",
+    "sign": "2026-12-27T22:19:21Z",
     "until": null,
     "helpers": []
    },
