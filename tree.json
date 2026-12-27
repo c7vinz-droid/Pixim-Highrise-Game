@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:52:59Z",
+ "updated": "2026-12-27T00:34:19Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-26T23:52:59Z",
+   "last_seen": "2026-12-27T00:34:19Z",
    "job": "Lamp off at night = moonlight exactly as in the right half of, not darker",
    "branch": "",
    "helpers": 0,
@@ -122,7 +122,7 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-26T23:50:14Z",
+   "last_seen": "2026-12-27T00:19:05Z",
    "job": "Walls and roofs of the story places; then one rule for bare surfaces",
    "branch": "",
    "helpers": 1,
@@ -134,8 +134,8 @@
    "account": "Gemini",
    "name": "Chat 1: missions",
    "state": "working",
-   "last_seen": "2026-12-26T23:23:06Z",
-   "job": "Works on changing looks only at home, one rule for all road crossings, a bundle of finished pieces",
+   "last_seen": "2026-12-27T00:22:27Z",
+   "job": "Works on one rule for all road crossings, people bugs",
    "branch": "",
    "helpers": null,
    "reserve": 9,
@@ -146,7 +146,7 @@
    "account": "Gemini",
    "name": "Chat 2: moves and rooms",
    "state": "working",
-   "last_seen": "2026-12-26T23:52:30Z",
+   "last_seen": "2026-12-27T00:28:37Z",
    "job": "Works on a bundle of finished pieces",
    "branch": "",
    "helpers": null,
@@ -191,46 +191,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T10:26:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "Railway above ground = between cities"
-  },
-  {
-   "time": "2026-12-26T10:33:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "Bus, MRT and train are one net with a hub square in each ward"
-  },
-  {
-   "time": "2026-12-26T11:00:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "Stays just under its usage limit"
-  },
-  {
-   "time": "2026-12-26T11:21:26Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: where parked cars stand"
-  },
-  {
-   "time": "2026-12-26T11:24:20Z",
-   "from": "GOOGLE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: city view and animals, checking pictures"
-  },
   {
    "time": "2026-12-26T11:24:20Z",
    "from": "GOOGLE",
@@ -1310,6 +1270,46 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Chat 3: tests and polish"
+  },
+  {
+   "time": "2026-12-27T00:03:04Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: money bugs"
+  },
+  {
+   "time": "2026-12-27T00:14:26Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: changing looks only at home"
+  },
+  {
+   "time": "2026-12-27T00:21:46Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: money bugs, a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-27T00:28:37Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: one script for all missions"
+  },
+  {
+   "time": "2026-12-27T00:34:16Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE",
+   "kind": "back",
+   "issue": 6,
+   "text": "Silent for more than an hour: Gemini, Art: people and 3D scripts"
   }
  ],
  "phases": [
@@ -1492,7 +1492,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-26T23:52:57Z",
+ "counted": "2026-12-27T00:34:17Z",
  "ages": [
   [
    "Game parts",
@@ -1500,17 +1500,17 @@
   ],
   [
    "Builders",
-   "2026-12-26T23:50:14Z"
+   "2026-12-27T00:19:05Z"
   ],
   [
    "Gemini",
-   "2026-12-26T23:52:30Z"
+   "2026-12-27T00:28:37Z"
   ],
   [
    "Log",
-   "2026-12-26T23:52:56Z"
+   "2026-12-27T00:34:16Z"
   ]
  ],
  "by": "AUTO",
- "mark": "dcd516371d30"
+ "mark": "b54e45bd04d4"
 }
