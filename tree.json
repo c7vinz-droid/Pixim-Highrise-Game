@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:53:03Z",
+ "updated": "2026-12-27T10:55:57Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T10:53:03Z",
+   "last_seen": "2026-12-27T10:55:57Z",
    "job": "Work goes by the tokens each account has left, the next order at once, stop at 95 %",
    "branch": "",
    "helpers": 0,
@@ -18,7 +18,7 @@
    "id": "SENIOR-DEV",
    "account": "Claude 1",
    "name": "Lead builder",
-   "state": "working",
+   "state": "idle",
    "last_seen": "2026-12-27T05:03:00Z",
    "job": "Ultra as standard and the blue evening handed over",
    "branch": "",
@@ -45,7 +45,7 @@
    "id": "SENIOR-DEV-3",
    "account": "Claude 1",
    "name": "Cars, bikes, 3D trees",
-   "state": "working",
+   "state": "idle",
    "last_seen": "2026-12-27T05:03:00Z",
    "job": "Train scene is finished and handed over",
    "branch": "",
@@ -58,7 +58,7 @@
    "id": "SENIOR-DEV-4",
    "account": "Claude 1",
    "name": "Clothes",
-   "state": "working",
+   "state": "idle",
    "last_seen": "2026-12-27T05:03:00Z",
    "job": "Clothes are in the game",
    "branch": "",
@@ -71,7 +71,7 @@
    "id": "SENIOR-DEV-5",
    "account": "Claude 1",
    "name": "Streets and stairs",
-   "state": "working",
+   "state": "idle",
    "last_seen": "2026-12-27T05:03:00Z",
    "job": "Invisible walls are gone",
    "branch": "",
@@ -84,7 +84,7 @@
    "id": "SENIOR-DEV-6",
    "account": "Claude 1",
    "name": "City view and camera",
-   "state": "working",
+   "state": "idle",
    "last_seen": "2026-12-27T05:03:00Z",
    "job": "City view handed over",
    "branch": "",
@@ -97,7 +97,7 @@
    "id": "SENIOR-DEV-7",
    "account": "Claude 1",
    "name": "Missions, trains, phone",
-   "state": "working",
+   "state": "idle",
    "last_seen": "2026-12-27T05:03:00Z",
    "job": "Missions handed over",
    "branch": "",
@@ -1505,7 +1505,7 @@
   ]
  ],
  "by": "AUTO",
- "mark": "16b233c88dcd",
+ "mark": "aaf3c62195f1",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
