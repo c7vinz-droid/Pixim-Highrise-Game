@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:41:53Z",
+ "updated": "2026-12-27T13:52:58Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T13:41:49Z",
-   "job": "Any closed room can be let, tap opens the tenant",
+   "last_seen": "2026-12-27T13:52:55Z",
+   "job": "Every task says which tool it was made with",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T13:34:10Z",
+   "last_seen": "2026-12-27T13:49:45Z",
    "job": "Walls once more, missions, shops, lamps and bushes",
    "branch": "",
    "helpers": 5,
@@ -132,7 +132,7 @@
     "Landlord check, demand per ward",
     "Narrow lot exit and Genzo's tour",
     "One round of checks, six faults mended",
-    "Reader for the dress list of a ward",
+    "Word list anew, weak words out",
     "Top view in Build without breaking the zoom"
    ]
   },
@@ -1510,7 +1510,7 @@
   ],
   [
    "Builders",
-   "2026-12-27T13:34:10Z"
+   "2026-12-27T13:49:45Z"
   ],
   [
    "Gemini",
@@ -1522,11 +1522,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T13:41:51Z"
+   "2026-12-27T13:52:56Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "a82efb821689",
+ "mark": "6fe3ef866ed0",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1602,26 +1602,26 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T13:41:51Z",
+  "at": "2026-12-27T13:52:56Z",
   "rows": [
    {
     "job": "Narrow lot exit and Genzo's tour",
     "who": "Claude 3, helper C",
     "state": "testing",
     "since": "2026-12-27T11:23:36Z",
-    "alive": "2026-12-27T12:38:10Z",
+    "alive": "2026-12-27T13:43:22Z",
     "delivered": "2026-12-27T12:01:11Z",
-    "until": "2026-12-27T14:08:00Z",
+    "until": "2026-12-27T15:13:00Z",
     "tools": null
    },
    {
-    "job": "Reader for the dress list of a ward",
+    "job": "One round of checks, six faults mended",
     "who": "Claude 3, helper D",
-    "state": "testing",
-    "since": "2026-12-27T12:49:05Z",
-    "alive": "2026-12-27T13:28:23Z",
-    "delivered": "2026-12-27T13:03:01Z",
-    "until": "2026-12-27T14:18:00Z",
+    "state": "checking",
+    "since": "2026-12-27T13:50:36Z",
+    "alive": "2026-12-27T13:50:36Z",
+    "delivered": "2026-12-27T13:50:20Z",
+    "until": null,
     "tools": null
    },
    {
@@ -1645,31 +1645,37 @@
     "tools": null
    },
    {
-    "job": "One round of checks, six faults mended",
+    "job": "Word list anew, weak words out",
     "who": "Claude 3, helper R",
     "state": "building",
-    "since": "2026-12-27T11:23:34Z",
-    "alive": "2026-12-27T13:15:06Z",
-    "delivered": "2026-12-27T11:40:33Z",
-    "until": null,
-    "tools": null
-   },
-   {
-    "job": "Any closed room can be let, tap opens the tenant",
-    "who": "Head",
-    "state": "checking",
-    "since": "2026-12-27T13:41:40Z",
-    "alive": "2026-12-27T13:41:40Z",
-    "delivered": "2026-12-27T13:41:17Z",
+    "since": "2026-12-27T13:48:07Z",
+    "alive": "2026-12-27T13:49:57Z",
+    "delivered": "2026-12-27T13:49:57Z",
     "until": null,
     "tools": null
    }
   ],
   "built": [
    {
+    "job": "One round of checks, six faults mended",
+    "who": "Claude 3, helper R",
+    "state": "checking",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "Reader for the dress list of a ward",
+    "who": "Claude 3, helper D",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
     "job": "Any closed room can be let, tap opens the tenant",
     "who": "Claude 3, helper L",
-    "state": "checking",
+    "state": "passed",
     "tools": null,
     "tokens": null,
     "why": "not readable"
@@ -1677,7 +1683,7 @@
    {
     "job": "61 drawn things one walks through",
     "who": "Claude 3, helper D",
-    "state": "check",
+    "state": "passed",
     "tools": null,
     "tokens": null,
     "why": "not counted"
