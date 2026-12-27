@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:56:22Z",
+ "updated": "2026-12-27T22:16:07Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T21:56:21Z",
-   "job": "All three engines finished by Monday at 7 in the morning",
+   "last_seen": "2026-12-27T22:16:05Z",
+   "job": "The status page must be right and show the work in real time",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -192,14 +192,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T13:52:53Z",
-   "from": "CLAUDE-A1",
-   "to": "owner",
-   "kind": "check",
-   "issue": 6,
-   "text": "Known faults: 47 fixed in the game, 50 fixed and waiting, 83 open"
-  },
   {
    "time": "2026-12-26T13:53:38Z",
    "from": "GOOGLE-CODE",
@@ -1516,11 +1508,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T21:56:22Z"
+   "2026-12-27T22:16:06Z"
   ]
  ],
- "by": "HOURLY",
- "mark": "5d536f22c994",
+ "by": "AUTO",
+ "mark": "5b343fab5d49",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1572,29 +1564,40 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T21:56:22Z",
+  "at": "2026-12-27T22:16:06Z",
   "rows": [
    {
-    "job": "Behavior engine, core 3: patterns for street and homes in Hoshino-ku, few think, all follow",
-    "who": "Claude 3, worker W4",
-    "state": "checking",
-    "since": "2026-12-27T21:19:57Z",
-    "alive": "2026-12-27T21:19:57Z",
-    "delivered": "2026-12-27T21:19:54Z",
+    "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
+    "who": "Claude 3, worker W5",
+    "state": "building",
+    "since": "2026-12-27T22:03:51Z",
+    "alive": "2026-12-27T22:11:47Z",
+    "delivered": null,
     "until": null,
     "tools": [
-     "People engine",
-     "Test script"
+     "People engine"
+    ]
+   },
+   {
+    "job": "Behavior engine, rest: patterns for hotel, shops and trains, and Chuo-Sky",
+    "who": "Claude 3, worker W6",
+    "state": "building",
+    "since": "2026-12-27T22:03:53Z",
+    "alive": "2026-12-27T22:03:53Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "People engine"
     ]
    }
   ],
   "built": [
    {
-    "job": "Behavior engine, core 3: patterns for street and homes in Hoshino-ku, few think, all follow",
-    "who": "Claude 3, worker C",
-    "state": "checking",
+    "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
+    "who": "Head, Claude 3, worker C",
+    "state": "check",
     "tools": [
-     "People engine",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -1639,7 +1642,7 @@
     "why": "not readable"
    },
    {
-    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
+    "job": "A part of the game",
     "who": "Claude 3, worker C, Claude 3, worker W1",
     "state": "passed",
     "tools": [
@@ -1692,6 +1695,17 @@
     "why": "not readable"
    },
    {
+    "job": "Behavior engine, core 3: patterns for street and homes in Hoshino-ku, few think, all follow",
+    "who": "Claude 3, worker C",
+    "state": "passed",
+    "tools": [
+     "People engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "Landlord check, demand per ward",
     "who": "Claude 3, worker K",
     "state": "joined",
@@ -1700,14 +1714,6 @@
      "Game code",
      "Test script"
     ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Any closed room can be let, tap opens the tenant",
-    "who": "Claude 3, worker L",
-    "state": "joined",
-    "tools": null,
     "tokens": null,
     "why": "not readable"
    }
@@ -1731,7 +1737,7 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-27T21:01:33Z",
+   "read": "2026-12-27T22:01:09Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
@@ -1741,7 +1747,7 @@
    },
    "five": {
     "used": 0,
-    "full": "2026-12-28T02:00:00Z"
+    "full": "2026-12-28T03:00:00Z"
    }
   },
   {
@@ -1912,8 +1918,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-27T21:56:22Z",
-  "to_check": 0,
+  "at": "2026-12-27T22:16:06Z",
+  "to_check": 1,
   "accounts": [
    {
     "name": "Claude 1",
@@ -1938,9 +1944,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Checked and passed: 2 jobs",
+    "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-27T21:24:14Z",
+    "sign": "2026-12-27T22:07:57Z",
     "until": null,
     "helpers": []
    },
@@ -2050,7 +2056,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-27T21:08:48Z",
+    "sign": "2026-12-27T22:03:49Z",
     "until": null,
     "helpers": []
    },
@@ -2059,7 +2065,7 @@
     "account": "Claude 3",
     "who": "Claude 3, worker C",
     "state": "waits",
-    "job": "Behavior engine, core 3: patterns for street and homes in Hoshino-ku, few think, all follow",
+    "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
     "more": 0,
     "sign": "2026-12-27T21:07:45Z",
     "until": null,
@@ -2125,7 +2131,7 @@
     "account": "Claude 3",
     "who": "Claude 3, worker W1",
     "state": "finished",
-    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
+    "job": "A part of the game",
     "more": 0,
     "sign": "2026-12-27T18:41:00Z",
     "until": null,
@@ -2157,10 +2163,32 @@
     "id": "CLAUDE-C1-W4",
     "account": "Claude 3",
     "who": "Claude 3, worker W4",
-    "state": "checking",
-    "job": "Behavior engine, core 3: patterns for street and homes in Hoshino-ku, few think, all follow",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-27T21:19:57Z",
+    "sign": "2026-12-27T22:03:13Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-C1-W5",
+    "account": "Claude 3",
+    "who": "Claude 3, worker W5",
+    "state": "working",
+    "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
+    "more": 0,
+    "sign": "2026-12-27T22:11:47Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-C1-W6",
+    "account": "Claude 3",
+    "who": "Claude 3, worker W6",
+    "state": "working",
+    "job": "Behavior engine, rest: patterns for hotel, shops and trains, and Chuo-Sky",
+    "more": 0,
+    "sign": "2026-12-27T22:03:53Z",
     "until": null,
     "helpers": []
    },
