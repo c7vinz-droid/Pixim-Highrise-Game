@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:42:39Z",
+ "updated": "2026-12-27T11:53:18Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T11:42:38Z",
+   "last_seen": "2026-12-27T11:53:18Z",
    "job": "Work goes by the tokens each account has left, the next order at once, stop at 95 %",
    "branch": "",
    "helpers": 0,
@@ -1505,7 +1505,7 @@
   ]
  ],
  "by": "AUTO",
- "mark": "6248b867d73d",
+ "mark": "03f58c67fe30",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
