@@ -1,15 +1,5 @@
 [
  {
-  "id": "smallcar",
-  "time": "2026-12-26T07:34:00Z",
-  "from": "GOOGLE-2",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "New small car, with all its parts (drawing)",
-  "w": 400,
-  "h": 400
- },
- {
   "id": "trainads",
   "time": "2026-12-26T07:34:00Z",
   "from": "GOOGLE-2",
@@ -298,5 +288,15 @@
   "text": "Look inside: every floor open, every tenant at home (sketch)",
   "w": 400,
   "h": 519
+ },
+ {
+  "id": "appicon2",
+  "time": "2026-12-27T15:17:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "The new app icon: the P in front of an evening skyline",
+  "w": 400,
+  "h": 192
  }
 ]
