@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:55:57Z",
+ "updated": "2026-12-27T11:42:39Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T10:55:57Z",
+   "last_seen": "2026-12-27T11:42:38Z",
    "job": "Work goes by the tokens each account has left, the next order at once, stop at 95 %",
    "branch": "",
    "helpers": 0,
@@ -123,10 +123,10 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T07:48:19Z",
+   "last_seen": "2026-12-27T11:24:14Z",
    "job": "Walls once more, missions, shops, lamps and bushes",
    "branch": "",
-   "helpers": null,
+   "helpers": 1,
    "reserve": 0,
    "helper_jobs": null
   },
@@ -146,9 +146,9 @@
    "id": "GOOGLE-CODE-2",
    "account": "Gemini",
    "name": "Chat 2: moves and rooms",
-   "state": "working",
-   "last_seen": "2026-12-27T02:09:59Z",
-   "job": "Works on a bundle of finished pieces",
+   "state": "limit",
+   "last_seen": "2026-12-27T00:58:00Z",
+   "job": "Rests until Monday 21:15, week used up. Then: Love stories and the next bundle go on",
    "branch": "",
    "helpers": null,
    "reserve": 0,
@@ -158,9 +158,9 @@
    "id": "GOOGLE-CODE-3",
    "account": "Gemini",
    "name": "Chat 3: tests and polish",
-   "state": "working",
-   "last_seen": "2026-12-26T22:43:03Z",
-   "job": "Works on a bundle of finished pieces, play features, one rule for all road crossings",
+   "state": "limit",
+   "last_seen": "2026-12-26T13:56:19Z",
+   "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
    "reserve": 0,
@@ -170,11 +170,11 @@
    "id": "GOOGLE",
    "account": "Gemini",
    "name": "Art: people and 3D scripts",
-   "state": "working",
-   "last_seen": "2026-12-27T10:44:55Z",
-   "job": "Works on petting animals",
+   "state": "limit",
+   "last_seen": "2026-12-26T23:16:04Z",
+   "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
-   "helpers": 14,
+   "helpers": null,
    "reserve": 0,
    "helper_jobs": null
   },
@@ -182,9 +182,9 @@
    "id": "GOOGLE-2",
    "account": "Gemini",
    "name": "Art 2: 3D workshop",
-   "state": "working",
-   "last_seen": "2026-12-26T17:36:20Z",
-   "job": "Works on city view and animals, cars (drawings), trees",
+   "state": "limit",
+   "last_seen": "2026-12-26T05:57:01Z",
+   "job": "Rests until Monday 21:15, week used up. Then: Cherry tree with ragged petal edges goes on",
    "branch": "",
    "helpers": null,
    "reserve": 0,
@@ -1485,7 +1485,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T10:53:01Z",
+ "counted": "2026-12-27T11:42:37Z",
  "ages": [
   [
    "Game parts",
@@ -1493,11 +1493,11 @@
   ],
   [
    "Builders",
-   "2026-12-27T10:20:30Z"
+   "2026-12-27T11:24:14Z"
   ],
   [
    "Gemini",
-   "2026-12-27T10:44:55Z"
+   "2026-12-27T00:58:00Z"
   ],
   [
    "Log",
@@ -1505,7 +1505,7 @@
   ]
  ],
  "by": "AUTO",
- "mark": "aaf3c62195f1",
+ "mark": "6248b867d73d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1529,7 +1529,7 @@
    "part": "A save of the early app opened in today's game",
    "why": "never checked",
    "last": "",
-   "how": "no real old save tried since 25 Dec"
+   "how": ""
   },
   {
    "part": "One whole evening played without a break, 2 hours",
