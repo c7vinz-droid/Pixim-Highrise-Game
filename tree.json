@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:52:58Z",
+ "updated": "2026-12-27T13:54:18Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T13:52:55Z",
+   "last_seen": "2026-12-27T13:54:15Z",
    "job": "Every task says which tool it was made with",
    "branch": "",
    "helpers": 0,
@@ -1522,11 +1522,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T13:52:56Z"
+   "2026-12-27T13:54:16Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "6fe3ef866ed0",
+ "mark": "1d4e5e093c4e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1602,7 +1602,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T13:52:56Z",
+  "at": "2026-12-27T13:54:16Z",
   "rows": [
    {
     "job": "Narrow lot exit and Genzo's tour",
@@ -1612,7 +1612,9 @@
     "alive": "2026-12-27T13:43:22Z",
     "delivered": "2026-12-27T12:01:11Z",
     "until": "2026-12-27T15:13:00Z",
-    "tools": null
+    "tools": [
+     "Game code"
+    ]
    },
    {
     "job": "One round of checks, six faults mended",
@@ -1632,7 +1634,9 @@
     "alive": "2026-12-27T13:33:50Z",
     "delivered": "2026-12-27T13:33:46Z",
     "until": null,
-    "tools": null
+    "tools": [
+     "Game code"
+    ]
    },
    {
     "job": "Landlord check, demand per ward",
@@ -1642,7 +1646,9 @@
     "alive": "2026-12-27T13:34:10Z",
     "delivered": "2026-12-27T13:34:07Z",
     "until": null,
-    "tools": null
+    "tools": [
+     "Landlord"
+    ]
    },
    {
     "job": "Word list anew, weak words out",
@@ -1652,7 +1658,9 @@
     "alive": "2026-12-27T13:49:57Z",
     "delivered": "2026-12-27T13:49:57Z",
     "until": null,
-    "tools": null
+    "tools": [
+     "Game code"
+    ]
    }
   ],
   "built": [
