@@ -1,5 +1,6 @@
 # The team status page updates itself. Runs only by the clock and by hand, never for pull requests or copies of this project.
-# The log is public: it says one short sentence and nothing else.
+# One run watches the job board for up to 5 hours 40 minutes: it looks every 2 seconds and sends news at once, and a sign of life every minute. The next run waits behind it.
+# The read key is only in the step "Read"; the step "Publish" has only the run's own right to write here. The log is public: it says short fixed sentences and numbers, nothing else.
 name: status
 on:
   schedule:
@@ -13,40 +14,72 @@ jobs:
   page:
     if: github.repository == 'c7vinz-droid/Pixim-Highrise-game' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 355
     permissions:
       contents: write
     steps:
       - name: Read
-        id: read
         env:
           GH_TOKEN: ${{ secrets.STATUS_READ_KEY }}
         run: |
           say() { echo "$1"; exit "${2:-1}"; }
-          [ -n "$GH_TOKEN" ] || say "The key is not there or has another name." 0
-          P=https://github.com/c7vinz-droid; R=repos/c7vinz-droid/Pixim-Highrise
+          [ -n "$GH_TOKEN" ] || say "The key is not there or has another name."
+          export P=https://github.com/c7vinz-droid; R=repos/c7vinz-droid/Pixim-Highrise
           gh api "$R" --silent >/dev/null 2>&1 || say "The key does not open the project."
           gh api "$R/issues/comments?per_page=1" --silent >/dev/null 2>&1 || say "The key may not read Issues."
           B=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0); echo "::add-mask::$B"
-          # the page's data as a copy in here; the script writes only to this copy
-          git clone -q --bare --depth 1 -b status-data "$P/Pixim-Highrise-game.git" "$RUNNER_TEMP/data.git" >/dev/null 2>&1 || say "The page's data is not there."
+          # the page's data as a copy in here; the scripts write only to this copy
+          D="$RUNNER_TEMP/data.git"; git init -q --bare "$D"
+          git -C "$D" fetch -q --depth 1 "$P/Pixim-Highrise-game.git" +status-data:status-data +status-now:status-now >/dev/null 2>&1 || say "The page's data is not there."
           export GIT_CONFIG_COUNT=2 GIT_TERMINAL_PROMPT=0
           export GIT_CONFIG_KEY_0="http.$P/Pixim-Highrise.git.extraheader" GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $B"
-          export GIT_CONFIG_KEY_1="url.file://$RUNNER_TEMP/data.git.insteadOf" GIT_CONFIG_VALUE_1="$P/Pixim-Highrise-game.git"
-          export TMPDIR="$RUNNER_TEMP/work"; mkdir -p "$TMPDIR"
+          export GIT_CONFIG_KEY_1="url.file://$D.insteadOf" GIT_CONFIG_VALUE_1="$P/Pixim-Highrise-game.git"
+          export TMPDIR="$RUNNER_TEMP/work" S="$RUNNER_TEMP/sign"; mkdir -p "$TMPDIR" "$S"; date +%s > "$S/look"
           git clone -q --depth 1 --filter=blob:none --no-checkout -b alpha/day1 "$P/Pixim-Highrise.git" "$TMPDIR/r" >/dev/null 2>&1 || say "The key may not read Contents."
           git -C "$TMPDIR/r" show HEAD:plan/brain/status_go.sh > "$TMPDIR/go.sh" 2>/dev/null || say "The script is not there."
-          timeout 330 bash "$TMPDIR/go.sh" sync AUTO > "$TMPDIR/out.txt" 2>&1 || true
-          new=no; grep -q "PAGE FRESH" "$TMPDIR/out.txt" && new=yes
-          grep -qE "PAGE FRESH|no new comment|just did it" "$TMPDIR/out.txt" || bad=1
-          rm -rf "$TMPDIR"; echo "new=$new" >> "$GITHUB_OUTPUT"
-          [ -z "$bad" ] || say "The script did not finish."
-          [ $new = yes ] && say "News found." 0 || say "Nothing new." 0
+          # the log and the parts, every 3 minutes; it also brings the newest scripts
+          cat > "$TMPDIR/slow.sh" <<'X'
+          while :; do timeout 330 bash "$TMPDIR/go.sh" sync AUTO > "$TMPDIR/slow.txt" 2>&1; sleep 180; done
+          X
+          # the board: looked at every 2 seconds, sent when it changed, else once a minute
+          cat > "$TMPDIR/live.sh" <<'X'
+          last=; t=0; f="$TMPDIR/pixim_status/plan/brain/status_live.py"
+          while :; do
+            s=$(timeout 20 git ls-remote "$P/Pixim-Highrise.git" refs/heads/bridge/jobs 2>/dev/null | cut -f1); n=$(date +%s)
+            if [ -n "$s" ] && [ -f "$f" ]; then
+              a=; [ "$s" = "$last" ] && [ ! -e "$S/redo" ] && a=--again
+              if [ -z "$a" ] || [ $((n - t)) -ge 60 ]; then
+                rm -f "$S/redo"
+                if timeout 60 python3 "$f" $a 2>/dev/null | grep -qE "^LIVE|has it already"; then last=$s; t=$n; echo "$n" > "$S/look"; else sleep 8; fi
+              fi
+            fi
+            sleep 2
+          done
+          X
+          for x in slow live; do setsid nohup bash "$TMPDIR/$x.sh" >/dev/null 2>&1 </dev/null & done
+          echo "Watching."
       - name: Publish
-        if: steps.read.outputs.new == 'yes'
         env:
           OWN: ${{ github.token }}
         run: |
           B=$(printf 'x-access-token:%s' "$OWN" | base64 -w0); echo "::add-mask::$B"
-          U=https://github.com/c7vinz-droid/Pixim-Highrise-game.git
-          if git -C "$RUNNER_TEMP/data.git" -c "http.$U.extraheader=AUTHORIZATION: basic $B" push -q "$U" status-data:status-data >/dev/null 2>&1; then echo "Page is fresh."; else echo "Somebody was faster or GitHub refused."; fi
+          U=https://github.com/c7vinz-droid/Pixim-Highrise-game.git; D="$RUNNER_TEMP/data.git"; S="$RUNNER_TEMP/sign"
+          at() { git -C "$D" rev-parse -q --verify "refs/heads/$1"; }
+          declare -A sent=([status-now]=$(at status-now) [status-data]=$(at status-data)) many=([status-now]=0 [status-data]=0)
+          start=$(date +%s); before=$start; gap=0; clash=0; told=$start
+          sum() { echo "Board sent ${many[status-now]} times, longest pause $gap seconds. Log and parts sent ${many[status-data]} times. Somebody was faster $clash times."; }
+          while n=$(date +%s); [ $((n - start)) -lt 20400 ]; do
+            for b in status-now status-data; do
+              h=$(at $b); [ -z "$h" ] || [ "$h" = "${sent[$b]}" ] && continue
+              if timeout 60 git -C "$D" -c "http.$U.extraheader=AUTHORIZATION: basic $B" push -q "$U" "$h:refs/heads/$b" >/dev/null 2>&1; then
+                sent[$b]=$h; many[$b]=$((many[$b] + 1))
+                if [ $b = status-now ]; then n=$(date +%s); [ $((n - before)) -gt $gap ] && gap=$((n - before)); before=$n; fi
+              else
+                clash=$((clash + 1)); timeout 60 git -C "$D" fetch -q --depth 1 "$U" "+$b:$b" >/dev/null 2>&1 && sent[$b]=$(at $b); [ $b = status-now ] && touch "$S/redo"; sleep 1
+              fi
+            done
+            if [ $((n - $(cat "$S/look"))) -gt 900 ]; then sum; echo "The reading stopped."; exit 1; fi
+            if [ $((n - told)) -ge 1800 ]; then sum; told=$n; fi
+            sleep 0.5
+          done
+          sum
