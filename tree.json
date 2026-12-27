@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:34:29Z",
+ "updated": "2026-12-27T22:54:55Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T22:34:28Z",
-   "job": "The status page must be right and show the work in real time",
+   "last_seen": "2026-12-27T22:54:54Z",
+   "job": "Zoning joins the city engine: the road decides what may be built beside it",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -192,70 +192,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T13:55:26Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: the random player"
-  },
-  {
-   "time": "2026-12-26T13:59:34Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: the money script"
-  },
-  {
-   "time": "2026-12-26T13:59:57Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: the random player"
-  },
-  {
-   "time": "2026-12-26T14:00:08Z",
-   "from": "GOOGLE",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: city view and animals"
-  },
-  {
-   "time": "2026-12-26T14:04:28Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: the money script"
-  },
-  {
-   "time": "2026-12-26T14:08:16Z",
-   "from": "GOOGLE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: city view and animals"
-  },
-  {
-   "time": "2026-12-26T14:12:19Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: money bugs"
-  },
-  {
-   "time": "2026-12-26T14:20:13Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: screen bugs"
-  },
   {
    "time": "2026-12-26T14:22:34Z",
    "from": "GOOGLE-CODE-2",
@@ -1289,12 +1225,52 @@
    "text": "Joined into the game: parts of the city engine"
   },
   {
+   "time": "2026-12-27T22:03:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Small apartments get a road for cars, tiny houses a way for bikes; no car road ends at a footpath"
+  },
+  {
+   "time": "2026-12-27T22:07:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "For bad road faults, houses and roads may be moved or taken away"
+  },
+  {
+   "time": "2026-12-27T22:13:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "The status page may watch the job board by itself"
+  },
+  {
    "time": "2026-12-27T22:14:00Z",
    "from": "owner",
    "to": "CLAUDE-A1",
    "kind": "order",
    "issue": 6,
-   "text": "The city engine isn't finished"
+   "text": "Roads must touch and their lines must be right"
+  },
+  {
+   "time": "2026-12-27T22:23:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "City engine: one complete crossing like a real Japanese street by 17:00 today, without mistakes"
+  },
+  {
+   "time": "2026-12-27T22:50:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Zoning joins the city engine: the road decides what may be built beside it"
   }
  ],
  "phases": [
@@ -1504,15 +1480,15 @@
   ],
   [
    "Log",
-   "2026-12-27T22:14:00Z"
+   "2026-12-27T22:50:00Z"
   ],
   [
    "Working now",
-   "2026-12-27T22:34:29Z"
+   "2026-12-27T22:54:55Z"
   ]
  ],
- "by": "AUTO",
- "mark": "e3793964792e",
+ "by": "HOURLY",
+ "mark": "b6d519299bfb",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1564,7 +1540,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T22:34:29Z",
+  "at": "2026-12-27T22:54:55Z",
   "rows": [
    {
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
@@ -1579,39 +1555,37 @@
     ]
    },
    {
-    "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
-    "who": "Claude 3, worker W4",
-    "state": "building",
-    "since": "2026-12-27T22:30:41Z",
-    "alive": "2026-12-27T22:33:54Z",
-    "delivered": "2026-12-27T22:33:51Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
-   {
     "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
-    "who": "Claude 3, worker W5",
-    "state": "building",
-    "since": "2026-12-27T22:03:51Z",
-    "alive": "2026-12-27T22:19:21Z",
-    "delivered": "2026-12-27T22:19:18Z",
+    "who": "Claude 3, worker W7",
+    "state": "checking",
+    "since": "2026-12-27T22:43:59Z",
+    "alive": "2026-12-27T22:43:59Z",
+    "delivered": null,
     "until": null,
     "tools": [
      "People engine"
+    ]
+   },
+   {
+    "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
+    "who": "Claude 3, worker W8",
+    "state": "building",
+    "since": "2026-12-27T22:50:27Z",
+    "alive": "2026-12-27T22:50:27Z",
+    "delivered": "2026-12-27T22:50:25Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    }
   ],
   "built": [
    {
-    "job": "Behavior engine, rest: patterns for hotel, shops and trains, and Chuo-Sky",
-    "who": "Claude 3, worker W6",
-    "state": "check",
+    "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
+    "who": "Claude 3, worker W4, Claude 3, worker W5",
+    "state": "checking",
     "tools": [
-     "People engine",
-     "Game code",
-     "Test script"
+     "People engine"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1655,7 +1629,7 @@
     "why": "not readable"
    },
    {
-    "job": "A part of the game",
+    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
     "who": "Claude 3, worker C, Claude 3, worker W1",
     "state": "passed",
     "tools": [
@@ -1749,7 +1723,7 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-27T22:01:09Z",
+   "read": "2026-12-27T22:41:13Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
@@ -1759,7 +1733,7 @@
    },
    "five": {
     "used": 0,
-    "full": "2026-12-28T03:00:00Z"
+    "full": "2026-12-28T03:40:00Z"
    }
   },
   {
@@ -1930,8 +1904,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-27T22:34:29Z",
-  "to_check": 1,
+  "at": "2026-12-27T22:54:55Z",
+  "to_check": 0,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2068,7 +2042,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-27T22:03:49Z",
+    "sign": "2026-12-27T22:43:57Z",
     "until": null,
     "helpers": []
    },
@@ -2143,7 +2117,7 @@
     "account": "Claude 3",
     "who": "Claude 3, worker W1",
     "state": "finished",
-    "job": "A part of the game",
+    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
     "more": 0,
     "sign": "2026-12-27T18:41:00Z",
     "until": null,
@@ -2175,10 +2149,10 @@
     "id": "CLAUDE-C1-W4",
     "account": "Claude 3",
     "who": "Claude 3, worker W4",
-    "state": "working",
-    "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
+    "state": "waits",
+    "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
     "more": 0,
-    "sign": "2026-12-27T22:33:54Z",
+    "sign": "2026-12-27T22:41:32Z",
     "until": null,
     "helpers": []
    },
@@ -2186,10 +2160,10 @@
     "id": "CLAUDE-C1-W5",
     "account": "Claude 3",
     "who": "Claude 3, worker W5",
-    "state": "working",
+    "state": "waits",
     "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
     "more": 0,
-    "sign": "2026-12-27T22:19:21Z",
+    "sign": "2026-12-27T22:43:23Z",
     "until": null,
     "helpers": []
    },
@@ -2197,10 +2171,32 @@
     "id": "CLAUDE-C1-W6",
     "account": "Claude 3",
     "who": "Claude 3, worker W6",
-    "state": "waits",
+    "state": "finished",
     "job": "Behavior engine, rest: patterns for hotel, shops and trains, and Chuo-Sky",
     "more": 0,
     "sign": "2026-12-27T22:34:04Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-C1-W7",
+    "account": "Claude 3",
+    "who": "Claude 3, worker W7",
+    "state": "checking",
+    "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
+    "more": 0,
+    "sign": "2026-12-27T22:43:59Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-C1-W8",
+    "account": "Claude 3",
+    "who": "Claude 3, worker W8",
+    "state": "working",
+    "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
+    "more": 0,
+    "sign": "2026-12-27T22:50:27Z",
     "until": null,
     "helpers": []
    },
