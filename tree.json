@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:36:19Z",
+ "updated": "2026-12-27T06:53:04Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T06:36:18Z",
+   "last_seen": "2026-12-27T06:53:04Z",
    "job": "No more percent from machines without a graphics chip, his phone measures first",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T06:35:20Z",
+   "last_seen": "2026-12-27T06:41:29Z",
    "job": "Walls once more, missions, shops, lamps and bushes",
    "branch": "",
    "helpers": 3,
@@ -1497,11 +1497,11 @@
  "ages": [
   [
    "Game parts",
-   "2026-12-27T00:53:32Z"
+   "2026-12-27T06:52:21Z"
   ],
   [
    "Builders",
-   "2026-12-27T06:35:20Z"
+   "2026-12-27T06:41:29Z"
   ],
   [
    "Gemini",
@@ -1513,5 +1513,5 @@
   ]
  ],
  "by": "AUTO",
- "mark": "ac9ac572e408"
+ "mark": "b029e490089f"
 }
