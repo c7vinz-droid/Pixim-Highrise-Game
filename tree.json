@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:53:14Z",
+ "updated": "2026-12-27T12:59:20Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T12:53:13Z",
+   "last_seen": "2026-12-27T12:59:16Z",
    "job": "Every wish of 27 December belongs into the full version, he rather waits",
    "branch": "",
    "helpers": 0,
@@ -120,15 +120,22 @@
   },
   {
    "id": "CLAUDE-C1",
-   "account": "Claude 3",
+   "account": "Claude C1",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T12:38:21Z",
+   "last_seen": "2026-12-27T12:58:45Z",
    "job": "Walls once more, missions, shops, lamps and bushes",
    "branch": "",
-   "helpers": 1,
+   "helpers": 6,
    "reserve": 0,
-   "helper_jobs": null
+   "helper_jobs": [
+    "Landlord check, demand per ward",
+    "Any closed room can be let, tap opens the tenant",
+    "Narrow lot exit and Genzo's tour",
+    "One round of checks, six faults mended",
+    "Reader for the dress list of a ward",
+    "Top view in Build without breaking the zoom"
+   ]
   },
   {
    "id": "GOOGLE-CODE",
@@ -1512,7 +1519,7 @@
   ],
   [
    "Builders",
-   "2026-12-27T12:38:21Z"
+   "2026-12-27T12:58:45Z"
   ],
   [
    "Gemini",
@@ -1521,10 +1528,14 @@
   [
    "Log",
    "2026-12-27T12:48:00Z"
+  ],
+  [
+   "Working now",
+   "2026-12-27T12:59:17Z"
   ]
  ],
- "by": "AUTO",
- "mark": "7899aadf0006",
+ "by": "HOURLY",
+ "mark": "ada5b57ce2cf",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1567,6 +1578,129 @@
    "why": "changed 2 times since its check",
    "last": "2026-12-27T06:49:00Z",
    "how": "script and picture"
+  }
+ ],
+ "now": {
+  "at": "2026-12-27T12:59:17Z",
+  "rows": [
+   {
+    "job": "Narrow lot exit and Genzo's tour",
+    "who": "Claude C1, helper C",
+    "state": "testing",
+    "since": "2026-12-27T11:23:36Z",
+    "alive": "2026-12-27T12:38:10Z",
+    "delivered": "2026-12-27T12:01:11Z",
+    "until": "2026-12-27T14:08:00Z"
+   },
+   {
+    "job": "Reader for the dress list of a ward",
+    "who": "Claude C1, helper D",
+    "state": "building",
+    "since": "2026-12-27T12:49:05Z",
+    "alive": "2026-12-27T12:50:41Z",
+    "delivered": "2026-12-27T12:48:55Z",
+    "until": null
+   },
+   {
+    "job": "Top view in Build without breaking the zoom",
+    "who": "Claude C1, helper F",
+    "state": "building",
+    "since": "2026-12-27T11:23:40Z",
+    "alive": "2026-12-27T12:36:30Z",
+    "delivered": "2026-12-27T11:53:40Z",
+    "until": null
+   },
+   {
+    "job": "Landlord check, demand per ward",
+    "who": "Claude C1, helper K",
+    "state": "testing",
+    "since": "2026-12-27T11:23:30Z",
+    "alive": "2026-12-27T12:58:45Z",
+    "delivered": "2026-12-27T12:38:45Z",
+    "until": "2026-12-27T13:23:00Z"
+   },
+   {
+    "job": "Any closed room can be let, tap opens the tenant",
+    "who": "Claude C1, helper L",
+    "state": "testing",
+    "since": "2026-12-27T11:23:32Z",
+    "alive": "2026-12-27T12:34:40Z",
+    "delivered": "2026-12-27T12:24:18Z",
+    "until": "2026-12-27T13:14:00Z"
+   },
+   {
+    "job": "One round of checks, six faults mended",
+    "who": "Claude C1, helper R",
+    "state": "testing",
+    "since": "2026-12-27T11:23:34Z",
+    "alive": "2026-12-27T12:28:08Z",
+    "delivered": "2026-12-27T11:40:33Z",
+    "until": "2026-12-27T13:35:00Z"
+   }
+  ],
+  "built": [
+   {
+    "job": "61 drawn things one walks through",
+    "who": "Claude C1, helper D",
+    "state": "check",
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "Bushes stand still at the foot (WIND-1)",
+    "who": "Claude C1",
+    "state": "check",
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "Limit test 3: second check, then the packed file",
+    "who": "Claude 1, speed builder",
+    "state": "passed",
+    "tokens": null,
+    "why": "not counted"
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "ai": "Claude 1",
+   "what": "head, builders, our chat",
+   "read": "2026-12-27T11:19:42Z",
+   "stop_at": 90,
+   "rests": null,
+   "week": {
+    "used": 74.0,
+    "full": "2026-12-30T08:00:00Z"
+   },
+   "five": {
+    "used": 3.0,
+    "full": "2026-12-27T15:40:00Z"
+   }
+  },
+  {
+   "ai": "Claude C1",
+   "what": "",
+   "read": "2026-12-27T11:24:22Z",
+   "stop_at": 95,
+   "rests": null,
+   "week": {
+    "used": 0,
+    "full": "2027-01-03T10:00:00Z"
+   },
+   "five": {
+    "used": null,
+    "full": "2026-12-27T11:30:00Z"
+   }
+  },
+  {
+   "ai": "Gemini",
+   "what": "all chats",
+   "read": null,
+   "stop_at": 95,
+   "rests": "2026-12-28T13:15:00Z",
+   "week": null,
+   "five": null
   }
  ]
 }
