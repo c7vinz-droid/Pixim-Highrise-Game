@@ -170,8 +170,8 @@ const one=(u,h)=>fetch(u,{cache:'no-store',headers:h||{}}).then(r=>{if(!r.ok)thr
 const get=f=>f==='tree.json'?one(NEWS[0],{Accept:'application/vnd.github.raw+json'}).catch(()=>one(NEWS[1])):one(f+'?t='+Date.now());
 let last=0,busy=false,word='',L=null,wait=3e3,base=0,turn=Math.floor(Math.random()*24);
 const fresh=()=>{if(D&&L&&(!D.crew||L.at>=D.crew.at))Object.assign(D,{crew:L.crew,now:L.now,tokens:L.tokens,per_order:L.per_order})};
-const tick=()=>{if(!D)return;const at=D.crew?.at||D.updated,gone=news&&Date.now()-news>2e4,m=(Date.now()-new Date(at))/6e4;$('upd').className='dim'+(gone||!news?' bad':m>45?' late':'');
- $('upd').textContent=(news?gone?'No connection since '+jak(news)+'. ':'Live. ':'Not live yet. ')+'Last news from the team '+old(at)+jak(at)+', '+run(at);document.querySelectorAll('[data-t]').forEach(e=>e.textContent=run(e.dataset.t));if(state()!==sig)redraw()};
+const tick=()=>{if(!D)return;const at=(D.crew?.agents||[]).map(a=>a.sign).filter(Boolean).sort().pop()||D.updated,gone=news&&Date.now()-news>2e4,m=(Date.now()-new Date(at))/6e4;$('upd').className='dim'+(gone||!news?' bad':m>45?' late':'');
+ $('upd').textContent=(news?gone?'No connection since '+jak(news)+'. ':'Live. ':'Not live yet. ')+'Newest sign of an agent '+old(at)+jak(at)+', '+run(at);document.querySelectorAll('[data-t]').forEach(e=>e.textContent=run(e.dataset.t));if(state()!==sig)redraw()};
 async function live(){try{
   if(seq==null||Date.now()-base>24e4){const x=await one(RAW+'status-now/now.json');base=Date.now();if(seq==null||x.n>seq){L=x;seq=x.n}news=Date.now()}
   for(let k=0;k<400;k++){const r=await fetch(RAW+'status-now/n/'+(seq+1)+'/'+(turn++%24)+'.json',{cache:'no-store'});if(r.status===404){news=Date.now();wait=3e3;break}if(!r.ok)throw r.status;L=await r.json();seq=L.n;news=Date.now()}
