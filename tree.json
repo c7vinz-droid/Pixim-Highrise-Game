@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:59:53Z",
+ "updated": "2026-12-27T14:53:56Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T13:59:51Z",
-   "job": "Every task says which tool it was made with",
+   "last_seen": "2026-12-27T14:53:53Z",
+   "job": "Landlord check, demand per ward",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -123,16 +123,15 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T13:58:29Z",
+   "last_seen": "2026-12-27T14:48:08Z",
    "job": "Walls once more, missions, shops, lamps and bushes",
    "branch": "",
-   "helpers": 4,
+   "helpers": 3,
    "reserve": 0,
    "helper_jobs": [
-    "Landlord check, demand per ward",
     "Narrow lot exit and Genzo's tour",
-    "One round of checks, six faults mended",
-    "Reader for the dress list of a ward"
+    "Never held at a car or a pole, he walks out by himself",
+    "City engine: both wards written down, names that never change, form of the card"
    ]
   },
   {
@@ -197,54 +196,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T12:39:13Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: the map with river and rails"
-  },
-  {
-   "time": "2026-12-26T12:39:29Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: one script for all missions"
-  },
-  {
-   "time": "2026-12-26T12:39:56Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: Build items hidden, cheat switch"
-  },
-  {
-   "time": "2026-12-26T12:47:22Z",
-   "from": "GOOGLE",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: cars (drawings)"
-  },
-  {
-   "time": "2026-12-26T12:53:04Z",
-   "from": "CLAUDE-A1",
-   "to": "owner",
-   "kind": "check",
-   "issue": 6,
-   "text": "Known faults: 43 fixed in the game, 49 fixed and waiting, 89 open"
-  },
-  {
-   "time": "2026-12-26T12:57:41Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: one script for all missions"
-  },
   {
    "time": "2026-12-26T12:59:04Z",
    "from": "GOOGLE-CODE",
@@ -1308,6 +1259,54 @@
    "kind": "order",
    "issue": 6,
    "text": "Every task says which tool it was made with"
+  },
+  {
+   "time": "2026-12-27T13:49:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Market streets in some wards, one kind under a roof and one open"
+  },
+  {
+   "time": "2026-12-27T13:52:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Every new task answers four questions first, one is which engine it belongs to"
+  },
+  {
+   "time": "2026-12-27T13:54:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "One engine furnishes every room: for new tenants and for auto decorate in Build"
+  },
+  {
+   "time": "2026-12-27T14:31:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Hills rise in steps of half a floor, so a building can have two entrances"
+  },
+  {
+   "time": "2026-12-27T14:37:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Look inside an own building like a cutaway, every tenant at home"
+  },
+  {
+   "time": "2026-12-27T14:42:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Road signs and street things place themselves, by what each road is for"
   }
  ],
  "phases": [
@@ -1472,9 +1471,9 @@
    "sent_back": 1,
    "waiting": 0,
    "in_work": 5,
-   "not_started": 39,
+   "not_started": 46,
    "replaced": 0,
-   "total": 45
+   "total": 52
   }
  ],
  "counts": {
@@ -1482,9 +1481,9 @@
   "sent_back": 4,
   "waiting": 0,
   "in_work": 33,
-  "not_started": 83,
+  "not_started": 90,
   "replaced": 7,
-  "total": 244
+  "total": 251
  },
  "alpha_list": {
   "done": 67,
@@ -1501,15 +1500,15 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T13:40:11Z",
+ "counted": "2026-12-27T14:53:31Z",
  "ages": [
   [
    "Game parts",
-   "2026-12-27T13:58:08Z"
+   "2026-12-27T14:43:25Z"
   ],
   [
    "Builders",
-   "2026-12-27T13:58:29Z"
+   "2026-12-27T14:48:08Z"
   ],
   [
    "Gemini",
@@ -1517,15 +1516,15 @@
   ],
   [
    "Log",
-   "2026-12-27T13:38:00Z"
+   "2026-12-27T14:42:00Z"
   ],
   [
    "Working now",
-   "2026-12-27T13:59:52Z"
+   "2026-12-27T14:53:55Z"
   ]
  ],
- "by": "AUTO",
- "mark": "f8eaa726f5ea",
+ "by": "HOURLY",
+ "mark": "f18f1b50ae2f",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1601,73 +1600,71 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T13:59:52Z",
+  "at": "2026-12-27T14:53:55Z",
   "rows": [
    {
     "job": "Narrow lot exit and Genzo's tour",
     "who": "Claude 3, helper C",
     "state": "testing",
     "since": "2026-12-27T11:23:36Z",
-    "alive": "2026-12-27T13:43:22Z",
-    "delivered": "2026-12-27T12:01:11Z",
+    "alive": "2026-12-27T14:48:08Z",
+    "delivered": "2026-12-27T14:48:06Z",
     "until": "2026-12-27T15:13:00Z",
-    "tools": null
+    "tools": [
+     "Game code"
+    ]
    },
    {
-    "job": "One round of checks, six faults mended",
-    "who": "Claude 3, helper D",
-    "state": "checking",
-    "since": "2026-12-27T13:50:36Z",
-    "alive": "2026-12-27T13:50:36Z",
-    "delivered": "2026-12-27T13:50:20Z",
-    "until": null,
-    "tools": null
+    "job": "City engine: both wards written down, names that never change, form of the card",
+    "who": "Claude 3, helper R",
+    "state": "testing",
+    "since": "2026-12-27T14:09:26Z",
+    "alive": "2026-12-27T14:16:12Z",
+    "delivered": "2026-12-27T14:16:10Z",
+    "until": "2026-12-27T15:30:00Z",
+    "tools": [
+     "City engine"
+    ]
    },
    {
     "job": "Landlord check, demand per ward",
-    "who": "Claude 3, helper K",
-    "state": "building",
-    "since": "2026-12-27T11:23:30Z",
-    "alive": "2026-12-27T13:34:10Z",
-    "delivered": "2026-12-27T13:34:07Z",
+    "who": "Head",
+    "state": "checking",
+    "since": "2026-12-27T14:53:01Z",
+    "alive": "2026-12-27T14:53:01Z",
+    "delivered": "2026-12-27T13:47:54Z",
     "until": null,
-    "tools": null
+    "tools": [
+     "Landlord",
+     "Game code",
+     "Test script"
+    ]
    },
    {
-    "job": "Reader for the dress list of a ward",
-    "who": "Claude 3, helper R",
-    "state": "checking",
-    "since": "2026-12-27T13:55:41Z",
-    "alive": "2026-12-27T13:55:41Z",
-    "delivered": "2026-12-27T13:55:38Z",
+    "job": "Never held at a car or a pole, he walks out by himself",
+    "who": "Claude 3, helper D",
+    "state": "silent",
+    "since": "2026-12-27T14:04:12Z",
+    "alive": "2026-12-27T14:04:12Z",
+    "delivered": "2026-12-27T14:04:09Z",
     "until": null,
-    "tools": null
+    "tools": [
+     "Game code"
+    ]
    }
   ],
   "built": [
    {
-    "job": "One round of checks, six faults mended",
-    "who": "Claude 3, helper R",
+    "job": "Landlord check, demand per ward",
+    "who": "Claude 3, helper K",
     "state": "checking",
-    "tools": null,
+    "tools": [
+     "Landlord",
+     "Game code",
+     "Test script"
+    ],
     "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "job": "Reader for the dress list of a ward",
-    "who": "Claude 3, helper D",
-    "state": "checking",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "job": "Word list anew, weak words out",
-    "who": "Claude 3, helper R",
-    "state": "check",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
+    "why": "not readable"
    },
    {
     "job": "Top view in Build without breaking the zoom",
@@ -1688,6 +1685,22 @@
    {
     "job": "61 drawn things one walks through",
     "who": "Claude 3, helper D",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "One round of checks, six faults mended",
+    "who": "Claude 3, helper R",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "Word list anew, weak words out",
+    "who": "Claude 3, helper R",
     "state": "passed",
     "tools": null,
     "tokens": null,
