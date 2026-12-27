@@ -1,15 +1,5 @@
 [
  {
-  "id": "ninedogs",
-  "time": "2026-12-26T11:24:00Z",
-  "from": "GOOGLE-2",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Nine dogs, each one different (drawing)",
-  "w": 400,
-  "h": 404
- },
- {
   "id": "gomaline",
   "time": "2026-12-26T11:25:00Z",
   "from": "GOOGLE-2",
@@ -298,5 +288,15 @@
   "text": "How road parts snap together at a crossing (drawing)",
   "w": 400,
   "h": 812
+ },
+ {
+  "id": "zones1",
+  "time": "2026-12-27T23:01:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Zoning map of Hoshino-ku: red is wrong, yellow a bit too much, green fits",
+  "w": 400,
+  "h": 400
  }
 ]
