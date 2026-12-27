@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:01:22Z",
+ "updated": "2026-12-27T13:40:37Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T13:01:18Z",
-   "job": "Every wish of 27 December belongs into the full version, he rather waits",
+   "last_seen": "2026-12-27T13:40:33Z",
+   "job": "Bushes stand still at the foot (WIND-1)",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -123,14 +123,13 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T13:00:08Z",
+   "last_seen": "2026-12-27T13:34:10Z",
    "job": "Walls once more, missions, shops, lamps and bushes",
    "branch": "",
-   "helpers": 6,
+   "helpers": 5,
    "reserve": 0,
    "helper_jobs": [
     "Landlord check, demand per ward",
-    "Any closed room can be let, tap opens the tenant",
     "Narrow lot exit and Genzo's tour",
     "One round of checks, six faults mended",
     "Reader for the dress list of a ward",
@@ -199,14 +198,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T12:23:59Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: walking bugs"
-  },
   {
    "time": "2026-12-26T12:28:48Z",
    "from": "GOOGLE-CODE-3",
@@ -1482,9 +1473,9 @@
    "sent_back": 1,
    "waiting": 0,
    "in_work": 5,
-   "not_started": 34,
+   "not_started": 39,
    "replaced": 0,
-   "total": 40
+   "total": 45
   }
  ],
  "counts": {
@@ -1492,9 +1483,9 @@
   "sent_back": 4,
   "waiting": 0,
   "in_work": 33,
-  "not_started": 78,
+  "not_started": 83,
   "replaced": 7,
-  "total": 239
+  "total": 244
  },
  "alpha_list": {
   "done": 67,
@@ -1511,15 +1502,15 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T12:53:11Z",
+ "counted": "2026-12-27T13:40:11Z",
  "ages": [
   [
    "Game parts",
-   "2026-12-27T12:49:52Z"
+   "2026-12-27T13:32:36Z"
   ],
   [
    "Builders",
-   "2026-12-27T13:00:08Z"
+   "2026-12-27T13:34:10Z"
   ],
   [
    "Gemini",
@@ -1531,11 +1522,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T13:01:19Z"
+   "2026-12-27T13:40:34Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "616cd36e9d05",
+ "mark": "5bb4cb5ac262",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1568,6 +1559,24 @@
    "how": "only pieces were played"
   },
   {
+   "part": "Walking against everything that stands",
+   "why": "changed 1 times since its check",
+   "last": "2026-12-27T06:20:00Z",
+   "how": "61 holes found, being mended"
+  },
+  {
+   "part": "Train ride and train scene",
+   "why": "changed 1 times since its check",
+   "last": "2026-12-27T06:20:00Z",
+   "how": "78 looked at, 0 wrong"
+  },
+  {
+   "part": "Sitting and standing up",
+   "why": "changed 1 times since its check",
+   "last": "2026-12-27T06:20:00Z",
+   "how": "833 looked at, 0 wrong"
+  },
+  {
    "part": "Love stories",
    "why": "changed 1 times since its check",
    "last": "2026-12-27T06:40:00Z",
@@ -1578,10 +1587,22 @@
    "why": "changed 2 times since its check",
    "last": "2026-12-27T06:49:00Z",
    "how": "script and picture"
+  },
+  {
+   "part": "Rain, snow, clouds",
+   "why": "changed 1 times since its check",
+   "last": "2026-12-27T06:55:00Z",
+   "how": "scripts green, cloud shadows too hard, being mended"
+  },
+  {
+   "part": "Cars, buses and bikes of the city in Hoshino-ku",
+   "why": "changed 1 times since its check",
+   "last": "2026-12-27T07:30:00Z",
+   "how": "one whole day by script, faults found, being mended"
   }
  ],
  "now": {
-  "at": "2026-12-27T13:01:19Z",
+  "at": "2026-12-27T13:40:34Z",
   "rows": [
    {
     "job": "Narrow lot exit and Genzo's tour",
@@ -1590,66 +1611,82 @@
     "since": "2026-12-27T11:23:36Z",
     "alive": "2026-12-27T12:38:10Z",
     "delivered": "2026-12-27T12:01:11Z",
-    "until": "2026-12-27T14:08:00Z"
+    "until": "2026-12-27T14:08:00Z",
+    "tools": null
    },
    {
     "job": "Reader for the dress list of a ward",
     "who": "Claude 3, helper D",
-    "state": "building",
+    "state": "testing",
     "since": "2026-12-27T12:49:05Z",
-    "alive": "2026-12-27T13:00:08Z",
-    "delivered": "2026-12-27T13:00:05Z",
-    "until": null
+    "alive": "2026-12-27T13:28:23Z",
+    "delivered": "2026-12-27T13:03:01Z",
+    "until": "2026-12-27T14:18:00Z",
+    "tools": null
    },
    {
     "job": "Top view in Build without breaking the zoom",
     "who": "Claude 3, helper F",
     "state": "building",
     "since": "2026-12-27T11:23:40Z",
-    "alive": "2026-12-27T12:36:30Z",
-    "delivered": "2026-12-27T11:53:40Z",
-    "until": null
+    "alive": "2026-12-27T13:33:50Z",
+    "delivered": "2026-12-27T13:33:46Z",
+    "until": null,
+    "tools": null
    },
    {
     "job": "Landlord check, demand per ward",
     "who": "Claude 3, helper K",
-    "state": "testing",
+    "state": "building",
     "since": "2026-12-27T11:23:30Z",
-    "alive": "2026-12-27T12:58:45Z",
-    "delivered": "2026-12-27T12:38:45Z",
-    "until": "2026-12-27T13:23:00Z"
-   },
-   {
-    "job": "Any closed room can be let, tap opens the tenant",
-    "who": "Claude 3, helper L",
-    "state": "testing",
-    "since": "2026-12-27T11:23:32Z",
-    "alive": "2026-12-27T12:34:40Z",
-    "delivered": "2026-12-27T12:24:18Z",
-    "until": "2026-12-27T13:14:00Z"
+    "alive": "2026-12-27T13:34:10Z",
+    "delivered": "2026-12-27T13:34:07Z",
+    "until": null,
+    "tools": null
    },
    {
     "job": "One round of checks, six faults mended",
     "who": "Claude 3, helper R",
-    "state": "testing",
+    "state": "building",
     "since": "2026-12-27T11:23:34Z",
-    "alive": "2026-12-27T12:28:08Z",
+    "alive": "2026-12-27T13:15:06Z",
     "delivered": "2026-12-27T11:40:33Z",
-    "until": "2026-12-27T13:35:00Z"
+    "until": null,
+    "tools": null
+   },
+   {
+    "job": "Bushes stand still at the foot",
+    "who": "Head",
+    "state": "checking",
+    "since": "2026-12-27T13:09:14Z",
+    "alive": "2026-12-27T13:09:14Z",
+    "delivered": null,
+    "until": null,
+    "tools": null
    }
   ],
   "built": [
    {
-    "job": "61 drawn things one walks through",
-    "who": "Claude 3, helper D",
-    "state": "check",
+    "job": "Bushes stand still at the foot",
+    "who": "Claude 3",
+    "state": "checking",
+    "tools": null,
     "tokens": null,
     "why": "not counted"
    },
    {
-    "job": "Bushes stand still at the foot (WIND-1)",
-    "who": "Claude 3",
+    "job": "Any closed room can be let, tap opens the tenant",
+    "who": "Claude 3, helper L",
     "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "61 drawn things one walks through",
+    "who": "Claude 3, helper D",
+    "state": "check",
+    "tools": null,
     "tokens": null,
     "why": "not counted"
    },
@@ -1657,6 +1694,7 @@
     "job": "Limit test 3: second check, then the packed file",
     "who": "Claude 1, speed builder",
     "state": "passed",
+    "tools": null,
     "tokens": null,
     "why": "not counted"
    }
@@ -1665,16 +1703,16 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2026-12-27T11:19:42Z",
+   "read": "2026-12-27T12:44:43Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 74,
+    "used": 77,
     "full": "2026-12-30T08:00:00Z"
    },
    "five": {
-    "used": 3,
+    "used": 20,
     "full": "2026-12-27T15:40:00Z"
    }
   },
