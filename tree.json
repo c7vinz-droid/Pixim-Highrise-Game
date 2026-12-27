@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:55:12Z",
+ "updated": "2026-12-27T21:56:22Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T21:55:11Z",
+   "last_seen": "2026-12-27T21:56:21Z",
    "job": "All three engines finished by Monday at 7 in the morning",
    "branch": "",
    "helpers": 0,
@@ -1281,6 +1281,14 @@
    "text": "All three engines finished by Monday at 7 in the morning"
   },
   {
+   "time": "2026-12-27T21:02:27Z",
+   "from": "SENIOR-DEV-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 6,
+   "text": "Joined into the game: parts of the city engine, parts of the landlord round"
+  },
+  {
    "time": "2026-12-27T21:18:38Z",
    "from": "SENIOR-DEV-2",
    "to": "CLAUDE-A1",
@@ -1508,11 +1516,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T21:55:12Z"
+   "2026-12-27T21:56:22Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "7e5de37cbc4e",
+ "mark": "5d536f22c994",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1564,7 +1572,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T21:55:12Z",
+  "at": "2026-12-27T21:56:22Z",
   "rows": [
    {
     "job": "Behavior engine, core 3: patterns for street and homes in Hoshino-ku, few think, all follow",
@@ -1904,7 +1912,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-27T21:55:12Z",
+  "at": "2026-12-27T21:56:22Z",
   "to_check": 0,
   "accounts": [
    {
