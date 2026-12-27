@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:25:41Z",
+ "updated": "2026-12-27T23:28:46Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T23:25:40Z",
+   "last_seen": "2026-12-27T23:28:45Z",
    "job": "The status page must be right and show the work in real time",
    "branch": "",
    "helpers": 0,
@@ -1472,7 +1472,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T22:55:59Z",
+ "counted": "2026-12-27T23:28:43Z",
  "ages": [
   [
    "Game parts",
@@ -1492,11 +1492,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T23:25:41Z"
+   "2026-12-27T23:28:46Z"
   ]
  ],
  "by": "AUTO",
- "mark": "dd7ddb610cdd",
+ "mark": "9458552aae54",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1548,7 +1548,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T23:25:41Z",
+  "at": "2026-12-27T23:28:46Z",
   "rows": [
    {
     "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
@@ -1579,8 +1579,8 @@
     "who": "Claude 3, worker W8",
     "state": "building",
     "since": "2026-12-27T22:50:27Z",
-    "alive": "2026-12-27T23:18:22Z",
-    "delivered": "2026-12-27T23:18:19Z",
+    "alive": "2026-12-27T23:27:51Z",
+    "delivered": "2026-12-27T23:24:21Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1912,7 +1912,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-27T23:25:41Z",
+  "at": "2026-12-27T23:28:46Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2204,7 +2204,7 @@
     "state": "working",
     "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
     "more": 0,
-    "sign": "2026-12-27T23:18:22Z",
+    "sign": "2026-12-27T23:27:51Z",
     "until": null,
     "helpers": []
    },
