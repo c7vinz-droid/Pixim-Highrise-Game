@@ -121,7 +121,7 @@ const one=(u,h)=>fetch(u,{cache:'no-store',headers:h||{}}).then(r=>{if(!r.ok)thr
 const get=f=>f==='tree.json'?one(NEWS[0],{Accept:'application/vnd.github.raw+json'}).catch(()=>one(NEWS[1]+'?t='+Date.now())):one(f+'?t='+Date.now());
 async function load(tap){if(busy)return;busy=true;$('re').classList.add('go');const t0=Date.now(),was=D?.updated;
  try{const [d,ph]=await Promise.all([get('tree.json'),get('photos.json')]);last=Date.now();word='';
-  if(d.updated!==was){d.log=d.log.concat(ph);const open=[...document.querySelectorAll('.n.on')].map(b=>b.dataset.id),pic=$('pics').getAttribute('aria-pressed')==='true';N={};W={};D=norm(d);build();open.forEach(i=>document.querySelector('.n[data-id="'+i+'"]')?.classList.add('on'));if(pic)pics(true);draw();play(0);clearInterval(timer);timer=setInterval(next,6500)}
+  if(d.updated!==was){d.log=d.log.concat(ph);if(ph.length)(d.ages=d.ages||[]).push(['Pictures',ph.map(x=>x.time).sort().pop()]);const open=[...document.querySelectorAll('.n.on')].map(b=>b.dataset.id),pic=$('pics').getAttribute('aria-pressed')==='true';N={};W={};D=norm(d);build();open.forEach(i=>document.querySelector('.n[data-id="'+i+'"]')?.classList.add('on'));if(pic)pics(true);draw();play(0);clearInterval(timer);timer=setInterval(next,6500)}
  }catch(e){word=D?'No connection, this is the last news.':'';if(!D)$('upd').textContent='The team news did not load. Tap Refresh to try again.'}
  if(tap)await new Promise(r=>setTimeout(r,Math.max(0,700-(Date.now()-t0))));
  $('re').classList.remove('go');busy=false;tick();if(tap){$('ret').textContent=word||!D?'Try again':D.updated===was?'Newest':'New';setTimeout(()=>$('ret').textContent='Refresh',4000)}}
