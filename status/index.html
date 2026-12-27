@@ -41,10 +41,12 @@ ul.wait{padding-inline-start:20px;margin:0}a{color:var(--up)}.top{display:flex;g
 .mt{position:relative;height:10px;border-radius:5px;background:#22304a;margin-top:4px}.mt div{height:100%;border-radius:5px;background:var(--up)}.mt.full div{background:var(--bad)}.mt i{position:absolute;top:-3px;width:2px;height:16px;background:var(--ink)}
 .warn{color:var(--down);font-weight:700}details{margin:10px 0}summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--up)}summary:before{content:"+";width:22px;font-size:20px}details[open] summary:before{content:"\2212"}
 .n.fold{display:none}
+#faults .ft{width:100%;border-collapse:collapse;font-size:15px;margin:0 0 6px;font-variant-numeric:tabular-nums}.ft th{font-weight:400;font-size:13px;color:var(--dim)}.ft th,.ft td{padding:7px 4px;border-bottom:1px solid #1f2b3f;text-align:right;width:21%}.ft th:first-child,.ft td:first-child{text-align:start;width:auto}.ft .z{color:var(--dim)}.ft .r{color:var(--bad);font-weight:700}.ft .y{color:var(--down);font-weight:700}.ft .g{color:var(--up)}.wk .red:before{background:var(--bad)}
 @media(prefers-reduced-motion:reduce){.h u{animation:none}.f,#spark{display:none}}
 </style></head><body><main>
 <h1>Pixim Bridge framework status</h1><div class="top"><div class="dim" id="upd" aria-live="polite">Loading the team…</div><button class="btn" id="re" aria-label="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 3v5h-5"/></svg><span id="ret">Refresh</span></button></div><div class="dim" id="ages"></div>
 <section id="work" hidden></section>
+<section id="faults" hidden></section>
 <div class="nums" id="nums"></div>
 <div id="now"></div>
 <div class="cols"><section><div id="tree"></div>
@@ -75,17 +77,25 @@ const seg=(n,c,k)=>`<div style="width:${n}%;background:${c}" title="${k}"></div>
 const C5=[['passed','#6fe3d0','passed'],['check','#ffd27a','built, waits for a check'],['back','#ff8f7d','sent back for fixes'],['work','#7fb8ff','in work'],['todo','#22304a','not built yet']];
 const wd=t=>{const x=new Date(t),d=new Date(Date.now());return (x.toDateString()===d.toDateString()?'':x.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})+' ')+jak(t)};
 const LONG=90*6e4,stale=t=>Date.now()-new Date(t)>LONG;
+const tool=r=>r.tools?.length?`<br>${r.tools.length>1?'Tools':'Tool'}: ${esc(r.tools.join(', '))}`:'';
+// One list of faults for the whole game, out of the checks' own results. No list yet = no block.
+function faultHtml(F){const n=k=>F.engines.reduce((s,e)=>s+e[k],0),c=(v,k)=>`<td class="${v?k:'z'}">${v}</td>`,R=F.red,late=F.made&&Date.now()-new Date(F.made)>864e5;
+ return `<div class="hd"><h2>Faults: ${n('red')||'no'} red</h2><span class="${late?'warn':'dim'}">${F.made?(late?'Old list, ':'Checked ')+wd(F.made)+', '+ago(F.made):'Time of the check unknown'}</span></div>
+<table class="ft"><thead><tr><th scope="col">Engine</th><th scope="col">Red</th><th scope="col">Yellow</th><th scope="col">Green</th></tr></thead><tbody>${F.engines.map(e=>`<tr><td>${esc(e.engine)}</td>${c(e.red,'r')}${c(e.yellow,'y')}${c(e.green,'g')}</tr>`).join('')}</tbody></table>
+<p class="dim">Red stops a release. Yellow is allowed for now. Green is fine.${F.unread?` ${F.unread} ${F.unread===1?'line':'lines'} could not be read.`:''}</p>`
+ +(R.length?`<ul class="wk">${R.map(f=>`<li class="red"><strong>${esc(f.line)}</strong><p>${esc(f.engine)} · ${f.who?esc(f.who)+' mends it':'nobody mends it yet'}${f.since?' · since '+wd(f.since):''}</p></li>`).join('')}</ul>${F.more?`<p class="dim">And ${F.more} more red ones.</p>`:''}`:'')}
+function faults(){const F=D.faults,e=$('faults');e.hidden=!F?.engines?.length;e.innerHTML=e.hidden?'':faultHtml(F)}
 // Who works now and the tokens: all of it comes out of the order board by script, see status_now.py. Nothing readable = it says so.
 function work(){const n=D.now,k=D.tokens,e=$('work');e.hidden=!n;if(!n)return;const open=[...e.querySelectorAll('details')].map(d=>d.open);
  const S={building:r=>'building',testing:r=>'long test until '+wd(r.until),checking:r=>'checking',silent:r=>'silent since '+wd(r.alive)};
- const row=r=>`<li class="${r.state}"><strong>${esc(r.job)}</strong><em>${esc((S[r.state]||(()=>''))(r))}</em><p>${esc(r.who)} · last sign ${wd(r.alive)}, ${ago(r.alive)}<br>${r.delivered?'Last delivery '+wd(r.delivered)+', '+ago(r.delivered):'Nothing delivered yet'}</p></li>`;
+ const row=r=>`<li class="${r.state}"><strong>${esc(r.job)}</strong><em>${esc((S[r.state]||(()=>''))(r))}</em><p>${esc(r.who)} · last sign ${wd(r.alive)}, ${ago(r.alive)}<br>${r.delivered?'Last delivery '+wd(r.delivered)+', '+ago(r.delivered):'Nothing delivered yet'}${tool(r)}</p></li>`;
  const age=(t,w)=>`<span class="${stale(t)?'warn':'dim'}">${stale(t)?w:'Read '+wd(t)+', '+ago(t)}</span>`;
  const meter=(l,q,s)=>{if(!q)return `<p>${l}: <b>not readable</b></p>`;const over=q.full&&new Date(q.full)<=Date.now();if(q.used==null||over)return `<p>${l}: <b>began again</b>${q.full?' at '+wd(q.full):''}, not read yet</p>`;
   return `<p>${l}: <b>${q.used} % used</b>${q.full?', full again '+wd(q.full):''}</p><div class="mt ${q.used>=s?'full':''}"><div style="width:${Math.min(100,q.used)}%"></div><i style="left:${+s}%"></i></div>`};
  const mio=x=>x>=1e6?(x/1e6).toFixed(1)+' million tokens':Math.round(x/1e3)+' thousand tokens',B={check:'waits for a check',checking:'being checked',passed:'passed',joined:'in the game'};
  const per=[['fresh_helper','with a fresh helper'],['long_chat','in a long chat']].map(([i,w])=>[D.per_order?.[i],w]).filter(([q])=>q?.orders).map(([q,w])=>`<p class="dim">Middle order ${w}: ${+q.middle_million} million tokens, ${q.orders} counted</p>`).join('');
  e.innerHTML=`<div class="hd"><h2>Working now: ${n.rows.length} ${n.rows.length===1?'agent':'agents'}</h2>${age(n.at,'This list is from '+wd(n.at)+', '+ago(n.at)+'. It may have changed.')}</div><ul class="wk">${n.rows.map(row).join('')||'<li>Nobody holds an order right now.</li>'}</ul>`
- +(n.built.length?`<details><summary>Finished orders and their tokens (${n.built.length})</summary><ul class="wk">${n.built.map(r=>`<li class="${/^check/.test(r.state)?'wait':''}"><strong>${esc(r.job)}</strong><em>${B[r.state]||''}</em><p>${esc(r.who)} · ${r.tokens!=null?mio(r.tokens):'tokens '+esc(r.why)}</p></li>`).join('')}</ul>${per}</details>`:'')
+ +(n.built.length?`<details><summary>Finished orders and their tokens (${n.built.length})</summary><ul class="wk">${n.built.map(r=>`<li class="${/^check/.test(r.state)?'wait':''}"><strong>${esc(r.job)}</strong><em>${B[r.state]||''}</em><p>${esc(r.who)} · ${r.tokens!=null?mio(r.tokens):'tokens '+esc(r.why)}${tool(r)}</p></li>`).join('')}</ul>${per}</details>`:'')
  +(k?`<div class="hd"><h2>Tokens</h2><span class="dim">White line = where it stops</span></div><div class="tk">${k.map(a=>`<div><strong>${esc(a.ai)}</strong>${a.stopped?' <span class="warn">stopped, its tokens are used up</span>':''}${a.read?meter('Week',a.week,a.stop_at)+meter('5 hours',a.five,a.stop_at):'<p><b>Not readable</b></p>'}<p>${a.read?age(a.read,'Old reading, '+wd(a.read)+', '+ago(a.read)):''}${a.rests&&new Date(a.rests)>Date.now()?(a.read?'<br>':'')+'Rests until '+wd(a.rests):''}<br><span class="dim">Stops at ${+a.stop_at} %</span></p></div>`).join('')}</div>`:'');
  [...e.querySelectorAll('details')].forEach((d,i)=>d.open=!!open[i])}
 let rest=false;
@@ -142,7 +152,7 @@ $('rest').onclick=()=>{rest=!rest;fold();draw()};
 $('more').onclick=()=>{shown+=20;logs()};
 let last=0,busy=false,word='';
 const ages=()=>{const e=$('ages');e.textContent='';(D.ages||[]).filter(a=>a[1]).forEach((a,i)=>{const s=document.createElement('span'),l=Date.now()-new Date(a[1])>36e5;s.textContent=(i?' · ':'News from: ')+a[0]+' '+old(a[1])+jak(a[1])+(l?' ('+ago(a[1])+')':'');if(l)s.className='oldnews';e.append(s)})};
-const tick=()=>{if(!D)return;const m=(Date.now()-new Date(D.updated))/6e4;$('upd').className='dim'+(word?' bad':m>35?' late':'');$('upd').textContent=(word?word+' ':'')+'Updated '+old(D.updated)+jak(D.updated)+' · '+ago(D.updated);ages();work()};
+const tick=()=>{if(!D)return;const m=(Date.now()-new Date(D.updated))/6e4;$('upd').className='dim'+(word?' bad':m>35?' late':'');$('upd').textContent=(word?word+' ':'')+'Updated '+old(D.updated)+jak(D.updated)+' · '+ago(D.updated);ages();work();faults()};
 // The team's news lives on a branch of its own and is read straight from GitHub, so a new line needs no new page. GitHub gives each phone 60 looks an hour; after that the second address, up to 5 minutes old.
 const NEWS=['https://api.github.com/repos/c7vinz-droid/Pixim-Highrise-game/contents/tree.json?ref=status-data','https://raw.githubusercontent.com/c7vinz-droid/Pixim-Highrise-game/status-data/tree.json'];
 const one=(u,h)=>fetch(u,{cache:'no-store',headers:h||{}}).then(r=>{if(!r.ok)throw r.status;return r.json()});
