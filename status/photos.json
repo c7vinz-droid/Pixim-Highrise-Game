@@ -1,15 +1,5 @@
 [
  {
-  "id": "trainads",
-  "time": "2026-12-26T07:34:00Z",
-  "from": "GOOGLE-2",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Train ads: bathhouse, dry cleaner, water heater",
-  "w": 400,
-  "h": 400
- },
- {
   "id": "bluedusk",
   "time": "2026-12-26T07:38:00Z",
   "from": "SENIOR-DEV",
@@ -298,5 +288,15 @@
   "text": "The new app icon: the P in front of an evening skyline",
   "w": 400,
   "h": 192
+ },
+ {
+  "id": "roadmap1",
+  "time": "2026-12-27T18:19:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "All roads in Hoshino-ku connect now, by rule (map)",
+  "w": 400,
+  "h": 416
  }
 ]
