@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:22:12Z",
+ "updated": "2026-12-27T22:25:18Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T22:22:11Z",
+   "last_seen": "2026-12-27T22:25:17Z",
    "job": "The status page must be right and show the work in real time",
    "branch": "",
    "helpers": 0,
@@ -1488,7 +1488,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T21:53:03Z",
+ "counted": "2026-12-27T22:25:14Z",
  "ages": [
   [
    "Game parts",
@@ -1508,11 +1508,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T22:22:12Z"
+   "2026-12-27T22:25:18Z"
   ]
  ],
  "by": "AUTO",
- "mark": "0beeff3ecf09",
+ "mark": "1d0fddd48de9",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1564,7 +1564,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T22:22:12Z",
+  "at": "2026-12-27T22:25:18Z",
   "rows": [
    {
     "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
@@ -1918,7 +1918,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-27T22:22:12Z",
+  "at": "2026-12-27T22:25:18Z",
   "to_check": 1,
   "accounts": [
    {
