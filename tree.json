@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:58:30Z",
+ "updated": "2026-12-27T17:26:24Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T16:58:28Z",
+   "last_seen": "2026-12-27T17:26:21Z",
    "job": "When a better way comes, the old jobs stop and everybody switches to it",
    "branch": "",
    "helpers": 0,
@@ -123,16 +123,15 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T16:57:17Z",
-   "job": "List of a ward: add and take plants and decoration, every entry is asked first, and 3 more",
+   "last_seen": "2026-12-27T17:23:54Z",
+   "job": "List of a ward: add and take plants and decoration, every entry is asked first, and 2 more",
    "branch": "",
-   "helpers": 4,
+   "helpers": 3,
    "reserve": 0,
    "helper_jobs": [
     "List of a ward: add and take plants and decoration, every entry is asked first",
-    "Never held at a car or a pole, he walks out by himself",
-    "City engine: cards of all things by script",
-    "City engine: checks on the written plan, in seconds"
+    "City engine, core: ends that fit, every road reached, green yellow red",
+    "City engine: cards of all things by script"
    ]
   },
   {
@@ -176,7 +175,7 @@
    "account": "Gemini",
    "name": "Art: people and 3D scripts",
    "state": "limit",
-   "last_seen": "2026-12-26T23:16:04Z",
+   "last_seen": "2026-12-27T17:03:26Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1493,7 +1492,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T16:53:04Z",
+ "counted": "2026-12-27T17:26:01Z",
  "ages": [
   [
    "Game parts",
@@ -1501,11 +1500,11 @@
   ],
   [
    "Builders",
-   "2026-12-27T16:57:17Z"
+   "2026-12-27T17:23:54Z"
   ],
   [
    "Gemini",
-   "2026-12-27T00:58:00Z"
+   "2026-12-27T17:03:26Z"
   ],
   [
    "Log",
@@ -1513,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T16:58:29Z"
+   "2026-12-27T17:26:22Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "df91f210c821",
+ "mark": "330bef43fb67",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1575,7 +1574,7 @@
   },
   {
    "part": "Build from above",
-   "why": "changed 2 times since its check",
+   "why": "changed 1 times since its check",
    "last": "2026-12-27T06:49:00Z",
    "how": "script and picture"
   },
@@ -1590,21 +1589,33 @@
    "why": "changed 1 times since its check",
    "last": "2026-12-27T07:30:00Z",
    "how": "one whole day by script, faults found, being mended"
+  },
+  {
+   "part": "Landlord round with homes",
+   "why": "changed 1 times since its check",
+   "last": "2026-12-27T07:58:00Z",
+   "how": "by script, first tenant to the tenth, faults found"
+  },
+  {
+   "part": "Cars, buses and bikes in Chuo-Sky",
+   "why": "changed 1 times since its check",
+   "last": "2026-12-27T08:38:04Z",
+   "how": "one whole day by script, faults found, being mended"
   }
  ],
  "now": {
-  "at": "2026-12-27T16:58:29Z",
+  "at": "2026-12-27T17:26:22Z",
   "rows": [
    {
-    "job": "Never held at a car or a pole, he walks out by himself",
+    "job": "City engine, core: ends that fit, every road reached, green yellow red",
     "who": "Claude 3, helper C",
     "state": "building",
-    "since": "2026-12-27T15:28:11Z",
-    "alive": "2026-12-27T16:49:10Z",
-    "delivered": "2026-12-27T16:49:10Z",
+    "since": "2026-12-27T17:01:53Z",
+    "alive": "2026-12-27T17:01:53Z",
+    "delivered": "2026-12-27T15:27:48Z",
     "until": null,
     "tools": [
-     "Game code"
+     "City engine"
     ]
    },
    {
@@ -1612,8 +1623,8 @@
     "who": "Claude 3, helper W1",
     "state": "building",
     "since": "2026-12-27T16:49:34Z",
-    "alive": "2026-12-27T16:49:34Z",
-    "delivered": null,
+    "alive": "2026-12-27T17:23:21Z",
+    "delivered": "2026-12-27T17:23:17Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1625,20 +1636,8 @@
     "who": "Claude 3, helper W2",
     "state": "building",
     "since": "2026-12-27T16:49:35Z",
-    "alive": "2026-12-27T16:57:17Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
-   {
-    "job": "City engine: checks on the written plan, in seconds",
-    "who": "Claude 3, helper W3",
-    "state": "building",
-    "since": "2026-12-27T16:49:37Z",
-    "alive": "2026-12-27T16:49:37Z",
-    "delivered": null,
+    "alive": "2026-12-27T17:14:30Z",
+    "delivered": "2026-12-27T17:14:25Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1647,12 +1646,36 @@
   ],
   "built": [
    {
-    "job": "Narrow lot exit and Genzo's tour",
-    "who": "Claude 3, helper C",
+    "job": "City engine: checks on the written plan, in seconds",
+    "who": "Claude 3, helper W3",
     "state": "check",
-    "tools": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": "not counted"
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: table of rules, what decorates which kind of place",
+    "who": "Claude 3, helper W3",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "One list of faults for the whole game, green yellow red",
+    "who": "Claude 3, helper W3",
+    "state": "check",
+    "tools": [
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "job": "Landlord check, demand per ward",
@@ -1677,22 +1700,6 @@
    {
     "job": "61 drawn things one walks through",
     "who": "Claude 3, helper D",
-    "state": "passed",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "job": "One round of checks, six faults mended",
-    "who": "Claude 3, helper R",
-    "state": "passed",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "job": "Word list anew, weak words out",
-    "who": "Claude 3, helper R",
     "state": "passed",
     "tools": null,
     "tokens": null,
@@ -1732,6 +1739,22 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "One round of checks, six faults mended",
+    "who": "Claude 3, helper R",
+    "state": "joined",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "Word list anew, weak words out",
+    "who": "Claude 3, helper R",
+    "state": "joined",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
@@ -1753,7 +1776,7 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-27T16:50:20Z",
+   "read": "2026-12-27T17:02:19Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
@@ -1763,7 +1786,7 @@
    },
    "five": {
     "used": 0,
-    "full": "2026-12-27T21:50:00Z"
+    "full": "2026-12-27T22:00:00Z"
    }
   },
   {
@@ -1785,5 +1808,152 @@
    "orders": 0,
    "middle_million": null
   }
+ },
+ "faults": {
+  "made": "2026-12-27T17:00:00Z",
+  "engines": [
+   {
+    "engine": "Game",
+    "green": 0,
+    "yellow": 0,
+    "red": 4
+   },
+   {
+    "engine": "Walk",
+    "green": 0,
+    "yellow": 12,
+    "red": 1
+   },
+   {
+    "engine": "Art",
+    "green": 0,
+    "yellow": 24,
+    "red": 0
+   },
+   {
+    "engine": "Mission",
+    "green": 0,
+    "yellow": 21,
+    "red": 0
+   },
+   {
+    "engine": "Ride",
+    "green": 0,
+    "yellow": 15,
+    "red": 0
+   },
+   {
+    "engine": "Words",
+    "green": 0,
+    "yellow": 13,
+    "red": 0
+   },
+   {
+    "engine": "Money",
+    "green": 0,
+    "yellow": 12,
+    "red": 0
+   },
+   {
+    "engine": "Talk",
+    "green": 0,
+    "yellow": 10,
+    "red": 0
+   },
+   {
+    "engine": "Use",
+    "green": 0,
+    "yellow": 10,
+    "red": 0
+   },
+   {
+    "engine": "Look",
+    "green": 0,
+    "yellow": 8,
+    "red": 0
+   },
+   {
+    "engine": "Ui",
+    "green": 0,
+    "yellow": 8,
+    "red": 0
+   },
+   {
+    "engine": "Guide",
+    "green": 0,
+    "yellow": 2,
+    "red": 0
+   },
+   {
+    "engine": "Build",
+    "green": 0,
+    "yellow": 1,
+    "red": 0
+   },
+   {
+    "engine": "City",
+    "green": 0,
+    "yellow": 1,
+    "red": 0
+   },
+   {
+    "engine": "People",
+    "green": 0,
+    "yellow": 1,
+    "red": 0
+   },
+   {
+    "engine": "Save",
+    "green": 0,
+    "yellow": 1,
+    "red": 0
+   },
+   {
+    "engine": "Street",
+    "green": 0,
+    "yellow": 1,
+    "red": 0
+   },
+   {
+    "engine": "Traffic",
+    "green": 0,
+    "yellow": 1,
+    "red": 0
+   }
+  ],
+  "red": [
+   {
+    "engine": "Game",
+    "line": "A fault that stops a release",
+    "since": "2026-12-27T15:00:00Z",
+    "who": null
+   },
+   {
+    "engine": "Game",
+    "line": "A fault that stops a release",
+    "since": "2026-12-27T15:00:00Z",
+    "who": null
+   },
+   {
+    "engine": "Game",
+    "line": "A fault that stops a release",
+    "since": "2026-12-27T15:00:00Z",
+    "who": null
+   },
+   {
+    "engine": "Game",
+    "line": "A fault that stops a release",
+    "since": "2026-12-27T15:00:00Z",
+    "who": null
+   },
+   {
+    "engine": "Walk",
+    "line": "A fault that stops a release",
+    "since": "2026-12-27T15:00:00Z",
+    "who": null
+   }
+  ],
+  "more": 0,
+  "unread": 0
  }
 }
