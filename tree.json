@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:53:04Z",
+ "updated": "2026-12-27T03:53:11Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T02:53:04Z",
+   "last_seen": "2026-12-27T03:53:10Z",
    "job": "No more percent from machines without a graphics chip, his phone measures first",
    "branch": "",
    "helpers": 0,
@@ -31,13 +31,14 @@
    "id": "SENIOR-DEV-2",
    "account": "Claude 1",
    "name": "Joins all parts into one game",
-   "state": "idle",
-   "last_seen": "2026-12-26T15:49:07Z",
-   "job": "Joins a bundle of 15 Gemini pieces next",
+   "state": "working",
+   "last_seen": "2026-12-27T03:22:51Z",
+   "job": "Joined into the game: a bundle of finished pieces",
    "branch": "",
    "helpers": null,
    "reserve": 0,
-   "state_at": "2026-12-26T15:49:55Z",
+   "job_at": "2026-12-27T03:22:51Z",
+   "state_at": "2026-12-27T03:22:51Z",
    "helper_jobs": null
   },
   {
@@ -122,7 +123,7 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T02:34:21Z",
+   "last_seen": "2026-12-27T03:37:29Z",
    "job": "Walls and roofs of the story places; then one rule for bare surfaces",
    "branch": "",
    "helpers": 1,
@@ -191,30 +192,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T11:43:24Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "claim",
-   "issue": 7,
-   "text": "Works on: trains and travel, cars and rides"
-  },
-  {
-   "time": "2026-12-26T11:44:32Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: the map with river and rails"
-  },
-  {
-   "time": "2026-12-26T11:45:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "One rule script for each group of faults before mending one by one, joining script first"
-  },
   {
    "time": "2026-12-26T11:45:18Z",
    "from": "GOOGLE-CODE-2",
@@ -1310,6 +1287,30 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Chat 1: missions"
+  },
+  {
+   "time": "2026-12-27T03:22:51Z",
+   "from": "SENIOR-DEV-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 6,
+   "text": "Joined into the game: a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-27T03:53:08Z",
+   "from": "CLAUDE-A1",
+   "to": "owner",
+   "kind": "check",
+   "issue": 6,
+   "text": "Known faults: 53 fixed in the game, 59 fixed and waiting, 77 open"
+  },
+  {
+   "time": "2026-12-27T03:53:08Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-CODE-2",
+   "kind": "back",
+   "issue": 6,
+   "text": "Silent for more than an hour: Gemini, Chat 2: moves and rooms"
   }
  ],
  "phases": [
@@ -1492,7 +1493,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T02:53:02Z",
+ "counted": "2026-12-27T03:53:09Z",
  "ages": [
   [
    "Game parts",
@@ -1500,7 +1501,7 @@
   ],
   [
    "Builders",
-   "2026-12-27T02:34:21Z"
+   "2026-12-27T03:37:29Z"
   ],
   [
    "Gemini",
@@ -1508,9 +1509,9 @@
   ],
   [
    "Log",
-   "2026-12-27T02:53:01Z"
+   "2026-12-27T03:53:08Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e1dc596fc89a"
+ "mark": "879af00d25fe"
 }
