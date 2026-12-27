@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:56:42Z",
+ "updated": "2026-12-27T16:58:30Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T16:56:40Z",
+   "last_seen": "2026-12-27T16:58:28Z",
    "job": "When a better way comes, the old jobs stop and everybody switches to it",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T16:49:37Z",
+   "last_seen": "2026-12-27T16:57:17Z",
    "job": "List of a ward: add and take plants and decoration, every entry is asked first, and 3 more",
    "branch": "",
    "helpers": 4,
@@ -1286,14 +1286,6 @@
    "text": "Three more workers for Claude 3, side by side, each with up to three helpers"
   },
   {
-   "time": "2026-12-27T16:40:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "Side by side, each up to 3 helpers"
-  },
-  {
    "time": "2026-12-27T16:42:00Z",
    "from": "owner",
    "to": "CLAUDE-A1",
@@ -1509,7 +1501,7 @@
   ],
   [
    "Builders",
-   "2026-12-27T16:49:37Z"
+   "2026-12-27T16:57:17Z"
   ],
   [
    "Gemini",
@@ -1521,11 +1513,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T16:56:41Z"
+   "2026-12-27T16:58:29Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "abf59cab7fa0",
+ "mark": "df91f210c821",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1601,7 +1593,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T16:56:41Z",
+  "at": "2026-12-27T16:58:29Z",
   "rows": [
    {
     "job": "Never held at a car or a pole, he walks out by himself",
@@ -1633,7 +1625,7 @@
     "who": "Claude 3, helper W2",
     "state": "building",
     "since": "2026-12-27T16:49:35Z",
-    "alive": "2026-12-27T16:49:35Z",
+    "alive": "2026-12-27T16:57:17Z",
     "delivered": null,
     "until": null,
     "tools": [
