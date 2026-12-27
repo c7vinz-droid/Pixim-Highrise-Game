@@ -90,12 +90,13 @@ const wd=t=>{const x=new Date(t),d=new Date(Date.now());return (x.toDateString()
 const LONG=90*6e4,stale=t=>Date.now()-new Date(t)>LONG;
 const tool=r=>r.tools?.length?`<br>${r.tools.length>1?'Tools':'Tool'}: ${esc(r.tools.join(', '))}`:'';
 // One list of faults for the whole game, out of the checks' own results. No list yet = no block.
-function faultHtml(F){const n=k=>F.engines.reduce((s,e)=>s+e[k],0),c=(v,k)=>`<td class="${v?k:'z'}">${v}</td>`,R=F.red,late=F.made&&Date.now()-new Date(F.made)>864e5;
- return `<div class="hd"><h2>Faults: ${n('red')||'no'} red</h2><span class="${late?'warn':'dim'}">${F.made?(late?'Old list, ':'Checked ')+wd(F.made)+', '+ago(F.made):'Time of the check unknown'}</span></div>
-<table class="ft"><thead><tr><th scope="col">Engine</th><th scope="col">Red</th><th scope="col">Yellow</th><th scope="col">Green</th></tr></thead><tbody>${F.engines.map(e=>`<tr><td>${esc(e.engine)}</td>${c(e.red,'r')}${c(e.yellow,'y')}${c(e.green,'g')}</tr>`).join('')}</tbody></table>
-<p class="dim">Red stops a release. Yellow is allowed for now. Green is fine.${F.unread?` ${F.unread} ${F.unread===1?'line':'lines'} could not be read.`:''}</p>`
- +(R.length?`<ul class="wk">${R.map(f=>`<li class="red"><strong>${esc(f.line)}</strong><p>${esc(f.engine)} · ${f.who?esc(f.who)+' mends it':'nobody mends it yet'}${f.since?' · since '+wd(f.since):''}</p></li>`).join('')}</ul>${F.more?`<p class="dim">And ${F.more} more red ones.</p>`:''}`:'')}
-function faults(){const F=D.faults,e=$('faults');e.hidden=!F?.engines?.length;e.innerHTML=e.hidden?'':faultHtml(F)}
+function faultHtml(F){const n=k=>F.engines.reduce((s,e)=>s+e[k],0),c=(v,k)=>`<td class="${v?k:'z'}">${v}</td>`,late=F.made&&Date.now()-new Date(F.made)>864e5,G=new Map();
+ F.red.forEach(f=>{const k=f.line+'|'+f.engine+'|'+(f.who||''),g=G.get(k);g?g.k++:G.set(k,{...f,k:1})});
+ return `<div class="hd"><h2>Faults: ${n('red')||'no'} red, ${n('yellow')} yellow</h2><span class="${late?'warn':'dim'}">${F.made?(late?'Old list, ':'Checked ')+wd(F.made):'Time of the check unknown'}</span></div>`
+ +(G.size?`<ul class="wk">${[...G.values()].map(f=>`<li class="red"><strong>${f.k>1?f.k+' times: ':''}${esc(f.line)}</strong><p>${esc(f.engine)} · ${f.who?esc(f.who)+' mends it':'nobody mends it yet'}${f.since?' · since '+wd(f.since):''}</p></li>`).join('')}</ul>${F.more?`<p class="dim">And ${F.more} more red ones.</p>`:''}`:'')
+ +`<details><summary>All ${F.engines.length} groups</summary><table class="ft"><thead><tr><th scope="col">Group</th><th scope="col">Red</th><th scope="col">Yellow</th><th scope="col">Green</th></tr></thead><tbody>${F.engines.map(e=>`<tr><td>${esc(e.engine)}</td>${c(e.red,'r')}${c(e.yellow,'y')}${c(e.green,'g')}</tr>`).join('')}</tbody></table>
+<p class="dim">Red stops a release. Yellow is allowed for now. Green is fine.${F.unread?` ${F.unread} ${F.unread===1?'line':'lines'} could not be read.`:''}</p></details>`}
+function faults(){const F=D.faults,e=$('faults');e.hidden=!F?.engines?.length;const o=e.querySelector('details')?.open;e.innerHTML=e.hidden?'':faultHtml(F);if(o)e.querySelector('details').open=true}
 // Who works now and the tokens: all of it comes out of the order board by script, see status_now.py. Nothing readable = it says so.
 function work(){const n=D.now,k=D.tokens,e=$('work');e.hidden=!n;if(!n)return;const open=[...e.querySelectorAll('details')].map(d=>d.open);
  const ok=r=>Date.now()-new Date(r.alive)<=SIGN||(r.until&&new Date(r.until)>Date.now()),S=r=>!ok(r)?since(r.alive,Date.now()):r.until&&new Date(r.until)>Date.now()?'long test until '+wd(r.until):r.state==='checking'?'checking':'working';
@@ -119,7 +120,7 @@ function build(){
  V.accounts.forEach((a,i)=>{const c=AC[i%4];COL[a.name]=c;NAME[a.name]=[a.name,''];add(a.name,'github',{d:1,big:1,state:a.state,says:a.says});
   V.rows.filter(r=>r.account===a.name).forEach(r=>{const id=r.id==='CLAUDE-A1'?'head-row':r.id;COL[id]=c;NAME[id]=[r.title,''];if(id!=='head-row')LOGN[id]=r.who;add(id,a.name,{d:2,...r,id})})});
  $('tree').innerHTML='<svg aria-hidden="true"><g id="g"></g><circle id="spark" r="7" fill="#fff" opacity="0"></circle></svg>'+seen.map(id=>{const n=N[id],m=NAME[id]||[id,''];
-  const s=n.says||(id==='duet'?'working':''),h=n.helpers?.length?`<div class="h">${'<u></u>'.repeat(Math.min(n.helpers.length,6))}<span>${n.helpers.length} ${n.helpers.length===1?'helper':'helpers'}</span></div>`:'';
+  const s=n.says||'',h=n.helpers?.length?`<div class="h">${'<u></u>'.repeat(Math.min(n.helpers.length,6))}<span>${n.helpers.length} ${n.helpers.length===1?'helper':'helpers'}</span></div>`:'';
   const under=n.d===2?`<p>${n.title!==n.who?esc(n.who)+(n.sign?' · ':''):''}${n.sign?'last sign '+go(n.sign):''}</p>`:id==='CLAUDE-A1'?`<p>${esc(n.job)}${n.sign?'<br>Last sign '+go(n.sign):''}</p>`:n.job||m[1]?`<p>${esc(n.job||m[1])}</p>`:'';
   const ex=n.helpers?.length?['Helpers now:',...n.helpers.map(j=>'• '+j)]:[];
   return `<button class="n ${n.state} ${n.big?'big':''}" style="--d:${n.d};--c:${COL[id]}" data-id="${esc(id)}"><i></i><strong>${esc(m[0])}</strong><em>${esc(s)}</em>${under}${h}${ex.length?`<span class="more">${ex.map(esc).join('<br>')}</span>`:''}</button>`}).join('');
