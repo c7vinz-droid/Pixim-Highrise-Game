@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:40:37Z",
+ "updated": "2026-12-27T13:41:53Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T13:40:33Z",
-   "job": "Bushes stand still at the foot (WIND-1)",
+   "last_seen": "2026-12-27T13:41:49Z",
+   "job": "Any closed room can be let, tap opens the tenant",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -198,54 +198,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T12:28:48Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: one script for all missions"
-  },
-  {
-   "time": "2026-12-26T12:29:44Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: finding what isn't connected"
-  },
-  {
-   "time": "2026-12-26T12:32:53Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "claim",
-   "issue": 7,
-   "text": "Works on: the random player"
-  },
-  {
-   "time": "2026-12-26T12:34:31Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: bugs that stop the release, ride bugs"
-  },
-  {
-   "time": "2026-12-26T12:37:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "Children play outside, groups of 2 to 5 talk, small random moments"
-  },
-  {
-   "time": "2026-12-26T12:38:25Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: trains and travel"
-  },
   {
    "time": "2026-12-26T12:39:13Z",
    "from": "GOOGLE-CODE",
@@ -1309,6 +1261,54 @@
    "kind": "order",
    "issue": 6,
    "text": "Every wish of 27 December belongs into the full version, he rather waits"
+  },
+  {
+   "time": "2026-12-27T13:18:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "The city engine comes before everything: paths first, the layout stays"
+  },
+  {
+   "time": "2026-12-27T13:24:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Every thing in the city is an item, placed the same way as in Build"
+  },
+  {
+   "time": "2026-12-27T13:28:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Scripts become engines: after the city come people, then missions"
+  },
+  {
+   "time": "2026-12-27T13:30:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "What an engine can do is made only with that engine, by every agent"
+  },
+  {
+   "time": "2026-12-27T13:37:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "One list of faults for the whole game, in red, yellow and green"
+  },
+  {
+   "time": "2026-12-27T13:38:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Every task says which tool it was made with"
   }
  ],
  "phases": [
@@ -1518,15 +1518,15 @@
   ],
   [
    "Log",
-   "2026-12-27T12:48:00Z"
+   "2026-12-27T13:38:00Z"
   ],
   [
    "Working now",
-   "2026-12-27T13:40:34Z"
+   "2026-12-27T13:41:51Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "5bb4cb5ac262",
+ "mark": "a82efb821689",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1602,7 +1602,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T13:40:34Z",
+  "at": "2026-12-27T13:41:51Z",
   "rows": [
    {
     "job": "Narrow lot exit and Genzo's tour",
@@ -1655,29 +1655,21 @@
     "tools": null
    },
    {
-    "job": "Bushes stand still at the foot",
+    "job": "Any closed room can be let, tap opens the tenant",
     "who": "Head",
     "state": "checking",
-    "since": "2026-12-27T13:09:14Z",
-    "alive": "2026-12-27T13:09:14Z",
-    "delivered": null,
+    "since": "2026-12-27T13:41:40Z",
+    "alive": "2026-12-27T13:41:40Z",
+    "delivered": "2026-12-27T13:41:17Z",
     "until": null,
     "tools": null
    }
   ],
   "built": [
    {
-    "job": "Bushes stand still at the foot",
-    "who": "Claude 3",
-    "state": "checking",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
     "job": "Any closed room can be let, tap opens the tenant",
     "who": "Claude 3, helper L",
-    "state": "check",
+    "state": "checking",
     "tools": null,
     "tokens": null,
     "why": "not readable"
@@ -1686,6 +1678,14 @@
     "job": "61 drawn things one walks through",
     "who": "Claude 3, helper D",
     "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "Bushes stand still at the foot",
+    "who": "Claude 3",
+    "state": "passed",
     "tools": null,
     "tokens": null,
     "why": "not counted"
