@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:48:40Z",
+ "updated": "2026-12-27T17:50:04Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T17:48:39Z",
-   "job": "When a better way comes, the old jobs stop and everybody switches to it",
+   "last_seen": "2026-12-27T17:50:03Z",
+   "job": "The status page must be right and show the work in real time",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -192,30 +192,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T13:18:53Z",
-   "from": "GOOGLE-2",
-   "to": "CLAUDE-A1",
-   "kind": "claim",
-   "issue": 7,
-   "text": "Works on: the cherry tree, city view and animals"
-  },
-  {
-   "time": "2026-12-26T13:20:57Z",
-   "from": "SENIOR-DEV-7",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 6,
-   "text": "Finished: missions"
-  },
-  {
-   "time": "2026-12-26T13:26:17Z",
-   "from": "GOOGLE",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: one rule for all road crossings"
-  },
   {
    "time": "2026-12-26T13:31:06Z",
    "from": "GOOGLE-CODE-2",
@@ -1295,6 +1271,38 @@
    "kind": "order",
    "issue": 6,
    "text": "When a better way comes, the old jobs stop and everybody switches to it"
+  },
+  {
+   "time": "2026-12-27T16:54:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Nothing is looked for or mended by hand any more, scripts do it"
+  },
+  {
+   "time": "2026-12-27T16:58:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "An agent on a useless job is stopped at once and gets a better one"
+  },
+  {
+   "time": "2026-12-27T17:16:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "More agents on Claude 3 at the same time"
+  },
+  {
+   "time": "2026-12-27T17:27:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "The status page must be right and show the work in real time"
   }
  ],
  "phases": [
@@ -1504,15 +1512,15 @@
   ],
   [
    "Log",
-   "2026-12-27T16:49:00Z"
+   "2026-12-27T17:27:00Z"
   ],
   [
    "Working now",
-   "2026-12-27T17:48:40Z"
+   "2026-12-27T17:50:03Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "f94b68ba34f9",
+ "mark": "6a96fbf2139d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1600,7 +1608,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T17:48:40Z",
+  "at": "2026-12-27T17:50:03Z",
   "rows": [
    {
     "job": "City engine, core: ends that fit, every road reached, green yellow red",
@@ -1953,7 +1961,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-27T17:48:40Z",
+  "at": "2026-12-27T17:50:04Z",
   "to_check": 3,
   "accounts": [
    {
