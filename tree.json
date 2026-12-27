@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:53:04Z",
+ "updated": "2026-12-27T07:53:10Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T06:53:04Z",
+   "last_seen": "2026-12-27T07:53:09Z",
    "job": "No more percent from machines without a graphics chip, his phone measures first",
    "branch": "",
    "helpers": 0,
@@ -32,7 +32,7 @@
    "account": "Claude 1",
    "name": "Joins all parts into one game",
    "state": "working",
-   "last_seen": "2026-12-27T06:28:44Z",
+   "last_seen": "2026-12-27T07:40:53Z",
    "job": "Bundles 2 and 3 are in the game; packs the limit test next",
    "branch": "",
    "helpers": null,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T06:41:29Z",
+   "last_seen": "2026-12-27T07:48:19Z",
    "job": "Walls once more, missions, shops, lamps and bushes",
    "branch": "",
    "helpers": 3,
@@ -192,14 +192,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T11:53:50Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: bugs that stop the release"
-  },
   {
    "time": "2026-12-26T11:56:45Z",
    "from": "GOOGLE-CODE-2",
@@ -1311,6 +1303,14 @@
    "kind": "check",
    "issue": 6,
    "text": "Known faults: 53 fixed in the game, 59 fixed and waiting, 78 open"
+  },
+  {
+   "time": "2026-12-27T07:53:06Z",
+   "from": "CLAUDE-A1",
+   "to": "owner",
+   "kind": "check",
+   "issue": 6,
+   "text": "Known faults: 53 fixed in the game, 59 fixed and waiting, 82 open"
   }
  ],
  "phases": [
@@ -1328,9 +1328,9 @@
   {
    "id": "GD1",
    "name": "Build mode",
-   "passed": 15,
+   "passed": 16,
    "sent_back": 0,
-   "waiting": 1,
+   "waiting": 0,
    "in_work": 0,
    "not_started": 0,
    "replaced": 0,
@@ -1351,8 +1351,8 @@
    "id": "GD3",
    "name": "City, light, weather",
    "passed": 24,
-   "sent_back": 0,
-   "waiting": 1,
+   "sent_back": 1,
+   "waiting": 0,
    "in_work": 2,
    "not_started": 3,
    "replaced": 4,
@@ -1384,8 +1384,8 @@
    "id": "GD70",
    "name": "Phone: missions and walking",
    "passed": 4,
-   "sent_back": 0,
-   "waiting": 1,
+   "sent_back": 1,
+   "waiting": 0,
    "in_work": 8,
    "not_started": 0,
    "replaced": 0,
@@ -1394,9 +1394,9 @@
   {
    "id": "GD71",
    "name": "Phone: camera and picture",
-   "passed": 5,
-   "sent_back": 0,
-   "waiting": 5,
+   "passed": 8,
+   "sent_back": 1,
+   "waiting": 1,
    "in_work": 2,
    "not_started": 5,
    "replaced": 0,
@@ -1405,9 +1405,9 @@
   {
    "id": "GD72",
    "name": "Phone: people and talks",
-   "passed": 8,
+   "passed": 9,
    "sent_back": 0,
-   "waiting": 3,
+   "waiting": 2,
    "in_work": 3,
    "not_started": 1,
    "replaced": 0,
@@ -1416,9 +1416,9 @@
   {
    "id": "GD73",
    "name": "Phone: play screen, phone, cheats",
-   "passed": 4,
+   "passed": 5,
    "sent_back": 0,
-   "waiting": 2,
+   "waiting": 1,
    "in_work": 0,
    "not_started": 3,
    "replaced": 0,
@@ -1460,9 +1460,9 @@
   {
    "id": "GD6",
    "name": "Full version wishes",
-   "passed": 1,
+   "passed": 2,
    "sent_back": 0,
-   "waiting": 1,
+   "waiting": 0,
    "in_work": 0,
    "not_started": 5,
    "replaced": 0,
@@ -1470,9 +1470,9 @@
   }
  ],
  "counts": {
-  "passed": 105,
-  "sent_back": 0,
-  "waiting": 14,
+  "passed": 112,
+  "sent_back": 3,
+  "waiting": 4,
   "in_work": 27,
   "not_started": 36,
   "replaced": 6,
@@ -1493,15 +1493,15 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T06:36:17Z",
+ "counted": "2026-12-27T07:53:07Z",
  "ages": [
   [
    "Game parts",
-   "2026-12-27T06:52:21Z"
+   "2026-12-27T06:54:31Z"
   ],
   [
    "Builders",
-   "2026-12-27T06:41:29Z"
+   "2026-12-27T07:48:19Z"
   ],
   [
    "Gemini",
@@ -1509,9 +1509,9 @@
   ],
   [
    "Log",
-   "2026-12-27T05:52:52Z"
+   "2026-12-27T07:53:06Z"
   ]
  ],
  "by": "AUTO",
- "mark": "b029e490089f"
+ "mark": "8e60c13f320c"
 }
