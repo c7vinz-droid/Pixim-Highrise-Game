@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:56:20Z",
+ "updated": "2026-12-27T23:01:26Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T22:56:19Z",
-   "job": "Zoning joins the city engine: the road decides what may be built beside it",
+   "last_seen": "2026-12-27T23:01:25Z",
+   "job": "The status page must be right and show the work in real time",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -1492,11 +1492,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T22:56:20Z"
+   "2026-12-27T23:01:26Z"
   ]
  ],
- "by": "HOURLY",
- "mark": "0b693273fedc",
+ "by": "AUTO",
+ "mark": "f946b150cd55",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1548,20 +1548,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T22:56:20Z",
+  "at": "2026-12-27T23:01:26Z",
   "rows": [
-   {
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
-    "who": "Claude 1, worker M",
-    "state": "building",
-    "since": "2026-12-27T22:27:13Z",
-    "alive": "2026-12-27T22:27:13Z",
-    "delivered": "2026-12-27T19:47:08Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
    {
     "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
     "who": "Claude 3, worker W7",
@@ -1594,6 +1582,17 @@
     "state": "checking",
     "tools": [
      "People engine"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "who": "Claude 1, worker M",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1637,7 +1636,7 @@
     "why": "not readable"
    },
    {
-    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
+    "job": "A part of the game",
     "who": "Claude 3, worker C, Claude 3, worker W1",
     "state": "passed",
     "tools": [
@@ -1696,17 +1695,6 @@
     "state": "passed",
     "tools": [
      "City engine"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Behavior engine, core 3: patterns for street and homes in Hoshino-ku, few think, all follow",
-    "who": "Claude 3, worker C",
-    "state": "passed",
-    "tools": [
-     "People engine",
-     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1912,8 +1900,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-27T22:56:20Z",
-  "to_check": 0,
+  "at": "2026-12-27T23:01:26Z",
+  "to_check": 1,
   "accounts": [
    {
     "name": "Claude 1",
@@ -1940,7 +1928,7 @@
     "state": "working",
     "job": "Gave out 9 new jobs",
     "more": 0,
-    "sign": "2026-12-27T22:25:31Z",
+    "sign": "2026-12-27T23:00:21Z",
     "until": null,
     "helpers": []
    },
@@ -1948,10 +1936,10 @@
     "id": "CLAUDE-A1-M",
     "account": "Claude 1",
     "who": "Claude 1, worker M",
-    "state": "working",
+    "state": "waits",
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
     "more": 0,
-    "sign": "2026-12-27T22:27:13Z",
+    "sign": "2026-12-27T23:01:11Z",
     "until": null,
     "helpers": []
    },
@@ -2125,7 +2113,7 @@
     "account": "Claude 3",
     "who": "Claude 3, worker W1",
     "state": "finished",
-    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
+    "job": "A part of the game",
     "more": 0,
     "sign": "2026-12-27T18:41:00Z",
     "until": null,
