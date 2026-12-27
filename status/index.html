@@ -164,17 +164,17 @@ $('more').onclick=()=>{shown+=20;logs()};
 const ages=()=>{const e=$('ages');e.textContent='';[['Game parts counted',D.counted],['Log',D.log?.[0]&&all[0]?.t],['Pictures',D.pics]].filter(a=>a[1]).forEach((a,i)=>{const s=document.createElement('span'),l=Date.now()-new Date(a[1])>36e5;s.textContent=(i?' · ':'')+a[0]+' '+old(a[1])+jak(a[1]);if(l)s.className='oldnews';e.append(s)})};
 const state=()=>JSON.stringify([view(D.crew,Date.now()),(D.now?.rows||[]).map(r=>Date.now()-new Date(r.alive)<=SIGN)]);
 const redraw=()=>{const o=[...document.querySelectorAll('.n.on')].map(b=>b.dataset.id),pic=$('pics').getAttribute('aria-pressed')==='true',top=shown;N={};W={};build();o.forEach(i=>document.querySelector('.n[data-id="'+i+'"]')?.classList.add('on'));if(pic)pics(true);shown=top;logs();draw();work();faults();ages();sig=state()};
-// Real time (Calvin, 27 Dec 17:27Z). Every write to the order board makes one new small file with the next number on the branch status-now. A file that isn't there yet is never kept by GitHub's cache, so the page asks for the next number every 3 seconds and has it a few seconds after the write. The log and the parts come out of tree.json, slower.
+// Real time (Calvin, 27 Dec 17:27Z). Every write to the order board makes one new small file with the next number on the branch status-now, under 24 names. The page asks for the next number every 3 seconds, by another name each time, because GitHub's servers remember a "not there yet" for a minute. The log and the parts come out of tree.json, slower.
 const RAW='https://raw.githubusercontent.com/c7vinz-droid/Pixim-Highrise-Game/',NEWS=['https://api.github.com/repos/c7vinz-droid/Pixim-Highrise-Game/contents/tree.json?ref=status-data',RAW+'status-data/tree.json'];
 const one=(u,h)=>fetch(u,{cache:'no-store',headers:h||{}}).then(r=>{if(!r.ok)throw r.status;return r.json()});
 const get=f=>f==='tree.json'?one(NEWS[0],{Accept:'application/vnd.github.raw+json'}).catch(()=>one(NEWS[1])):one(f+'?t='+Date.now());
-let last=0,busy=false,word='',L=null,wait=3e3,base=0;
+let last=0,busy=false,word='',L=null,wait=3e3,base=0,turn=Math.floor(Math.random()*24);
 const fresh=()=>{if(D&&L&&(!D.crew||L.at>=D.crew.at))Object.assign(D,{crew:L.crew,now:L.now,tokens:L.tokens,per_order:L.per_order})};
 const tick=()=>{if(!D)return;const at=D.crew?.at||D.updated,gone=news&&Date.now()-news>2e4,m=(Date.now()-new Date(at))/6e4;$('upd').className='dim'+(gone||!news?' bad':m>45?' late':'');
  $('upd').textContent=(news?gone?'No connection since '+jak(news)+'. ':'Live. ':'Not live yet. ')+'Last news from the team '+old(at)+jak(at)+', '+run(at);document.querySelectorAll('[data-t]').forEach(e=>e.textContent=run(e.dataset.t));if(state()!==sig)redraw()};
 async function live(){try{
   if(seq==null||Date.now()-base>24e4){const x=await one(RAW+'status-now/now.json');base=Date.now();if(seq==null||x.n>seq){L=x;seq=x.n}news=Date.now()}
-  for(let k=0;k<400;k++){const r=await fetch(RAW+'status-now/n/'+(seq+1)+'.json',{cache:'no-store'});if(r.status===404){news=Date.now();wait=3e3;break}if(!r.ok)throw r.status;L=await r.json();seq=L.n;news=Date.now()}
+  for(let k=0;k<400;k++){const r=await fetch(RAW+'status-now/n/'+(seq+1)+'/'+(turn++%24)+'.json',{cache:'no-store'});if(r.status===404){news=Date.now();wait=3e3;break}if(!r.ok)throw r.status;L=await r.json();seq=L.n;news=Date.now()}
   if(D&&L&&(!D.crew||L.at>D.crew.at)){fresh();redraw()}
  }catch(e){wait=Math.min(wait*2,6e4)}tick();setTimeout(()=>document.visibilityState==='visible'?live():(paused=true),wait)}
 let paused=false;
