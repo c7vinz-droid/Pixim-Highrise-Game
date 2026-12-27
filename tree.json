@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:53:04Z",
+ "updated": "2026-12-27T09:53:02Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T08:53:04Z",
-   "job": "No more percent from machines without a graphics chip, his phone measures first",
+   "last_seen": "2026-12-27T09:53:02Z",
+   "job": "Groups walk as one path with places in it, the free width picks the shape",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -192,54 +192,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T12:01:18Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "claim",
-   "issue": 7,
-   "text": "Works on: the joining script"
-  },
-  {
-   "time": "2026-12-26T12:02:15Z",
-   "from": "GOOGLE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: cars (drawings)"
-  },
-  {
-   "time": "2026-12-26T12:03:09Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: natural sitting and standing"
-  },
-  {
-   "time": "2026-12-26T12:07:49Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: bugs that stop the release, ride bugs"
-  },
-  {
-   "time": "2026-12-26T12:07:56Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: bugs that stop the release, guide bugs"
-  },
-  {
-   "time": "2026-12-26T12:08:25Z",
-   "from": "GOOGLE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: the cherry tree, cars (drawings)"
-  },
   {
    "time": "2026-12-26T12:08:26Z",
    "from": "GOOGLE-CODE",
@@ -1295,6 +1247,54 @@
    "kind": "check",
    "issue": 6,
    "text": "Known faults: 53 fixed in the game, 59 fixed and waiting, 82 open"
+  },
+  {
+   "time": "2026-12-27T08:54:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "(six pictures of Hoshino-ku) + 08:55Z"
+  },
+  {
+   "time": "2026-12-27T08:56:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "41 °C in the 19 minute test is the limit for every later version"
+  },
+  {
+   "time": "2026-12-27T09:20:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "The gate is part 0 of"
+  },
+  {
+   "time": "2026-12-27T09:32:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Saved time is spent, a quarter stays as reserve, then more people"
+  },
+  {
+   "time": "2026-12-27T09:41:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Street scenes are mixed from pieces that fit each other, no scene twice a day"
+  },
+  {
+   "time": "2026-12-27T09:43:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Groups walk as one path with places in it, the free width picks the shape"
   }
  ],
  "phases": [
@@ -1477,7 +1477,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T08:53:02Z",
+ "counted": "2026-12-27T09:52:59Z",
  "ages": [
   [
    "Game parts",
@@ -1493,11 +1493,11 @@
   ],
   [
    "Log",
-   "2026-12-27T07:53:06Z"
+   "2026-12-27T09:43:00Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f67dfcf53ba9",
+ "mark": "518af31984a5",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1510,12 +1510,6 @@
    "why": "never checked",
    "last": "",
    "how": "not played"
-  },
-  {
-   "part": "The whole game on a real phone",
-   "why": "never checked",
-   "last": "",
-   "how": "only the early app; the speed test is with Calvin"
   },
   {
    "part": "Sounds: which are missing, too loud, wrong place",
