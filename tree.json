@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:34:19Z",
+ "updated": "2026-12-27T00:53:04Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T00:34:19Z",
+   "last_seen": "2026-12-27T00:53:04Z",
    "job": "Lamp off at night = moonlight exactly as in the right half of, not darker",
    "branch": "",
    "helpers": 0,
@@ -122,7 +122,7 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T00:19:05Z",
+   "last_seen": "2026-12-27T00:34:35Z",
    "job": "Walls and roofs of the story places; then one rule for bare surfaces",
    "branch": "",
    "helpers": 1,
@@ -146,7 +146,7 @@
    "account": "Gemini",
    "name": "Chat 2: moves and rooms",
    "state": "working",
-   "last_seen": "2026-12-27T00:28:37Z",
+   "last_seen": "2026-12-27T00:35:51Z",
    "job": "Works on a bundle of finished pieces",
    "branch": "",
    "helpers": null,
@@ -1500,11 +1500,11 @@
   ],
   [
    "Builders",
-   "2026-12-27T00:19:05Z"
+   "2026-12-27T00:34:35Z"
   ],
   [
    "Gemini",
-   "2026-12-27T00:28:37Z"
+   "2026-12-27T00:35:51Z"
   ],
   [
    "Log",
@@ -1512,5 +1512,5 @@
   ]
  ],
  "by": "AUTO",
- "mark": "b54e45bd04d4"
+ "mark": "feb48540ba55"
 }
