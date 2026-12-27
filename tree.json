@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:53:56Z",
+ "updated": "2026-12-27T15:53:20Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T14:53:53Z",
-   "job": "Landlord check, demand per ward",
+   "last_seen": "2026-12-27T15:53:18Z",
+   "job": "(Important engine tomorrow,, Gemini knows right?",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -32,7 +32,7 @@
    "account": "Claude 1",
    "name": "Joins all parts into one game",
    "state": "working",
-   "last_seen": "2026-12-27T12:11:02Z",
+   "last_seen": "2026-12-27T14:55:50Z",
    "job": "Joined into the game: a bundle of finished pieces",
    "branch": "",
    "helpers": null,
@@ -123,15 +123,13 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T14:48:08Z",
+   "last_seen": "2026-12-27T15:28:11Z",
    "job": "Walls once more, missions, shops, lamps and bushes",
    "branch": "",
-   "helpers": 3,
+   "helpers": 1,
    "reserve": 0,
    "helper_jobs": [
-    "Narrow lot exit and Genzo's tour",
-    "Never held at a car or a pole, he walks out by himself",
-    "City engine: both wards written down, names that never change, form of the card"
+    "Never held at a car or a pole, he walks out by himself"
    ]
   },
   {
@@ -196,14 +194,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T12:59:04Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: the joining script"
-  },
   {
    "time": "2026-12-26T13:04:22Z",
    "from": "GOOGLE-CODE",
@@ -1307,6 +1297,14 @@
    "kind": "order",
    "issue": 6,
    "text": "Road signs and street things place themselves, by what each road is for"
+  },
+  {
+   "time": "2026-12-27T15:21:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "(Important engine tomorrow,, Gemini knows right?"
   }
  ],
  "phases": [
@@ -1500,7 +1498,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T14:53:31Z",
+ "counted": "2026-12-27T15:53:01Z",
  "ages": [
   [
    "Game parts",
@@ -1508,7 +1506,7 @@
   ],
   [
    "Builders",
-   "2026-12-27T14:48:08Z"
+   "2026-12-27T15:28:11Z"
   ],
   [
    "Gemini",
@@ -1516,15 +1514,15 @@
   ],
   [
    "Log",
-   "2026-12-27T14:42:00Z"
+   "2026-12-27T15:21:00Z"
   ],
   [
    "Working now",
-   "2026-12-27T14:53:55Z"
+   "2026-12-27T15:53:20Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "f18f1b50ae2f",
+ "mark": "7e5cf4301d1c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1582,7 +1580,7 @@
   },
   {
    "part": "Build from above",
-   "why": "changed 2 times since its check",
+   "why": "changed 1 times since its check",
    "last": "2026-12-27T06:49:00Z",
    "how": "script and picture"
   },
@@ -1597,56 +1595,30 @@
    "why": "changed 1 times since its check",
    "last": "2026-12-27T07:30:00Z",
    "how": "one whole day by script, faults found, being mended"
+  },
+  {
+   "part": "Landlord round with homes",
+   "why": "changed 1 times since its check",
+   "last": "2026-12-27T07:58:00Z",
+   "how": "by script, first tenant to the tenth, faults found"
+  },
+  {
+   "part": "Cars, buses and bikes in Chuo-Sky",
+   "why": "changed 1 times since its check",
+   "last": "2026-12-27T08:38:04Z",
+   "how": "one whole day by script, faults found, being mended"
   }
  ],
  "now": {
-  "at": "2026-12-27T14:53:55Z",
+  "at": "2026-12-27T15:53:20Z",
   "rows": [
    {
-    "job": "Narrow lot exit and Genzo's tour",
-    "who": "Claude 3, helper C",
-    "state": "testing",
-    "since": "2026-12-27T11:23:36Z",
-    "alive": "2026-12-27T14:48:08Z",
-    "delivered": "2026-12-27T14:48:06Z",
-    "until": "2026-12-27T15:13:00Z",
-    "tools": [
-     "Game code"
-    ]
-   },
-   {
-    "job": "City engine: both wards written down, names that never change, form of the card",
-    "who": "Claude 3, helper R",
-    "state": "testing",
-    "since": "2026-12-27T14:09:26Z",
-    "alive": "2026-12-27T14:16:12Z",
-    "delivered": "2026-12-27T14:16:10Z",
-    "until": "2026-12-27T15:30:00Z",
-    "tools": [
-     "City engine"
-    ]
-   },
-   {
-    "job": "Landlord check, demand per ward",
-    "who": "Head",
-    "state": "checking",
-    "since": "2026-12-27T14:53:01Z",
-    "alive": "2026-12-27T14:53:01Z",
-    "delivered": "2026-12-27T13:47:54Z",
-    "until": null,
-    "tools": [
-     "Landlord",
-     "Game code",
-     "Test script"
-    ]
-   },
-   {
     "job": "Never held at a car or a pole, he walks out by himself",
-    "who": "Claude 3, helper D",
-    "state": "silent",
-    "since": "2026-12-27T14:04:12Z",
-    "alive": "2026-12-27T14:04:12Z",
-    "delivered": "2026-12-27T14:04:09Z",
+    "who": "Claude 3, helper C",
+    "state": "building",
+    "since": "2026-12-27T15:28:11Z",
+    "alive": "2026-12-27T15:49:57Z",
+    "delivered": "2026-12-27T15:49:57Z",
     "until": null,
     "tools": [
      "Game code"
@@ -1655,9 +1627,17 @@
   ],
   "built": [
    {
+    "job": "Narrow lot exit and Genzo's tour",
+    "who": "Claude 3, helper C",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
     "job": "Landlord check, demand per ward",
     "who": "Claude 3, helper K",
-    "state": "checking",
+    "state": "passed",
     "tools": [
      "Landlord",
      "Game code",
@@ -1665,14 +1645,6 @@
     ],
     "tokens": null,
     "why": "not readable"
-   },
-   {
-    "job": "Top view in Build without breaking the zoom",
-    "who": "Claude 3, helper F",
-    "state": "check",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
    },
    {
     "job": "Any closed room can be let, tap opens the tenant",
@@ -1721,6 +1693,25 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
+   },
+   {
+    "job": "Top view in Build without breaking the zoom",
+    "who": "Claude 3, helper F",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "City engine: both wards written down, names that never change, form of the card",
+    "who": "Claude 3, helper R",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    }
   ]
  },
@@ -1736,7 +1727,7 @@
     "full": "2026-12-30T08:00:00Z"
    },
    "five": {
-    "used": 20,
+    "used": null,
     "full": "2026-12-27T15:40:00Z"
    }
   },
