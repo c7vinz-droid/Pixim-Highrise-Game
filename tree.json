@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:25:18Z",
+ "updated": "2026-12-27T22:28:22Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T22:25:17Z",
-   "job": "The status page must be right and show the work in real time",
+   "last_seen": "2026-12-27T22:28:21Z",
+   "job": "The city engine isn't finished",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -192,14 +192,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T13:53:38Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "claim",
-   "issue": 7,
-   "text": "Works on: the joining script, Build mode without standing still"
-  },
   {
    "time": "2026-12-26T13:55:26Z",
    "from": "GOOGLE-CODE-3",
@@ -1295,6 +1287,14 @@
    "kind": "done",
    "issue": 6,
    "text": "Joined into the game: parts of the city engine"
+  },
+  {
+   "time": "2026-12-27T22:14:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "The city engine isn't finished"
   }
  ],
  "phases": [
@@ -1504,15 +1504,15 @@
   ],
   [
    "Log",
-   "2026-12-27T21:45:27Z"
+   "2026-12-27T22:14:00Z"
   ],
   [
    "Working now",
-   "2026-12-27T22:25:18Z"
+   "2026-12-27T22:28:22Z"
   ]
  ],
  "by": "AUTO",
- "mark": "1d0fddd48de9",
+ "mark": "1176fbd4a6c6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1564,8 +1564,20 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T22:25:18Z",
+  "at": "2026-12-27T22:28:22Z",
   "rows": [
+   {
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "who": "Claude 1, worker M",
+    "state": "building",
+    "since": "2026-12-27T22:27:13Z",
+    "alive": "2026-12-27T22:27:13Z",
+    "delivered": "2026-12-27T19:47:08Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
    {
     "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
     "who": "Claude 3, worker W5",
@@ -1918,7 +1930,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-27T22:25:18Z",
+  "at": "2026-12-27T22:28:22Z",
   "to_check": 1,
   "accounts": [
    {
@@ -1944,9 +1956,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 1 new job",
+    "job": "Gave out 9 new jobs",
     "more": 0,
-    "sign": "2026-12-27T22:07:57Z",
+    "sign": "2026-12-27T22:25:31Z",
     "until": null,
     "helpers": []
    },
@@ -1954,10 +1966,10 @@
     "id": "CLAUDE-A1-M",
     "account": "Claude 1",
     "who": "Claude 1, worker M",
-    "state": "finished",
-    "job": "Mission engine, core 1: every step of the main story read as a piece by rule, a step without its thing is refused",
+    "state": "working",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
     "more": 0,
-    "sign": "2026-12-27T19:47:08Z",
+    "sign": "2026-12-27T22:27:13Z",
     "until": null,
     "helpers": []
    },
