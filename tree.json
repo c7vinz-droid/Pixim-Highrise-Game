@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:53:20Z",
+ "updated": "2026-12-27T15:54:30Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T15:53:18Z",
-   "job": "(Important engine tomorrow,, Gemini knows right?",
+   "last_seen": "2026-12-27T15:54:29Z",
+   "job": "A group of people gets one order together, so a crowd costs less",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -194,38 +194,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T13:04:22Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: story scenes"
-  },
-  {
-   "time": "2026-12-26T13:06:30Z",
-   "from": "GOOGLE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: cars (drawings), city view and animals"
-  },
-  {
-   "time": "2026-12-26T13:08:55Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: the text script"
-  },
-  {
-   "time": "2026-12-26T13:09:53Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: things and doors that glow, one tap"
-  },
   {
    "time": "2026-12-26T13:11:41Z",
    "from": "GOOGLE-CODE",
@@ -1075,14 +1043,6 @@
    "text": "Known faults: 53 fixed in the game, 59 fixed and waiting, 82 open"
   },
   {
-   "time": "2026-12-27T08:54:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "(six pictures of Hoshino-ku) + 08:55Z"
-  },
-  {
    "time": "2026-12-27T08:56:00Z",
    "from": "owner",
    "to": "CLAUDE-A1",
@@ -1299,12 +1259,44 @@
    "text": "Road signs and street things place themselves, by what each road is for"
   },
   {
-   "time": "2026-12-27T15:21:00Z",
+   "time": "2026-12-27T15:16:00Z",
    "from": "owner",
    "to": "CLAUDE-A1",
    "kind": "order",
    "issue": 6,
-   "text": "(Important engine tomorrow,, Gemini knows right?"
+   "text": "A new app icon: the P in front of an evening skyline"
+  },
+  {
+   "time": "2026-12-27T15:22:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "The part of the city engine that Gemini needs comes first, with more helpers"
+  },
+  {
+   "time": "2026-12-27T15:36:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "One behavior script for everybody: tenants, guests, the street and animals"
+  },
+  {
+   "time": "2026-12-27T15:38:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Tenants show their problems and react to rain, and each has a small habit"
+  },
+  {
+   "time": "2026-12-27T15:47:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "A group of people gets one order together, so a crowd costs less"
   }
  ],
  "phases": [
@@ -1514,15 +1506,15 @@
   ],
   [
    "Log",
-   "2026-12-27T15:21:00Z"
+   "2026-12-27T15:47:00Z"
   ],
   [
    "Working now",
-   "2026-12-27T15:53:20Z"
+   "2026-12-27T15:54:30Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "7e5cf4301d1c",
+ "mark": "760e1e9f02bf",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1610,7 +1602,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T15:53:20Z",
+  "at": "2026-12-27T15:54:30Z",
   "rows": [
    {
     "job": "Never held at a car or a pole, he walks out by himself",
