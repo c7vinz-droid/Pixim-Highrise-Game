@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:53:18Z",
+ "updated": "2026-12-27T12:53:14Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T11:53:18Z",
-   "job": "Work goes by the tokens each account has left, the next order at once, stop at 95 %",
+   "last_seen": "2026-12-27T12:53:13Z",
+   "job": "Every wish of 27 December belongs into the full version, he rather waits",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -32,7 +32,7 @@
    "account": "Claude 1",
    "name": "Joins all parts into one game",
    "state": "working",
-   "last_seen": "2026-12-27T10:20:30Z",
+   "last_seen": "2026-12-27T12:11:02Z",
    "job": "Joined into the game: a bundle of finished pieces",
    "branch": "",
    "helpers": null,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T11:24:14Z",
+   "last_seen": "2026-12-27T12:38:21Z",
    "job": "Walls once more, missions, shops, lamps and bushes",
    "branch": "",
    "helpers": 1,
@@ -192,54 +192,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T12:13:05Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: bugs that stop the release, walking bugs"
-  },
-  {
-   "time": "2026-12-26T12:16:49Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: Build items hidden, cheat switch"
-  },
-  {
-   "time": "2026-12-26T12:19:01Z",
-   "from": "GOOGLE",
-   "to": "CLAUDE-A1",
-   "kind": "claim",
-   "issue": 7,
-   "text": "Works on: cars (drawings), city view and animals"
-  },
-  {
-   "time": "2026-12-26T12:19:26Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: bugs that stop the release, ride bugs"
-  },
-  {
-   "time": "2026-12-26T12:22:39Z",
-   "from": "CLAUDE-A1",
-   "to": "owner",
-   "kind": "check",
-   "issue": 6,
-   "text": "Known faults: 43 fixed in the game, 48 fixed and waiting, 90 open"
-  },
-  {
-   "time": "2026-12-26T12:22:49Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: bugs that stop the release, ride bugs"
-  },
   {
    "time": "2026-12-26T12:23:59Z",
    "from": "GOOGLE-CODE-3",
@@ -1303,6 +1255,62 @@
    "kind": "order",
    "issue": 6,
    "text": "Work goes by the tokens each account has left, the next order at once, stop at 95 %"
+  },
+  {
+   "time": "2026-12-27T11:53:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Languages English, japanese (Indonesian is out) · = the director decides"
+  },
+  {
+   "time": "2026-12-27T12:00:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Tap a mission in the list and a small box shows it on the play screen"
+  },
+  {
+   "time": "2026-12-27T12:05:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "One left edge, one right edge, same margins, refused by script over 1 px"
+  },
+  {
+   "time": "2026-12-27T12:10:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Two equal plates, second line needs and minimap, tracked mission as text"
+  },
+  {
+   "time": "2026-12-27T12:36:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Phone, backpack, hammer"
+  },
+  {
+   "time": "2026-12-27T12:41:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "For higher ceilingThat window must be on the window item full wall window"
+  },
+  {
+   "time": "2026-12-27T12:48:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Every wish of 27 December belongs into the full version, he rather waits"
   }
  ],
  "phases": [
@@ -1386,9 +1394,9 @@
   {
    "id": "GD71",
    "name": "Phone: camera and picture",
-   "passed": 8,
+   "passed": 9,
    "sent_back": 1,
-   "waiting": 1,
+   "waiting": 0,
    "in_work": 2,
    "not_started": 5,
    "replaced": 0,
@@ -1397,9 +1405,9 @@
   {
    "id": "GD72",
    "name": "Phone: people and talks",
-   "passed": 9,
+   "passed": 11,
    "sent_back": 0,
-   "waiting": 2,
+   "waiting": 0,
    "in_work": 3,
    "not_started": 1,
    "replaced": 0,
@@ -1408,9 +1416,9 @@
   {
    "id": "GD73",
    "name": "Phone: play screen, phone, cheats",
-   "passed": 5,
+   "passed": 6,
    "sent_back": 0,
-   "waiting": 1,
+   "waiting": 0,
    "in_work": 0,
    "not_started": 3,
    "replaced": 0,
@@ -1451,24 +1459,35 @@
   },
   {
    "id": "GD6",
-   "name": "Full version wishes",
-   "passed": 2,
+   "name": "Full version wishes until 26 December",
+   "passed": 3,
    "sent_back": 0,
    "waiting": 0,
-   "in_work": 0,
-   "not_started": 5,
+   "in_work": 1,
+   "not_started": 13,
+   "replaced": 1,
+   "total": 18
+  },
+  {
+   "id": "GD8",
+   "name": "Wishes of 27 December, all in the full version",
+   "passed": 0,
+   "sent_back": 1,
+   "waiting": 0,
+   "in_work": 5,
+   "not_started": 34,
    "replaced": 0,
-   "total": 7
+   "total": 40
   }
  ],
  "counts": {
-  "passed": 112,
-  "sent_back": 3,
-  "waiting": 4,
-  "in_work": 27,
-  "not_started": 36,
-  "replaced": 6,
-  "total": 188
+  "passed": 117,
+  "sent_back": 4,
+  "waiting": 0,
+  "in_work": 33,
+  "not_started": 78,
+  "replaced": 7,
+  "total": 239
  },
  "alpha_list": {
   "done": 67,
@@ -1485,15 +1504,15 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T11:42:37Z",
+ "counted": "2026-12-27T12:53:11Z",
  "ages": [
   [
    "Game parts",
-   "2026-12-27T08:03:09Z"
+   "2026-12-27T12:49:52Z"
   ],
   [
    "Builders",
-   "2026-12-27T11:24:14Z"
+   "2026-12-27T12:38:21Z"
   ],
   [
    "Gemini",
@@ -1501,11 +1520,11 @@
   ],
   [
    "Log",
-   "2026-12-27T10:24:00Z"
+   "2026-12-27T12:48:00Z"
   ]
  ],
  "by": "AUTO",
- "mark": "03f58c67fe30",
+ "mark": "7899aadf0006",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
