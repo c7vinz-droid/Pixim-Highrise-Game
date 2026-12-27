@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:28:22Z",
+ "updated": "2026-12-27T22:31:26Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T22:28:21Z",
-   "job": "The city engine isn't finished",
+   "last_seen": "2026-12-27T22:31:24Z",
+   "job": "The status page must be right and show the work in real time",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -1508,11 +1508,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T22:28:22Z"
+   "2026-12-27T22:31:25Z"
   ]
  ],
  "by": "AUTO",
- "mark": "1176fbd4a6c6",
+ "mark": "ee7d683c6870",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1564,7 +1564,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T22:28:22Z",
+  "at": "2026-12-27T22:31:25Z",
   "rows": [
    {
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
@@ -1573,6 +1573,18 @@
     "since": "2026-12-27T22:27:13Z",
     "alive": "2026-12-27T22:27:13Z",
     "delivered": "2026-12-27T19:47:08Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
+   {
+    "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
+    "who": "Claude 3, worker W4",
+    "state": "building",
+    "since": "2026-12-27T22:30:41Z",
+    "alive": "2026-12-27T22:30:41Z",
+    "delivered": "2026-12-27T22:30:38Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1604,17 +1616,6 @@
    }
   ],
   "built": [
-   {
-    "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
-    "who": "Head, Claude 3, worker C",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
    {
     "job": "List of a ward: add and take plants and decoration, every entry is asked first",
     "who": "Claude 3, worker D, Claude 3, worker W1",
@@ -1656,6 +1657,17 @@
    {
     "job": "A part of the game",
     "who": "Claude 3, worker C, Claude 3, worker W1",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
+    "who": "Head, Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -1930,8 +1942,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-27T22:28:22Z",
-  "to_check": 1,
+  "at": "2026-12-27T22:31:25Z",
+  "to_check": 0,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2076,7 +2088,7 @@
     "id": "CLAUDE-C1-C",
     "account": "Claude 3",
     "who": "Claude 3, worker C",
-    "state": "waits",
+    "state": "finished",
     "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
     "more": 0,
     "sign": "2026-12-27T21:07:45Z",
@@ -2175,10 +2187,10 @@
     "id": "CLAUDE-C1-W4",
     "account": "Claude 3",
     "who": "Claude 3, worker W4",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
     "more": 0,
-    "sign": "2026-12-27T22:03:13Z",
+    "sign": "2026-12-27T22:30:41Z",
     "until": null,
     "helpers": []
    },
