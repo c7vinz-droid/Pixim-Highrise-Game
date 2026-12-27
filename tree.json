@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:53:06Z",
+ "updated": "2026-12-27T02:53:04Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T01:53:06Z",
-   "job": "Every pool of light has a thing one can see that makes it, every lamp makes light",
+   "last_seen": "2026-12-27T02:53:04Z",
+   "job": "No more percent from machines without a graphics chip, his phone measures first",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -122,7 +122,7 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T01:47:03Z",
+   "last_seen": "2026-12-27T02:34:21Z",
    "job": "Walls and roofs of the story places; then one rule for bare surfaces",
    "branch": "",
    "helpers": 1,
@@ -146,10 +146,10 @@
    "account": "Gemini",
    "name": "Chat 2: moves and rooms",
    "state": "working",
-   "last_seen": "2026-12-27T01:44:57Z",
+   "last_seen": "2026-12-27T02:09:59Z",
    "job": "Works on a bundle of finished pieces",
    "branch": "",
-   "helpers": null,
+   "helpers": 4,
    "reserve": 8,
    "helper_jobs": null
   },
@@ -191,30 +191,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T11:34:01Z",
-   "from": "GOOGLE-2",
-   "to": "CLAUDE-A1",
-   "kind": "claim",
-   "issue": 7,
-   "text": "Works on: the cherry tree, cars (drawings)"
-  },
-  {
-   "time": "2026-12-26T11:40:05Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: rent near the stations"
-  },
-  {
-   "time": "2026-12-26T11:41:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "Yes, both = two more scripts"
-  },
   {
    "time": "2026-12-26T11:43:24Z",
    "from": "GOOGLE-CODE-3",
@@ -1310,6 +1286,30 @@
    "kind": "order",
    "issue": 6,
    "text": "Every pool of light has a thing one can see that makes it, every lamp makes light"
+  },
+  {
+   "time": "2026-12-27T01:56:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "No more percent from machines without a graphics chip, his phone measures first"
+  },
+  {
+   "time": "2026-12-27T02:53:01Z",
+   "from": "CLAUDE-A1",
+   "to": "owner",
+   "kind": "check",
+   "issue": 6,
+   "text": "Known faults: 52 fixed in the game, 60 fixed and waiting, 75 open"
+  },
+  {
+   "time": "2026-12-27T02:53:01Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-CODE",
+   "kind": "back",
+   "issue": 6,
+   "text": "Silent for more than an hour: Gemini, Chat 1: missions"
   }
  ],
  "phases": [
@@ -1492,7 +1492,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T01:53:04Z",
+ "counted": "2026-12-27T02:53:02Z",
  "ages": [
   [
    "Game parts",
@@ -1500,17 +1500,17 @@
   ],
   [
    "Builders",
-   "2026-12-27T01:47:03Z"
+   "2026-12-27T02:34:21Z"
   ],
   [
    "Gemini",
-   "2026-12-27T01:44:57Z"
+   "2026-12-27T02:09:59Z"
   ],
   [
    "Log",
-   "2026-12-27T01:43:00Z"
+   "2026-12-27T02:53:01Z"
   ]
  ],
  "by": "AUTO",
- "mark": "46b7d2515df1"
+ "mark": "e1dc596fc89a"
 }
