@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:54:54Z",
+ "updated": "2026-12-27T16:56:42Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T16:54:52Z",
+   "last_seen": "2026-12-27T16:56:40Z",
    "job": "When a better way comes, the old jobs stop and everybody switches to it",
    "branch": "",
    "helpers": 0,
@@ -1283,7 +1283,7 @@
    "to": "CLAUDE-A1",
    "kind": "order",
    "issue": 6,
-   "text": "Side by side, each up to 3 helpers"
+   "text": "Three more workers for Claude 3, side by side, each with up to three helpers"
   },
   {
    "time": "2026-12-27T16:40:00Z",
@@ -1291,7 +1291,7 @@
    "to": "CLAUDE-A1",
    "kind": "order",
    "issue": 6,
-   "text": "Three more workers for Claude 3, side by side, each with up to three helpers"
+   "text": "Side by side, each up to 3 helpers"
   },
   {
    "time": "2026-12-27T16:42:00Z",
@@ -1521,11 +1521,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T16:54:53Z"
+   "2026-12-27T16:56:41Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "93f6a64e7e28",
+ "mark": "abf59cab7fa0",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1601,7 +1601,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T16:54:53Z",
+  "at": "2026-12-27T16:56:41Z",
   "rows": [
    {
     "job": "Never held at a car or a pole, he walks out by himself",
