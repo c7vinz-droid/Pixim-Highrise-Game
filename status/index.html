@@ -33,12 +33,22 @@ path{fill:none;stroke-linecap:round;stroke-linejoin:round}.w{stroke:#33445f;stro
 .pick{display:flex;gap:8px;margin:0 0 6px}.btn[aria-pressed=true]{background:#24405c;border-color:var(--up)}
 #big{border:0;padding:0;margin:auto;background:none;color:var(--ink);max-width:min(1200px,100vw);width:100%}#big::backdrop{background:#060a12f2}#big img{display:block;width:100%;height:auto;max-height:78vh;object-fit:contain}#big p{margin:10px 14px 12px}#big .btn{margin:0 14px 14px}
 ul.wait{padding-inline-start:20px;margin:0}a{color:var(--up)}.top{display:flex;gap:12px;align-items:center;justify-content:space-between}#upd{display:block}.oldnews,#upd.late,#upd.bad{color:var(--down);font-weight:700}#re{flex:none;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:72px;min-height:60px;padding:8px 10px 6px;border-radius:18px;font-size:13px;cursor:pointer}#re svg{width:26px;height:26px;stroke:var(--up);stroke-width:2.4;fill:none}#re.go svg{animation:t .8s linear infinite}#re:focus-visible{outline:2px solid var(--up)}@keyframes t{to{transform:rotate(360deg)}}
+#work{margin:14px 0 6px}#work h2{margin:0}.hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;margin:22px 0 6px}.hd h2{margin:0}
+.wk{list-style:none;margin:0;padding:0;display:grid;gap:0 32px}.wk li{position:relative;padding:9px 4px 9px 26px;border-bottom:1px solid #1f2b3f}.wk li:before{content:"";position:absolute;left:5px;top:16px;width:11px;height:11px;border-radius:50%;background:var(--up)}
+.wk .testing:before{background:#7fb8ff}.wk .checking:before,.wk .wait:before{background:var(--down)}.wk .silent:before{background:var(--bg);border:3px solid var(--bad)}
+.wk strong{margin-inline-end:8px}.wk em{font-style:normal;font-size:13px;color:var(--up)}.wk .testing em{color:#7fb8ff}.wk .checking em,.wk .wait em{color:var(--down)}.wk .silent em{color:var(--bad)}.wk p{margin:2px 0 0;font-size:14px;color:#c9d5e8}
+.tk{display:grid;gap:12px}@media(min-width:760px){.tk{grid-template-columns:repeat(3,minmax(0,1fr))}.wk{grid-template-columns:repeat(2,minmax(0,1fr))}}.tk>div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px}.tk p{margin:8px 0 0;font-size:14px}
+.mt{position:relative;height:10px;border-radius:5px;background:#22304a;margin-top:4px}.mt div{height:100%;border-radius:5px;background:var(--up)}.mt.full div{background:var(--bad)}.mt i{position:absolute;top:-3px;width:2px;height:16px;background:var(--ink)}
+.warn{color:var(--down);font-weight:700}details{margin:10px 0}summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--up)}summary:before{content:"+";width:22px;font-size:20px}details[open] summary:before{content:"\2212"}
+.n.fold{display:none}
 @media(prefers-reduced-motion:reduce){.h u{animation:none}.f,#spark{display:none}}
 </style></head><body><main>
 <h1>Pixim Highrise team status</h1><div class="top"><div class="dim" id="upd" aria-live="polite">Loading the team…</div><button class="btn" id="re" aria-label="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 3v5h-5"/></svg><span id="ret">Refresh</span></button></div><div class="dim" id="ages"></div>
+<section id="work" hidden></section>
 <div class="nums" id="nums"></div>
 <div id="now"></div>
 <div class="cols"><section><div id="tree"></div>
+<p><button class="btn" id="rest" hidden></button></p>
 <div class="key dim"><span><u style="background:var(--down)"></u>orders go down</span><span><u style="background:var(--up)"></u>finished work goes up</span></div></section>
 <section><h2>Log</h2><div class="pick"><button class="btn" id="all" aria-pressed="true">Everything</button><button class="btn" id="pics" aria-pressed="false">Photos</button></div><ul id="log"></ul><p><button class="btn" id="more">Show older</button></p></section></div>
 <h2>Game parts</h2><div id="parts"></div>
@@ -63,6 +73,22 @@ const LATE=45*6e4,late=()=>Date.now()-new Date(D.updated)>LATE,quiet=(w,u)=>w.st
 let D,all=[],N={},P={},W={},shown=12,cur=-1,timer,anim;
 const seg=(n,c,k)=>`<div style="width:${n}%;background:${c}" title="${k}"></div>`;
 const C5=[['passed','#6fe3d0','passed'],['check','#ffd27a','built, waits for a check'],['back','#ff8f7d','sent back for fixes'],['work','#7fb8ff','in work'],['todo','#22304a','not built yet']];
+const wd=t=>{const x=new Date(t),d=new Date(Date.now());return (x.toDateString()===d.toDateString()?'':x.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})+' ')+jak(t)};
+const LONG=90*6e4,stale=t=>Date.now()-new Date(t)>LONG;
+// Who works now and the tokens: all of it comes out of the order board by script, see status_now.py. Nothing readable = it says so.
+function work(){const n=D.now,k=D.tokens,e=$('work');e.hidden=!n;if(!n)return;const open=[...e.querySelectorAll('details')].map(d=>d.open);
+ const S={building:r=>'building',testing:r=>'long test until '+wd(r.until),checking:r=>'checking',silent:r=>'silent since '+wd(r.alive)};
+ const row=r=>`<li class="${r.state}"><strong>${esc(r.job)}</strong><em>${esc((S[r.state]||(()=>''))(r))}</em><p>${esc(r.who)} · last sign ${wd(r.alive)}, ${ago(r.alive)}<br>${r.delivered?'Last delivery '+wd(r.delivered)+', '+ago(r.delivered):'Nothing delivered yet'}</p></li>`;
+ const age=(t,w)=>`<span class="${stale(t)?'warn':'dim'}">${stale(t)?w:'Read '+wd(t)+', '+ago(t)}</span>`;
+ const meter=(l,q,s)=>{if(!q)return `<p>${l}: <b>not readable</b></p>`;const over=q.full&&new Date(q.full)<=Date.now();if(q.used==null||over)return `<p>${l}: <b>full again</b> since ${wd(q.full)}, not read since then</p>`;
+  return `<p>${l}: <b>${q.used} % used</b>${q.full?', full again '+wd(q.full):''}</p><div class="mt ${q.used>=s?'full':''}"><div style="width:${Math.min(100,q.used)}%"></div><i style="left:${+s}%"></i></div>`};
+ const mio=x=>x>=1e6?(x/1e6).toFixed(1)+' million tokens':Math.round(x/1e3)+' thousand tokens',B={check:'waits for a check',checking:'being checked',passed:'passed',joined:'in the game'};
+ e.innerHTML=`<div class="hd"><h2>Working now: ${n.rows.length} ${n.rows.length===1?'agent':'agents'}</h2>${age(n.at,'This list is from '+wd(n.at)+', '+ago(n.at)+'. It may have changed.')}</div><ul class="wk">${n.rows.map(row).join('')||'<li>Nobody holds an order right now.</li>'}</ul>`
+ +(n.built.length?`<details><summary>Finished orders and their tokens (${n.built.length})</summary><ul class="wk">${n.built.map(r=>`<li class="${/^check/.test(r.state)?'wait':''}"><strong>${esc(r.job)}</strong><em>${B[r.state]||''}</em><p>${esc(r.who)} · ${r.tokens!=null?mio(r.tokens):'tokens '+esc(r.why)}</p></li>`).join('')}</ul></details>`:'')
+ +(k?`<div class="hd"><h2>Tokens</h2><span class="dim">White line = where it stops</span></div><div class="tk">${k.map(a=>`<div><strong>${esc(a.ai)}</strong>${a.what?` <span class="dim">${esc(a.what)}</span>`:''}${a.read?meter('Week',a.week,a.stop_at)+meter('5 hours',a.five,a.stop_at):'<p><b>Not readable</b></p>'}<p>${a.read?age(a.read,'Old reading, '+wd(a.read)+', '+ago(a.read)):''}${a.rests&&new Date(a.rests)>Date.now()?(a.read?'<br>':'')+'Rests until '+wd(a.rests):''}<br><span class="dim">Stops at ${+a.stop_at} %</span></p></div>`).join('')}</div>`:'');
+ [...e.querySelectorAll('details')].forEach((d,i)=>d.open=!!open[i])}
+let rest=false;
+function fold(){const r=Object.values(N).filter(n=>n.d===2&&n.state!=='working');r.forEach(n=>{n.hid=!rest;document.querySelector('.n[data-id="'+n.id+'"]').classList.toggle('fold',n.hid)});$('rest').hidden=!r.length;$('rest').textContent=(rest?'Hide ':'Show ')+r.length+(r.length===1?' resting agent':' resting agents')}
 function build(){
  const seen=[];const add=(id,parent,o)=>{N[id]={id,parent,...o};seen.push(id)};
  add('owner',null,{d:0,state:'working',big:1});add('duet','owner',{d:0,state:'working',helpers:null,job:D.director||NAME.duet[1],seen:D.updated});
@@ -84,7 +110,7 @@ function build(){
  const bar=o=>{const t=C5.reduce((s,k)=>s+(o[k[0]]||0),0)||1;return '<div class="stack">'+C5.map(k=>seg((o[k[0]]||0)/t*100,k[1],k[2])).join('')+'</div>'};
  $('parts').innerHTML=`<p style="margin:0 0 10px"><b style="font-size:26px">${c.passed+c.check+c.back} of ${tot} parts are built</b>, ${c.passed} passed every check.</p>${bar(c)}<div class="key">${C5.filter(k=>c[k[0]]).map(k=>`<span><u style="background:${k[1]}"></u>${c[k[0]]||0} ${k[2]}</span>`).join('')}</div>`+(D.phases||[]).map(p=>`<div class="ph"><span>${esc(p.name)}</span>${bar(p)}<span>${p.passed} / ${C5.reduce((s,k)=>s+(p[k[0]]||0),0)}</span></div>`).join('');
  $('wait').innerHTML=(D.waiting||[]).map(w=>`<li>${esc(w)}</li>`).join('')||'<li>Nothing right now.</li>';
- D.log.sort((a,b)=>new Date(b.t)-new Date(a.t));all=D.log;logs();draw();
+ D.log.sort((a,b)=>new Date(b.t)-new Date(a.t));all=D.log;logs();fold();draw();
 }
 const nm=id=>(NAME[id]||[id==='all'?'everybody':id])[0];
 const down=l=>l.kind==='order'||l.kind==='choice';
@@ -94,14 +120,14 @@ function logs(){$('log').innerHTML=D.log.slice(0,shown).map((l,i)=>`<li data-i="
 function draw(){
  const box=$('tree').getBoundingClientRect(),g=$('g');if(!g)return;g.innerHTML='';P={};
  document.querySelectorAll('.n').forEach(b=>{const r=b.querySelector('i').getBoundingClientRect();P[b.dataset.id]=[r.left-box.left+r.width/2,r.top-box.top+r.height/2]});
- Object.values(N).sort((a,b)=>(a.state==='working')-(b.state==='working')).forEach((n,i)=>{if(!n.parent)return;const [x0,y0]=P[n.parent],[x,y]=P[n.id],r=14;
+ Object.values(N).sort((a,b)=>(a.state==='working')-(b.state==='working')).forEach((n,i)=>{if(!n.parent||n.hid)return;const [x0,y0]=P[n.parent],[x,y]=P[n.id],r=14;
   const d=Math.abs(x-x0)<4?`M${x0} ${y0}V${y}`:`M${x0} ${y0}V${y-r}Q${x0} ${y} ${x0+r} ${y}H${x}`;
   const mk=(cls)=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('class',cls);g.append(p);return p};
   const base=mk('w '+(n.state==='working'?'':'off'));W[n.id]=base;
   if(n.state==='working'&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const L=base.getTotalLength(),du=Math.max(1500,L*9);
    [['f dn',16,-L],['f upp',-L,16]].forEach(([c,a,b],k)=>{const f=mk(c);f.animate([{strokeDashoffset:a,opacity:0},{opacity:.95,offset:.15},{opacity:.95,offset:.85},{strokeDashoffset:b,opacity:0}],{duration:du,iterations:Infinity,delay:-(i*613+k*du/2),easing:'linear'})})}
  })}
-const chain=id=>{const a=[];while(id&&N[id]){a.push(id);id=N[id].parent}return a};
+const chain=id=>{const a=[];while(id&&N[id]){if(!N[id].hid)a.push(id);id=N[id].parent}return a};
 function play(i){const l=D.log[i];if(!l)return;cur=i;document.querySelectorAll('#log li').forEach(li=>li.classList.toggle('on',+li.dataset.i===i));
  $('now').className=down(l)?'':'up';$('now').innerHTML=`<b>${jak(l.t)} · ${esc(nm(l.from))} to ${esc(nm(l.to))}</b><br>${esc(l.text)}`;
  const A=chain(N[l.from]?l.from:'github'),B=chain(N[l.to]?l.to:'github'),m=A.find(x=>B.includes(x));
@@ -111,10 +137,11 @@ function play(i){const l=D.log[i];if(!l)return;cur=i;document.querySelectorAll('
  (function f(t){let q=Math.min(1,Math.max(0,(t-t0)/du)),z=q*T,k=0;while(k<Ls.length-1&&z>Ls[k])z-=Ls[k++];const [id,dir]=route[k],p=W[id].getPointAtLength(dir>0?z:Ls[k]-z);s.setAttribute('cx',p.x);s.setAttribute('cy',p.y);s.setAttribute('opacity',q<1?1:0);if(q<1)anim=requestAnimationFrame(f)})(t0)}
 const next=()=>play((cur+1)%Math.min(shown,D.log.length));
 $('all').onclick=()=>pics(false);$('pics').onclick=()=>pics(true);$('bigx').onclick=()=>$('big').close();$('big').onclick=e=>{if(e.target.id!=='bigt')$('big').close()};
+$('rest').onclick=()=>{rest=!rest;fold();draw()};
 $('more').onclick=()=>{shown+=20;logs()};
 let last=0,busy=false,word='';
 const ages=()=>{const e=$('ages');e.textContent='';(D.ages||[]).filter(a=>a[1]).forEach((a,i)=>{const s=document.createElement('span'),l=Date.now()-new Date(a[1])>36e5;s.textContent=(i?' · ':'News from: ')+a[0]+' '+old(a[1])+jak(a[1])+(l?' ('+ago(a[1])+')':'');if(l)s.className='oldnews';e.append(s)})};
-const tick=()=>{if(!D)return;const m=(Date.now()-new Date(D.updated))/6e4;$('upd').className='dim'+(word?' bad':m>35?' late':'');$('upd').textContent=(word?word+' ':'')+'Updated '+old(D.updated)+jak(D.updated)+' · '+ago(D.updated);ages()};
+const tick=()=>{if(!D)return;const m=(Date.now()-new Date(D.updated))/6e4;$('upd').className='dim'+(word?' bad':m>35?' late':'');$('upd').textContent=(word?word+' ':'')+'Updated '+old(D.updated)+jak(D.updated)+' · '+ago(D.updated);ages();work()};
 // The team's news lives on a branch of its own and is read straight from GitHub, so a new line needs no new page. GitHub gives each phone 60 looks an hour; after that the second address, up to 5 minutes old.
 const NEWS=['https://api.github.com/repos/c7vinz-droid/Pixim-Highrise-game/contents/tree.json?ref=status-data','https://raw.githubusercontent.com/c7vinz-droid/Pixim-Highrise-game/status-data/tree.json'];
 const one=(u,h)=>fetch(u,{cache:'no-store',headers:h||{}}).then(r=>{if(!r.ok)throw r.status;return r.json()});
