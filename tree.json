@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:53:10Z",
+ "updated": "2026-12-27T08:53:04Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T07:53:09Z",
+   "last_seen": "2026-12-27T08:53:04Z",
    "job": "No more percent from machines without a graphics chip, his phone measures first",
    "branch": "",
    "helpers": 0,
@@ -192,22 +192,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T11:56:45Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: bugs that stop the release, ride bugs"
-  },
-  {
-   "time": "2026-12-26T11:58:18Z",
-   "from": "CLAUDE-A1",
-   "to": "owner",
-   "kind": "check",
-   "issue": 6,
-   "text": "Known faults: 43 fixed in the game, 46 fixed and waiting, 92 open"
-  },
   {
    "time": "2026-12-26T12:01:18Z",
    "from": "GOOGLE-CODE",
@@ -1493,11 +1477,11 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T07:53:07Z",
+ "counted": "2026-12-27T08:53:02Z",
  "ages": [
   [
    "Game parts",
-   "2026-12-27T06:54:31Z"
+   "2026-12-27T08:03:09Z"
   ],
   [
    "Builders",
@@ -1513,5 +1497,43 @@
   ]
  ],
  "by": "AUTO",
- "mark": "8e60c13f320c"
+ "mark": "f67dfcf53ba9",
+ "unchecked": [
+  {
+   "part": "His own car out of every lot, there, home, parked",
+   "why": "never checked",
+   "last": "",
+   "how": "30 trips from one place are fine"
+  },
+  {
+   "part": "Landlord round in the story after the first tenant",
+   "why": "never checked",
+   "last": "",
+   "how": "not played"
+  },
+  {
+   "part": "The whole game on a real phone",
+   "why": "never checked",
+   "last": "",
+   "how": "only the early app; the speed test is with Calvin"
+  },
+  {
+   "part": "Sounds: which are missing, too loud, wrong place",
+   "why": "never checked",
+   "last": "",
+   "how": "nobody has listened through a list"
+  },
+  {
+   "part": "A save of the early app opened in today's game",
+   "why": "never checked",
+   "last": "",
+   "how": "no real old save tried since 25 Dec"
+  },
+  {
+   "part": "One whole evening played without a break, 2 hours",
+   "why": "never checked",
+   "last": "",
+   "how": "only pieces were played"
+  }
+ ]
 }
