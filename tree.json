@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:52:56Z",
+ "updated": "2026-12-27T06:36:19Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T05:52:56Z",
+   "last_seen": "2026-12-27T06:36:18Z",
    "job": "No more percent from machines without a graphics chip, his phone measures first",
    "branch": "",
    "helpers": 0,
@@ -32,7 +32,7 @@
    "account": "Claude 1",
    "name": "Joins all parts into one game",
    "state": "working",
-   "last_seen": "2026-12-27T05:48:07Z",
+   "last_seen": "2026-12-27T06:28:44Z",
    "job": "Bundles 2 and 3 are in the game; packs the limit test next",
    "branch": "",
    "helpers": null,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T05:03:00Z",
+   "last_seen": "2026-12-27T06:35:20Z",
    "job": "Walls once more, missions, shops, lamps and bushes",
    "branch": "",
    "helpers": 3,
@@ -1493,7 +1493,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T05:52:53Z",
+ "counted": "2026-12-27T06:36:17Z",
  "ages": [
   [
    "Game parts",
@@ -1501,7 +1501,7 @@
   ],
   [
    "Builders",
-   "2026-12-27T05:48:07Z"
+   "2026-12-27T06:35:20Z"
   ],
   [
    "Gemini",
@@ -1513,5 +1513,5 @@
   ]
  ],
  "by": "AUTO",
- "mark": "aa292acd1e32"
+ "mark": "ac9ac572e408"
 }
