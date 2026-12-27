@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:26:24Z",
+ "updated": "2026-12-27T17:48:40Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T17:26:21Z",
+   "last_seen": "2026-12-27T17:48:39Z",
    "job": "When a better way comes, the old jobs stop and everybody switches to it",
    "branch": "",
    "helpers": 0,
@@ -17,7 +17,7 @@
   {
    "id": "SENIOR-DEV",
    "account": "Claude 1",
-   "name": "Lead builder",
+   "name": "Claude 1, lead builder",
    "state": "idle",
    "last_seen": "2026-12-27T05:03:00Z",
    "job": "Ultra as standard and the blue evening handed over",
@@ -30,7 +30,7 @@
   {
    "id": "SENIOR-DEV-2",
    "account": "Claude 1",
-   "name": "Joins all parts into one game",
+   "name": "Claude 1, builder 2",
    "state": "working",
    "last_seen": "2026-12-27T14:55:50Z",
    "job": "Joined into the game: a bundle of finished pieces",
@@ -44,7 +44,7 @@
   {
    "id": "SENIOR-DEV-3",
    "account": "Claude 1",
-   "name": "Cars, bikes, 3D trees",
+   "name": "Claude 1, builder 3",
    "state": "idle",
    "last_seen": "2026-12-27T05:03:00Z",
    "job": "Train scene is finished and handed over",
@@ -57,7 +57,7 @@
   {
    "id": "SENIOR-DEV-4",
    "account": "Claude 1",
-   "name": "Clothes",
+   "name": "Claude 1, builder 4",
    "state": "idle",
    "last_seen": "2026-12-27T05:03:00Z",
    "job": "Clothes are in the game",
@@ -70,7 +70,7 @@
   {
    "id": "SENIOR-DEV-5",
    "account": "Claude 1",
-   "name": "Streets and stairs",
+   "name": "Claude 1, builder 5",
    "state": "idle",
    "last_seen": "2026-12-27T05:03:00Z",
    "job": "Invisible walls are gone",
@@ -83,7 +83,7 @@
   {
    "id": "SENIOR-DEV-6",
    "account": "Claude 1",
-   "name": "City view and camera",
+   "name": "Claude 1, builder 6",
    "state": "idle",
    "last_seen": "2026-12-27T05:03:00Z",
    "job": "City view handed over",
@@ -96,7 +96,7 @@
   {
    "id": "SENIOR-DEV-7",
    "account": "Claude 1",
-   "name": "Missions, trains, phone",
+   "name": "Claude 1, builder 7",
    "state": "idle",
    "last_seen": "2026-12-27T05:03:00Z",
    "job": "Missions handed over",
@@ -109,7 +109,7 @@
   {
    "id": "CLAUDE-D1",
    "account": "Claude 2",
-   "name": "Wards and tenants",
+   "name": "Claude 2, lead",
    "state": "off",
    "last_seen": "2026-12-24T07:29:37Z",
    "job": "Not started again yet",
@@ -121,23 +121,19 @@
   {
    "id": "CLAUDE-C1",
    "account": "Claude 3",
-   "name": "Materials and shops inside",
+   "name": "Claude 3, lead",
    "state": "working",
    "last_seen": "2026-12-27T17:23:54Z",
    "job": "List of a ward: add and take plants and decoration, every entry is asked first, and 2 more",
    "branch": "",
-   "helpers": 3,
+   "helpers": 2,
    "reserve": 0,
-   "helper_jobs": [
-    "List of a ward: add and take plants and decoration, every entry is asked first",
-    "City engine, core: ends that fit, every road reached, green yellow red",
-    "City engine: cards of all things by script"
-   ]
+   "helper_jobs": null
   },
   {
    "id": "GOOGLE-CODE",
    "account": "Gemini",
-   "name": "Chat 1: missions",
+   "name": "Gemini, chat 1",
    "state": "limit",
    "last_seen": "2026-12-27T00:58:00Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
@@ -149,7 +145,7 @@
   {
    "id": "GOOGLE-CODE-2",
    "account": "Gemini",
-   "name": "Chat 2: moves and rooms",
+   "name": "Gemini, chat 2",
    "state": "limit",
    "last_seen": "2026-12-27T00:58:00Z",
    "job": "Rests until Monday 21:15, week used up. Then: Love stories and the next bundle go on",
@@ -161,7 +157,7 @@
   {
    "id": "GOOGLE-CODE-3",
    "account": "Gemini",
-   "name": "Chat 3: tests and polish",
+   "name": "Gemini, chat 3",
    "state": "limit",
    "last_seen": "2026-12-26T13:56:19Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
@@ -173,7 +169,7 @@
   {
    "id": "GOOGLE",
    "account": "Gemini",
-   "name": "Art: people and 3D scripts",
+   "name": "Gemini, art chat 1",
    "state": "limit",
    "last_seen": "2026-12-27T17:03:26Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
@@ -185,7 +181,7 @@
   {
    "id": "GOOGLE-2",
    "account": "Gemini",
-   "name": "Art 2: 3D workshop",
+   "name": "Gemini, art chat 2",
    "state": "limit",
    "last_seen": "2026-12-26T05:57:01Z",
    "job": "Rests until Monday 21:15, week used up. Then: Cherry tree with ragged petal edges goes on",
@@ -1512,11 +1508,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T17:26:22Z"
+   "2026-12-27T17:48:40Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "330bef43fb67",
+ "mark": "f94b68ba34f9",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1604,15 +1600,15 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T17:26:22Z",
+  "at": "2026-12-27T17:48:40Z",
   "rows": [
    {
     "job": "City engine, core: ends that fit, every road reached, green yellow red",
-    "who": "Claude 3, helper C",
+    "who": "Claude 3, worker C",
     "state": "building",
     "since": "2026-12-27T17:01:53Z",
-    "alive": "2026-12-27T17:01:53Z",
-    "delivered": "2026-12-27T15:27:48Z",
+    "alive": "2026-12-27T17:36:38Z",
+    "delivered": "2026-12-27T17:36:35Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1620,12 +1616,12 @@
    },
    {
     "job": "List of a ward: add and take plants and decoration, every entry is asked first",
-    "who": "Claude 3, helper W1",
-    "state": "building",
+    "who": "Claude 3, worker W1",
+    "state": "testing",
     "since": "2026-12-27T16:49:34Z",
-    "alive": "2026-12-27T17:23:21Z",
+    "alive": "2026-12-27T17:37:07Z",
     "delivered": "2026-12-27T17:23:17Z",
-    "until": null,
+    "until": "2026-12-27T18:30:00Z",
     "tools": [
      "City engine",
      "Test script"
@@ -1633,10 +1629,10 @@
    },
    {
     "job": "City engine: cards of all things by script",
-    "who": "Claude 3, helper W2",
+    "who": "Claude 3, worker W2",
     "state": "building",
     "since": "2026-12-27T16:49:35Z",
-    "alive": "2026-12-27T17:14:30Z",
+    "alive": "2026-12-27T17:14:33Z",
     "delivered": "2026-12-27T17:14:25Z",
     "until": null,
     "tools": [
@@ -1647,7 +1643,7 @@
   "built": [
    {
     "job": "City engine: checks on the written plan, in seconds",
-    "who": "Claude 3, helper W3",
+    "who": "Claude 3, worker W3",
     "state": "check",
     "tools": [
      "City engine",
@@ -1658,7 +1654,7 @@
    },
    {
     "job": "City engine: table of rules, what decorates which kind of place",
-    "who": "Claude 3, helper W3",
+    "who": "Claude 3, worker W3",
     "state": "check",
     "tools": [
      "City engine",
@@ -1669,7 +1665,7 @@
    },
    {
     "job": "One list of faults for the whole game, green yellow red",
-    "who": "Claude 3, helper W3",
+    "who": "Claude 3, worker W3",
     "state": "check",
     "tools": [
      "Test script"
@@ -1679,7 +1675,7 @@
    },
    {
     "job": "Landlord check, demand per ward",
-    "who": "Claude 3, helper K",
+    "who": "Claude 3, worker K",
     "state": "passed",
     "tools": [
      "Landlord",
@@ -1691,7 +1687,7 @@
    },
    {
     "job": "Any closed room can be let, tap opens the tenant",
-    "who": "Claude 3, helper L",
+    "who": "Claude 3, worker L",
     "state": "passed",
     "tools": null,
     "tokens": null,
@@ -1699,7 +1695,7 @@
    },
    {
     "job": "61 drawn things one walks through",
-    "who": "Claude 3, helper D",
+    "who": "Claude 3, worker D",
     "state": "passed",
     "tools": null,
     "tokens": null,
@@ -1707,7 +1703,7 @@
    },
    {
     "job": "Bushes stand still at the foot",
-    "who": "Claude 3",
+    "who": "Claude 3, lead",
     "state": "passed",
     "tools": null,
     "tokens": null,
@@ -1723,7 +1719,7 @@
    },
    {
     "job": "Top view in Build without breaking the zoom",
-    "who": "Claude 3, helper F",
+    "who": "Claude 3, worker F",
     "state": "passed",
     "tools": null,
     "tokens": null,
@@ -1731,7 +1727,7 @@
    },
    {
     "job": "City engine: both wards written down, names that never change, form of the card",
-    "who": "Claude 3, helper R",
+    "who": "Claude 3, worker R",
     "state": "passed",
     "tools": [
      "City engine",
@@ -1742,7 +1738,7 @@
    },
    {
     "job": "One round of checks, six faults mended",
-    "who": "Claude 3, helper R",
+    "who": "Claude 3, worker R",
     "state": "joined",
     "tools": null,
     "tokens": null,
@@ -1750,7 +1746,7 @@
    },
    {
     "job": "Word list anew, weak words out",
-    "who": "Claude 3, helper R",
+    "who": "Claude 3, worker R",
     "state": "joined",
     "tools": null,
     "tokens": null,
@@ -1924,7 +1920,7 @@
   "red": [
    {
     "engine": "Game",
-    "line": "A fault that stops a release",
+    "line": "The first bed doesn't make the room his home",
     "since": "2026-12-27T15:00:00Z",
     "who": null
    },
@@ -1936,7 +1932,7 @@
    },
    {
     "engine": "Game",
-    "line": "A fault that stops a release",
+    "line": "Turning in the street moves him",
     "since": "2026-12-27T15:00:00Z",
     "who": null
    },
@@ -1955,5 +1951,293 @@
   ],
   "more": 0,
   "unread": 0
+ },
+ "crew": {
+  "at": "2026-12-27T17:48:40Z",
+  "to_check": 3,
+  "accounts": [
+   {
+    "name": "Claude 1",
+    "rests": null
+   },
+   {
+    "name": "Claude 2",
+    "rests": null
+   },
+   {
+    "name": "Claude 3",
+    "rests": null
+   },
+   {
+    "name": "Gemini",
+    "rests": "2026-12-28T13:15:00Z"
+   }
+  ],
+  "agents": [
+   {
+    "id": "CLAUDE-A1",
+    "account": "Claude 1",
+    "who": "Head",
+    "state": "working",
+    "job": "Gave out 4 new jobs",
+    "more": 0,
+    "sign": "2026-12-27T17:45:46Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "SENIOR-DEV",
+    "account": "Claude 1",
+    "who": "Claude 1, lead builder",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": null,
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "SENIOR-DEV-2",
+    "account": "Claude 1",
+    "who": "Claude 1, builder 2",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": null,
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "SENIOR-DEV-3",
+    "account": "Claude 1",
+    "who": "Claude 1, builder 3",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": null,
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "SENIOR-DEV-4",
+    "account": "Claude 1",
+    "who": "Claude 1, builder 4",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": null,
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "SENIOR-DEV-5",
+    "account": "Claude 1",
+    "who": "Claude 1, builder 5",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": null,
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "SENIOR-DEV-6",
+    "account": "Claude 1",
+    "who": "Claude 1, builder 6",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": null,
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "SENIOR-DEV-7",
+    "account": "Claude 1",
+    "who": "Claude 1, builder 7",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": null,
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-D1",
+    "account": "Claude 2",
+    "who": "Claude 2, lead",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": null,
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-C1",
+    "account": "Claude 3",
+    "who": "Claude 3, lead",
+    "state": "finished",
+    "job": "Bushes stand still at the foot",
+    "more": 0,
+    "sign": "2026-12-27T17:09:44Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-C1-C",
+    "account": "Claude 3",
+    "who": "Claude 3, worker C",
+    "state": "working",
+    "job": "City engine, core: ends that fit, every road reached, green yellow red",
+    "more": 0,
+    "sign": "2026-12-27T17:36:38Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-C1-D",
+    "account": "Claude 3",
+    "who": "Claude 3, worker D",
+    "state": "finished",
+    "job": "61 drawn things one walks through",
+    "more": 0,
+    "sign": "2026-12-27T14:04:12Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-C1-F",
+    "account": "Claude 3",
+    "who": "Claude 3, worker F",
+    "state": "finished",
+    "job": "Top view in Build without breaking the zoom",
+    "more": 0,
+    "sign": "2026-12-27T14:06:39Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-C1-K",
+    "account": "Claude 3",
+    "who": "Claude 3, worker K",
+    "state": "finished",
+    "job": "Landlord check, demand per ward",
+    "more": 0,
+    "sign": "2026-12-27T14:27:10Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-C1-L",
+    "account": "Claude 3",
+    "who": "Claude 3, worker L",
+    "state": "finished",
+    "job": "Any closed room can be let, tap opens the tenant",
+    "more": 0,
+    "sign": "2026-12-27T13:25:32Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-C1-R",
+    "account": "Claude 3",
+    "who": "Claude 3, worker R",
+    "state": "finished",
+    "job": "City engine: both wards written down, names that never change, form of the card",
+    "more": 0,
+    "sign": "2026-12-27T15:20:43Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-C1-W1",
+    "account": "Claude 3",
+    "who": "Claude 3, worker W1",
+    "state": "testing",
+    "job": "List of a ward: add and take plants and decoration, every entry is asked first",
+    "more": 0,
+    "sign": "2026-12-27T17:37:07Z",
+    "until": "2026-12-27T18:30:00Z",
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-C1-W2",
+    "account": "Claude 3",
+    "who": "Claude 3, worker W2",
+    "state": "working",
+    "job": "City engine: cards of all things by script",
+    "more": 0,
+    "sign": "2026-12-27T17:14:33Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "CLAUDE-C1-W3",
+    "account": "Claude 3",
+    "who": "Claude 3, worker W3",
+    "state": "waits",
+    "job": "One list of faults for the whole game, green yellow red",
+    "more": 2,
+    "sign": "2026-12-27T17:17:07Z",
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "GOOGLE",
+    "account": "Gemini",
+    "who": "Gemini, art chat 1",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": null,
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "GOOGLE-2",
+    "account": "Gemini",
+    "who": "Gemini, art chat 2",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": null,
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "GOOGLE-CODE",
+    "account": "Gemini",
+    "who": "Gemini, chat 1",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": null,
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "GOOGLE-CODE-2",
+    "account": "Gemini",
+    "who": "Gemini, chat 2",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": null,
+    "until": null,
+    "helpers": []
+   },
+   {
+    "id": "GOOGLE-CODE-3",
+    "account": "Gemini",
+    "who": "Gemini, chat 3",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": null,
+    "until": null,
+    "helpers": []
+   }
+  ]
  }
 }
