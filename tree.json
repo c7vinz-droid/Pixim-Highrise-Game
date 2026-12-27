@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:53:04Z",
+ "updated": "2026-12-27T01:53:06Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T00:53:04Z",
-   "job": "Lamp off at night = moonlight exactly as in the right half of, not darker",
+   "last_seen": "2026-12-27T01:53:06Z",
+   "job": "Every pool of light has a thing one can see that makes it, every lamp makes light",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -122,7 +122,7 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T00:34:35Z",
+   "last_seen": "2026-12-27T01:47:03Z",
    "job": "Walls and roofs of the story places; then one rule for bare surfaces",
    "branch": "",
    "helpers": 1,
@@ -134,7 +134,7 @@
    "account": "Gemini",
    "name": "Chat 1: missions",
    "state": "working",
-   "last_seen": "2026-12-27T00:22:27Z",
+   "last_seen": "2026-12-27T00:53:23Z",
    "job": "Works on one rule for all road crossings, people bugs",
    "branch": "",
    "helpers": null,
@@ -146,7 +146,7 @@
    "account": "Gemini",
    "name": "Chat 2: moves and rooms",
    "state": "working",
-   "last_seen": "2026-12-27T00:35:51Z",
+   "last_seen": "2026-12-27T01:44:57Z",
    "job": "Works on a bundle of finished pieces",
    "branch": "",
    "helpers": null,
@@ -191,38 +191,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T11:24:20Z",
-   "from": "GOOGLE",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: dogs, River Home and story things, rooms (drawings)"
-  },
-  {
-   "time": "2026-12-26T11:26:26Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: bugs that stop the release, guide bugs"
-  },
-  {
-   "time": "2026-12-26T11:28:42Z",
-   "from": "GOOGLE",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Finished: cars (drawings)"
-  },
-  {
-   "time": "2026-12-26T11:30:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "The map of stream, railway and MRT"
-  },
   {
    "time": "2026-12-26T11:34:01Z",
    "from": "GOOGLE-2",
@@ -1310,6 +1278,38 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Art: people and 3D scripts"
+  },
+  {
+   "time": "2026-12-27T00:53:23Z",
+   "from": "GOOGLE-CODE",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 7,
+   "text": "Checked: a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-27T00:58:44Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: a bundle of finished pieces"
+  },
+  {
+   "time": "2026-12-27T01:37:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Each kind has its own way to be furnished and one big thing of its own"
+  },
+  {
+   "time": "2026-12-27T01:43:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Every pool of light has a thing one can see that makes it, every lamp makes light"
   }
  ],
  "phases": [
@@ -1406,8 +1406,8 @@
    "name": "Phone: people and talks",
    "passed": 8,
    "sent_back": 0,
-   "waiting": 2,
-   "in_work": 4,
+   "waiting": 3,
+   "in_work": 3,
    "not_started": 1,
    "replaced": 0,
    "total": 15
@@ -1471,8 +1471,8 @@
  "counts": {
   "passed": 105,
   "sent_back": 0,
-  "waiting": 13,
-  "in_work": 28,
+  "waiting": 14,
+  "in_work": 27,
   "not_started": 36,
   "replaced": 6,
   "total": 188
@@ -1492,25 +1492,25 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-27T00:34:17Z",
+ "counted": "2026-12-27T01:53:04Z",
  "ages": [
   [
    "Game parts",
-   "2026-12-26T23:06:16Z"
+   "2026-12-27T00:53:32Z"
   ],
   [
    "Builders",
-   "2026-12-27T00:34:35Z"
+   "2026-12-27T01:47:03Z"
   ],
   [
    "Gemini",
-   "2026-12-27T00:35:51Z"
+   "2026-12-27T01:44:57Z"
   ],
   [
    "Log",
-   "2026-12-27T00:34:16Z"
+   "2026-12-27T01:43:00Z"
   ]
  ],
  "by": "AUTO",
- "mark": "feb48540ba55"
+ "mark": "46b7d2515df1"
 }
