@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:49:21Z",
+ "updated": "2026-12-27T18:54:37Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T18:49:19Z",
-   "job": "The status page must be right and show the work in real time",
+   "last_seen": "2026-12-27T18:54:36Z",
+   "job": "All three engines finished by Monday at 7 in the morning",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -1287,6 +1287,14 @@
    "kind": "order",
    "issue": 6,
    "text": "The status page must be right and show the work in real time"
+  },
+  {
+   "time": "2026-12-27T17:35:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "All three engines finished by Monday at 7 in the morning"
   }
  ],
  "phases": [
@@ -1496,15 +1504,15 @@
   ],
   [
    "Log",
-   "2026-12-27T17:27:00Z"
+   "2026-12-27T17:35:00Z"
   ],
   [
    "Working now",
-   "2026-12-27T18:49:20Z"
+   "2026-12-27T18:54:37Z"
   ]
  ],
- "by": "AUTO",
- "mark": "5b016af4bc9a",
+ "by": "HOURLY",
+ "mark": "ca1bd991d323",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1550,39 +1558,27 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T18:49:20Z",
+  "at": "2026-12-27T18:54:37Z",
   "rows": [
    {
-    "job": "Mission engine, core 1: every step of the main story read as a piece by rule, a step without its thing is refused",
+    "job": "Behavior engine, core 2: the event calendar, one table and one reader for news, demand, decoration and people",
     "who": "Claude 1, worker M",
     "state": "building",
-    "since": "2026-12-27T18:35:51Z",
-    "alive": "2026-12-27T18:35:51Z",
-    "delivered": "2026-12-27T18:34:36Z",
+    "since": "2026-12-27T18:52:25Z",
+    "alive": "2026-12-27T18:52:25Z",
+    "delivered": "2026-12-27T18:50:57Z",
     "until": null,
     "tools": [
-     "Mission engine"
+     "People engine"
     ]
    },
    {
-    "job": "A part of the game",
+    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
     "who": "Claude 3, worker C",
     "state": "building",
     "since": "2026-12-27T18:48:42Z",
-    "alive": "2026-12-27T18:48:42Z",
+    "alive": "2026-12-27T18:49:39Z",
     "delivered": "2026-12-27T18:48:39Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
-   {
-    "job": "City engine: one command to set a rule, check and see it, one page how",
-    "who": "Head",
-    "state": "checking",
-    "since": "2026-12-27T18:19:14Z",
-    "alive": "2026-12-27T18:35:49Z",
-    "delivered": "2026-12-27T18:17:39Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1591,21 +1587,11 @@
   ],
   "built": [
    {
-    "job": "City engine: one command to set a rule, check and see it, one page how",
-    "who": "Claude 3, worker W1",
-    "state": "checking",
-    "tools": [
-     "City engine"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "City engine: a ward is loaded from a list of things",
-    "who": "Claude 3, worker C",
+    "job": "Mission engine, core 1: every step of the main story read as a piece by rule, a step without its thing is refused",
+    "who": "Claude 1, worker M",
     "state": "check",
     "tools": [
-     "City engine",
+     "Mission engine",
      "Test script"
     ],
     "tokens": null,
@@ -1699,6 +1685,17 @@
    {
     "job": "City engine: checks on the written plan, in seconds",
     "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: a ward is loaded from a list of things",
+    "who": "Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -1908,7 +1905,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-27T18:49:20Z",
+  "at": "2026-12-27T18:54:37Z",
   "to_check": 1,
   "accounts": [
    {
@@ -1933,10 +1930,10 @@
     "id": "CLAUDE-A1",
     "account": "Claude 1",
     "who": "Head",
-    "state": "checking",
-    "job": "City engine: one command to set a rule, check and see it, one page how",
+    "state": "working",
+    "job": "Checked and passed: City engine: a ward is loaded from a list of things",
     "more": 0,
-    "sign": "2026-12-27T18:35:49Z",
+    "sign": "2026-12-27T18:52:45Z",
     "until": null,
     "helpers": []
    },
@@ -1945,9 +1942,9 @@
     "account": "Claude 1",
     "who": "Claude 1, worker M",
     "state": "working",
-    "job": "Mission engine, core 1: every step of the main story read as a piece by rule, a step without its thing is refused",
+    "job": "Behavior engine, core 2: the event calendar, one table and one reader for news, demand, decoration and people",
     "more": 0,
-    "sign": "2026-12-27T18:35:51Z",
+    "sign": "2026-12-27T18:52:25Z",
     "until": null,
     "helpers": []
    },
@@ -2055,9 +2052,9 @@
     "account": "Claude 3",
     "who": "Claude 3, worker C",
     "state": "working",
-    "job": "A part of the game",
+    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
     "more": 0,
-    "sign": "2026-12-27T18:48:42Z",
+    "sign": "2026-12-27T18:49:39Z",
     "until": null,
     "helpers": []
    },
@@ -2120,8 +2117,8 @@
     "id": "CLAUDE-C1-W1",
     "account": "Claude 3",
     "who": "Claude 3, worker W1",
-    "state": "waits",
-    "job": "City engine: one command to set a rule, check and see it, one page how",
+    "state": "finished",
+    "job": "Behavior engine, core 1: who the people are, homes by size, families and couples, the same baker every day",
     "more": 0,
     "sign": "2026-12-27T18:41:00Z",
     "until": null,
