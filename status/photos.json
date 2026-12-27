@@ -1,25 +1,5 @@
 [
  {
-  "id": "clothesfit",
-  "time": "2026-12-26T06:59:00Z",
-  "from": "SENIOR-DEV-4",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Clothes lie on each other now, before and after",
-  "w": 400,
-  "h": 357
- },
- {
-  "id": "moods",
-  "time": "2026-12-26T07:00:00Z",
-  "from": "GOOGLE-2",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Twelve room moods",
-  "w": 400,
-  "h": 400
- },
- {
   "id": "parks3",
   "time": "2026-12-26T07:10:00Z",
   "from": "GOOGLE",
@@ -298,5 +278,25 @@
   "text": "City engine: no empty space, but every path stays free (sketch)",
   "w": 400,
   "h": 578
+ },
+ {
+  "id": "lampsplace",
+  "time": "2026-12-27T13:42:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Street lamps: each kind of place gets its own (sketch)",
+  "w": 400,
+  "h": 600
+ },
+ {
+  "id": "markets",
+  "time": "2026-12-27T13:43:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Market streets, one with a closed roof and one open (sketch)",
+  "w": 400,
+  "h": 696
  }
 ]
