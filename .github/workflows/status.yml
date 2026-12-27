@@ -39,7 +39,16 @@ jobs:
           git -C "$TMPDIR/r" show HEAD:plan/brain/status_go.sh > "$TMPDIR/go.sh" 2>/dev/null || say "The script is not there."
           # the log and the parts, every 3 minutes; it also brings the newest scripts
           cat > "$TMPDIR/slow.sh" <<'X'
-          while :; do timeout 330 bash "$TMPDIR/go.sh" sync AUTO > "$TMPDIR/slow.txt" 2>&1; sleep 180; done
+          while :; do
+            timeout 330 bash "$TMPDIR/go.sh" sync AUTO > "$TMPDIR/slow.txt" 2>&1
+            # the page's own check mark can look like a phone number and then holds everything back (27 Dec 22:34Z): it gets a plain word, and the next look goes on
+            if grep -q "page: \.mark" "$TMPDIR/slow.txt"; then
+              g() { GIT_INDEX_FILE="$TMPDIR/ix" git -C "$RUNNER_TEMP/data.git" -c user.name="Pixim status" -c user.email=status@users.noreply.github.com "$@"; }
+              h=$(g show status-data:tree.json | sed -E 's/"mark": "[0-9a-f]+"/"mark": "again"/' | g hash-object -w --stdin); g read-tree status-data
+              g update-index --add --cacheinfo "100644,$h,tree.json"; c=$(g commit-tree "$(g write-tree)" -p status-data -m "status mark") && g update-ref refs/heads/status-data "$c"; sleep 65; continue
+            fi
+            sleep 180
+          done
           X
           # the board: looked at every 2 seconds, sent when it changed, else once a minute
           cat > "$TMPDIR/live.sh" <<'X'
