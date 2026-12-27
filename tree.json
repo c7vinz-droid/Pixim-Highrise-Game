@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:54:18Z",
+ "updated": "2026-12-27T13:59:53Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-27T13:54:15Z",
+   "last_seen": "2026-12-27T13:59:51Z",
    "job": "Every task says which tool it was made with",
    "branch": "",
    "helpers": 0,
@@ -123,17 +123,16 @@
    "account": "Claude 3",
    "name": "Materials and shops inside",
    "state": "working",
-   "last_seen": "2026-12-27T13:49:45Z",
+   "last_seen": "2026-12-27T13:58:29Z",
    "job": "Walls once more, missions, shops, lamps and bushes",
    "branch": "",
-   "helpers": 5,
+   "helpers": 4,
    "reserve": 0,
    "helper_jobs": [
     "Landlord check, demand per ward",
     "Narrow lot exit and Genzo's tour",
     "One round of checks, six faults mended",
-    "Word list anew, weak words out",
-    "Top view in Build without breaking the zoom"
+    "Reader for the dress list of a ward"
    ]
   },
   {
@@ -1506,11 +1505,11 @@
  "ages": [
   [
    "Game parts",
-   "2026-12-27T13:32:36Z"
+   "2026-12-27T13:58:08Z"
   ],
   [
    "Builders",
-   "2026-12-27T13:49:45Z"
+   "2026-12-27T13:58:29Z"
   ],
   [
    "Gemini",
@@ -1522,11 +1521,11 @@
   ],
   [
    "Working now",
-   "2026-12-27T13:54:16Z"
+   "2026-12-27T13:59:52Z"
   ]
  ],
- "by": "HOURLY",
- "mark": "1d4e5e093c4e",
+ "by": "AUTO",
+ "mark": "f8eaa726f5ea",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1602,7 +1601,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-27T13:54:16Z",
+  "at": "2026-12-27T13:59:52Z",
   "rows": [
    {
     "job": "Narrow lot exit and Genzo's tour",
@@ -1612,9 +1611,7 @@
     "alive": "2026-12-27T13:43:22Z",
     "delivered": "2026-12-27T12:01:11Z",
     "until": "2026-12-27T15:13:00Z",
-    "tools": [
-     "Game code"
-    ]
+    "tools": null
    },
    {
     "job": "One round of checks, six faults mended",
@@ -1627,18 +1624,6 @@
     "tools": null
    },
    {
-    "job": "Top view in Build without breaking the zoom",
-    "who": "Claude 3, helper F",
-    "state": "building",
-    "since": "2026-12-27T11:23:40Z",
-    "alive": "2026-12-27T13:33:50Z",
-    "delivered": "2026-12-27T13:33:46Z",
-    "until": null,
-    "tools": [
-     "Game code"
-    ]
-   },
-   {
     "job": "Landlord check, demand per ward",
     "who": "Claude 3, helper K",
     "state": "building",
@@ -1646,21 +1631,17 @@
     "alive": "2026-12-27T13:34:10Z",
     "delivered": "2026-12-27T13:34:07Z",
     "until": null,
-    "tools": [
-     "Landlord"
-    ]
+    "tools": null
    },
    {
-    "job": "Word list anew, weak words out",
+    "job": "Reader for the dress list of a ward",
     "who": "Claude 3, helper R",
-    "state": "building",
-    "since": "2026-12-27T13:48:07Z",
-    "alive": "2026-12-27T13:49:57Z",
-    "delivered": "2026-12-27T13:49:57Z",
+    "state": "checking",
+    "since": "2026-12-27T13:55:41Z",
+    "alive": "2026-12-27T13:55:41Z",
+    "delivered": "2026-12-27T13:55:38Z",
     "until": null,
-    "tools": [
-     "Game code"
-    ]
+    "tools": null
    }
   ],
   "built": [
@@ -1675,6 +1656,22 @@
    {
     "job": "Reader for the dress list of a ward",
     "who": "Claude 3, helper D",
+    "state": "checking",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "Word list anew, weak words out",
+    "who": "Claude 3, helper R",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "Top view in Build without breaking the zoom",
+    "who": "Claude 3, helper F",
     "state": "check",
     "tools": null,
     "tokens": null,
