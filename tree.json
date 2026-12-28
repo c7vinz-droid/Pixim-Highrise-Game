@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:51:47Z",
+ "updated": "2026-12-28T04:54:50Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T04:51:46Z",
+   "last_seen": "2026-12-28T04:54:49Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T04:51:47Z"
+   "2026-12-28T04:54:50Z"
   ]
  ],
  "by": "AUTO",
- "mark": "fba8729b3742",
+ "mark": "9eeca9c33e88",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T04:51:47Z",
+  "at": "2026-12-28T04:54:50Z",
   "rows": [
    {
     "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
@@ -1635,7 +1635,7 @@
     "who": "Claude 3, worker W8",
     "state": "building",
     "since": "2026-12-28T03:47:12Z",
-    "alive": "2026-12-28T04:39:45Z",
+    "alive": "2026-12-28T04:52:36Z",
     "delivered": "2026-12-28T01:11:45Z",
     "until": null,
     "tools": [
@@ -1984,7 +1984,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T04:51:47Z",
+  "at": "2026-12-28T04:54:50Z",
   "to_check": 0,
   "accounts": [
    {
@@ -2526,7 +2526,7 @@
     "state": "working",
     "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
     "more": 0,
-    "sign": "2026-12-28T04:39:45Z",
+    "sign": "2026-12-28T04:52:36Z",
     "until": null,
     "helpers": [],
     "role": "worker",
