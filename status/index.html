@@ -103,7 +103,7 @@ const mio=x=>x>=1e6?(x/1e6).toFixed(1)+' million tokens':Math.round(x/1e3)+' tho
 function team(){const now=Date.now(),R=view(D.crew,now).rows,A=(D.crew?.accounts||[]).map(a=>a.name),NR=D.now?.rows||[],hd=R.find(r=>r.id==='CLAUDE-A1');
  const li=(c,t,e,p)=>`<li class="${c}"><strong>${esc(t)}</strong><em>${esc(e)}</em><p>${p}</p></li>`,sg=r=>r.sign?'last sign '+wd(r.sign)+', '+go(r.sign):'no sign yet';
  const C=r=>r.known?/^(working|testing)$/.test(r.state)?(r.state==='testing'?'testing':'building'):/^(checking|waits)$/.test(r.state)?'checking':r.role==='supervisor'?'building':'idle':'silent';
- const man=r=>{const o=NR.find(x=>x.who===r.who&&x.job===r.job)||{},since_=r.since||o.since,tl=r.tools||o.tools||[],en=r.engine||tl.find(t=>/ (engine|mode)$/.test(t)),rest=tl.filter(t=>t!==en),me=esc(r.short);
+ const man=r=>{const o=NR.find(x=>x.who===r.who&&x.job===r.job)||{},since_=r.since||o.since,tl=r.tools||o.tools||[],en=r.engine||tl.find(t=>/ engine$/.test(t)),rest=tl.filter(t=>t!==en),me=esc(r.short);
   if(r.role==='supervisor')return li(C(r),'Supervisor',r.says,(r.holds?esc(neat(r.job))+'<br>':'')+me+' · '+sg(r));
   if(!r.holds)return li(C(r),r.job&&r.known?neat(r.job):r.short,r.says,(r.job&&r.known?me+' · ':'')+(r.tokens!=null?mio(r.tokens)+' · ':'')+sg(r));
   return li(C(r),neat(r.job)+(r.more?', and '+r.more+' more':''),r.says,me+' · '+sg(r)+'<br>'+[en?esc(en):'',since_?'since '+wd(since_):'',r.tokens!=null?mio(r.tokens):'tokens not counted yet'].filter(Boolean).join(' · ')+(rest.length?'<br>'+(rest.length>1?'Tools':'Tool')+': '+esc(rest.join(', ')):''))};
