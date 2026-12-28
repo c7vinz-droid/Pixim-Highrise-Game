@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:32:47Z",
+ "updated": "2026-12-28T03:35:51Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T03:32:46Z",
+   "last_seen": "2026-12-28T03:35:51Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -1497,7 +1497,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-28T03:05:21Z",
+ "counted": "2026-12-28T03:35:49Z",
  "ages": [
   [
    "Game parts",
@@ -1517,11 +1517,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T03:32:46Z"
+   "2026-12-28T03:35:51Z"
   ]
  ],
  "by": "AUTO",
- "mark": "c7fee05151bf",
+ "mark": "4e8fa284e93b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1573,7 +1573,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T03:32:46Z",
+  "at": "2026-12-28T03:35:51Z",
   "rows": [
    {
     "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
@@ -1953,7 +1953,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T03:32:46Z",
+  "at": "2026-12-28T03:35:51Z",
   "to_check": 3,
   "accounts": [
    {
