@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:21:52Z",
+ "updated": "2026-12-28T15:31:01Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T15:21:49Z",
+   "last_seen": "2026-12-28T15:30:58Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T15:01:15Z",
+   "last_seen": "2026-12-28T15:29:12Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-28T15:02:01Z",
+   "last_seen": "2026-12-28T15:30:51Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": 1,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-28T14:32:21Z",
+   "last_seen": "2026-12-28T15:29:56Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-28T14:59:38Z",
+   "last_seen": "2026-12-28T15:29:13Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1489,11 +1489,11 @@
   ],
   [
    "Builders",
-   "2026-12-28T15:01:15Z"
+   "2026-12-28T15:29:12Z"
   ],
   [
    "Gemini",
-   "2026-12-28T15:02:01Z"
+   "2026-12-28T15:30:51Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T15:21:51Z"
+   "2026-12-28T15:31:01Z"
   ]
  ],
  "by": "AUTO",
- "mark": "560c346859b1",
+ "mark": "1c54d284c2ba",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,15 +1557,15 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T15:21:51Z",
+  "at": "2026-12-28T15:31:01Z",
   "rows": [
    {
-    "job": "New city plan, Chuo-Sky: big crossing with the short bend, walking street, underpass, 19 lots, written into the ward's plan by the plan script; the old plan goes in the same commit",
-    "who": "Claude 3, computer 2, worker 3",
+    "job": "City tool: seven causes mended by rule, three of them block the engine (bake left running, old bake passes the check, locked ward writable)",
+    "who": "Claude 3, computer 2, worker 1",
     "state": "building",
-    "since": "2026-12-28T14:52:58Z",
-    "alive": "2026-12-28T14:59:58Z",
-    "delivered": "2026-12-28T14:54:00Z",
+    "since": "2026-12-28T15:29:29Z",
+    "alive": "2026-12-28T15:29:29Z",
+    "delivered": "2026-12-28T07:16:20Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1720,16 +1720,16 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-28T14:52:36Z",
+   "read": "2026-12-28T15:28:25Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 28,
+    "used": 37,
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 7,
+    "used": 64,
     "full": "2026-12-28T19:50:00Z"
    }
   },
@@ -1910,7 +1910,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T15:21:51Z",
+  "at": "2026-12-28T15:31:01Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2128,7 +2128,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T15:07:03Z",
+    "sign": "2026-12-28T15:29:17Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2142,21 +2142,21 @@
     "id": "CLAUDE-C1-B-1",
     "account": "Claude 3",
     "who": "Claude 3, computer 2, worker 1",
-    "state": "waits",
-    "job": "The placing rule reads the table: signs by the road's function, rails, bollards, mirrors by sight line, lamps in dark spots; flat signs made by script",
+    "state": "working",
+    "job": "City tool: seven causes mended by rule, three of them block the engine (bake left running, old bake passes the check, locked ward writable)",
     "more": 0,
-    "sign": "2026-12-28T07:16:22Z",
+    "sign": "2026-12-28T15:29:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-28T15:29:29Z",
     "engine": "City engine",
     "tools": [
      "City engine",
      "Test script"
     ],
-    "tokens": 1686679,
-    "why": null
+    "tokens": null,
+    "why": "not counted"
    },
    {
     "id": "CLAUDE-C1-B-2",
@@ -2179,21 +2179,18 @@
     "id": "CLAUDE-C1-B-3",
     "account": "Claude 3",
     "who": "Claude 3, computer 2, worker 3",
-    "state": "working",
-    "job": "New city plan, Chuo-Sky: big crossing with the short bend, walking street, underpass, 19 lots, written into the ward's plan by the plan script; the old plan goes in the same commit",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-28T14:59:58Z",
+    "sign": "2026-12-28T15:29:26Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-28T14:52:58Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not counted"
+    "why": null
    },
    {
     "id": "CLAUDE-C1-B-4",
@@ -2731,102 +2728,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T15:21:52Z",
-  "newest": "2026-12-28T15:09:59Z",
+  "at": "2026-12-28T15:31:01Z",
+  "newest": "2026-12-28T15:29:29Z",
   "rows": [
-   {
-    "at": "2026-12-28T07:44:02Z",
-    "who": "Claude 3 · W9",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "wip",
-    "text": "Both not finished",
-    "job": "Interior engine, the fourth engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T07:48:07Z",
-    "who": "Claude 3 · W16",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "check",
-    "text": "Second look. Better, still two things missing for pass",
-    "job": "Test crossing in Hoshino-ku put together",
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T07:48:49Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 3 · lead",
-     "Claude 3 · lead 2",
-     "Claude 3 · B-3"
-    ],
-    "all": true,
-    "kind": "order",
-    "text": "New city plan is in the game's files",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · lead",
-      "at": "2026-12-28T08:18:01Z",
-      "read": "2026-12-28T08:18:01Z",
-      "sign": "2026-12-28T14:59:35Z"
-     },
-     {
-      "who": "Claude 3 · lead 2",
-      "at": "2026-12-28T08:16:01Z",
-      "read": "2026-12-28T08:16:01Z",
-      "sign": "2026-12-28T15:07:03Z"
-     },
-     {
-      "who": "Claude 3 · B-3",
-      "at": "2026-12-28T14:52:58Z",
-      "read": null,
-      "sign": "2026-12-28T14:59:58Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-28T07:59:15Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "An agent"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Gemini · art chat 1",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
-    "at": "2026-12-28T08:02:36Z",
-    "who": "Claude 1 · builder 2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A correction, one mend, nothing new joined",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-28T08:12:19Z",
     "who": "Head",
@@ -2834,7 +2738,7 @@
     "to": [
      "Claude 3 · lead",
      "Claude 3 · lead 2",
-     "Claude 3 · B-3"
+     "Claude 3 · B-1"
     ],
     "all": true,
     "kind": "order",
@@ -2851,13 +2755,13 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T08:16:01Z",
       "read": "2026-12-28T08:16:01Z",
-      "sign": "2026-12-28T15:07:03Z"
+      "sign": "2026-12-28T15:29:17Z"
      },
      {
-      "who": "Claude 3 · B-3",
-      "at": "2026-12-28T14:52:58Z",
+      "who": "Claude 3 · B-1",
+      "at": "2026-12-28T15:29:29Z",
       "read": null,
-      "sign": "2026-12-28T14:59:58Z"
+      "sign": "2026-12-28T15:29:29Z"
      }
     ]
    },
@@ -3080,7 +2984,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T09:56:22Z",
       "read": "2026-12-28T09:56:23Z",
-      "sign": "2026-12-28T15:07:03Z"
+      "sign": "2026-12-28T15:29:17Z"
      }
     ]
    },
@@ -3153,7 +3057,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T10:09:05Z",
       "read": "2026-12-28T10:09:06Z",
-      "sign": "2026-12-28T15:07:03Z"
+      "sign": "2026-12-28T15:29:17Z"
      }
     ]
    },
@@ -3312,7 +3216,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": "2026-12-28T10:53:13Z",
-      "sign": "2026-12-28T15:07:03Z"
+      "sign": "2026-12-28T15:29:17Z"
      }
     ]
    },
@@ -3339,7 +3243,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": "2026-12-28T10:53:15Z",
-      "sign": "2026-12-28T15:07:03Z"
+      "sign": "2026-12-28T15:29:17Z"
      }
     ]
    },
@@ -3350,7 +3254,7 @@
     "to": [
      "Claude 3 · lead",
      "Claude 3 · lead 2",
-     "Claude 3 · B-3"
+     "Claude 3 · B-1"
     ],
     "all": true,
     "kind": "order",
@@ -3367,13 +3271,13 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": null,
-      "sign": "2026-12-28T15:07:03Z"
+      "sign": "2026-12-28T15:29:17Z"
      },
      {
-      "who": "Claude 3 · B-3",
-      "at": "2026-12-28T14:52:58Z",
+      "who": "Claude 3 · B-1",
+      "at": "2026-12-28T15:29:29Z",
       "read": null,
-      "sign": "2026-12-28T14:59:58Z"
+      "sign": "2026-12-28T15:29:29Z"
      }
     ]
    },
@@ -3419,7 +3323,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": null,
-      "sign": "2026-12-28T15:07:03Z"
+      "sign": "2026-12-28T15:29:17Z"
      }
     ]
    },
@@ -3484,7 +3388,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:34:23Z",
       "read": null,
-      "sign": "2026-12-28T15:07:03Z"
+      "sign": "2026-12-28T15:29:17Z"
      },
      {
       "who": "Claude 3 · W9",
@@ -3779,9 +3683,9 @@
      },
      {
       "who": "Claude 3 · lead 2",
-      "at": null,
-      "read": null,
-      "sign": null
+      "at": "2026-12-28T15:29:12Z",
+      "read": "2026-12-28T15:28:50Z",
+      "sign": "2026-12-28T15:29:17Z"
      },
      {
       "who": "Gemini · art chat 1",
@@ -3790,6 +3694,74 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-28T15:28:50Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T15:29:12Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [],
+    "all": false,
+    "kind": "pass",
+    "text": "City tool: PASSED our test, ready for Gemini by the guide, Hoshino-ku only",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T15:29:13Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [],
+    "all": false,
+    "kind": "pass",
+    "text": "City tool: PASSED our test, ready for Gemini by the guide, Hoshino-ku only",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T15:29:14Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-28T15:29:29Z",
+    "who": "Claude 3 · B-1",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "City tool",
+    "answers": []
    }
   ]
  }
