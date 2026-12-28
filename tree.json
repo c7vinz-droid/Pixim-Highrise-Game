@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:02:09Z",
+ "updated": "2026-12-28T00:14:16Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T00:02:08Z",
+   "last_seen": "2026-12-28T00:14:15Z",
    "job": "The status page must be right and show the work in real time",
    "branch": "",
    "helpers": 0,
@@ -1508,11 +1508,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T00:02:09Z"
+   "2026-12-28T00:14:16Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6023079aa947",
+ "mark": "dd441f697bd5",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1564,30 +1564,19 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T00:02:09Z",
+  "at": "2026-12-28T00:14:16Z",
   "rows": [
    {
-    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
-    "who": "Claude 1, worker M",
-    "state": "building",
-    "since": "2026-12-27T23:17:41Z",
-    "alive": "2026-12-27T23:17:47Z",
-    "delivered": "2026-12-27T23:17:47Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
-   {
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
     "who": "Claude 3, worker W7",
     "state": "checking",
-    "since": "2026-12-27T23:38:33Z",
-    "alive": "2026-12-27T23:38:33Z",
-    "delivered": "2026-12-27T23:38:07Z",
+    "since": "2026-12-28T00:11:58Z",
+    "alive": "2026-12-28T00:11:58Z",
+    "delivered": "2026-12-28T00:11:55Z",
     "until": null,
     "tools": [
      "City engine",
+     "Game code",
      "Test script"
     ]
    },
@@ -1602,24 +1591,25 @@
     "tools": [
      "City engine"
     ]
+   },
+   {
+    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
+    "who": "Claude 1, worker M",
+    "state": "silent",
+    "since": "2026-12-27T23:17:41Z",
+    "alive": "2026-12-27T23:17:47Z",
+    "delivered": "2026-12-27T23:17:47Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
    }
   ],
   "built": [
    {
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
-    "who": "Claude 1, worker M",
-    "state": "checking",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
     "who": "Claude 3, worker W4, Claude 3, worker W8",
-    "state": "check",
+    "state": "checking",
     "tools": [
      "City engine",
      "Game code",
@@ -1726,6 +1716,16 @@
     "state": "passed",
     "tools": [
      "City engine"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
+    "who": "Claude 3, worker W4, Claude 3, worker W5",
+    "state": "passed",
+    "tools": [
+     "People engine"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1931,8 +1931,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T00:02:09Z",
-  "to_check": 1,
+  "at": "2026-12-28T00:14:16Z",
+  "to_check": 0,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2210,9 +2210,9 @@
     "account": "Claude 3",
     "who": "Claude 3, worker W7",
     "state": "checking",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
     "more": 0,
-    "sign": "2026-12-27T23:38:33Z",
+    "sign": "2026-12-28T00:11:58Z",
     "until": null,
     "helpers": []
    },
