@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:40:39Z",
+ "updated": "2026-12-28T01:43:45Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T01:40:38Z",
+   "last_seen": "2026-12-28T01:43:44Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -1488,7 +1488,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-28T01:12:04Z",
+ "counted": "2026-12-28T01:43:42Z",
  "ages": [
   [
    "Game parts",
@@ -1508,11 +1508,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T01:40:39Z"
+   "2026-12-28T01:43:44Z"
   ]
  ],
  "by": "AUTO",
- "mark": "7523b8f5b4a9",
+ "mark": "b455bd4d1026",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1564,7 +1564,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T01:40:39Z",
+  "at": "2026-12-28T01:43:44Z",
   "rows": [
    {
     "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
@@ -1924,7 +1924,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T01:40:39Z",
+  "at": "2026-12-28T01:43:44Z",
   "to_check": 3,
   "accounts": [
    {
