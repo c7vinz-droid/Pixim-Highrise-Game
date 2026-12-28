@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:57:46Z",
+ "updated": "2026-12-28T05:00:56Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T04:57:45Z",
-   "job": "Cooking on heat: stir while it sizzles, then lift it off at the right moment",
+   "last_seen": "2026-12-28T05:00:55Z",
+   "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T04:46:19Z",
+   "last_seen": "2026-12-28T04:58:02Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T04:46:19Z"
+   "2026-12-28T04:58:02Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T04:57:46Z"
+   "2026-12-28T05:00:55Z"
   ]
  ],
- "by": "HOURLY",
- "mark": "d2546ed292c9",
+ "by": "AUTO",
+ "mark": "a3eebf9a1c4d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T04:57:46Z",
+  "at": "2026-12-28T05:00:55Z",
   "rows": [
    {
     "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
@@ -1606,7 +1606,7 @@
     ]
    },
    {
-    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
+    "job": "A part of the game",
     "who": "Claude 3, worker W5",
     "state": "building",
     "since": "2026-12-28T04:39:35Z",
@@ -1789,7 +1789,7 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-28T04:31:07Z",
+   "read": "2026-12-28T04:59:06Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
@@ -1798,8 +1798,8 @@
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 0,
-    "full": "2026-12-28T09:30:00Z"
+    "used": 1,
+    "full": "2026-12-28T09:50:00Z"
    }
   },
   {
@@ -1970,7 +1970,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T04:57:46Z",
+  "at": "2026-12-28T05:00:55Z",
   "to_check": 0,
   "accounts": [
    {
@@ -1998,7 +1998,7 @@
     "state": "working",
     "job": "Gave out 5 new jobs",
     "more": 0,
-    "sign": "2026-12-28T04:57:13Z",
+    "sign": "2026-12-28T04:57:55Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2180,6 +2180,23 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
+   },
+   {
+    "id": "CLAUDE-C1-B",
+    "account": "Claude 3",
+    "who": "Claude 3, worker B",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2026-12-28T04:59:56Z",
+    "until": null,
+    "helpers": [],
+    "role": "supervisor",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "CLAUDE-C1-C",
@@ -2450,7 +2467,7 @@
     "account": "Claude 3",
     "who": "Claude 3, worker W5",
     "state": "working",
-    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
+    "job": "A part of the game",
     "more": 0,
     "sign": "2026-12-28T04:41:56Z",
     "until": null,
