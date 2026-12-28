@@ -291,7 +291,7 @@
  },
  {
   "id": "classic-pixel",
-  "time": "2026-12-28T02:24:58Z:00Z",
+  "time": "2026-12-28T02:24:00Z",
   "from": "duet",
   "to": "CLAUDE-A1",
   "kind": "photo",
