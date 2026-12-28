@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:43:46Z",
+ "updated": "2026-12-28T05:46:48Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T05:43:45Z",
+   "last_seen": "2026-12-28T05:46:48Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T05:43:09Z",
+   "last_seen": "2026-12-28T05:45:28Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T05:43:09Z"
+   "2026-12-28T05:45:28Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T05:43:45Z"
+   "2026-12-28T05:46:48Z"
   ]
  ],
  "by": "AUTO",
- "mark": "db8f7f9e5afa",
+ "mark": "e90be20d0eec",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T05:43:45Z",
+  "at": "2026-12-28T05:46:48Z",
   "rows": [
    {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
@@ -2045,7 +2045,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T05:43:45Z",
+  "at": "2026-12-28T05:46:48Z",
   "to_check": 4,
   "accounts": [
    {
