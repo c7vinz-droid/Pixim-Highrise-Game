@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:54:21Z",
+ "updated": "2026-12-28T02:59:16Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T02:54:20Z",
-   "job": "Claude 3 works faster: eight workers side by side",
+   "last_seen": "2026-12-28T02:59:16Z",
+   "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T02:54:21Z"
+   "2026-12-28T02:59:16Z"
   ]
  ],
- "by": "HOURLY",
- "mark": "d0290cb27633",
+ "by": "AUTO",
+ "mark": "2d4e5fe7f9c2",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T02:54:21Z",
+  "at": "2026-12-28T02:59:16Z",
   "rows": [
    {
     "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
@@ -1946,7 +1946,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T02:54:21Z",
+  "at": "2026-12-28T02:59:16Z",
   "to_check": 3,
   "accounts": [
    {
@@ -1972,9 +1972,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 1 new job",
+    "job": "Gave out 2 new jobs",
     "more": 0,
-    "sign": "2026-12-28T02:34:24Z",
+    "sign": "2026-12-28T02:55:24Z",
     "until": null,
     "helpers": [],
     "role": "head",
