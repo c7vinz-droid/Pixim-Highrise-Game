@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:26:36Z",
+ "updated": "2026-12-28T16:32:44Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T16:26:33Z",
+   "last_seen": "2026-12-28T16:32:40Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T16:24:02Z",
+   "last_seen": "2026-12-28T16:32:37Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-28T16:08:05Z",
+   "last_seen": "2026-12-28T16:32:38Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1497,11 +1497,11 @@
   ],
   [
    "Builders",
-   "2026-12-28T16:24:02Z"
+   "2026-12-28T16:32:37Z"
   ],
   [
    "Gemini",
-   "2026-12-28T16:19:25Z"
+   "2026-12-28T16:32:38Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T16:26:36Z"
+   "2026-12-28T16:32:44Z"
   ]
  ],
  "by": "AUTO",
- "mark": "cf4b8b4b498d",
+ "mark": "e1c22ba1ab2b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T16:26:36Z",
+  "at": "2026-12-28T16:32:44Z",
   "rows": [],
   "built": [
    {
@@ -1905,7 +1905,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T16:26:36Z",
+  "at": "2026-12-28T16:32:44Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2123,7 +2123,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T16:03:53Z",
+    "sign": "2026-12-28T16:32:39Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2724,69 +2724,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T16:26:36Z",
-  "newest": "2026-12-28T16:24:03Z",
+  "at": "2026-12-28T16:32:44Z",
+  "newest": "2026-12-28T16:32:39Z",
   "rows": [
-   {
-    "at": "2026-12-28T09:57:12Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 3 · lead",
-     "Claude 3 · lead 2"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · lead",
-      "at": "2026-12-28T10:56:12Z",
-      "read": null,
-      "sign": "2026-12-28T16:24:03Z"
-     },
-     {
-      "who": "Claude 3 · lead 2",
-      "at": "2026-12-28T10:09:05Z",
-      "read": "2026-12-28T10:09:06Z",
-      "sign": "2026-12-28T16:03:53Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-28T10:09:05Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Claude 3 · W9"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Interior engine, test result: stable in normal rooms, 1 find blocks Gemini, 4 give wrong rooms",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · W9",
-      "at": null,
-      "read": null,
-      "sign": "2026-12-28T11:41:41Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-28T10:09:06Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-28T10:26:30Z",
     "who": "Claude 3 · lead 2",
@@ -2909,7 +2849,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": "2026-12-28T10:53:13Z",
-      "sign": "2026-12-28T16:03:53Z"
+      "sign": "2026-12-28T16:32:39Z"
      }
     ]
    },
@@ -2936,7 +2876,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": "2026-12-28T10:53:15Z",
-      "sign": "2026-12-28T16:03:53Z"
+      "sign": "2026-12-28T16:32:39Z"
      }
     ]
    },
@@ -2963,7 +2903,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": null,
-      "sign": "2026-12-28T16:03:53Z"
+      "sign": "2026-12-28T16:32:39Z"
      }
     ]
    },
@@ -3009,7 +2949,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": null,
-      "sign": "2026-12-28T16:03:53Z"
+      "sign": "2026-12-28T16:32:39Z"
      }
     ]
    },
@@ -3074,7 +3014,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:34:23Z",
       "read": null,
-      "sign": "2026-12-28T16:03:53Z"
+      "sign": "2026-12-28T16:32:39Z"
      },
      {
       "who": "Claude 3 · W9",
@@ -3371,7 +3311,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T15:29:12Z",
       "read": "2026-12-28T15:28:50Z",
-      "sign": "2026-12-28T16:03:53Z"
+      "sign": "2026-12-28T16:32:39Z"
      },
      {
       "who": "Gemini · art chat 1",
@@ -3705,9 +3645,9 @@
      },
      {
       "who": "Claude 3 · lead 2",
-      "at": null,
+      "at": "2026-12-28T16:32:37Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-28T16:32:39Z"
      },
      {
       "who": "Gemini · art chat 1",
@@ -3742,6 +3682,52 @@
     "text": "Finished, waits for a check",
     "job": null,
     "answers": []
+   },
+   {
+    "at": "2026-12-28T16:32:37Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "First square of a new ward is built, and the biggest gap of the city engine is clear",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T16:32:38Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "First square of a new ward is built, and the biggest gap of the city engine is clear",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T16:32:39Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
