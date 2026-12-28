@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:05:58Z",
+ "updated": "2026-12-28T01:09:01Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T01:05:58Z",
+   "last_seen": "2026-12-28T01:09:00Z",
    "job": "The status page must be right and show the work in real time",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T00:11:57Z",
+   "last_seen": "2026-12-28T01:06:18Z",
    "job": "List of a ward: add and take plants and decoration, every entry is asked first, and 2 more",
    "branch": "",
    "helpers": null,
@@ -1504,7 +1504,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T00:17:23Z"
+   "2026-12-28T01:06:18Z"
   ],
   [
    "Gemini",
@@ -1516,11 +1516,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T01:05:58Z"
+   "2026-12-28T01:09:01Z"
   ]
  ],
  "by": "AUTO",
- "mark": "b6382049fc4d",
+ "mark": "d2b098f0cc35",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1572,7 +1572,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T01:05:58Z",
+  "at": "2026-12-28T01:09:01Z",
   "rows": [
    {
     "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
@@ -1617,8 +1617,8 @@
     "who": "Claude 3, worker W8",
     "state": "building",
     "since": "2026-12-27T23:59:48Z",
-    "alive": "2026-12-28T00:26:20Z",
-    "delivered": "2026-12-28T00:26:16Z",
+    "alive": "2026-12-28T00:53:08Z",
+    "delivered": "2026-12-28T00:53:08Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1964,7 +1964,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T01:05:58Z",
+  "at": "2026-12-28T01:09:01Z",
   "to_check": 0,
   "accounts": [
    {
@@ -2179,7 +2179,7 @@
     "state": "finished",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-28T00:41:56Z",
+    "sign": "2026-12-28T01:06:18Z",
     "until": null,
     "helpers": []
    },
@@ -2256,7 +2256,7 @@
     "state": "working",
     "job": "Traffic lights for cars and people at every crossing of two roads with lanes, real bodies, one clock",
     "more": 0,
-    "sign": "2026-12-28T00:26:20Z",
+    "sign": "2026-12-28T00:53:08Z",
     "until": null,
     "helpers": []
    },
