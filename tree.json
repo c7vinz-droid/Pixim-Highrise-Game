@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:10:40Z",
+ "updated": "2026-12-28T10:28:49Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T10:10:38Z",
+   "last_seen": "2026-12-28T10:28:47Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T10:09:05Z",
+   "last_seen": "2026-12-28T10:26:30Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1489,7 +1489,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-28T09:43:14Z",
+ "counted": "2026-12-28T10:28:46Z",
  "ages": [
   [
    "Game parts",
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T10:09:05Z"
+   "2026-12-28T10:26:30Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T10:10:40Z"
+   "2026-12-28T10:28:49Z"
   ]
  ],
  "by": "AUTO",
- "mark": "dced2aa63798",
+ "mark": "895fa8275593",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T10:10:40Z",
+  "at": "2026-12-28T10:28:49Z",
   "rows": [
    {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
@@ -1942,7 +1942,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T10:10:40Z",
+  "at": "2026-12-28T10:28:49Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2160,7 +2160,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T10:09:06Z",
+    "sign": "2026-12-28T10:26:30Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2761,22 +2761,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T10:10:40Z",
-  "newest": "2026-12-28T10:09:06Z",
+  "at": "2026-12-28T10:28:49Z",
+  "newest": "2026-12-28T10:26:30Z",
   "rows": [
-   {
-    "at": "2026-12-28T05:48:17Z",
-    "who": "Claude 3 · W2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "wip",
-    "text": "Second step pushed, not ready: Chuo-Sky is still unchecked",
-    "job": "Roads go on behind the border",
-    "answers": []
-   },
    {
     "at": "2026-12-28T05:50:33Z",
     "who": "Claude 3 · W3",
@@ -2895,7 +2882,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T06:54:31Z",
       "read": null,
-      "sign": "2026-12-28T10:09:06Z"
+      "sign": "2026-12-28T10:26:30Z"
      },
      {
       "who": "Claude 3 · W9",
@@ -3027,7 +3014,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T07:10:27Z",
       "read": "2026-12-28T07:10:27Z",
-      "sign": "2026-12-28T10:09:06Z"
+      "sign": "2026-12-28T10:26:30Z"
      },
      {
       "who": "Claude 3 · lead",
@@ -3135,7 +3122,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T07:11:39Z",
       "read": null,
-      "sign": "2026-12-28T10:09:06Z"
+      "sign": "2026-12-28T10:26:30Z"
      },
      {
       "who": "Claude 3 · W3",
@@ -3263,7 +3250,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T07:17:03Z",
       "read": "2026-12-28T07:17:03Z",
-      "sign": "2026-12-28T10:09:06Z"
+      "sign": "2026-12-28T10:26:30Z"
      },
      {
       "who": "Claude 3 · W9",
@@ -3315,7 +3302,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T07:17:03Z",
       "read": "2026-12-28T07:17:03Z",
-      "sign": "2026-12-28T10:09:06Z"
+      "sign": "2026-12-28T10:26:30Z"
      },
      {
       "who": "Claude 3 · B-8",
@@ -3397,7 +3384,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T08:16:01Z",
       "read": null,
-      "sign": "2026-12-28T10:09:06Z"
+      "sign": "2026-12-28T10:26:30Z"
      },
      {
       "who": "Claude 3 · W9",
@@ -3471,7 +3458,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T08:16:01Z",
       "read": "2026-12-28T08:16:01Z",
-      "sign": "2026-12-28T10:09:06Z"
+      "sign": "2026-12-28T10:26:30Z"
      },
      {
       "who": "Claude 3 · W9",
@@ -3564,7 +3551,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T08:16:01Z",
       "read": "2026-12-28T08:16:01Z",
-      "sign": "2026-12-28T10:09:06Z"
+      "sign": "2026-12-28T10:26:30Z"
      },
      {
       "who": "Claude 3 · W9",
@@ -3645,7 +3632,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T08:16:01Z",
       "read": "2026-12-28T08:16:01Z",
-      "sign": "2026-12-28T10:09:06Z"
+      "sign": "2026-12-28T10:26:30Z"
      },
      {
       "who": "Claude 3 · W9",
@@ -3886,7 +3873,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T09:56:22Z",
       "read": "2026-12-28T09:56:23Z",
-      "sign": "2026-12-28T10:09:06Z"
+      "sign": "2026-12-28T10:26:30Z"
      }
     ]
    },
@@ -3959,7 +3946,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T10:09:05Z",
       "read": "2026-12-28T10:09:06Z",
-      "sign": "2026-12-28T10:09:06Z"
+      "sign": "2026-12-28T10:26:30Z"
      }
     ]
    },
@@ -3994,6 +3981,19 @@
     "kind": "news",
     "text": "Answers",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T10:26:30Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Interior engine, second round: the guide works, nothing blocks Gemini any more, 5 faults of the first round are still there",
+    "job": "Interior engine, the fourth engine",
     "answers": []
    }
   ]
