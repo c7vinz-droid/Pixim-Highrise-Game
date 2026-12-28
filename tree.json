@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:55:39Z",
+ "updated": "2026-12-28T22:58:46Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T22:55:36Z",
+   "last_seen": "2026-12-28T22:58:44Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T21:43:12Z",
+   "last_seen": "2026-12-28T22:58:17Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-28T22:34:47Z",
+   "last_seen": "2026-12-28T22:56:38Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1288,6 +1288,14 @@
    "kind": "done",
    "issue": 7,
    "text": "Built, waits for a check: parts of the city engine"
+  },
+  {
+   "time": "2026-12-28T22:56:38Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: parts of the city engine"
   }
  ],
  "phases": [
@@ -1481,7 +1489,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-28T22:28:02Z",
+ "counted": "2026-12-28T22:58:42Z",
  "ages": [
   [
    "Game parts",
@@ -1489,23 +1497,23 @@
   ],
   [
    "Builders",
-   "2026-12-28T21:43:12Z"
+   "2026-12-28T22:58:17Z"
   ],
   [
    "Gemini",
-   "2026-12-28T22:53:04Z"
+   "2026-12-28T22:56:38Z"
   ],
   [
    "Log",
-   "2026-12-28T22:09:05Z"
+   "2026-12-28T22:56:38Z"
   ],
   [
    "Working now",
-   "2026-12-28T22:55:39Z"
+   "2026-12-28T22:58:46Z"
   ]
  ],
  "by": "AUTO",
- "mark": "05ef188c2b09",
+ "mark": "9db68fab9205",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T22:55:39Z",
+  "at": "2026-12-28T22:58:46Z",
   "rows": [],
   "built": [
    {
@@ -1896,7 +1904,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T22:55:39Z",
+  "at": "2026-12-28T22:58:46Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2114,7 +2122,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T22:53:04Z",
+    "sign": "2026-12-28T22:58:18Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2259,7 +2267,7 @@
     "state": "waits",
     "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
     "more": 0,
-    "sign": "2026-12-28T07:11:00Z",
+    "sign": "2026-12-28T22:58:15Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2631,7 +2639,7 @@
     "account": "Gemini",
     "who": "Gemini, art chat 1",
     "state": "finished",
-    "job": "Pictures of every ward, not only Hoshino-ku: the picture tool loads a ward once",
+    "job": "City tool, rest: limits hold in the reader too, the ward's stamp counts all folders, a moved lot corner is seen",
     "more": 0,
     "sign": null,
     "until": null,
@@ -2714,29 +2722,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T22:55:39Z",
-  "newest": "2026-12-28T22:53:04Z",
+  "at": "2026-12-28T22:58:46Z",
+  "newest": "2026-12-28T22:58:18Z",
   "rows": [
-   {
-    "at": "2026-12-28T16:01:31Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-28T16:06:44Z",
-      "read": "2026-12-28T16:07:45Z",
-      "sign": "2026-12-28T22:48:01Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-28T16:03:30Z",
     "who": "Claude 3 · B-1",
@@ -2751,37 +2739,13 @@
     "answers": []
    },
    {
-    "at": "2026-12-28T16:03:53Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "City tool: newer base for Gemini, and one small job more",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T16:07:30Z",
+    "at": "2026-12-28T16:06:44Z",
     "who": "Head",
     "ai": "Head",
     "to": [],
-    "all": false,
+    "all": true,
     "kind": "news",
-    "text": "OPEN for Gemini since now: most of the engine work",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T16:07:31Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "OPEN for Gemini since now: most of the engine work",
+    "text": "5 new jobs are on the board",
     "job": null,
     "answers": []
    },
@@ -2848,7 +2812,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T16:32:37Z",
       "read": "2026-12-28T16:53:06Z",
-      "sign": "2026-12-28T22:53:04Z"
+      "sign": "2026-12-28T22:58:18Z"
      },
      {
       "who": "Gemini · art chat 1",
@@ -2971,7 +2935,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T16:53:11Z",
       "read": "2026-12-28T16:53:08Z",
-      "sign": "2026-12-28T22:53:04Z"
+      "sign": "2026-12-28T22:58:18Z"
      },
      {
       "who": "Gemini · art chat 1",
@@ -3163,7 +3127,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T21:14:09Z",
       "read": "2026-12-28T21:43:16Z",
-      "sign": "2026-12-28T22:53:04Z"
+      "sign": "2026-12-28T22:58:18Z"
      }
     ]
    },
@@ -3322,7 +3286,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T21:43:12Z",
       "read": null,
-      "sign": "2026-12-28T22:53:04Z"
+      "sign": "2026-12-28T22:58:18Z"
      }
     ]
    },
@@ -3442,7 +3406,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T22:53:04Z",
       "read": null,
-      "sign": "2026-12-28T22:53:04Z"
+      "sign": "2026-12-28T22:58:18Z"
      }
     ]
    },
@@ -3469,7 +3433,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T22:53:04Z",
       "read": null,
-      "sign": "2026-12-28T22:53:04Z"
+      "sign": "2026-12-28T22:58:18Z"
      }
     ]
    },
@@ -3496,7 +3460,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T22:53:04Z",
       "read": null,
-      "sign": "2026-12-28T22:53:04Z"
+      "sign": "2026-12-28T22:58:18Z"
      }
     ]
    },
@@ -3523,7 +3487,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T22:53:04Z",
       "read": "2026-12-28T22:53:02Z",
-      "sign": "2026-12-28T22:53:04Z"
+      "sign": "2026-12-28T22:58:18Z"
      }
     ]
    },
@@ -3589,7 +3553,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T22:53:04Z",
       "read": null,
-      "sign": "2026-12-28T22:53:04Z"
+      "sign": "2026-12-28T22:58:18Z"
      }
     ]
    },
@@ -3616,6 +3580,45 @@
     "all": false,
     "kind": "news",
     "text": "Check begun by Claude 3 · B-8, who built none of it",
+    "job": "City tool, rest",
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T22:58:15Z",
+    "who": "Claude 3 · B-8",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "City tool, rest",
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T22:58:17Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Gemini · art chat 1"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked by Claude 3 · B-8",
+    "job": "City tool, rest",
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T22:58:18Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Gemini · art chat 1"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked by Claude 3 · B-8",
     "job": "City tool, rest",
     "answers": []
    }
