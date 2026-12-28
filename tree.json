@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:08:00Z",
+ "updated": "2026-12-28T23:11:04Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T23:07:58Z",
+   "last_seen": "2026-12-28T23:11:02Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-28T23:04:49Z",
+   "last_seen": "2026-12-28T23:10:20Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-28T23:07:31Z"
+   "2026-12-28T23:10:20Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T23:08:00Z"
+   "2026-12-28T23:11:04Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a5f5ea992403",
+ "mark": "4136cf5ed4a6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T23:08:00Z",
+  "at": "2026-12-28T23:11:04Z",
   "rows": [],
   "built": [
    {
@@ -1904,7 +1904,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T23:08:00Z",
+  "at": "2026-12-28T23:11:04Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2105,7 +2105,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-28T23:07:31Z",
+    "sign": "2026-12-28T23:10:20Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2722,48 +2722,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T23:08:00Z",
-  "newest": "2026-12-28T23:07:31Z",
+  "at": "2026-12-28T23:11:04Z",
+  "newest": "2026-12-28T23:10:20Z",
   "rows": [
-   {
-    "at": "2026-12-28T16:07:32Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 3 · lead 2"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T16:07:36Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 3 · lead 2"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T16:07:45Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 3 · lead 2"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-28T16:07:57Z",
     "who": "Head",
@@ -2782,11 +2743,11 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T20:11:22Z",
       "read": null,
-      "sign": "2026-12-28T23:07:31Z"
+      "sign": "2026-12-28T23:10:20Z"
      },
      {
       "who": "Claude 3 · lead 2",
-      "at": "2026-12-28T16:32:38Z",
+      "at": "2026-12-28T19:53:25Z",
       "read": "2026-12-28T16:53:06Z",
       "sign": "2026-12-28T22:58:53Z"
      },
@@ -2797,19 +2758,6 @@
       "sign": null
      }
     ]
-   },
-   {
-    "at": "2026-12-28T16:32:38Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "First square of a new ward is built, and the biggest gap of the city engine is clear",
-    "job": null,
-    "answers": []
    },
    {
     "at": "2026-12-28T16:32:39Z",
@@ -2870,7 +2818,7 @@
     "answers": [
      {
       "who": "Claude 3 · lead 2",
-      "at": "2026-12-28T16:53:11Z",
+      "at": "2026-12-28T19:53:25Z",
       "read": "2026-12-28T16:53:08Z",
       "sign": "2026-12-28T22:58:53Z"
      },
@@ -2906,19 +2854,6 @@
     "kind": "news",
     "text": "Answers",
     "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T16:53:11Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Seen, our check is next in line",
-    "job": "City engine",
     "answers": []
    },
    {
@@ -3058,7 +2993,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T21:09:15Z",
       "read": null,
-      "sign": "2026-12-28T23:07:31Z"
+      "sign": "2026-12-28T23:10:20Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3364,7 +3299,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T21:59:33Z",
       "read": null,
-      "sign": "2026-12-28T23:07:31Z"
+      "sign": "2026-12-28T23:10:20Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3391,7 +3326,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T21:59:33Z",
       "read": null,
-      "sign": "2026-12-28T23:07:31Z"
+      "sign": "2026-12-28T23:10:20Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3418,7 +3353,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T21:59:33Z",
       "read": null,
-      "sign": "2026-12-28T23:07:31Z"
+      "sign": "2026-12-28T23:10:20Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3484,7 +3419,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T23:04:56Z",
       "read": null,
-      "sign": "2026-12-28T23:07:31Z"
+      "sign": "2026-12-28T23:10:20Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3626,6 +3561,71 @@
     "all": false,
     "kind": "news",
     "text": "For Gemini: add to ROAD-SET, before step 2",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T23:08:05Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "For ART 2 and CHAT 2: adds to the curve road job. Read both together",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T23:08:33Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "For ART 2 and CHAT 2: adds to the curve road job",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T23:08:45Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "For ART 2 and CHAT 2: one more line for the curve road job",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T23:08:51Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "For ART 2 and CHAT 2: bus stop distance",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T23:10:20Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "For ART 2 and CHAT 2: real Japanese rules for the road decoration",
     "job": null,
     "answers": []
    }
