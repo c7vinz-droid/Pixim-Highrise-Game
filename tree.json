@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:54:50Z",
+ "updated": "2026-12-28T04:57:46Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T04:54:49Z",
-   "job": "The status page shows the new team",
+   "last_seen": "2026-12-28T04:57:45Z",
+   "job": "Cooking on heat: stir while it sizzles, then lift it off at the right moment",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -193,70 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T20:00:55Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Built, waits for a check: city view and animals, a bundle of finished pieces"
-  },
-  {
-   "time": "2026-12-26T20:05:58Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "claim",
-   "issue": 7,
-   "text": "Works on: a bundle of finished pieces, bugs that stop the release"
-  },
-  {
-   "time": "2026-12-26T20:33:35Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Built, waits for a check: picture bugs, one rule for all road crossings"
-  },
-  {
-   "time": "2026-12-26T20:34:31Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "claim",
-   "issue": 7,
-   "text": "Works on: the random player, a bundle of finished pieces"
-  },
-  {
-   "time": "2026-12-26T20:41:14Z",
-   "from": "GOOGLE-CODE-3",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Built, waits for a check: a bundle of finished pieces"
-  },
-  {
-   "time": "2026-12-26T20:43:43Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Built, waits for a check: a bundle of finished pieces"
-  },
-  {
-   "time": "2026-12-26T20:49:05Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: talk bugs"
-  },
-  {
-   "time": "2026-12-26T20:52:52Z",
-   "from": "CLAUDE-A1",
-   "to": "owner",
-   "kind": "check",
-   "issue": 6,
-   "text": "Known faults: 52 fixed in the game, 52 fixed and waiting, 81 open"
-  },
   {
    "time": "2026-12-26T20:57:51Z",
    "from": "GOOGLE-CODE-2",
@@ -1266,6 +1202,38 @@
    "text": "Checked: parts of the city engine"
   },
   {
+   "time": "2026-12-28T03:58:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Portraits get a clean edge without an outline"
+  },
+  {
+   "time": "2026-12-28T04:03:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Stamina instead of running: one skill for running and the bike, less of it when tired"
+  },
+  {
+   "time": "2026-12-28T04:09:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "A person button in the home box opens your own page, with needs and skills"
+  },
+  {
+   "time": "2026-12-28T04:09:30Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "All 148 portraits get the new cut, from the original drawings"
+  },
+  {
    "time": "2026-12-28T04:11:15Z",
    "from": "CLAUDE-C1",
    "to": "CLAUDE-A1",
@@ -1290,12 +1258,44 @@
    "text": "Checked: parts of the city engine"
   },
   {
+   "time": "2026-12-28T04:41:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "The clean logo goes into the menu, the loading screen and the opening"
+  },
+  {
+   "time": "2026-12-28T04:46:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Claude 3 gets a second computer for its test games"
+  },
+  {
    "time": "2026-12-28T04:46:19Z",
    "from": "CLAUDE-C1",
    "to": "CLAUDE-A1",
    "kind": "check",
    "issue": 6,
    "text": "Checked: parts of the city engine"
+  },
+  {
+   "time": "2026-12-28T04:47:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Idle or silent workers get their next job without anybody asking"
+  },
+  {
+   "time": "2026-12-28T04:51:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Cooking on heat: stir while it sizzles, then lift it off at the right moment"
   }
  ],
  "phases": [
@@ -1505,15 +1505,15 @@
   ],
   [
    "Log",
-   "2026-12-28T04:46:19Z"
+   "2026-12-28T04:51:00Z"
   ],
   [
    "Working now",
-   "2026-12-28T04:54:50Z"
+   "2026-12-28T04:57:46Z"
   ]
  ],
- "by": "AUTO",
- "mark": "9eeca9c33e88",
+ "by": "HOURLY",
+ "mark": "d2546ed292c9",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,21 +1565,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T04:54:50Z",
+  "at": "2026-12-28T04:57:46Z",
   "rows": [
-   {
-    "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
-    "who": "Claude 3, worker W15",
-    "state": "checking",
-    "since": "2026-12-28T04:46:36Z",
-    "alive": "2026-12-28T04:46:36Z",
-    "delivered": "2026-12-28T03:32:15Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
    {
     "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
     "who": "Claude 3, worker W16",
@@ -1619,7 +1606,7 @@
     ]
    },
    {
-    "job": "A part of the game",
+    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
     "who": "Claude 3, worker W5",
     "state": "building",
     "since": "2026-12-28T04:39:35Z",
@@ -1635,7 +1622,7 @@
     "who": "Claude 3, worker W8",
     "state": "building",
     "since": "2026-12-28T03:47:12Z",
-    "alive": "2026-12-28T04:52:36Z",
+    "alive": "2026-12-28T04:54:55Z",
     "delivered": "2026-12-28T01:11:45Z",
     "until": null,
     "tools": [
@@ -1662,17 +1649,6 @@
    {
     "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
     "who": "Claude 3, worker W5",
-    "state": "checking",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
-    "who": "Claude 3, worker W2",
     "state": "checking",
     "tools": [
      "City engine",
@@ -1779,6 +1755,16 @@
     "state": "passed",
     "tools": [
      "City engine"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
+    "who": "Claude 3, worker W4, Claude 3, worker W5",
+    "state": "passed",
+    "tools": [
+     "People engine"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1984,7 +1970,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T04:54:50Z",
+  "at": "2026-12-28T04:57:46Z",
   "to_check": 0,
   "accounts": [
    {
@@ -2010,9 +1996,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 1 new job",
+    "job": "Gave out 5 new jobs",
     "more": 0,
-    "sign": "2026-12-28T04:51:32Z",
+    "sign": "2026-12-28T04:57:13Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2368,21 +2354,18 @@
     "id": "CLAUDE-C1-W15",
     "account": "Claude 3",
     "who": "Claude 3, worker W15",
-    "state": "checking",
-    "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-28T04:46:36Z",
+    "sign": "2026-12-28T04:56:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-28T04:46:36Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable"
+    "why": null
    },
    {
     "id": "CLAUDE-C1-W16",
@@ -2467,7 +2450,7 @@
     "account": "Claude 3",
     "who": "Claude 3, worker W5",
     "state": "working",
-    "job": "A part of the game",
+    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
     "more": 0,
     "sign": "2026-12-28T04:41:56Z",
     "until": null,
@@ -2526,7 +2509,7 @@
     "state": "working",
     "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
     "more": 0,
-    "sign": "2026-12-28T04:52:36Z",
+    "sign": "2026-12-28T04:54:55Z",
     "until": null,
     "helpers": [],
     "role": "worker",
