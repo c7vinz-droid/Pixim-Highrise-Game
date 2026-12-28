@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:07:02Z",
+ "updated": "2026-12-28T05:10:09Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T05:07:01Z",
+   "last_seen": "2026-12-28T05:10:08Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T05:04:26Z",
+   "last_seen": "2026-12-28T05:08:45Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1489,7 +1489,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-28T04:39:33Z",
+ "counted": "2026-12-28T05:10:05Z",
  "ages": [
   [
    "Game parts",
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T05:04:26Z"
+   "2026-12-28T05:08:45Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T05:07:02Z"
+   "2026-12-28T05:10:09Z"
   ]
  ],
  "by": "AUTO",
- "mark": "9ac9cf82fb19",
+ "mark": "fa058b7bd283",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,15 +1565,15 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T05:07:02Z",
+  "at": "2026-12-28T05:10:09Z",
   "rows": [
    {
     "job": "The placing rule reads the table: signs by the road's function, rails, bollards, mirrors by sight line, lamps in dark spots; flat signs made by script",
     "who": "Claude 3, worker B, helper 1",
     "state": "building",
     "since": "2026-12-28T05:01:49Z",
-    "alive": "2026-12-28T05:03:04Z",
-    "delivered": null,
+    "alive": "2026-12-28T05:07:04Z",
+    "delivered": "2026-12-28T05:07:01Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1584,7 +1584,7 @@
     "who": "Claude 3, worker B, helper 2",
     "state": "building",
     "since": "2026-12-28T05:02:21Z",
-    "alive": "2026-12-28T05:03:19Z",
+    "alive": "2026-12-28T05:09:07Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1596,7 +1596,7 @@
     "who": "Claude 3, worker B, helper 3",
     "state": "building",
     "since": "2026-12-28T05:01:56Z",
-    "alive": "2026-12-28T05:03:02Z",
+    "alive": "2026-12-28T05:08:12Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1633,8 +1633,8 @@
     "who": "Claude 3, worker B, helper 6",
     "state": "building",
     "since": "2026-12-28T05:01:47Z",
-    "alive": "2026-12-28T05:06:55Z",
-    "delivered": "2026-12-28T05:04:35Z",
+    "alive": "2026-12-28T05:08:19Z",
+    "delivered": "2026-12-28T05:07:59Z",
     "until": null,
     "tools": [
      "Test script"
@@ -1658,7 +1658,7 @@
     "who": "Claude 3, worker B, helper 8",
     "state": "building",
     "since": "2026-12-28T05:02:08Z",
-    "alive": "2026-12-28T05:03:25Z",
+    "alive": "2026-12-28T05:10:04Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1745,7 +1745,7 @@
     "who": "Claude 3, worker W8",
     "state": "building",
     "since": "2026-12-28T03:47:12Z",
-    "alive": "2026-12-28T04:54:55Z",
+    "alive": "2026-12-28T05:08:26Z",
     "delivered": "2026-12-28T01:11:45Z",
     "until": null,
     "tools": [
@@ -2093,7 +2093,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T05:07:02Z",
+  "at": "2026-12-28T05:10:09Z",
   "to_check": 0,
   "accounts": [
    {
@@ -2121,7 +2121,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-28T05:04:47Z",
+    "sign": "2026-12-28T05:09:04Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2660,7 +2660,7 @@
     "state": "working",
     "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
     "more": 0,
-    "sign": "2026-12-28T04:54:55Z",
+    "sign": "2026-12-28T05:08:26Z",
     "until": null,
     "helpers": [],
     "role": "worker",
