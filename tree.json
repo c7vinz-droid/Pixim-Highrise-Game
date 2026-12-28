@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:20:38Z",
+ "updated": "2026-12-28T03:23:40Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T03:20:37Z",
+   "last_seen": "2026-12-28T03:23:40Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -1517,11 +1517,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T03:20:38Z"
+   "2026-12-28T03:23:40Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6006136e4cd8",
+ "mark": "5eb60de0cc57",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1573,7 +1573,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T03:20:38Z",
+  "at": "2026-12-28T03:23:40Z",
   "rows": [
    {
     "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
@@ -1592,7 +1592,7 @@
     "who": "Claude 3, worker W4",
     "state": "building",
     "since": "2026-12-28T02:38:33Z",
-    "alive": "2026-12-28T03:19:56Z",
+    "alive": "2026-12-28T03:20:46Z",
     "delivered": "2026-12-28T03:19:53Z",
     "until": null,
     "tools": [
@@ -1617,8 +1617,8 @@
     "who": "Claude 3, worker W9",
     "state": "building",
     "since": "2026-12-28T00:41:44Z",
-    "alive": "2026-12-28T03:02:23Z",
-    "delivered": "2026-12-28T02:37:40Z",
+    "alive": "2026-12-28T03:21:22Z",
+    "delivered": "2026-12-28T03:21:17Z",
     "until": null,
     "tools": [
      "Build mode",
@@ -1954,7 +1954,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T03:20:38Z",
+  "at": "2026-12-28T03:23:40Z",
   "to_check": 3,
   "accounts": [
    {
@@ -1982,7 +1982,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-28T03:20:16Z",
+    "sign": "2026-12-28T03:20:52Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2384,7 +2384,7 @@
     "state": "working",
     "job": "What keeps last night's city out of the game: shut street, stair that holds you, lot nobody reaches, lot in walls for sale, car that can't come home; causes mended by rule, no bake of its own",
     "more": 0,
-    "sign": "2026-12-28T03:19:56Z",
+    "sign": "2026-12-28T03:20:46Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2482,7 +2482,7 @@
     "state": "working",
     "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
     "more": 0,
-    "sign": "2026-12-28T03:02:23Z",
+    "sign": "2026-12-28T03:21:22Z",
     "until": null,
     "helpers": [],
     "role": "worker",
