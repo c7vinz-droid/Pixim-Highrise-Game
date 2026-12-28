@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:05:24Z",
+ "updated": "2026-12-28T03:08:27Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T03:05:23Z",
+   "last_seen": "2026-12-28T03:08:26Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -32,7 +32,7 @@
    "account": "Claude 1",
    "name": "Claude 1, builder 2",
    "state": "working",
-   "last_seen": "2026-12-28T00:17:23Z",
+   "last_seen": "2026-12-28T03:06:09Z",
    "job": "Joined into the game: parts of the behavior engine",
    "branch": "",
    "helpers": null,
@@ -123,12 +123,12 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T03:02:23Z",
+   "last_seen": "2026-12-28T03:07:04Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
    "reserve": 0,
-   "job_at": "2026-12-28T01:53:51Z",
+   "job_at": "2026-12-28T03:07:04Z",
    "helper_jobs": null
   },
   {
@@ -1296,6 +1296,14 @@
    "kind": "order",
    "issue": 6,
    "text": "Claude 3 works faster: eight workers side by side"
+  },
+  {
+   "time": "2026-12-28T03:07:04Z",
+   "from": "CLAUDE-C1",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 6,
+   "text": "Checked: parts of the city engine"
   }
  ],
  "phases": [
@@ -1497,7 +1505,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T03:02:23Z"
+   "2026-12-28T03:07:04Z"
   ],
   [
    "Gemini",
@@ -1505,15 +1513,15 @@
   ],
   [
    "Log",
-   "2026-12-28T02:32:00Z"
+   "2026-12-28T03:07:04Z"
   ],
   [
    "Working now",
-   "2026-12-28T03:05:24Z"
+   "2026-12-28T03:08:27Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e2e8b8861a6a",
+ "mark": "be281f0c37da",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1573,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T03:05:24Z",
+  "at": "2026-12-28T03:08:27Z",
   "rows": [
    {
     "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
@@ -1597,8 +1605,8 @@
     "who": "Claude 3, worker W5",
     "state": "building",
     "since": "2026-12-28T02:38:37Z",
-    "alive": "2026-12-28T02:42:39Z",
-    "delivered": "2026-12-27T22:43:23Z",
+    "alive": "2026-12-28T03:06:18Z",
+    "delivered": "2026-12-28T03:06:09Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1946,7 +1954,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T03:05:24Z",
+  "at": "2026-12-28T03:08:27Z",
   "to_check": 3,
   "accounts": [
    {
@@ -1972,9 +1980,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 4 new jobs",
+    "job": "Cancelled: 4 jobs",
     "more": 0,
-    "sign": "2026-12-28T03:05:03Z",
+    "sign": "2026-12-28T03:06:38Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2396,7 +2404,7 @@
     "state": "working",
     "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
     "more": 0,
-    "sign": "2026-12-28T02:42:39Z",
+    "sign": "2026-12-28T03:06:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
