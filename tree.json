@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:48:02Z",
+ "updated": "2026-12-28T03:51:05Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T03:48:01Z",
+   "last_seen": "2026-12-28T03:51:04Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -1517,11 +1517,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T03:48:02Z"
+   "2026-12-28T03:51:05Z"
   ]
  ],
  "by": "AUTO",
- "mark": "43e0f1e0a306",
+ "mark": "09fdf75d0b3a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1573,7 +1573,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T03:48:02Z",
+  "at": "2026-12-28T03:51:05Z",
   "rows": [
    {
     "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
@@ -1605,8 +1605,8 @@
     "who": "Claude 3, worker W5",
     "state": "building",
     "since": "2026-12-28T02:38:37Z",
-    "alive": "2026-12-28T03:37:44Z",
-    "delivered": "2026-12-28T03:37:42Z",
+    "alive": "2026-12-28T03:48:06Z",
+    "delivered": "2026-12-28T03:48:04Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1967,7 +1967,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T03:48:02Z",
+  "at": "2026-12-28T03:51:05Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2429,7 +2429,7 @@
     "state": "working",
     "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
     "more": 0,
-    "sign": "2026-12-28T03:37:44Z",
+    "sign": "2026-12-28T03:48:06Z",
     "until": null,
     "helpers": [],
     "role": "worker",
