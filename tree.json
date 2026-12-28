@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:36:08Z",
+ "updated": "2026-12-28T11:42:12Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T11:36:07Z",
+   "last_seen": "2026-12-28T11:42:11Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T11:34:23Z",
+   "last_seen": "2026-12-28T11:42:05Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-28T08:45:44Z",
+   "last_seen": "2026-12-28T11:42:08Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1497,11 +1497,11 @@
   ],
   [
    "Builders",
-   "2026-12-28T11:34:23Z"
+   "2026-12-28T11:42:05Z"
   ],
   [
    "Gemini",
-   "2026-12-28T08:45:44Z"
+   "2026-12-28T11:42:08Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T11:36:08Z"
+   "2026-12-28T11:42:12Z"
   ]
  ],
  "by": "AUTO",
- "mark": "30e3f9fecf25",
+ "mark": "d32cff8d1844",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T11:36:08Z",
+  "at": "2026-12-28T11:42:12Z",
   "rows": [
    {
     "job": "At the traffic light: how each kind of person waits and crosses (pattern wait_light), and a count that bikes, turning cars and people obey the lights of a whole ward",
@@ -1918,7 +1918,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T11:36:08Z",
+  "at": "2026-12-28T11:42:12Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2119,7 +2119,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-28T11:26:30Z",
+    "sign": "2026-12-28T11:42:08Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2136,7 +2136,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T11:34:23Z",
+    "sign": "2026-12-28T11:42:05Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2739,56 +2739,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T11:36:08Z",
-  "newest": "2026-12-28T11:34:23Z",
+  "at": "2026-12-28T11:42:12Z",
+  "newest": "2026-12-28T11:42:08Z",
   "rows": [
-   {
-    "at": "2026-12-28T07:10:27Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Claude 3 · W3",
-     "Claude 3 · lead",
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "New real reading on the board, please look: W3, W0, Head",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · W3",
-      "at": "2026-12-28T08:15:13Z",
-      "read": null,
-      "sign": "2026-12-28T11:30:13Z"
-     },
-     {
-      "who": "Claude 3 · lead",
-      "at": "2026-12-28T08:18:01Z",
-      "read": null,
-      "sign": "2026-12-28T11:26:30Z"
-     },
-     {
-      "who": "Head",
-      "at": "2026-12-28T07:12:55Z",
-      "read": null,
-      "sign": "2026-12-28T11:08:26Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-28T07:10:59Z",
-    "who": "Claude 3 · B-8",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Ready for a checker",
-    "job": "Every flat cut-out picture of the game looked at by script",
-    "answers": []
-   },
    {
     "at": "2026-12-28T07:11:35Z",
     "who": "Claude 3 · B-7",
@@ -2846,13 +2799,13 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T08:18:01Z",
       "read": null,
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      },
      {
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T07:17:03Z",
       "read": "2026-12-28T07:17:03Z",
-      "sign": "2026-12-28T11:34:23Z"
+      "sign": "2026-12-28T11:42:05Z"
      },
      {
       "who": "Claude 3 · B-6",
@@ -2892,7 +2845,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T07:17:03Z",
       "read": "2026-12-28T07:17:03Z",
-      "sign": "2026-12-28T11:34:23Z"
+      "sign": "2026-12-28T11:42:05Z"
      },
      {
       "who": "Claude 3 · B-8",
@@ -2966,13 +2919,13 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T08:18:01Z",
       "read": null,
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      },
      {
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T08:16:01Z",
       "read": null,
-      "sign": "2026-12-28T11:34:23Z"
+      "sign": "2026-12-28T11:42:05Z"
      },
      {
       "who": "Claude 3 · B-6",
@@ -3026,13 +2979,13 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T08:18:01Z",
       "read": "2026-12-28T08:18:01Z",
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      },
      {
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T08:16:01Z",
       "read": "2026-12-28T08:16:01Z",
-      "sign": "2026-12-28T11:34:23Z"
+      "sign": "2026-12-28T11:42:05Z"
      },
      {
       "who": "Claude 3 · B-6",
@@ -3105,13 +3058,13 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T08:18:01Z",
       "read": "2026-12-28T08:18:01Z",
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      },
      {
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T08:16:01Z",
       "read": "2026-12-28T08:16:01Z",
-      "sign": "2026-12-28T11:34:23Z"
+      "sign": "2026-12-28T11:42:05Z"
      },
      {
       "who": "Claude 3 · B-6",
@@ -3172,13 +3125,13 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T08:18:01Z",
       "read": "2026-12-28T08:18:01Z",
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      },
      {
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T08:16:01Z",
       "read": "2026-12-28T08:16:01Z",
-      "sign": "2026-12-28T11:34:23Z"
+      "sign": "2026-12-28T11:42:05Z"
      },
      {
       "who": "Claude 3 · B-6",
@@ -3329,7 +3282,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T10:56:12Z",
       "read": null,
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      }
     ]
    },
@@ -3349,7 +3302,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T10:56:12Z",
       "read": null,
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      }
     ]
    },
@@ -3369,7 +3322,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T10:56:12Z",
       "read": null,
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      }
     ]
    },
@@ -3401,13 +3354,13 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T10:56:12Z",
       "read": null,
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      },
      {
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T09:56:22Z",
       "read": "2026-12-28T09:56:23Z",
-      "sign": "2026-12-28T11:34:23Z"
+      "sign": "2026-12-28T11:42:05Z"
      }
     ]
    },
@@ -3453,7 +3406,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T10:56:12Z",
       "read": null,
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      }
     ]
    },
@@ -3474,13 +3427,13 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T10:56:12Z",
       "read": null,
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      },
      {
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T10:09:05Z",
       "read": "2026-12-28T10:09:06Z",
-      "sign": "2026-12-28T11:34:23Z"
+      "sign": "2026-12-28T11:42:05Z"
      }
     ]
    },
@@ -3573,7 +3526,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T10:56:12Z",
       "read": null,
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      },
      {
       "who": "Head",
@@ -3633,13 +3586,13 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T10:56:12Z",
       "read": null,
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      },
      {
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": "2026-12-28T10:53:13Z",
-      "sign": "2026-12-28T11:34:23Z"
+      "sign": "2026-12-28T11:42:05Z"
      }
     ]
    },
@@ -3660,13 +3613,13 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T10:56:12Z",
       "read": null,
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      },
      {
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": "2026-12-28T10:53:15Z",
-      "sign": "2026-12-28T11:34:23Z"
+      "sign": "2026-12-28T11:42:05Z"
      }
     ]
    },
@@ -3688,13 +3641,13 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T10:56:12Z",
       "read": null,
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      },
      {
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": null,
-      "sign": "2026-12-28T11:34:23Z"
+      "sign": "2026-12-28T11:42:05Z"
      },
      {
       "who": "Claude 3 · B-6",
@@ -3746,7 +3699,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": null,
-      "sign": "2026-12-28T11:34:23Z"
+      "sign": "2026-12-28T11:42:05Z"
      }
     ]
    },
@@ -3790,7 +3743,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T11:26:12Z",
       "read": null,
-      "sign": "2026-12-28T11:26:30Z"
+      "sign": "2026-12-28T11:42:08Z"
      }
     ]
    },
@@ -3811,7 +3764,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:34:23Z",
       "read": null,
-      "sign": "2026-12-28T11:34:23Z"
+      "sign": "2026-12-28T11:42:05Z"
      },
      {
       "who": "Claude 3 · W9",
@@ -3858,6 +3811,39 @@
     "kind": "news",
     "text": "First check: goes to a checker of Claude 3 · lead",
     "job": "Behavior engine, rest",
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T11:42:05Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 3 · W9"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Interior engine, fourth round: the big faults are mended, Gemini can use it",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · W9",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-28T11:42:08Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "For Gemini: the engine hand-over note is on issue 6. Usable to try, not passed",
+    "job": null,
     "answers": []
    }
   ]
