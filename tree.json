@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:48:14Z",
+ "updated": "2026-12-28T21:54:21Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T21:48:12Z",
+   "last_seen": "2026-12-28T21:54:18Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-28T21:31:20Z",
+   "last_seen": "2026-12-28T21:53:30Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-28T21:44:35Z"
+   "2026-12-28T21:53:30Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T21:48:14Z"
+   "2026-12-28T21:54:21Z"
   ]
  ],
  "by": "AUTO",
- "mark": "68467e9199ae",
+ "mark": "e45f89566d9d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T21:48:14Z",
+  "at": "2026-12-28T21:54:21Z",
   "rows": [],
   "built": [
    {
@@ -1714,16 +1714,16 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-28T21:42:48Z",
+   "read": "2026-12-28T21:52:36Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 50,
+    "used": 51,
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 48,
+    "used": 51,
     "full": "2026-12-29T00:50:00Z"
    }
   },
@@ -1904,7 +1904,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T21:48:14Z",
+  "at": "2026-12-28T21:54:21Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2122,7 +2122,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T21:43:16Z",
+    "sign": "2026-12-28T21:52:45Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2722,7 +2722,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T21:48:14Z",
+  "at": "2026-12-28T21:54:21Z",
   "newest": "2026-12-28T21:46:29Z",
   "rows": [
    {
@@ -3027,7 +3027,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T16:32:37Z",
       "read": "2026-12-28T16:53:06Z",
-      "sign": "2026-12-28T21:43:16Z"
+      "sign": "2026-12-28T21:52:45Z"
      },
      {
       "who": "Gemini · art chat 1",
@@ -3150,7 +3150,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T16:53:11Z",
       "read": "2026-12-28T16:53:08Z",
-      "sign": "2026-12-28T21:43:16Z"
+      "sign": "2026-12-28T21:52:45Z"
      },
      {
       "who": "Gemini · art chat 1",
@@ -3342,7 +3342,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T21:14:09Z",
       "read": "2026-12-28T21:43:16Z",
-      "sign": "2026-12-28T21:43:16Z"
+      "sign": "2026-12-28T21:52:45Z"
      }
     ]
    },
@@ -3501,7 +3501,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T21:43:12Z",
       "read": null,
-      "sign": "2026-12-28T21:43:16Z"
+      "sign": "2026-12-28T21:52:45Z"
      }
     ]
    },
@@ -3621,7 +3621,7 @@
       "who": "Claude 3 · lead 2",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-28T21:52:45Z"
      }
     ]
    }
