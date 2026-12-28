@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:04:47Z",
+ "updated": "2026-12-28T02:07:50Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T02:04:46Z",
+   "last_seen": "2026-12-28T02:07:49Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T02:04:47Z"
+   "2026-12-28T02:07:49Z"
   ]
  ],
  "by": "AUTO",
- "mark": "b354498911d2",
+ "mark": "2324e01cea38",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T02:04:47Z",
+  "at": "2026-12-28T02:07:49Z",
   "rows": [
    {
     "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
@@ -1728,7 +1728,7 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-28T00:36:24Z",
+   "read": "2026-12-28T02:00:25Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
@@ -1738,7 +1738,7 @@
    },
    "five": {
     "used": 0,
-    "full": "2026-12-28T05:30:00Z"
+    "full": "2026-12-28T07:00:00Z"
    }
   },
   {
@@ -1909,7 +1909,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T02:04:47Z",
+  "at": "2026-12-28T02:07:49Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2111,7 +2111,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-28T00:40:31Z",
+    "sign": "2026-12-28T02:04:56Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2417,7 +2417,7 @@
     "state": "waits",
     "job": "Traffic lights for cars and people at every crossing of two roads with lanes, real bodies, one clock",
     "more": 0,
-    "sign": "2026-12-28T01:11:45Z",
+    "sign": "2026-12-28T02:07:02Z",
     "until": null,
     "helpers": [],
     "role": "worker",
