@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:35:52Z",
+ "updated": "2026-12-28T07:38:55Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T07:35:48Z",
+   "last_seen": "2026-12-28T07:38:53Z",
    "job": "Claude 3 works without a pause, with up to eight workers at once",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T07:35:50Z"
+   "2026-12-28T07:38:55Z"
   ]
  ],
  "by": "AUTO",
- "mark": "11b36d4ec3af",
+ "mark": "bc3d61a6189e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T07:35:50Z",
+  "at": "2026-12-28T07:38:55Z",
   "rows": [
    {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
@@ -1608,8 +1608,8 @@
     "who": "Claude 3, worker W9",
     "state": "building",
     "since": "2026-12-28T00:41:44Z",
-    "alive": "2026-12-28T07:19:54Z",
-    "delivered": "2026-12-28T07:19:39Z",
+    "alive": "2026-12-28T07:36:27Z",
+    "delivered": "2026-12-28T07:36:27Z",
     "until": null,
     "tools": [
      "Build mode",
@@ -1944,7 +1944,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T07:35:50Z",
+  "at": "2026-12-28T07:38:55Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2660,7 +2660,7 @@
     "state": "working",
     "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
     "more": 0,
-    "sign": "2026-12-28T07:19:54Z",
+    "sign": "2026-12-28T07:36:27Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2761,7 +2761,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T07:35:52Z",
+  "at": "2026-12-28T07:38:55Z",
   "newest": "2026-12-28T07:32:07Z",
   "rows": [
    {
@@ -3250,7 +3250,7 @@
       "who": "Claude 3 · W9",
       "at": null,
       "read": null,
-      "sign": "2026-12-28T07:19:54Z"
+      "sign": "2026-12-28T07:36:27Z"
      },
      {
       "who": "Claude 3 · B-2",
@@ -3423,7 +3423,7 @@
       "who": "Claude 3 · W9",
       "at": null,
       "read": null,
-      "sign": "2026-12-28T07:19:54Z"
+      "sign": "2026-12-28T07:36:27Z"
      },
      {
       "who": "Claude 3 · B-2",
@@ -3930,7 +3930,7 @@
       "who": "Claude 3 · W9",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-28T07:36:27Z"
      },
      {
       "who": "Claude 3 · B-2",
