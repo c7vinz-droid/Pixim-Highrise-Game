@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:09:01Z",
+ "updated": "2026-12-28T01:12:07Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T01:09:00Z",
+   "last_seen": "2026-12-28T01:12:06Z",
    "job": "The status page must be right and show the work in real time",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T01:06:18Z",
+   "last_seen": "2026-12-28T01:11:57Z",
    "job": "List of a ward: add and take plants and decoration, every entry is asked first, and 2 more",
    "branch": "",
    "helpers": null,
@@ -1496,7 +1496,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-28T00:41:32Z",
+ "counted": "2026-12-28T01:12:04Z",
  "ages": [
   [
    "Game parts",
@@ -1504,7 +1504,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T01:06:18Z"
+   "2026-12-28T01:11:57Z"
   ],
   [
    "Gemini",
@@ -1516,11 +1516,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T01:09:01Z"
+   "2026-12-28T01:12:07Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d2b098f0cc35",
+ "mark": "ec2f8256f4f7",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1572,7 +1572,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T01:09:01Z",
+  "at": "2026-12-28T01:12:07Z",
   "rows": [
    {
     "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
@@ -1613,18 +1613,6 @@
     ]
    },
    {
-    "job": "Traffic lights for cars and people at every crossing of two roads with lanes, real bodies, one clock",
-    "who": "Claude 3, worker W8",
-    "state": "building",
-    "since": "2026-12-27T23:59:48Z",
-    "alive": "2026-12-28T00:53:08Z",
-    "delivered": "2026-12-28T00:53:08Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
-   {
     "job": "A part of the game",
     "who": "Claude 3, worker W9",
     "state": "building",
@@ -1643,6 +1631,18 @@
     "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
     "who": "Claude 3, worker W4, Claude 3, worker W8",
     "state": "checking",
+    "tools": [
+     "City engine",
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Traffic lights for cars and people at every crossing of two roads with lanes, real bodies, one clock",
+    "who": "Claude 3, worker W8",
+    "state": "check",
     "tools": [
      "City engine",
      "Game code",
@@ -1749,16 +1749,6 @@
     "state": "passed",
     "tools": [
      "City engine"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
-    "who": "Claude 3, worker W4, Claude 3, worker W5",
-    "state": "passed",
-    "tools": [
-     "People engine"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1964,8 +1954,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T01:09:01Z",
-  "to_check": 0,
+  "at": "2026-12-28T01:12:07Z",
+  "to_check": 1,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2253,10 +2243,10 @@
     "id": "CLAUDE-C1-W8",
     "account": "Claude 3",
     "who": "Claude 3, worker W8",
-    "state": "working",
+    "state": "waits",
     "job": "Traffic lights for cars and people at every crossing of two roads with lanes, real bodies, one clock",
-    "more": 0,
-    "sign": "2026-12-28T00:53:08Z",
+    "more": 1,
+    "sign": "2026-12-28T01:11:45Z",
     "until": null,
     "helpers": []
    },
