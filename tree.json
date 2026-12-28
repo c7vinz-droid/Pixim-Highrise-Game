@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:45:00Z",
+ "updated": "2026-12-28T03:48:02Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T03:44:59Z",
+   "last_seen": "2026-12-28T03:48:01Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T03:43:41Z",
+   "last_seen": "2026-12-28T03:47:23Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1505,7 +1505,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T03:43:41Z"
+   "2026-12-28T03:47:23Z"
   ],
   [
    "Gemini",
@@ -1517,11 +1517,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T03:45:00Z"
+   "2026-12-28T03:48:02Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f455a0810489",
+ "mark": "43e0f1e0a306",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1573,7 +1573,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T03:45:00Z",
+  "at": "2026-12-28T03:48:02Z",
   "rows": [
    {
     "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
@@ -1592,8 +1592,8 @@
     "who": "Claude 3, worker W4",
     "state": "building",
     "since": "2026-12-28T02:38:33Z",
-    "alive": "2026-12-28T03:36:03Z",
-    "delivered": "2026-12-28T03:19:53Z",
+    "alive": "2026-12-28T03:45:16Z",
+    "delivered": "2026-12-28T03:45:14Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1613,12 +1613,26 @@
     ]
    },
    {
+    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
+    "who": "Claude 3, worker W8",
+    "state": "building",
+    "since": "2026-12-28T03:47:12Z",
+    "alive": "2026-12-28T03:47:19Z",
+    "delivered": "2026-12-28T01:11:45Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
     "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
     "who": "Claude 3, worker W9",
     "state": "building",
     "since": "2026-12-28T00:41:44Z",
-    "alive": "2026-12-28T03:27:14Z",
-    "delivered": "2026-12-28T03:21:17Z",
+    "alive": "2026-12-28T03:45:11Z",
+    "delivered": "2026-12-28T03:45:07Z",
     "until": null,
     "tools": [
      "Build mode",
@@ -1953,7 +1967,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T03:45:00Z",
+  "at": "2026-12-28T03:48:02Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2154,7 +2168,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-28T03:27:33Z",
+    "sign": "2026-12-28T03:47:08Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2395,7 +2409,7 @@
     "state": "working",
     "job": "What keeps last night's city out of the game: shut street, stair that holds you, lot nobody reaches, lot in walls for sale, car that can't come home; causes mended by rule, no bake of its own",
     "more": 0,
-    "sign": "2026-12-28T03:36:03Z",
+    "sign": "2026-12-28T03:45:16Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2469,19 +2483,19 @@
     "id": "CLAUDE-C1-W8",
     "account": "Claude 3",
     "who": "Claude 3, worker W8",
-    "state": "waits",
-    "job": "Traffic lights for cars and people at every crossing of two roads with lanes, real bodies, one clock",
+    "state": "working",
+    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
     "more": 0,
-    "sign": "2026-12-28T02:38:32Z",
+    "sign": "2026-12-28T03:47:19Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-28T03:47:12Z",
     "engine": "City engine",
     "tools": [
      "City engine",
-     "Game code",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2493,7 +2507,7 @@
     "state": "working",
     "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
     "more": 0,
-    "sign": "2026-12-28T03:27:14Z",
+    "sign": "2026-12-28T03:45:11Z",
     "until": null,
     "helpers": [],
     "role": "worker",
