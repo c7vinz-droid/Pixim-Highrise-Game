@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:17:43Z",
+ "updated": "2026-12-28T01:20:16Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T01:17:41Z",
+   "last_seen": "2026-12-28T01:20:15Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -1508,11 +1508,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T01:17:43Z"
+   "2026-12-28T01:20:16Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "46257667437d",
+ "mark": "112e29a9b6a6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1564,7 +1564,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T01:17:43Z",
+  "at": "2026-12-28T01:20:16Z",
   "rows": [
    {
     "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
@@ -1924,7 +1924,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T01:17:43Z",
+  "at": "2026-12-28T01:20:16Z",
   "to_check": 3,
   "accounts": [
    {
