@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:22:21Z",
+ "updated": "2026-12-28T05:25:24Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T05:22:20Z",
+   "last_seen": "2026-12-28T05:25:23Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T05:18:33Z",
+   "last_seen": "2026-12-28T05:23:57Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T05:18:33Z"
+   "2026-12-28T05:23:57Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T05:22:21Z"
+   "2026-12-28T05:25:24Z"
   ]
  ],
  "by": "AUTO",
- "mark": "0c0d5985579f",
+ "mark": "a78720a2704b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T05:22:21Z",
+  "at": "2026-12-28T05:25:24Z",
   "rows": [
    {
     "job": "The placing rule reads the table: signs by the road's function, rails, bollards, mirrors by sight line, lamps in dark spots; flat signs made by script",
@@ -1584,7 +1584,7 @@
     "who": "Claude 3, worker B, helper 2",
     "state": "building",
     "since": "2026-12-28T05:02:21Z",
-    "alive": "2026-12-28T05:16:35Z",
+    "alive": "2026-12-28T05:24:19Z",
     "delivered": "2026-12-28T05:16:09Z",
     "until": null,
     "tools": [
@@ -1621,8 +1621,8 @@
     "who": "Claude 3, worker B, helper 5",
     "state": "building",
     "since": "2026-12-28T05:01:52Z",
-    "alive": "2026-12-28T05:05:02Z",
-    "delivered": null,
+    "alive": "2026-12-28T05:22:55Z",
+    "delivered": "2026-12-28T05:22:52Z",
     "until": null,
     "tools": [
      "People engine"
@@ -1745,7 +1745,7 @@
     "who": "Claude 3, worker W8",
     "state": "building",
     "since": "2026-12-28T03:47:12Z",
-    "alive": "2026-12-28T05:08:26Z",
+    "alive": "2026-12-28T05:22:58Z",
     "delivered": "2026-12-28T01:11:45Z",
     "until": null,
     "tools": [
@@ -2093,7 +2093,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T05:22:21Z",
+  "at": "2026-12-28T05:25:24Z",
   "to_check": 0,
   "accounts": [
    {
@@ -2660,7 +2660,7 @@
     "state": "working",
     "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
     "more": 0,
-    "sign": "2026-12-28T05:08:26Z",
+    "sign": "2026-12-28T05:22:58Z",
     "until": null,
     "helpers": [],
     "role": "worker",
