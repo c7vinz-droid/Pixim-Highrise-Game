@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>Pixim Bridge framework status</title>
-<meta name="claude:search" content="A live status page for the Pixim Highrise game team, drawn as a glowing tree. The owner is at the top, then the director, the head, GitHub, and the Claude and Gemini accounts with their builders and helpers. Light runs along the branches when orders and work move. Below are the log with photos, the progress count and open choices. Dark, made for a phone.">
+<meta name="claude:search" content="A live status page for the Pixim Highrise game team, drawn as a glowing tree. The owner is at the top, then the director, the head, GitHub, and the Claude and Gemini accounts with their supervisors and workers. Light runs along the branches when orders and work move. Below are the log with photos, the progress count and open choices. Dark, made for a phone.">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0d1420;--panel:#151f30;--line:#2c3a52;--ink:#eef3fb;--dim:#9fb0c9;--down:#ffd27a;--up:#6fe3d0;--rest:#5b6b86;--bad:#ff8f7d}
@@ -20,7 +20,6 @@ h1{font-size:30px;line-height:1.05;margin:4px 0 6px;font-weight:700}h2{font-size
 .n.resting i,.n.waits i,.n.finished i,.n.none i,.n.limit i,.n.unknown i{box-shadow:0 0 0 4px var(--bg);background:var(--bg);border:3px solid var(--rest)}.n.limit i{border-color:var(--bad)}
 .n.off{opacity:.6}.n strong{font-weight:700;margin-inline-end:8px}.n em{font-style:normal;font-size:13px;color:var(--dim)}.n.working em,.n.testing em,.n.checking em{color:var(--up)}.n.limit em{color:var(--bad)}
 .n p{margin:2px 0 0;font-size:14px;color:#c9d5e8;overflow-wrap:anywhere}.n .more{display:none;font-size:14px;color:var(--dim)}.n.on .more{display:block}
-.h{display:flex;gap:5px;align-items:center;margin-top:5px;font-size:13px;color:var(--dim)}.h u{width:9px;height:9px;border-radius:50%;background:var(--up);animation:b 2.4s infinite;text-decoration:none}.h u:nth-child(2){animation-delay:.5s}.h u:nth-child(3){animation-delay:1s}@keyframes b{50%{opacity:.25}}
 path{fill:none;stroke-linecap:round;stroke-linejoin:round}.w{stroke:#33445f;stroke-width:3}.w.off{stroke:#222e42;stroke-dasharray:2 8}
 .f{stroke-width:3.5;stroke-dasharray:16 1000}.f.dn{stroke:var(--down)}.f.upp{stroke:var(--up)}
 #spark{filter:drop-shadow(0 0 7px #fff)}
@@ -40,10 +39,10 @@ ul.wait{padding-inline-start:20px;margin:0}a{color:var(--up)}.top{display:flex;g
 .tk{display:grid;gap:12px}@media(min-width:760px){.tk{grid-template-columns:repeat(3,minmax(0,1fr))}.wk{grid-template-columns:repeat(2,minmax(0,1fr))}}.tk>div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px}.tk p{margin:8px 0 0;font-size:14px}
 .mt{position:relative;height:10px;border-radius:5px;background:#22304a;margin-top:4px}.mt div{height:100%;border-radius:5px;background:var(--up)}.mt.full div{background:var(--bad)}.mt i{position:absolute;top:-3px;width:2px;height:16px;background:var(--ink)}
 .warn{color:var(--down);font-weight:700}details{margin:10px 0}summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--up)}summary:before{content:"+";width:22px;font-size:20px}details[open] summary:before{content:"\2212"}
-.n.fold{display:none}
+.n.fold{display:none}h3{font-size:17px;margin:0}.hd.ai{margin:20px 0 2px;padding-top:12px;border-top:1px solid var(--line)}.wk .idle:before{background:var(--bg);border:3px solid var(--rest)}.wk .idle em{color:var(--dim)}
 #faults .ft{width:100%;border-collapse:collapse;font-size:15px;margin:0 0 6px;font-variant-numeric:tabular-nums}.ft th{font-weight:400;font-size:13px;color:var(--dim)}.ft th,.ft td{padding:7px 4px;border-bottom:1px solid #1f2b3f;text-align:right;width:21%}.ft th:first-child,.ft td:first-child{text-align:start;width:auto}.ft .z{color:var(--dim)}.ft .r{color:var(--bad);font-weight:700}.ft .y{color:var(--down);font-weight:700}.ft .g{color:var(--up)}.wk .red:before{background:var(--bad)}
 #ages .oldnews{color:var(--down)}.old{border:1px solid var(--down);border-radius:12px;padding:10px 14px;margin:10px 0;color:var(--ink,#fff)}.old a{color:var(--down)}
-@media(prefers-reduced-motion:reduce){.h u{animation:none}.f,#spark{display:none}}
+@media(prefers-reduced-motion:reduce){.f,#spark{display:none}}
 </style></head><body><main>
 <h1>Pixim Bridge framework status</h1><div class="top"><div class="dim" id="upd" aria-live="polite">Loading the team…</div><button class="btn" id="re" aria-label="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 3v5h-5"/></svg><span id="ret">Refresh</span></button></div><div class="dim" id="ages"></div>
 <section id="work" hidden></section>
@@ -68,7 +67,8 @@ const day=(t,now)=>{const x=new Date(t);return (x.toDateString()===new Date(now)
 const since=(t,now)=>t?'not known since '+day(t,now):'not known, no sign yet';
 function view(C,now){const SAY={working:'working',checking:'checking',waits:'waiting for a check',finished:'finished',none:'no job right now'},n=(k,w)=>k+(k===1?' agent ':' agents ')+w;
  const rows=(C?.agents||[]).map(a=>{const test=a.until&&new Date(a.until)>now,known=test||(a.sign&&now-new Date(a.sign)<=SIGN),st=known?(a.state==='testing'&&!test?'working':a.state):'unknown';
-  return {id:a.id,account:a.account,who:a.who,sign:a.sign,state:st,known:!!known,busy:/^(working|testing|checking)$/.test(st),title:known&&a.job?a.job+(a.more?', and '+a.more+' more':''):a.who,says:!known?since(a.sign,now):st==='testing'?'long test until '+day(a.until,now):SAY[st],helpers:known?a.helpers||[]:[]}});
+  return {id:a.id,account:a.account,who:a.who,sign:a.sign,state:st,known:!!known,busy:/^(working|testing|checking)$/.test(st),title:known&&a.job?a.job+(a.more?', and '+a.more+' more':''):a.who,says:!known?since(a.sign,now):st==='testing'?'long test until '+day(a.until,now):a.role==='supervisor'&&st==='none'?'awake':SAY[st],helpers:a.helpers||[],
+   role:a.role||(a.id==='CLAUDE-A1'?'head':'worker'),holds:/^(working|testing|checking)$/.test(a.state),job:a.job,more:a.more||0,since:a.since,engine:a.engine,tools:a.tools,tokens:a.tokens,why:a.why}}).sort((a,b)=>(b.role==='supervisor')-(a.role==='supervisor'));
  const accounts=(C?.accounts||[]).map(c=>{const r=rows.filter(x=>x.account===c.name),w=r.filter(x=>x.busy).length,q=r.filter(x=>x.state==='waits').length,k=r.filter(x=>x.known).length,rest=c.rests&&new Date(c.rests)>now;
   return {name:c.name,working:w,waits:q,known:k,state:w?'working':rest?'limit':k?'resting':'unknown',says:w||q?[w?n(w,'working'):'',q?(w?q+' waiting for a check':n(q,'waiting for a check')):''].filter(Boolean).join(', '):rest?'resting until '+day(c.rests,now):k?n(k,'without a job'):since(r.map(x=>x.sign).filter(Boolean).sort().pop(),now)}});
  return {rows,accounts}}
@@ -97,17 +97,33 @@ function faultHtml(F){const n=k=>F.engines.reduce((s,e)=>s+e[k],0),c=(v,k)=>`<td
  +`<details><summary>All ${F.engines.length} groups</summary><table class="ft"><thead><tr><th scope="col">Group</th><th scope="col">Red</th><th scope="col">Yellow</th><th scope="col">Green</th></tr></thead><tbody>${F.engines.map(e=>`<tr><td>${esc(e.engine)}</td>${c(e.red,'r')}${c(e.yellow,'y')}${c(e.green,'g')}</tr>`).join('')}</tbody></table>
 <p class="dim">Red stops a release. Yellow is allowed for now. Green is fine.${F.unread?` ${F.unread} ${F.unread===1?'line':'lines'} could not be read.`:''}</p></details>`}
 function faults(){const F=D.faults,e=$('faults');e.hidden=!F?.engines?.length;const o=e.querySelector('details')?.open;e.innerHTML=e.hidden?'':faultHtml(F);if(o)e.querySelector('details').open=true}
+// The team as the order board shows it (plan/team.md, 28 Dec): director, head, then each AI with its supervisor on top. Nobody signed in = the page says so. Builders beside the head have no supervisor, so no row.
+const neat=j=>String(j).replace(/[;,] one worker with \d+ helpers/,'').replace(/\b\w+_\w+\b ?/g,'').replace(/^(.{110}\S*)\s.*$/,'$1…');
+const mio=x=>x>=1e6?(x/1e6).toFixed(1)+' million tokens':Math.round(x/1e3)+' thousand tokens';
+function team(){const now=Date.now(),R=view(D.crew,now).rows,A=(D.crew?.accounts||[]).map(a=>a.name),NR=D.now?.rows||[],hd=R.find(r=>r.id==='CLAUDE-A1');
+ const li=(c,t,e,p)=>`<li class="${c}"><strong>${esc(t)}</strong><em>${esc(e)}</em><p>${p}</p></li>`,sg=r=>r.sign?'last sign '+wd(r.sign)+', '+go(r.sign):'no sign yet';
+ const C=r=>r.known?/^(working|testing)$/.test(r.state)?(r.state==='testing'?'testing':'building'):/^(checking|waits)$/.test(r.state)?'checking':r.role==='supervisor'?'building':'idle':'silent';
+ const man=r=>{const o=NR.find(x=>x.who===r.who&&x.job===r.job)||{},since_=r.since||o.since,tl=r.tools||o.tools||[],en=r.engine||tl.find(t=>/ (engine|mode)$/.test(t)),rest=tl.filter(t=>t!==en),me=esc(r.short);
+  if(r.role==='supervisor')return li(C(r),'Supervisor',r.says,(r.holds?esc(neat(r.job))+'<br>':'')+me+' · '+sg(r));
+  if(!r.holds)return li(C(r),r.job&&r.known?neat(r.job):r.short,r.says,(r.job&&r.known?me+' · ':'')+(r.tokens!=null?mio(r.tokens)+' · ':'')+sg(r));
+  return li(C(r),neat(r.job)+(r.more?', and '+r.more+' more':''),r.says,me+' · '+sg(r)+'<br>'+[en?esc(en):'',since_?'since '+wd(since_):'',r.tokens!=null?mio(r.tokens):'tokens not counted yet'].filter(Boolean).join(' · ')+(rest.length?'<br>'+(rest.length>1?'Tools':'Tool')+': '+esc(rest.join(', ')):''))};
+ const block=a=>{const all=R.filter(r=>r.account===a&&r.role!=='head').map(r=>({...r,short:r.who.replace(a+', ','').replace(/^lead$/,'main chat').replace(/^./,c=>c.toUpperCase())}));if(!all.some(r=>r.sign||r.holds)&&!D.crew.accounts.find(x=>x.name===a)?.rests)return '';
+  const own=hd?.account===a,boss=all.filter(r=>r.role==='supervisor'),men=all.filter(r=>r.role!=='supervisor'),on=men.filter(r=>r.holds||(r.known&&r.state!=='finished')),off=men.filter(r=>!on.includes(r)),k=men.filter(r=>r.busy).length,x=D.crew.accounts.find(x=>x.name===a),rest=x?.rests&&new Date(x.rests)>now;
+  on.sort((p,q)=>(q.busy-p.busy)||(q.holds-p.holds));
+  const help=men.flatMap(r=>r.helpers.map(j=>li('idle',neat(j),'a helper finishes this','For '+esc(r.short.toLowerCase()))));
+  return `<div class="hd ai"><h3>${esc(a)}</h3><span class="dim">${rest?'resting until '+wd(x.rests):k?k+(own?k===1?' builder':' builders':k===1?' worker':' workers')+' with a job':'nobody with a job'}</span></div><ul class="wk">`
+  +(own?'':boss.length?boss.map(man).join(''):li('idle','No supervisor yet','','None has signed in on the job board'))+on.map(man).join('')+help.join('')+'</ul>'
+  +(off.length?`<details><summary>${off.length} ${own?'builder':'worker'}${off.length===1?'':'s'} without a job or news</summary><ul class="wk">${off.map(man).join('')}</ul></details>`:'')};
+ return `<div class="hd"><h2>Working now</h2></div><ul class="wk">${li('idle','Director','',esc(D.director||NAME.duet[1]))}${hd?li(C(hd),'Head',hd.says,(hd.known&&hd.job?esc(neat(hd.job))+'<br>':'')+sg(hd)):''}</ul>`+A.map(block).join('')}
 // Who works now and the tokens: all of it comes out of the order board by script, see status_now.py. Nothing readable = it says so.
 function work(){const n=D.now,k=D.tokens,e=$('work');e.hidden=!n;if(!n)return;const open=[...e.querySelectorAll('details')].map(d=>d.open);
- const ok=r=>Date.now()-new Date(r.alive)<=SIGN||(r.until&&new Date(r.until)>Date.now()),S=r=>!ok(r)?since(r.alive,Date.now()):r.until&&new Date(r.until)>Date.now()?'long test until '+wd(r.until):r.state==='checking'?'checking':'working';
- const row=r=>`<li class="${ok(r)?r.state==='checking'?'checking':'building':'silent'}"><strong>${esc(r.job)}</strong><em>${esc(S(r))}</em><p>${esc(r.who)} · last sign ${wd(r.alive)}, ${go(r.alive)}<br>${r.delivered?'Last delivery '+wd(r.delivered)+', '+go(r.delivered):'Nothing delivered yet'}${tool(r)}</p></li>`;
  const age=(t,w)=>`<span class="${stale(t)?'warn':'dim'}">${stale(t)?w:'Read '+wd(t)+', '+ago(t)}</span>`;
  const meter=(l,q,s)=>{if(!q)return `<p>${l}: <b>not readable</b></p>`;const over=q.full&&new Date(q.full)<=Date.now();if(q.used==null||over)return `<p>${l}: <b>began again</b>${q.full?' at '+wd(q.full):''}, not read yet</p>`;
   return `<p>${l}: <b>${q.used} % used</b>${q.full?', full again '+wd(q.full):''}</p><div class="mt ${q.used>=s?'full':''}"><div style="width:${Math.min(100,q.used)}%"></div><i style="left:${+s}%"></i></div>`};
- const mio=x=>x>=1e6?(x/1e6).toFixed(1)+' million tokens':Math.round(x/1e3)+' thousand tokens',B={check:'waits for a check',checking:'being checked',passed:'passed',joined:'in the game'};
- const per=[['fresh_helper','with a fresh helper'],['long_chat','in a long chat']].map(([i,w])=>[D.per_order?.[i],w]).filter(([q])=>q?.orders).map(([q,w])=>`<p class="dim">Middle order ${w}: ${+q.middle_million} million tokens, ${q.orders} counted</p>`).join('');
- e.innerHTML=`<div class="hd"><h2>Jobs in work: ${n.rows.filter(ok).length}</h2></div><ul class="wk">${n.rows.map(row).join('')||'<li>Nobody holds an order right now.</li>'}</ul>`
- +(n.built.length?`<details><summary>Finished orders and their tokens (${n.built.length})</summary><ul class="wk">${n.built.map(r=>`<li class="${/^check/.test(r.state)?'wait':''}"><strong>${esc(r.job)}</strong><em>${B[r.state]||''}</em><p>${esc(r.who)} · ${r.tokens!=null?mio(r.tokens):'tokens '+esc(r.why)}${tool(r)}</p></li>`).join('')}</ul>${per}</details>`:'')
+ const B={check:'waits for a check',checking:'being checked',passed:'passed',joined:'in the game'};
+ const per=[['fresh_helper','by a fresh agent'],['long_chat','in a long chat']].map(([i,w])=>[D.per_order?.[i],w]).filter(([q])=>q?.orders).map(([q,w])=>`<p class="dim">Middle order ${w}: ${+q.middle_million} million tokens, ${q.orders} counted</p>`).join('');
+ e.innerHTML=team()
+ +(n.built.length?`<details><summary>Finished orders and their tokens (${n.built.length})</summary><ul class="wk">${n.built.map(r=>`<li class="${/^check/.test(r.state)?'wait':''}"><strong>${esc(neat(r.job))}</strong><em>${B[r.state]||''}</em><p>${esc(r.who)} · ${r.tokens!=null?mio(r.tokens):'tokens '+esc(r.why)}${tool(r)}</p></li>`).join('')}</ul>${per}</details>`:'')
  +(k?`<div class="hd"><h2>Tokens</h2><span class="dim">White line = where it stops</span></div><div class="tk">${k.map(a=>`<div><strong>${esc(a.ai)}</strong>${a.stopped?' <span class="warn">stopped, its tokens are used up</span>':''}${a.read?meter('Week',a.week,a.stop_at)+meter('5 hours',a.five,a.stop_at):'<p><b>Not readable</b></p>'}<p>${a.read?age(a.read,'Old reading, '+wd(a.read)+', '+ago(a.read)):''}${a.rests&&new Date(a.rests)>Date.now()?(a.read?'<br>':'')+'Rests until '+wd(a.rests):''}<br><span class="dim">Stops at ${+a.stop_at} %</span></p></div>`).join('')}</div>`:'');
  [...e.querySelectorAll('details')].forEach((d,i)=>d.open=!!open[i])}
 let rest=false;
@@ -118,12 +134,11 @@ function build(){
  V=view(D.crew,Date.now());const a1=V.rows.find(r=>r.id==='CLAUDE-A1')||{state:'unknown',says:since(null)};
  add('CLAUDE-A1','duet',{d:0,...a1,id:'CLAUDE-A1',job:a1.title&&a1.title!==a1.who?a1.title:NAME['CLAUDE-A1'][1]});add('github','CLAUDE-A1',{d:0,state:'working',big:1});
  V.accounts.forEach((a,i)=>{const c=AC[i%4];COL[a.name]=c;NAME[a.name]=[a.name,''];add(a.name,'github',{d:1,big:1,state:a.state,says:a.says});
-  V.rows.filter(r=>r.account===a.name).forEach(r=>{const id=r.id==='CLAUDE-A1'?'head-row':r.id;COL[id]=c;NAME[id]=[r.title,''];if(id!=='head-row')LOGN[id]=r.who;add(id,a.name,{d:2,...r,id})})});
+  V.rows.filter(r=>r.account===a.name).forEach(r=>{const id=r.id==='CLAUDE-A1'?'head-row':r.id;COL[id]=c;NAME[id]=[neat(r.title),''];if(id!=='head-row')LOGN[id]=r.who;add(id,a.name,{d:2,...r,id})})});
  $('tree').innerHTML='<svg aria-hidden="true"><g id="g"></g><circle id="spark" r="7" fill="#fff" opacity="0"></circle></svg>'+seen.map(id=>{const n=N[id],m=NAME[id]||[id,''];
-  const s=n.says||'',h=n.helpers?.length?`<div class="h">${'<u></u>'.repeat(Math.min(n.helpers.length,6))}<span>${n.helpers.length} ${n.helpers.length===1?'helper':'helpers'}</span></div>`:'';
+  const s=n.says||'';
   const under=n.d===2?`<p>${n.title!==n.who?esc(n.who)+(n.sign?' · ':''):''}${n.sign?'last sign '+go(n.sign):''}</p>`:id==='CLAUDE-A1'?`<p>${esc(n.job)}${n.sign?'<br>Last sign '+go(n.sign):''}</p>`:n.job||m[1]?`<p>${esc(n.job||m[1])}</p>`:'';
-  const ex=n.helpers?.length?['Helpers now:',...n.helpers.map(j=>'• '+j)]:[];
-  return `<button class="n ${n.state} ${n.big?'big':''}" style="--d:${n.d};--c:${COL[id]}" data-id="${esc(id)}"><i></i><strong>${esc(m[0])}</strong><em>${esc(s)}</em>${under}${h}${ex.length?`<span class="more">${ex.map(esc).join('<br>')}</span>`:''}</button>`}).join('');
+  return `<button class="n ${n.state} ${n.big?'big':''}" style="--d:${n.d};--c:${COL[id]}" data-id="${esc(id)}"><i></i><strong>${esc(m[0])}</strong><em>${esc(s)}</em>${under}</button>`}).join('');
  document.querySelectorAll('.n').forEach(b=>b.onclick=()=>{b.classList.toggle('on');draw()});
  const k=D.counts,wk=V.rows.filter(r=>r.busy),gem=wk.filter(r=>r.account==='Gemini').length;
  $('nums').innerHTML=[[wk.length-gem,'Claude agents working'],[gem,'Gemini agents working'],[D.crew?.to_check??'?','jobs waiting for a check'],[(k.passed+k.check+k.back)+' / '+C5.reduce((s,x)=>s+(k[x[0]]||0),0),'game parts built']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
