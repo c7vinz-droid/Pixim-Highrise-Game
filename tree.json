@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:38:03Z",
+ "updated": "2026-12-28T02:41:06Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T02:38:02Z",
+   "last_seen": "2026-12-28T02:41:05Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T01:54:41Z",
+   "last_seen": "2026-12-28T02:40:42Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T01:54:41Z"
+   "2026-12-28T02:40:42Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T02:38:03Z"
+   "2026-12-28T02:41:06Z"
   ]
  ],
  "by": "AUTO",
- "mark": "356da36ce086",
+ "mark": "fa5be32a2df0",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,15 +1565,52 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T02:38:03Z",
+  "at": "2026-12-28T02:41:06Z",
   "rows": [
+   {
+    "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
+    "who": "Claude 3, worker W2",
+    "state": "building",
+    "since": "2026-12-28T02:38:46Z",
+    "alive": "2026-12-28T02:38:46Z",
+    "delivered": "2026-12-28T01:15:14Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "What keeps last night's city out of the game: shut street, stair that holds you, lot nobody reaches, lot in walls for sale, car that can't come home; causes mended by rule, no bake of its own",
+    "who": "Claude 3, worker W4",
+    "state": "building",
+    "since": "2026-12-28T02:38:33Z",
+    "alive": "2026-12-28T02:38:33Z",
+    "delivered": "2026-12-27T22:30:38Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
+    "who": "Claude 3, worker W5",
+    "state": "building",
+    "since": "2026-12-28T02:38:37Z",
+    "alive": "2026-12-28T02:38:37Z",
+    "delivered": "2026-12-27T22:43:23Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
    {
     "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
     "who": "Claude 3, worker W9",
     "state": "building",
     "since": "2026-12-28T00:41:44Z",
-    "alive": "2026-12-28T02:02:49Z",
-    "delivered": "2026-12-28T02:02:11Z",
+    "alive": "2026-12-28T02:37:40Z",
+    "delivered": "2026-12-28T02:37:40Z",
     "until": null,
     "tools": [
      "Build mode",
@@ -1728,7 +1765,7 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-28T02:00:25Z",
+   "read": "2026-12-28T02:35:59Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
@@ -1738,7 +1775,7 @@
    },
    "five": {
     "used": 0,
-    "full": "2026-12-28T07:00:00Z"
+    "full": "2026-12-28T07:30:00Z"
    }
   },
   {
@@ -1909,7 +1946,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T02:38:03Z",
+  "at": "2026-12-28T02:41:06Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2111,7 +2148,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-28T02:37:54Z",
+    "sign": "2026-12-28T02:38:30Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2298,22 +2335,20 @@
     "id": "CLAUDE-C1-W2",
     "account": "Claude 3",
     "who": "Claude 3, worker W2",
-    "state": "waits",
-    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
+    "state": "working",
+    "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
     "more": 0,
-    "sign": "2026-12-28T01:15:14Z",
+    "sign": "2026-12-28T02:38:46Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-28T02:38:46Z",
     "engine": "City engine",
     "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
+     "Test script"
     ],
     "tokens": null,
-    "why": "not readable"
+    "why": "not counted"
    },
    {
     "id": "CLAUDE-C1-W3",
@@ -2338,39 +2373,40 @@
     "id": "CLAUDE-C1-W4",
     "account": "Claude 3",
     "who": "Claude 3, worker W4",
-    "state": "finished",
-    "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
+    "state": "working",
+    "job": "What keeps last night's city out of the game: shut street, stair that holds you, lot nobody reaches, lot in walls for sale, car that can't come home; causes mended by rule, no bake of its own",
     "more": 0,
-    "sign": "2026-12-27T22:41:32Z",
+    "sign": "2026-12-28T02:38:33Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "People engine",
+    "since": "2026-12-28T02:38:33Z",
+    "engine": "City engine",
     "tools": [
-     "People engine"
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
-    "why": "not readable"
+    "why": "not counted"
    },
    {
     "id": "CLAUDE-C1-W5",
     "account": "Claude 3",
     "who": "Claude 3, worker W5",
-    "state": "finished",
-    "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
+    "state": "working",
+    "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
     "more": 0,
-    "sign": "2026-12-27T22:43:23Z",
+    "sign": "2026-12-28T02:38:37Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "People engine",
+    "since": "2026-12-28T02:38:37Z",
+    "engine": "City engine",
     "tools": [
-     "People engine"
+     "City engine"
     ],
     "tokens": null,
-    "why": "not readable"
+    "why": "not counted"
    },
    {
     "id": "CLAUDE-C1-W6",
@@ -2417,7 +2453,7 @@
     "state": "waits",
     "job": "Traffic lights for cars and people at every crossing of two roads with lanes, real bodies, one clock",
     "more": 0,
-    "sign": "2026-12-28T02:07:02Z",
+    "sign": "2026-12-28T02:38:32Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2438,7 +2474,7 @@
     "state": "working",
     "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
     "more": 0,
-    "sign": "2026-12-28T02:02:49Z",
+    "sign": "2026-12-28T02:37:40Z",
     "until": null,
     "helpers": [],
     "role": "worker",
