@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:03:58Z",
+ "updated": "2026-12-28T05:07:02Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T05:03:57Z",
+   "last_seen": "2026-12-28T05:07:01Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T05:02:39Z",
+   "last_seen": "2026-12-28T05:04:26Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T05:02:39Z"
+   "2026-12-28T05:04:26Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T05:03:58Z"
+   "2026-12-28T05:07:02Z"
   ]
  ],
  "by": "AUTO",
- "mark": "4dd9b7fd051f",
+ "mark": "9ac9cf82fb19",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T05:03:58Z",
+  "at": "2026-12-28T05:07:02Z",
   "rows": [
    {
     "job": "The placing rule reads the table: signs by the road's function, rails, bollards, mirrors by sight line, lamps in dark spots; flat signs made by script",
@@ -1621,7 +1621,7 @@
     "who": "Claude 3, worker B, helper 5",
     "state": "building",
     "since": "2026-12-28T05:01:52Z",
-    "alive": "2026-12-28T05:03:10Z",
+    "alive": "2026-12-28T05:05:02Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1633,8 +1633,8 @@
     "who": "Claude 3, worker B, helper 6",
     "state": "building",
     "since": "2026-12-28T05:01:47Z",
-    "alive": "2026-12-28T05:03:14Z",
-    "delivered": null,
+    "alive": "2026-12-28T05:06:55Z",
+    "delivered": "2026-12-28T05:04:35Z",
     "until": null,
     "tools": [
      "Test script"
@@ -1645,7 +1645,7 @@
     "who": "Claude 3, worker B, helper 7",
     "state": "building",
     "since": "2026-12-28T05:01:59Z",
-    "alive": "2026-12-28T05:02:12Z",
+    "alive": "2026-12-28T05:05:22Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1663,6 +1663,18 @@
     "until": null,
     "tools": [
      "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "Clean logo everywhere it is shown: menu, loading screen, opening; soft shadow by the game, mipmaps; picture of menu and loading screen before it joins",
+    "who": "Claude 3, worker W15",
+    "state": "building",
+    "since": "2026-12-28T05:04:09Z",
+    "alive": "2026-12-28T05:04:09Z",
+    "delivered": "2026-12-28T04:56:10Z",
+    "until": null,
+    "tools": [
      "Game code"
     ]
    },
@@ -1692,11 +1704,23 @@
     ]
    },
    {
+    "job": "A part of the game",
+    "who": "Claude 3, worker W3",
+    "state": "building",
+    "since": "2026-12-28T05:04:06Z",
+    "alive": "2026-12-28T05:04:06Z",
+    "delivered": "2026-12-28T01:17:36Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
+   {
     "job": "What keeps last night's city out of the game: shut street, stair that holds you, lot nobody reaches, lot in walls for sale, car that can't come home; causes mended by rule, no bake of its own",
     "who": "Claude 3, worker W4",
     "state": "building",
     "since": "2026-12-28T02:38:33Z",
-    "alive": "2026-12-28T05:01:09Z",
+    "alive": "2026-12-28T05:05:46Z",
     "delivered": "2026-12-28T05:00:48Z",
     "until": null,
     "tools": [
@@ -2069,7 +2093,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T05:03:58Z",
+  "at": "2026-12-28T05:07:02Z",
   "to_check": 0,
   "accounts": [
    {
@@ -2095,9 +2119,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 5 new jobs",
+    "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-28T04:57:55Z",
+    "sign": "2026-12-28T05:04:47Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2479,18 +2503,20 @@
     "id": "CLAUDE-C1-W15",
     "account": "Claude 3",
     "who": "Claude 3, worker W15",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "Clean logo everywhere it is shown: menu, loading screen, opening; soft shadow by the game, mipmaps; picture of menu and loading screen before it joins",
     "more": 0,
-    "sign": "2026-12-28T04:56:10Z",
+    "sign": "2026-12-28T05:04:09Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-28T05:04:09Z",
     "engine": null,
-    "tools": null,
+    "tools": [
+     "Game code"
+    ],
     "tokens": null,
-    "why": null
+    "why": "not counted"
    },
    {
     "id": "CLAUDE-C1-W16",
@@ -2535,20 +2561,20 @@
     "id": "CLAUDE-C1-W3",
     "account": "Claude 3",
     "who": "Claude 3, worker W3",
-    "state": "finished",
-    "job": "One list of faults for the whole game, green yellow red",
+    "state": "working",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-28T04:49:02Z",
+    "sign": "2026-12-28T05:04:06Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
+    "since": "2026-12-28T05:04:06Z",
+    "engine": "City engine",
     "tools": [
-     "Test script"
+     "City engine"
     ],
     "tokens": null,
-    "why": "not readable"
+    "why": "not counted"
    },
    {
     "id": "CLAUDE-C1-W4",
@@ -2557,7 +2583,7 @@
     "state": "working",
     "job": "What keeps last night's city out of the game: shut street, stair that holds you, lot nobody reaches, lot in walls for sale, car that can't come home; causes mended by rule, no bake of its own",
     "more": 0,
-    "sign": "2026-12-28T05:01:09Z",
+    "sign": "2026-12-28T05:05:46Z",
     "until": null,
     "helpers": [],
     "role": "worker",
