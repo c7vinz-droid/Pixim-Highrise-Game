@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:25:24Z",
+ "updated": "2026-12-28T05:28:28Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T05:25:23Z",
+   "last_seen": "2026-12-28T05:28:27Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T05:23:57Z",
+   "last_seen": "2026-12-28T05:26:44Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T05:23:57Z"
+   "2026-12-28T05:26:44Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T05:25:24Z"
+   "2026-12-28T05:28:27Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a78720a2704b",
+ "mark": "7ff005de537a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,15 +1565,15 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T05:25:24Z",
+  "at": "2026-12-28T05:28:27Z",
   "rows": [
    {
     "job": "The placing rule reads the table: signs by the road's function, rails, bollards, mirrors by sight line, lamps in dark spots; flat signs made by script",
     "who": "Claude 3, worker B, helper 1",
     "state": "building",
     "since": "2026-12-28T05:01:49Z",
-    "alive": "2026-12-28T05:21:03Z",
-    "delivered": "2026-12-28T05:07:01Z",
+    "alive": "2026-12-28T05:25:23Z",
+    "delivered": "2026-12-28T05:25:20Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1584,8 +1584,8 @@
     "who": "Claude 3, worker B, helper 2",
     "state": "building",
     "since": "2026-12-28T05:02:21Z",
-    "alive": "2026-12-28T05:24:19Z",
-    "delivered": "2026-12-28T05:16:09Z",
+    "alive": "2026-12-28T05:27:50Z",
+    "delivered": "2026-12-28T05:27:47Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1596,8 +1596,8 @@
     "who": "Claude 3, worker B, helper 3",
     "state": "building",
     "since": "2026-12-28T05:01:56Z",
-    "alive": "2026-12-28T05:08:12Z",
-    "delivered": null,
+    "alive": "2026-12-28T05:28:02Z",
+    "delivered": "2026-12-28T05:27:49Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1608,8 +1608,8 @@
     "who": "Claude 3, worker B, helper 4",
     "state": "building",
     "since": "2026-12-28T05:02:14Z",
-    "alive": "2026-12-28T05:02:58Z",
-    "delivered": null,
+    "alive": "2026-12-28T05:25:44Z",
+    "delivered": "2026-12-28T05:05:08Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1621,8 +1621,8 @@
     "who": "Claude 3, worker B, helper 5",
     "state": "building",
     "since": "2026-12-28T05:01:52Z",
-    "alive": "2026-12-28T05:22:55Z",
-    "delivered": "2026-12-28T05:22:52Z",
+    "alive": "2026-12-28T05:27:58Z",
+    "delivered": "2026-12-28T05:27:46Z",
     "until": null,
     "tools": [
      "People engine"
@@ -1633,7 +1633,7 @@
     "who": "Claude 3, worker B, helper 6",
     "state": "building",
     "since": "2026-12-28T05:01:47Z",
-    "alive": "2026-12-28T05:18:00Z",
+    "alive": "2026-12-28T05:27:47Z",
     "delivered": "2026-12-28T05:08:21Z",
     "until": null,
     "tools": [
@@ -1645,25 +1645,12 @@
     "who": "Claude 3, worker B, helper 7",
     "state": "building",
     "since": "2026-12-28T05:01:59Z",
-    "alive": "2026-12-28T05:18:48Z",
-    "delivered": "2026-12-28T05:10:42Z",
+    "alive": "2026-12-28T05:27:54Z",
+    "delivered": "2026-12-28T05:27:51Z",
     "until": null,
     "tools": [
      "City engine",
      "Test script"
-    ]
-   },
-   {
-    "job": "Haruka cut again from her original drawing, all six moods, 512 px a mood, soft edge, no line; the script that paints the brown line goes",
-    "who": "Claude 3, worker B, helper 8",
-    "state": "building",
-    "since": "2026-12-28T05:02:08Z",
-    "alive": "2026-12-28T05:17:20Z",
-    "delivered": "2026-12-28T05:17:18Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
     ]
    },
    {
@@ -1696,8 +1683,8 @@
     "who": "Claude 3, worker W2",
     "state": "building",
     "since": "2026-12-28T03:28:06Z",
-    "alive": "2026-12-28T04:47:08Z",
-    "delivered": "2026-12-28T03:33:31Z",
+    "alive": "2026-12-28T05:27:02Z",
+    "delivered": "2026-12-28T05:17:57Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1708,7 +1695,7 @@
     "who": "Claude 3, worker W3",
     "state": "building",
     "since": "2026-12-28T05:04:06Z",
-    "alive": "2026-12-28T05:04:06Z",
+    "alive": "2026-12-28T05:26:23Z",
     "delivered": "2026-12-28T01:17:36Z",
     "until": null,
     "tools": [
@@ -1779,6 +1766,17 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Haruka cut again from her original drawing, all six moods, 512 px a mood, soft edge, no line; the script that paints the brown line goes",
+    "who": "Claude 3, worker B, helper 8",
+    "state": "check",
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
+    "tokens": 4911828,
+    "why": null
    },
    {
     "job": "List of a ward: add and take plants and decoration, every entry is asked first",
@@ -1881,16 +1879,6 @@
     ],
     "tokens": null,
     "why": "not readable"
-   },
-   {
-    "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
-    "who": "Claude 3, worker W4, Claude 3, worker W5",
-    "state": "passed",
-    "tools": [
-     "People engine"
-    ],
-    "tokens": null,
-    "why": "not readable"
    }
   ]
  },
@@ -1912,16 +1900,16 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-28T04:59:06Z",
+   "read": "2026-12-28T05:26:36Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 0,
+    "used": 6,
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 1,
+    "used": 46,
     "full": "2026-12-28T09:50:00Z"
    }
   },
@@ -1941,8 +1929,8 @@
    "middle_million": null
   },
   "first_order_of_a_chat": {
-   "orders": 0,
-   "middle_million": null
+   "orders": 1,
+   "middle_million": 4.9
   }
  },
  "faults": {
@@ -2093,8 +2081,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T05:25:24Z",
-  "to_check": 0,
+  "at": "2026-12-28T05:28:27Z",
+  "to_check": 1,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2311,7 +2299,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T04:59:56Z",
+    "sign": "2026-12-28T05:27:20Z",
     "until": null,
     "helpers": [
      "The placing rule reads the table: signs by the road's function, rails, bollards, mirrors by sight line, lamps in dark spots; flat signs made by script",
@@ -2320,8 +2308,7 @@
      "Pictures as in the running game: cars, people, traffic lights and lamps on; five things chosen by the script at random and enlarged in every hand-in",
      "Behavior engine, rest: rain, fireworks, noise from the calendar, everyone answers in their own way",
      "Mission engine, rest: the 36 side tasks and Chuo-Sky's missions as pieces; buy, build, wait, choose",
-     "Thin things stay thin from far away, by one rule for the whole kit: rods, rails, poles, wires, antennas never grow into a block, they stay thin or drop out first; laundry deck of gray wood with its door or window, clothes when it is dry; one near and one far picture",
-     "Haruka cut again from her original drawing, all six moods, 512 px a mood, soft edge, no line; the script that paints the brown line goes"
+     "Thin things stay thin from far away, by one rule for the whole kit: rods, rails, poles, wires, antennas never grow into a block, they stay thin or drop out first; laundry deck of gray wood with its door or window, clothes when it is dry; one near and one far picture"
     ],
     "role": "supervisor",
     "since": null,
@@ -2545,7 +2532,7 @@
     "state": "working",
     "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
     "more": 0,
-    "sign": "2026-12-28T04:47:08Z",
+    "sign": "2026-12-28T05:27:02Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2564,7 +2551,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-28T05:04:06Z",
+    "sign": "2026-12-28T05:26:23Z",
     "until": null,
     "helpers": [],
     "role": "worker",
