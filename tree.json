@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:50:46Z",
+ "updated": "2026-12-28T00:53:47Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T00:50:45Z",
-   "job": "The status page must be right and show the work in real time",
+   "last_seen": "2026-12-28T00:53:45Z",
+   "job": "No road may run into a house; the engine checks every road end and level crossing",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -33,11 +33,11 @@
    "name": "Claude 1, builder 2",
    "state": "working",
    "last_seen": "2026-12-28T00:17:23Z",
-   "job": "Joined into the game: parts of the city engine",
+   "job": "Joined into the game: parts of the behavior engine",
    "branch": "",
    "helpers": null,
    "reserve": 0,
-   "job_at": "2026-12-27T21:45:27Z",
+   "job_at": "2026-12-28T00:17:23Z",
    "state_at": "2026-12-27T05:48:07Z",
    "helper_jobs": null
   },
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-27T23:38:10Z",
+   "last_seen": "2026-12-28T00:11:57Z",
    "job": "List of a ward: add and take plants and decoration, every entry is asked first, and 2 more",
    "branch": "",
    "helpers": null,
@@ -192,30 +192,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T14:46:13Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: money bugs"
-  },
-  {
-   "time": "2026-12-26T14:47:08Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: the random player"
-  },
-  {
-   "time": "2026-12-26T14:47:48Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "claim",
-   "issue": 7,
-   "text": "Works on: city view and animals, one rule for places"
-  },
   {
    "time": "2026-12-26T14:50:15Z",
    "from": "GOOGLE-CODE-3",
@@ -1295,6 +1271,38 @@
    "kind": "order",
    "issue": 6,
    "text": "Every big plan starts with the full list a real expert would write"
+  },
+  {
+   "time": "2026-12-28T00:01:37Z",
+   "from": "SENIOR-DEV-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 6,
+   "text": "Joined into the game: parts of the behavior engine, parts of the city engine"
+  },
+  {
+   "time": "2026-12-28T00:11:57Z",
+   "from": "CLAUDE-C1",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 6,
+   "text": "Checked: parts of the city engine"
+  },
+  {
+   "time": "2026-12-28T00:17:23Z",
+   "from": "SENIOR-DEV-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 6,
+   "text": "Joined into the game: parts of the behavior engine"
+  },
+  {
+   "time": "2026-12-28T00:42:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "No road may run into a house; the engine checks every road end and level crossing"
   }
  ],
  "phases": [
@@ -1504,15 +1512,15 @@
   ],
   [
    "Log",
-   "2026-12-27T23:45:00Z"
+   "2026-12-28T00:42:00Z"
   ],
   [
    "Working now",
-   "2026-12-28T00:50:46Z"
+   "2026-12-28T00:53:46Z"
   ]
  ],
- "by": "AUTO",
- "mark": "0049815fc8f3",
+ "by": "HOURLY",
+ "mark": "3c537c0dbcc4",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1564,7 +1572,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T00:50:46Z",
+  "at": "2026-12-28T00:53:46Z",
   "rows": [
    {
     "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
@@ -1583,8 +1591,8 @@
     "who": "Claude 3, worker W3",
     "state": "building",
     "since": "2026-12-28T00:41:53Z",
-    "alive": "2026-12-28T00:45:29Z",
-    "delivered": null,
+    "alive": "2026-12-28T00:51:46Z",
+    "delivered": "2026-12-28T00:51:43Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1682,7 +1690,7 @@
     "why": "not readable"
    },
    {
-    "job": "A part of the game",
+    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
     "who": "Claude 3, worker C, Claude 3, worker W1",
     "state": "passed",
     "tools": [
@@ -1956,7 +1964,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T00:50:46Z",
+  "at": "2026-12-28T00:53:46Z",
   "to_check": 0,
   "accounts": [
    {
@@ -2169,7 +2177,7 @@
     "account": "Claude 3",
     "who": "Claude 3, worker W1",
     "state": "finished",
-    "job": "A part of the game",
+    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
     "more": 0,
     "sign": "2026-12-28T00:41:56Z",
     "until": null,
@@ -2193,7 +2201,7 @@
     "state": "working",
     "job": "The placing rule reads the table: signs by the road's function, rails, bollards, mirrors by sight line, lamps in dark spots; flat signs made by script",
     "more": 0,
-    "sign": "2026-12-28T00:45:29Z",
+    "sign": "2026-12-28T00:51:46Z",
     "until": null,
     "helpers": []
    },
