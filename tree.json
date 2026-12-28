@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:25:32Z",
+ "updated": "2026-12-28T18:28:41Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T18:25:29Z",
+   "last_seen": "2026-12-28T18:28:38Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-28T17:57:56Z",
+   "last_seen": "2026-12-28T18:25:47Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": 1,
@@ -1481,7 +1481,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-28T17:58:08Z",
+ "counted": "2026-12-28T18:28:35Z",
  "ages": [
   [
    "Game parts",
@@ -1493,7 +1493,7 @@
   ],
   [
    "Gemini",
-   "2026-12-28T18:25:03Z"
+   "2026-12-28T18:25:47Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T18:25:32Z"
+   "2026-12-28T18:28:41Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f5cdc11788ff",
+ "mark": "ac102a3eb68d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T18:25:32Z",
+  "at": "2026-12-28T18:28:41Z",
   "rows": [],
   "built": [
    {
@@ -1897,7 +1897,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T18:25:32Z",
+  "at": "2026-12-28T18:28:41Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2716,7 +2716,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T18:25:32Z",
+  "at": "2026-12-28T18:28:41Z",
   "newest": "2026-12-28T16:53:11Z",
   "rows": [
    {
