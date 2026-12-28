@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:57:14Z",
+ "updated": "2026-12-28T06:05:03Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T05:57:13Z",
-   "job": "Claude 3 works with fewer workers and keeps half of its tokens in reserve",
+   "last_seen": "2026-12-28T06:05:02Z",
+   "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T05:57:14Z"
+   "2026-12-28T06:05:03Z"
   ]
  ],
- "by": "HOURLY",
- "mark": "598c9468b521",
+ "by": "AUTO",
+ "mark": "deaee74c1bbc",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,11 +1565,11 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T05:57:14Z",
+  "at": "2026-12-28T06:05:03Z",
   "rows": [
    {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
-    "who": "Claude 3, computer 2, worker 2",
+    "who": "Claude 3, worker B, helper 2",
     "state": "building",
     "since": "2026-12-28T05:02:21Z",
     "alive": "2026-12-28T05:38:37Z",
@@ -1581,7 +1581,7 @@
    },
    {
     "job": "City engine: roads that make sense inside a ward: 52 car roads end at a footpath or steps, short joining piece where the next road is near, else a turning place; every group of lots has a car road; with a map before and after",
-    "who": "Claude 3, computer 2, worker 3",
+    "who": "Claude 3, worker B, helper 3",
     "state": "building",
     "since": "2026-12-28T05:01:56Z",
     "alive": "2026-12-28T05:35:40Z",
@@ -1593,7 +1593,7 @@
    },
    {
     "job": "Pictures as in the running game: cars, people, traffic lights and lamps on; five things chosen by the script at random and enlarged in every hand-in",
-    "who": "Claude 3, computer 2, worker 4",
+    "who": "Claude 3, worker B, helper 4",
     "state": "building",
     "since": "2026-12-28T05:02:14Z",
     "alive": "2026-12-28T05:36:36Z",
@@ -1606,7 +1606,7 @@
    },
    {
     "job": "Behavior engine, rest: rain, fireworks, noise from the calendar, everyone answers in their own way",
-    "who": "Claude 3, computer 2, worker 5",
+    "who": "Claude 3, worker B, helper 5",
     "state": "building",
     "since": "2026-12-28T05:01:52Z",
     "alive": "2026-12-28T05:34:04Z",
@@ -1618,7 +1618,7 @@
    },
    {
     "job": "Mission engine, rest: the 36 side tasks and Chuo-Sky's missions as pieces; buy, build, wait, choose",
-    "who": "Claude 3, computer 2, worker 6",
+    "who": "Claude 3, worker B, helper 6",
     "state": "building",
     "since": "2026-12-28T05:01:47Z",
     "alive": "2026-12-28T05:31:53Z",
@@ -1641,7 +1641,7 @@
     ]
    },
    {
-    "job": "Test crossing in Hoshino-ku put together, due 28 Dec 09:00Z, W3 is on it; before beside after, marks",
+    "job": "A part of the game",
     "who": "Claude 3, worker W3",
     "state": "building",
     "since": "2026-12-28T05:04:06Z",
@@ -1666,7 +1666,7 @@
     ]
    },
    {
-    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
+    "job": "A part of the game",
     "who": "Claude 3, worker W5",
     "state": "building",
     "since": "2026-12-28T04:39:35Z",
@@ -1720,7 +1720,7 @@
   "built": [
    {
     "job": "The placing rule reads the table: signs by the road's function, rails, bollards, mirrors by sight line, lamps in dark spots; flat signs made by script",
-    "who": "Claude 3, computer 2, worker 1, Claude 3, worker W3",
+    "who": "Claude 3, worker B, helper 1, Claude 3, worker W3",
     "state": "check",
     "tools": [
      "City engine",
@@ -1742,7 +1742,7 @@
    },
    {
     "job": "Haruka cut again from her original drawing, all six moods, 512 px a mood, soft edge, no line; the script that paints the brown line goes",
-    "who": "Claude 3, computer 2, worker 8",
+    "who": "Claude 3, worker B, helper 8",
     "state": "check",
     "tools": [
      "Test script",
@@ -1753,7 +1753,7 @@
    },
    {
     "job": "Thin things stay thin from far away, by one rule for the whole kit: rods, rails, poles, wires, antennas never grow into a block, they stay thin or drop out first; laundry deck of gray wood with its door or window, clothes when it is dry; one near and one far picture",
-    "who": "Claude 3, computer 2, worker 7",
+    "who": "Claude 3, worker B, helper 7",
     "state": "check",
     "tools": [
      "City engine",
@@ -2045,7 +2045,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T05:57:14Z",
+  "at": "2026-12-28T06:05:03Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2259,174 +2259,24 @@
    {
     "id": "CLAUDE-C1-B",
     "account": "Claude 3",
-    "who": "Claude 3, computer 2, lead",
+    "who": "Claude 3, worker B",
     "state": "none",
     "job": null,
     "more": 0,
     "sign": "2026-12-28T05:31:41Z",
     "until": null,
-    "helpers": [],
+    "helpers": [
+     "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
+     "City engine: roads that make sense inside a ward: 52 car roads end at a footpath or steps, short joining piece where the next road is near, else a turning place; every group of lots has a car road; with a map before and after",
+     "Pictures as in the running game: cars, people, traffic lights and lamps on; five things chosen by the script at random and enlarged in every hand-in",
+     "Behavior engine, rest: rain, fireworks, noise from the calendar, everyone answers in their own way",
+     "Mission engine, rest: the 36 side tasks and Chuo-Sky's missions as pieces; buy, build, wait, choose"
+    ],
     "role": "supervisor",
     "since": null,
     "engine": null,
     "tools": null,
     "tokens": null,
-    "why": null
-   },
-   {
-    "id": "CLAUDE-C1-B-1",
-    "account": "Claude 3",
-    "who": "Claude 3, computer 2, worker 1",
-    "state": "waits",
-    "job": "The placing rule reads the table: signs by the road's function, rails, bollards, mirrors by sight line, lamps in dark spots; flat signs made by script",
-    "more": 0,
-    "sign": "2026-12-28T05:31:14Z",
-    "until": null,
-    "helpers": [],
-    "role": "worker",
-    "since": null,
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": 1686679,
-    "why": null
-   },
-   {
-    "id": "CLAUDE-C1-B-2",
-    "account": "Claude 3",
-    "who": "Claude 3, computer 2, worker 2",
-    "state": "working",
-    "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
-    "more": 0,
-    "sign": "2026-12-28T05:38:37Z",
-    "until": null,
-    "helpers": [],
-    "role": "worker",
-    "since": "2026-12-28T05:02:21Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine"
-    ],
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "id": "CLAUDE-C1-B-3",
-    "account": "Claude 3",
-    "who": "Claude 3, computer 2, worker 3",
-    "state": "working",
-    "job": "City engine: roads that make sense inside a ward: 52 car roads end at a footpath or steps, short joining piece where the next road is near, else a turning place; every group of lots has a car road; with a map before and after",
-    "more": 0,
-    "sign": "2026-12-28T05:35:40Z",
-    "until": null,
-    "helpers": [],
-    "role": "worker",
-    "since": "2026-12-28T05:01:56Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine"
-    ],
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "id": "CLAUDE-C1-B-4",
-    "account": "Claude 3",
-    "who": "Claude 3, computer 2, worker 4",
-    "state": "working",
-    "job": "Pictures as in the running game: cars, people, traffic lights and lamps on; five things chosen by the script at random and enlarged in every hand-in",
-    "more": 0,
-    "sign": "2026-12-28T05:36:36Z",
-    "until": null,
-    "helpers": [],
-    "role": "worker",
-    "since": "2026-12-28T05:02:14Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "id": "CLAUDE-C1-B-5",
-    "account": "Claude 3",
-    "who": "Claude 3, computer 2, worker 5",
-    "state": "working",
-    "job": "Behavior engine, rest: rain, fireworks, noise from the calendar, everyone answers in their own way",
-    "more": 0,
-    "sign": "2026-12-28T05:34:04Z",
-    "until": null,
-    "helpers": [],
-    "role": "worker",
-    "since": "2026-12-28T05:01:52Z",
-    "engine": "Behavior engine",
-    "tools": [
-     "People engine"
-    ],
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "id": "CLAUDE-C1-B-6",
-    "account": "Claude 3",
-    "who": "Claude 3, computer 2, worker 6",
-    "state": "working",
-    "job": "Mission engine, rest: the 36 side tasks and Chuo-Sky's missions as pieces; buy, build, wait, choose",
-    "more": 0,
-    "sign": "2026-12-28T05:31:53Z",
-    "until": null,
-    "helpers": [],
-    "role": "worker",
-    "since": "2026-12-28T05:01:47Z",
-    "engine": "Mission engine",
-    "tools": [
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "id": "CLAUDE-C1-B-7",
-    "account": "Claude 3",
-    "who": "Claude 3, computer 2, worker 7",
-    "state": "waits",
-    "job": "Thin things stay thin from far away, by one rule for the whole kit: rods, rails, poles, wires, antennas never grow into a block, they stay thin or drop out first; laundry deck of gray wood with its door or window, clothes when it is dry; one near and one far picture",
-    "more": 0,
-    "sign": "2026-12-28T05:31:04Z",
-    "until": null,
-    "helpers": [],
-    "role": "worker",
-    "since": null,
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": 4595839,
-    "why": null
-   },
-   {
-    "id": "CLAUDE-C1-B-8",
-    "account": "Claude 3",
-    "who": "Claude 3, computer 2, worker 8",
-    "state": "waits",
-    "job": "Haruka cut again from her original drawing, all six moods, 512 px a mood, soft edge, no line; the script that paints the brown line goes",
-    "more": 0,
-    "sign": "2026-12-28T05:26:44Z",
-    "until": null,
-    "helpers": [],
-    "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
-    "tokens": 4911828,
     "why": null
    },
    {
@@ -2658,7 +2508,7 @@
     "account": "Claude 3",
     "who": "Claude 3, worker W3",
     "state": "working",
-    "job": "Test crossing in Hoshino-ku put together, due 28 Dec 09:00Z, W3 is on it; before beside after, marks",
+    "job": "A part of the game",
     "more": 0,
     "sign": "2026-12-28T05:50:43Z",
     "until": null,
@@ -2697,7 +2547,7 @@
     "account": "Claude 3",
     "who": "Claude 3, worker W5",
     "state": "working",
-    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
+    "job": "A part of the game",
     "more": 0,
     "sign": "2026-12-28T05:50:21Z",
     "until": null,
