@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:35:51Z",
+ "updated": "2026-12-28T03:38:54Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T03:35:51Z",
+   "last_seen": "2026-12-28T03:38:53Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T03:31:52Z",
+   "last_seen": "2026-12-28T03:37:08Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1505,7 +1505,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T03:31:52Z"
+   "2026-12-28T03:37:08Z"
   ],
   [
    "Gemini",
@@ -1517,11 +1517,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T03:35:51Z"
+   "2026-12-28T03:38:54Z"
   ]
  ],
  "by": "AUTO",
- "mark": "4e8fa284e93b",
+ "mark": "9aec9fb109fd",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1573,7 +1573,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T03:35:51Z",
+  "at": "2026-12-28T03:38:54Z",
   "rows": [
    {
     "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
@@ -1592,7 +1592,7 @@
     "who": "Claude 3, worker W4",
     "state": "building",
     "since": "2026-12-28T02:38:33Z",
-    "alive": "2026-12-28T03:20:46Z",
+    "alive": "2026-12-28T03:36:03Z",
     "delivered": "2026-12-28T03:19:53Z",
     "until": null,
     "tools": [
@@ -1605,8 +1605,8 @@
     "who": "Claude 3, worker W5",
     "state": "building",
     "since": "2026-12-28T02:38:37Z",
-    "alive": "2026-12-28T03:06:18Z",
-    "delivered": "2026-12-28T03:06:09Z",
+    "alive": "2026-12-28T03:37:44Z",
+    "delivered": "2026-12-28T03:37:42Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1953,7 +1953,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T03:35:51Z",
+  "at": "2026-12-28T03:38:54Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2395,7 +2395,7 @@
     "state": "working",
     "job": "What keeps last night's city out of the game: shut street, stair that holds you, lot nobody reaches, lot in walls for sale, car that can't come home; causes mended by rule, no bake of its own",
     "more": 0,
-    "sign": "2026-12-28T03:20:46Z",
+    "sign": "2026-12-28T03:36:03Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2415,7 +2415,7 @@
     "state": "working",
     "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
     "more": 0,
-    "sign": "2026-12-28T03:06:18Z",
+    "sign": "2026-12-28T03:37:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
