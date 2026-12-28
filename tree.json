@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:40:42Z",
+ "updated": "2026-12-28T05:43:46Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T05:40:42Z",
+   "last_seen": "2026-12-28T05:43:45Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T05:38:56Z",
+   "last_seen": "2026-12-28T05:43:09Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T05:38:56Z"
+   "2026-12-28T05:43:09Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T05:40:42Z"
+   "2026-12-28T05:43:45Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d2ed381181d6",
+ "mark": "db8f7f9e5afa",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T05:40:42Z",
+  "at": "2026-12-28T05:43:45Z",
   "rows": [
    {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
@@ -1641,19 +1641,6 @@
     ]
    },
    {
-    "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
-    "who": "Claude 3, worker W16",
-    "state": "checking",
-    "since": "2026-12-28T04:39:54Z",
-    "alive": "2026-12-28T04:39:54Z",
-    "delivered": "2026-12-28T04:37:42Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
     "who": "Claude 3, worker W2",
     "state": "building",
@@ -1682,7 +1669,7 @@
     "who": "Claude 3, worker W4",
     "state": "building",
     "since": "2026-12-28T02:38:33Z",
-    "alive": "2026-12-28T05:20:59Z",
+    "alive": "2026-12-28T05:43:10Z",
     "delivered": "2026-12-28T05:14:25Z",
     "until": null,
     "tools": [
@@ -1695,8 +1682,8 @@
     "who": "Claude 3, worker W5",
     "state": "building",
     "since": "2026-12-28T04:39:35Z",
-    "alive": "2026-12-28T05:19:59Z",
-    "delivered": "2026-12-28T05:08:24Z",
+    "alive": "2026-12-28T05:42:26Z",
+    "delivered": "2026-12-28T05:27:57Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1707,8 +1694,8 @@
     "who": "Claude 3, worker W8",
     "state": "building",
     "since": "2026-12-28T03:47:12Z",
-    "alive": "2026-12-28T05:39:06Z",
-    "delivered": "2026-12-28T01:11:45Z",
+    "alive": "2026-12-28T05:43:15Z",
+    "delivered": null,
     "until": null,
     "tools": [
      "City engine",
@@ -1721,8 +1708,8 @@
     "who": "Claude 3, worker W9",
     "state": "building",
     "since": "2026-12-28T00:41:44Z",
-    "alive": "2026-12-28T04:58:08Z",
-    "delivered": "2026-12-28T04:58:08Z",
+    "alive": "2026-12-28T05:42:45Z",
+    "delivered": "2026-12-28T05:42:32Z",
     "until": null,
     "tools": [
      "Build mode",
@@ -1731,17 +1718,6 @@
    }
   ],
   "built": [
-   {
-    "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
-    "who": "Claude 3, worker W5",
-    "state": "checking",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
    {
     "job": "The placing rule reads the table: signs by the road's function, rails, bollards, mirrors by sight line, lamps in dark spots; flat signs made by script",
     "who": "Claude 3, worker B, helper 1, Claude 3, worker W3",
@@ -1752,6 +1728,17 @@
     ],
     "tokens": 1686679,
     "why": null
+   },
+   {
+    "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
+    "who": "Claude 3, worker W5",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "job": "Haruka cut again from her original drawing, all six moods, 512 px a mood, soft edge, no line; the script that paints the brown line goes",
@@ -1877,7 +1864,7 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-28T05:31:02Z",
+   "read": "2026-12-28T05:40:00Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
@@ -1886,7 +1873,7 @@
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 53,
+    "used": 59,
     "full": "2026-12-28T09:50:00Z"
    }
   },
@@ -2058,8 +2045,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T05:40:42Z",
-  "to_check": 3,
+  "at": "2026-12-28T05:43:45Z",
+  "to_check": 4,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2086,7 +2073,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-28T05:32:46Z",
+    "sign": "2026-12-28T05:43:39Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2484,21 +2471,18 @@
     "id": "CLAUDE-C1-W16",
     "account": "Claude 3",
     "who": "Claude 3, worker W16",
-    "state": "checking",
-    "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-28T04:39:54Z",
+    "sign": "2026-12-28T05:42:04Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-28T04:39:54Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable"
+    "why": null
    },
    {
     "id": "CLAUDE-C1-W2",
@@ -2545,7 +2529,7 @@
     "state": "working",
     "job": "What keeps last night's city out of the game: shut street, stair that holds you, lot nobody reaches, lot in walls for sale, car that can't come home; causes mended by rule, no bake of its own",
     "more": 0,
-    "sign": "2026-12-28T05:20:59Z",
+    "sign": "2026-12-28T05:43:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2565,7 +2549,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-28T05:19:59Z",
+    "sign": "2026-12-28T05:42:26Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2622,7 +2606,7 @@
     "state": "working",
     "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
     "more": 0,
-    "sign": "2026-12-28T05:39:06Z",
+    "sign": "2026-12-28T05:43:15Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2643,7 +2627,7 @@
     "state": "working",
     "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
     "more": 0,
-    "sign": "2026-12-28T04:58:08Z",
+    "sign": "2026-12-28T05:42:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
