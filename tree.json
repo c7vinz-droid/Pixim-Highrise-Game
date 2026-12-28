@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:29:44Z",
+ "updated": "2026-12-28T03:32:47Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T03:29:43Z",
+   "last_seen": "2026-12-28T03:32:46Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -123,12 +123,12 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T03:15:36Z",
+   "last_seen": "2026-12-28T03:31:52Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
    "reserve": 0,
-   "job_at": "2026-12-28T03:07:04Z",
+   "job_at": "2026-12-28T03:31:52Z",
    "helper_jobs": null
   },
   {
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T16:52:38Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: the text script"
-  },
   {
    "time": "2026-12-26T16:53:19Z",
    "from": "CLAUDE-A1",
@@ -1304,6 +1296,14 @@
    "kind": "check",
    "issue": 6,
    "text": "Checked: parts of the city engine"
+  },
+  {
+   "time": "2026-12-28T03:31:52Z",
+   "from": "CLAUDE-C1",
+   "to": "CLAUDE-A1",
+   "kind": "check",
+   "issue": 6,
+   "text": "Checked: parts of the city engine"
   }
  ],
  "phases": [
@@ -1505,7 +1505,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T03:15:36Z"
+   "2026-12-28T03:31:52Z"
   ],
   [
    "Gemini",
@@ -1513,15 +1513,15 @@
   ],
   [
    "Log",
-   "2026-12-28T03:07:04Z"
+   "2026-12-28T03:31:52Z"
   ],
   [
    "Working now",
-   "2026-12-28T03:29:44Z"
+   "2026-12-28T03:32:46Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f0eb29bb92aa",
+ "mark": "c7fee05151bf",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1573,7 +1573,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T03:29:44Z",
+  "at": "2026-12-28T03:32:46Z",
   "rows": [
    {
     "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
@@ -1627,18 +1627,6 @@
    }
   ],
   "built": [
-   {
-    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
-    "who": "Claude 1, worker M, Claude 3, worker W11, Claude 3, worker W2",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
    {
     "job": "Traffic lights for cars and people at every crossing of two roads with lanes, real bodies, one clock",
     "who": "Claude 3, worker W8",
@@ -1749,6 +1737,16 @@
     "state": "passed",
     "tools": [
      "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "One list of faults for the whole game, green yellow red",
+    "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -1955,8 +1953,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T03:29:44Z",
-  "to_check": 4,
+  "at": "2026-12-28T03:32:46Z",
+  "to_check": 3,
   "accounts": [
    {
     "name": "Claude 1",
@@ -1997,19 +1995,18 @@
     "id": "CLAUDE-A1-M",
     "account": "Claude 1",
     "who": "Claude 1, worker M",
-    "state": "waits",
-    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
+    "state": "finished",
+    "job": "Mission engine, core 1: every step of the main story read as a piece by rule, a step without its thing is refused",
     "more": 0,
     "sign": "2026-12-27T23:17:47Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "City engine",
+    "engine": "Mission engine",
     "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
+     "Mission engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2323,22 +2320,35 @@
     "id": "CLAUDE-C1-W11",
     "account": "Claude 3",
     "who": "Claude 3, worker W11",
-    "state": "waits",
-    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
+    "state": "none",
+    "job": null,
     "more": 0,
     "sign": "2026-12-28T01:58:22Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ],
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable"
+    "why": null
+   },
+   {
+    "id": "CLAUDE-C1-W15",
+    "account": "Claude 3",
+    "who": "Claude 3, worker W15",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2026-12-28T03:32:15Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "CLAUDE-C1-W2",
