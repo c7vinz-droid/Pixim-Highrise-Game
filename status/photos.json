@@ -1,45 +1,5 @@
 [
  {
-  "id": "trainads12",
-  "time": "2026-12-26T12:11:00Z",
-  "from": "GOOGLE-2",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "All twelve train ads (drawings)",
-  "w": 400,
-  "h": 302
- },
- {
-  "id": "sedan",
-  "time": "2026-12-26T12:12:00Z",
-  "from": "GOOGLE-2",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "New sedan with all its parts (drawing)",
-  "w": 400,
-  "h": 134
- },
- {
-  "id": "roadideas",
-  "time": "2026-12-26T14:02:00Z",
-  "from": "duet",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Ideas for the city's roads: a stacked crossing (sketch)",
-  "w": 400,
-  "h": 246
- },
- {
-  "id": "underhighway",
-  "time": "2026-12-26T14:21:00Z",
-  "from": "duet",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Walking under the highway: it goes away, its shadow stays (sketch)",
-  "w": 400,
-  "h": 283
- },
- {
   "id": "doorsbigger",
   "time": "2026-12-26T14:24:00Z",
   "from": "duet",
@@ -298,5 +258,45 @@
   "text": "The same street, modern and in two classic pixel looks. The owner chose the small pixels",
   "w": 400,
   "h": 204
+ },
+ {
+  "id": "portrait-cut",
+  "time": "2026-12-28T04:08:00Z",
+  "from": "CLAUDE-A1",
+  "to": "duet",
+  "kind": "photo",
+  "text": "Portraits get a new cut with fine hair and no outline (first try)",
+  "w": 400,
+  "h": 190
+ },
+ {
+  "id": "me-page",
+  "time": "2026-12-28T04:11:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Your own page with needs and six skills (drawing, the numbers are examples)",
+  "w": 400,
+  "h": 573
+ },
+ {
+  "id": "logo-clean",
+  "time": "2026-12-28T04:38:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "The logo as it was and the clean new one, which goes into the game",
+  "w": 400,
+  "h": 618
+ },
+ {
+  "id": "test-crossing",
+  "time": "2026-12-28T04:48:00Z",
+  "from": "CLAUDE-A1",
+  "to": "duet",
+  "kind": "photo",
+  "text": "Test crossing by rule: before, noon, afternoon and evening (waits for its check)",
+  "w": 400,
+  "h": 1084
  }
 ]
