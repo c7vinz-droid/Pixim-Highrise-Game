@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:07:50Z",
+ "updated": "2026-12-28T02:35:01Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T02:07:49Z",
+   "last_seen": "2026-12-28T02:35:00Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -1489,7 +1489,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-28T01:43:42Z",
+ "counted": "2026-12-28T02:34:58Z",
  "ages": [
   [
    "Game parts",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T02:07:49Z"
+   "2026-12-28T02:35:00Z"
   ]
  ],
  "by": "AUTO",
- "mark": "2324e01cea38",
+ "mark": "acf9ab40aa4f",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T02:07:49Z",
+  "at": "2026-12-28T02:35:00Z",
   "rows": [
    {
     "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
@@ -1909,7 +1909,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T02:07:49Z",
+  "at": "2026-12-28T02:35:00Z",
   "to_check": 3,
   "accounts": [
    {
@@ -1937,7 +1937,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-28T01:58:31Z",
+    "sign": "2026-12-28T02:34:24Z",
     "until": null,
     "helpers": [],
     "role": "head",
