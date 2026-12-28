@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:34:34Z",
+ "updated": "2026-12-28T01:40:39Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T01:34:33Z",
-   "job": "The status page must be right and show the work in real time",
+   "last_seen": "2026-12-28T01:40:38Z",
+   "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T01:11:57Z",
+   "last_seen": "2026-12-28T01:21:20Z",
    "job": "List of a ward: add and take plants and decoration, every entry is asked first, and 2 more",
    "branch": "",
    "helpers": null,
@@ -1496,7 +1496,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T01:11:57Z"
+   "2026-12-28T01:21:20Z"
   ],
   [
    "Gemini",
@@ -1508,11 +1508,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T01:34:34Z"
+   "2026-12-28T01:40:39Z"
   ]
  ],
  "by": "AUTO",
- "mark": "73fc73420313",
+ "mark": "7523b8f5b4a9",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1564,7 +1564,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T01:34:34Z",
+  "at": "2026-12-28T01:40:39Z",
   "rows": [
    {
     "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
@@ -1581,7 +1581,7 @@
     ]
    },
    {
-    "job": "A part of the game",
+    "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
     "who": "Claude 3, worker W9",
     "state": "building",
     "since": "2026-12-28T00:41:44Z",
@@ -1680,7 +1680,7 @@
     "why": "not readable"
    },
    {
-    "job": "A part of the game",
+    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
     "who": "Claude 3, worker C, Claude 3, worker W1",
     "state": "passed",
     "tools": [
@@ -1767,11 +1767,11 @@
   }
  ],
  "per_order": {
-  "long_chat": {
+  "later_order_of_a_chat": {
    "orders": 0,
    "middle_million": null
   },
-  "fresh_helper": {
+  "first_order_of_a_chat": {
    "orders": 0,
    "middle_million": null
   }
@@ -1924,7 +1924,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T01:34:34Z",
+  "at": "2026-12-28T01:40:39Z",
   "to_check": 3,
   "accounts": [
    {
@@ -1950,11 +1950,17 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 1 new job",
+    "job": "Gave out 5 new jobs",
     "more": 0,
-    "sign": "2026-12-27T23:17:36Z",
+    "sign": "2026-12-28T01:40:29Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "head",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "CLAUDE-A1-M",
@@ -1965,7 +1971,17 @@
     "more": 0,
     "sign": "2026-12-27T23:17:47Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "id": "SENIOR-DEV",
@@ -1976,7 +1992,13 @@
     "more": 0,
     "sign": null,
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "SENIOR-DEV-2",
@@ -1987,7 +2009,13 @@
     "more": 0,
     "sign": "2026-12-28T00:17:26Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "SENIOR-DEV-3",
@@ -1998,7 +2026,13 @@
     "more": 0,
     "sign": null,
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "SENIOR-DEV-4",
@@ -2009,7 +2043,13 @@
     "more": 0,
     "sign": null,
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "SENIOR-DEV-5",
@@ -2020,7 +2060,13 @@
     "more": 0,
     "sign": null,
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "SENIOR-DEV-6",
@@ -2031,7 +2077,13 @@
     "more": 0,
     "sign": null,
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "SENIOR-DEV-7",
@@ -2042,7 +2094,13 @@
     "more": 0,
     "sign": null,
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "CLAUDE-D1",
@@ -2053,7 +2111,13 @@
     "more": 0,
     "sign": null,
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "CLAUDE-C1",
@@ -2064,7 +2128,13 @@
     "more": 0,
     "sign": "2026-12-28T00:40:31Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    },
    {
     "id": "CLAUDE-C1-C",
@@ -2075,7 +2145,16 @@
     "more": 0,
     "sign": "2026-12-27T21:07:45Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "id": "CLAUDE-C1-D",
@@ -2086,7 +2165,16 @@
     "more": 0,
     "sign": "2026-12-27T14:04:12Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "id": "CLAUDE-C1-F",
@@ -2097,7 +2185,13 @@
     "more": 0,
     "sign": "2026-12-27T13:33:46Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    },
    {
     "id": "CLAUDE-C1-K",
@@ -2108,7 +2202,17 @@
     "more": 0,
     "sign": "2026-12-27T14:27:10Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": [
+     "Landlord",
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "id": "CLAUDE-C1-L",
@@ -2119,7 +2223,13 @@
     "more": 0,
     "sign": "2026-12-27T13:25:31Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "id": "CLAUDE-C1-R",
@@ -2130,18 +2240,36 @@
     "more": 0,
     "sign": "2026-12-27T15:20:43Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "id": "CLAUDE-C1-W1",
     "account": "Claude 3",
     "who": "Claude 3, worker W1",
     "state": "finished",
-    "job": "A part of the game",
+    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
     "more": 0,
     "sign": "2026-12-28T01:06:18Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "id": "CLAUDE-C1-W10",
@@ -2152,7 +2280,13 @@
     "more": 0,
     "sign": "2026-12-28T01:34:25Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "CLAUDE-C1-W2",
@@ -2163,7 +2297,17 @@
     "more": 0,
     "sign": "2026-12-28T01:15:14Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "id": "CLAUDE-C1-W3",
@@ -2174,7 +2318,15 @@
     "more": 0,
     "sign": "2026-12-28T01:17:36Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": "City engine",
+    "tools": [
+     "City engine"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "id": "CLAUDE-C1-W4",
@@ -2185,7 +2337,17 @@
     "more": 0,
     "sign": "2026-12-27T22:41:32Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "id": "CLAUDE-C1-W5",
@@ -2196,7 +2358,15 @@
     "more": 0,
     "sign": "2026-12-27T22:43:23Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": "People engine",
+    "tools": [
+     "People engine"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "id": "CLAUDE-C1-W6",
@@ -2207,7 +2377,17 @@
     "more": 0,
     "sign": "2026-12-27T22:34:04Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": "Behavior engine",
+    "tools": [
+     "People engine",
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "id": "CLAUDE-C1-W7",
@@ -2218,7 +2398,17 @@
     "more": 0,
     "sign": "2026-12-28T00:11:58Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-28T00:11:58Z",
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "id": "CLAUDE-C1-W8",
@@ -2229,18 +2419,37 @@
     "more": 1,
     "sign": "2026-12-28T01:11:45Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "id": "CLAUDE-C1-W9",
     "account": "Claude 3",
     "who": "Claude 3, worker W9",
     "state": "working",
-    "job": "A part of the game",
+    "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
     "more": 0,
     "sign": "2026-12-28T01:20:44Z",
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-28T00:41:44Z",
+    "engine": "Interior engine",
+    "tools": [
+     "Build mode",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not counted"
    },
    {
     "id": "GOOGLE",
@@ -2251,7 +2460,13 @@
     "more": 0,
     "sign": null,
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "GOOGLE-2",
@@ -2262,7 +2477,13 @@
     "more": 0,
     "sign": null,
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "GOOGLE-CODE",
@@ -2273,7 +2494,13 @@
     "more": 0,
     "sign": null,
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "GOOGLE-CODE-2",
@@ -2284,7 +2511,13 @@
     "more": 0,
     "sign": null,
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    },
    {
     "id": "GOOGLE-CODE-3",
@@ -2295,7 +2528,13 @@
     "more": 0,
     "sign": null,
     "until": null,
-    "helpers": []
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null
    }
   ]
  }
