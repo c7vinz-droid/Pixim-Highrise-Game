@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:01:32Z",
+ "updated": "2026-12-28T10:07:36Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T10:01:30Z",
+   "last_seen": "2026-12-28T10:07:35Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T10:01:32Z"
+   "2026-12-28T10:07:36Z"
   ]
  ],
  "by": "AUTO",
- "mark": "2f938ad1c00a",
+ "mark": "87c7f9edc2ea",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T10:01:32Z",
+  "at": "2026-12-28T10:07:36Z",
   "rows": [
    {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
@@ -1942,7 +1942,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T10:01:32Z",
+  "at": "2026-12-28T10:07:36Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2761,7 +2761,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T10:01:32Z",
+  "at": "2026-12-28T10:07:36Z",
   "newest": "2026-12-28T09:57:12Z",
   "rows": [
    {
