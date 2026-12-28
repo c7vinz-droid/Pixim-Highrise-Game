@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:32:44Z",
+ "updated": "2026-12-28T16:35:51Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T16:32:40Z",
+   "last_seen": "2026-12-28T16:35:48Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-28T16:32:38Z",
+   "last_seen": "2026-12-28T16:34:06Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-28T16:32:38Z"
+   "2026-12-28T16:34:06Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T16:32:44Z"
+   "2026-12-28T16:35:51Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e1c22ba1ab2b",
+ "mark": "6df9ce0bb597",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T16:32:44Z",
+  "at": "2026-12-28T16:35:51Z",
   "rows": [],
   "built": [
    {
@@ -1905,7 +1905,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T16:32:44Z",
+  "at": "2026-12-28T16:35:51Z",
   "to_check": 7,
   "accounts": [
    {
@@ -1931,9 +1931,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 5 new jobs",
+    "job": "Gave out 2 new jobs",
     "more": 0,
-    "sign": "2026-12-28T16:07:57Z",
+    "sign": "2026-12-28T16:34:03Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2724,48 +2724,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T16:32:44Z",
-  "newest": "2026-12-28T16:32:39Z",
+  "at": "2026-12-28T16:35:51Z",
+  "newest": "2026-12-28T16:34:03Z",
   "rows": [
-   {
-    "at": "2026-12-28T10:26:30Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Interior engine, second round: the guide works, nothing blocks Gemini any more, 5 faults of the first round are still there",
-    "job": "Interior engine, the fourth engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T10:36:53Z",
-    "who": "Claude 3 · B-5",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Behavior engine, rest",
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T10:36:55Z",
-    "who": "Claude 3 · B-6",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "At the traffic light",
-    "answers": []
-   },
    {
     "at": "2026-12-28T10:37:17Z",
     "who": "Claude 3 · lead 2",
@@ -2789,7 +2750,7 @@
       "who": "Head",
       "at": "2026-12-28T10:50:54Z",
       "read": null,
-      "sign": "2026-12-28T16:07:57Z"
+      "sign": "2026-12-28T16:34:03Z"
      }
     ]
    },
@@ -2822,7 +2783,7 @@
       "who": "Head",
       "at": "2026-12-28T10:50:54Z",
       "read": "2026-12-28T10:47:22Z",
-      "sign": "2026-12-28T16:07:57Z"
+      "sign": "2026-12-28T16:34:03Z"
      }
     ]
    },
@@ -3272,7 +3233,7 @@
       "who": "Head",
       "at": "2026-12-28T15:09:54Z",
       "read": "2026-12-28T15:09:56Z",
-      "sign": "2026-12-28T16:07:57Z"
+      "sign": "2026-12-28T16:34:03Z"
      }
     ]
    },
@@ -3372,7 +3333,7 @@
       "who": "Head",
       "at": "2026-12-28T16:06:44Z",
       "read": "2026-12-28T16:07:32Z",
-      "sign": "2026-12-28T16:07:57Z"
+      "sign": "2026-12-28T16:34:03Z"
      }
     ]
    },
@@ -3406,7 +3367,7 @@
       "who": "Head",
       "at": "2026-12-28T16:06:44Z",
       "read": null,
-      "sign": "2026-12-28T16:07:57Z"
+      "sign": "2026-12-28T16:34:03Z"
      },
      {
       "who": "Claude 3 · lead",
@@ -3433,7 +3394,7 @@
       "who": "Head",
       "at": "2026-12-28T16:06:44Z",
       "read": null,
-      "sign": "2026-12-28T16:07:57Z"
+      "sign": "2026-12-28T16:34:03Z"
      },
      {
       "who": "Claude 3 · lead",
@@ -3459,7 +3420,7 @@
       "who": "Head",
       "at": "2026-12-28T16:06:44Z",
       "read": "2026-12-28T16:07:36Z",
-      "sign": "2026-12-28T16:07:57Z"
+      "sign": "2026-12-28T16:34:03Z"
      }
     ]
    },
@@ -3479,7 +3440,7 @@
       "who": "Head",
       "at": "2026-12-28T16:06:44Z",
       "read": "2026-12-28T16:07:45Z",
-      "sign": "2026-12-28T16:07:57Z"
+      "sign": "2026-12-28T16:34:03Z"
      }
     ]
    },
@@ -3723,6 +3684,57 @@
     "answers": [
      {
       "who": "Head",
+      "at": "2026-12-28T16:33:58Z",
+      "read": "2026-12-28T16:34:01Z",
+      "sign": "2026-12-28T16:34:03Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-28T16:33:58Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "2 new jobs are on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T16:34:01Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 3 · lead 2"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T16:34:03Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 3 · lead 2",
+     "Gemini · art chat 1"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "Right, the highway had no owner. New on the board for Gemini",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead 2",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
+     {
+      "who": "Gemini · art chat 1",
       "at": null,
       "read": null,
       "sign": null
