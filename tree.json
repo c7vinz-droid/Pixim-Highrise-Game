@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:31:31Z",
+ "updated": "2026-12-28T05:34:34Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T05:31:30Z",
+   "last_seen": "2026-12-28T05:34:33Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T05:31:31Z"
+   "2026-12-28T05:34:34Z"
   ]
  ],
  "by": "AUTO",
- "mark": "fae93209ddaf",
+ "mark": "944bf7f361a7",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,14 +1565,14 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T05:31:31Z",
+  "at": "2026-12-28T05:34:34Z",
   "rows": [
    {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
     "who": "Claude 3, worker B, helper 2",
     "state": "building",
     "since": "2026-12-28T05:02:21Z",
-    "alive": "2026-12-28T05:27:50Z",
+    "alive": "2026-12-28T05:31:56Z",
     "delivered": "2026-12-28T05:27:47Z",
     "until": null,
     "tools": [
@@ -1609,8 +1609,8 @@
     "who": "Claude 3, worker B, helper 5",
     "state": "building",
     "since": "2026-12-28T05:01:52Z",
-    "alive": "2026-12-28T05:27:58Z",
-    "delivered": "2026-12-28T05:27:46Z",
+    "alive": "2026-12-28T05:34:04Z",
+    "delivered": "2026-12-28T05:34:01Z",
     "until": null,
     "tools": [
      "People engine"
@@ -1621,7 +1621,7 @@
     "who": "Claude 3, worker B, helper 6",
     "state": "building",
     "since": "2026-12-28T05:01:47Z",
-    "alive": "2026-12-28T05:27:47Z",
+    "alive": "2026-12-28T05:31:53Z",
     "delivered": "2026-12-28T05:08:21Z",
     "until": null,
     "tools": [
@@ -1707,7 +1707,7 @@
     "who": "Claude 3, worker W8",
     "state": "building",
     "since": "2026-12-28T03:47:12Z",
-    "alive": "2026-12-28T05:22:58Z",
+    "alive": "2026-12-28T05:31:29Z",
     "delivered": "2026-12-28T01:11:45Z",
     "until": null,
     "tools": [
@@ -1877,16 +1877,16 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-28T05:26:36Z",
+   "read": "2026-12-28T05:31:02Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 6,
+    "used": 7,
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 46,
+    "used": 53,
     "full": "2026-12-28T09:50:00Z"
    }
   },
@@ -2058,7 +2058,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T05:31:31Z",
+  "at": "2026-12-28T05:34:34Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2086,7 +2086,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-28T05:30:44Z",
+    "sign": "2026-12-28T05:32:46Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2276,7 +2276,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T05:27:20Z",
+    "sign": "2026-12-28T05:31:41Z",
     "until": null,
     "helpers": [
      "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
@@ -2622,7 +2622,7 @@
     "state": "working",
     "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
     "more": 0,
-    "sign": "2026-12-28T05:22:58Z",
+    "sign": "2026-12-28T05:31:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
