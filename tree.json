@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:53:04Z",
+ "updated": "2026-12-28T06:56:04Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T06:53:03Z",
-   "job": "Claude 3 works with fewer workers and keeps half of its tokens in reserve",
+   "last_seen": "2026-12-28T06:56:02Z",
+   "job": "Claude 3 works without a pause, with up to eight workers at once",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T06:52:03Z",
+   "last_seen": "2026-12-28T06:55:24Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T21:43:02Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: walking bugs, a bundle of finished pieces"
-  },
   {
    "time": "2026-12-26T21:50:53Z",
    "from": "GOOGLE-CODE",
@@ -1296,6 +1288,14 @@
    "kind": "order",
    "issue": 6,
    "text": "Claude 3 works with fewer workers and keeps half of its tokens in reserve"
+  },
+  {
+   "time": "2026-12-28T06:46:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Claude 3 works without a pause, with up to eight workers at once"
   }
  ],
  "phases": [
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T06:52:03Z"
+   "2026-12-28T06:55:24Z"
   ],
   [
    "Gemini",
@@ -1505,15 +1505,15 @@
   ],
   [
    "Log",
-   "2026-12-28T05:42:00Z"
+   "2026-12-28T06:46:00Z"
   ],
   [
    "Working now",
-   "2026-12-28T06:53:04Z"
+   "2026-12-28T06:56:04Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "17b1c8365829",
+ "mark": "bb525b266f37",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,8 +1565,56 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T06:53:04Z",
+  "at": "2026-12-28T06:56:04Z",
   "rows": [
+   {
+    "job": "All 16 wards from above in 64 pieces, drawn by script out of the flat plans, with everything the checks already find marked in red and yellow; one sheet and one list",
+    "who": "Claude 3, computer 2, worker 1",
+    "state": "building",
+    "since": "2026-12-28T06:54:19Z",
+    "alive": "2026-12-28T06:55:38Z",
+    "delivered": "2026-12-28T05:31:14Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
+    "who": "Claude 3, computer 2, worker 2",
+    "state": "building",
+    "since": "2026-12-28T05:02:21Z",
+    "alive": "2026-12-28T06:55:33Z",
+    "delivered": "2026-12-28T05:38:35Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
+   {
+    "job": "City engine: roads that make sense inside a ward: 52 car roads end at a footpath or steps, short joining piece where the next road is near, else a turning place; every group of lots has a car road; with a map before and after",
+    "who": "Claude 3, computer 2, worker 3",
+    "state": "building",
+    "since": "2026-12-28T05:01:56Z",
+    "alive": "2026-12-28T06:54:42Z",
+    "delivered": "2026-12-28T05:35:37Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
+   {
+    "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
+    "who": "Claude 3, computer 2, worker 8",
+    "state": "building",
+    "since": "2026-12-28T06:54:51Z",
+    "alive": "2026-12-28T06:55:45Z",
+    "delivered": "2026-12-28T05:26:41Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
    {
     "job": "Clean logo everywhere it is shown: menu, loading screen, opening; soft shadow by the game, mipmaps; picture of menu and loading screen before it joins",
     "who": "Claude 3, worker W15",
@@ -1577,6 +1625,18 @@
     "until": null,
     "tools": [
      "Game code"
+    ]
+   },
+   {
+    "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
+    "who": "Claude 3, worker W2",
+    "state": "building",
+    "since": "2026-12-28T03:28:06Z",
+    "alive": "2026-12-28T06:53:43Z",
+    "delivered": "2026-12-28T05:36:25Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    },
    {
@@ -1605,41 +1665,28 @@
     ]
    },
    {
-    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
-    "who": "Claude 3, worker W8",
+    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
+    "who": "Claude 3, worker W5",
     "state": "building",
-    "since": "2026-12-28T03:47:12Z",
-    "alive": "2026-12-28T06:47:34Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
-    "who": "Claude 3, computer 2, worker 2",
-    "state": "silent",
-    "since": "2026-12-28T05:02:21Z",
-    "alive": "2026-12-28T05:38:37Z",
-    "delivered": "2026-12-28T05:38:35Z",
+    "since": "2026-12-28T04:39:35Z",
+    "alive": "2026-12-28T06:53:57Z",
+    "delivered": "2026-12-28T05:50:09Z",
     "until": null,
     "tools": [
      "City engine"
     ]
    },
    {
-    "job": "City engine: roads that make sense inside a ward: 52 car roads end at a footpath or steps, short joining piece where the next road is near, else a turning place; every group of lots has a car road; with a map before and after",
-    "who": "Claude 3, computer 2, worker 3",
-    "state": "silent",
-    "since": "2026-12-28T05:01:56Z",
-    "alive": "2026-12-28T05:35:40Z",
-    "delivered": "2026-12-28T05:35:37Z",
-    "until": null,
+    "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
+    "who": "Claude 3, worker W9",
+    "state": "testing",
+    "since": "2026-12-28T00:41:44Z",
+    "alive": "2026-12-28T06:54:03Z",
+    "delivered": "2026-12-28T05:42:32Z",
+    "until": "2026-12-28T07:25:00Z",
     "tools": [
-     "City engine"
+     "Build mode",
+     "Test script"
     ]
    },
    {
@@ -1676,43 +1723,6 @@
     "delivered": "2026-12-28T05:08:21Z",
     "until": null,
     "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
-    "who": "Claude 3, worker W2",
-    "state": "silent",
-    "since": "2026-12-28T03:28:06Z",
-    "alive": "2026-12-28T05:48:24Z",
-    "delivered": "2026-12-28T05:36:25Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
-   {
-    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
-    "who": "Claude 3, worker W5",
-    "state": "silent",
-    "since": "2026-12-28T04:39:35Z",
-    "alive": "2026-12-28T05:50:21Z",
-    "delivered": "2026-12-28T05:50:09Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
-   {
-    "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
-    "who": "Claude 3, worker W9",
-    "state": "silent",
-    "since": "2026-12-28T00:41:44Z",
-    "alive": "2026-12-28T05:42:45Z",
-    "delivered": "2026-12-28T05:42:32Z",
-    "until": null,
-    "tools": [
-     "Build mode",
      "Test script"
     ]
    }
@@ -1864,12 +1874,12 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-28T06:42:00Z",
+   "read": "2026-12-28T06:53:24Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 7,
+    "used": 8,
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
@@ -2045,7 +2055,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T06:53:04Z",
+  "at": "2026-12-28T06:56:04Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2263,7 +2273,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T05:31:41Z",
+    "sign": "2026-12-28T06:54:06Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2277,21 +2287,20 @@
     "id": "CLAUDE-C1-B-1",
     "account": "Claude 3",
     "who": "Claude 3, computer 2, worker 1",
-    "state": "waits",
-    "job": "The placing rule reads the table: signs by the road's function, rails, bollards, mirrors by sight line, lamps in dark spots; flat signs made by script",
+    "state": "working",
+    "job": "All 16 wards from above in 64 pieces, drawn by script out of the flat plans, with everything the checks already find marked in red and yellow; one sheet and one list",
     "more": 0,
-    "sign": "2026-12-28T05:31:14Z",
+    "sign": "2026-12-28T06:55:38Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-28T06:54:19Z",
     "engine": "City engine",
     "tools": [
-     "City engine",
      "Test script"
     ],
-    "tokens": 1686679,
-    "why": null
+    "tokens": null,
+    "why": "not counted"
    },
    {
     "id": "CLAUDE-C1-B-2",
@@ -2300,7 +2309,7 @@
     "state": "working",
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
     "more": 0,
-    "sign": "2026-12-28T05:38:37Z",
+    "sign": "2026-12-28T06:55:33Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2319,7 +2328,7 @@
     "state": "working",
     "job": "City engine: roads that make sense inside a ward: 52 car roads end at a footpath or steps, short joining piece where the next road is near, else a turning place; every group of lots has a car road; with a map before and after",
     "more": 0,
-    "sign": "2026-12-28T05:35:40Z",
+    "sign": "2026-12-28T06:54:42Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2396,7 +2405,7 @@
     "state": "waits",
     "job": "Thin things stay thin from far away, by one rule for the whole kit: rods, rails, poles, wires, antennas never grow into a block, they stay thin or drop out first; laundry deck of gray wood with its door or window, clothes when it is dry; one near and one far picture",
     "more": 0,
-    "sign": "2026-12-28T05:31:04Z",
+    "sign": "2026-12-28T06:54:55Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2413,21 +2422,20 @@
     "id": "CLAUDE-C1-B-8",
     "account": "Claude 3",
     "who": "Claude 3, computer 2, worker 8",
-    "state": "waits",
-    "job": "Haruka cut again from her original drawing, all six moods, 512 px a mood, soft edge, no line; the script that paints the brown line goes",
+    "state": "working",
+    "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
     "more": 0,
-    "sign": "2026-12-28T05:26:44Z",
+    "sign": "2026-12-28T06:55:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-28T06:54:51Z",
     "engine": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ],
-    "tokens": 4911828,
-    "why": null
+    "tokens": null,
+    "why": "not counted"
    },
    {
     "id": "CLAUDE-C1-C",
@@ -2641,7 +2649,7 @@
     "state": "working",
     "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
     "more": 0,
-    "sign": "2026-12-28T05:48:24Z",
+    "sign": "2026-12-28T06:53:43Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2699,7 +2707,7 @@
     "state": "working",
     "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
     "more": 0,
-    "sign": "2026-12-28T05:50:21Z",
+    "sign": "2026-12-28T06:53:57Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2753,32 +2761,28 @@
     "id": "CLAUDE-C1-W8",
     "account": "Claude 3",
     "who": "Claude 3, worker W8",
-    "state": "working",
-    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-28T06:47:34Z",
+    "sign": "2026-12-28T06:53:38Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-28T03:47:12Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable"
+    "why": null
    },
    {
     "id": "CLAUDE-C1-W9",
     "account": "Claude 3",
     "who": "Claude 3, worker W9",
-    "state": "working",
+    "state": "testing",
     "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
     "more": 0,
-    "sign": "2026-12-28T05:42:45Z",
-    "until": null,
+    "sign": "2026-12-28T06:54:03Z",
+    "until": "2026-12-28T07:25:00Z",
     "helpers": [],
     "role": "worker",
     "since": "2026-12-28T00:41:44Z",
