@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:52:54Z",
+ "updated": "2026-12-28T05:55:57Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,8 +7,8 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T05:52:53Z",
-   "job": "Cooking on heat: stir while it sizzles, then lift it off at the right moment",
+   "last_seen": "2026-12-28T05:55:56Z",
+   "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
    "reserve": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T05:52:54Z"
+   "2026-12-28T05:55:56Z"
   ]
  ],
- "by": "HOURLY",
- "mark": "a6d8f49daf01",
+ "by": "AUTO",
+ "mark": "6c5c83faea14",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T05:52:54Z",
+  "at": "2026-12-28T05:55:56Z",
   "rows": [
    {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
@@ -1641,7 +1641,7 @@
     ]
    },
    {
-    "job": "Test crossing in Hoshino-ku put together, due 28 Dec 09:00Z, W3 is on it; before beside after, marks",
+    "job": "A part of the game",
     "who": "Claude 3, worker W3",
     "state": "building",
     "since": "2026-12-28T05:04:06Z",
@@ -1666,7 +1666,7 @@
     ]
    },
    {
-    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
+    "job": "A part of the game",
     "who": "Claude 3, worker W5",
     "state": "building",
     "since": "2026-12-28T04:39:35Z",
@@ -2045,7 +2045,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T05:52:54Z",
+  "at": "2026-12-28T05:55:56Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2508,7 +2508,7 @@
     "account": "Claude 3",
     "who": "Claude 3, worker W3",
     "state": "working",
-    "job": "Test crossing in Hoshino-ku put together, due 28 Dec 09:00Z, W3 is on it; before beside after, marks",
+    "job": "A part of the game",
     "more": 0,
     "sign": "2026-12-28T05:50:43Z",
     "until": null,
@@ -2547,7 +2547,7 @@
     "account": "Claude 3",
     "who": "Claude 3, worker W5",
     "state": "working",
-    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
+    "job": "A part of the game",
     "more": 0,
     "sign": "2026-12-28T05:50:21Z",
     "until": null,
