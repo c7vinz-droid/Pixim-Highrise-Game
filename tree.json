@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:26:47Z",
+ "updated": "2026-12-28T21:32:53Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T21:26:44Z",
+   "last_seen": "2026-12-28T21:32:51Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-28T21:25:01Z",
+   "last_seen": "2026-12-28T21:31:20Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-28T21:26:23Z"
+   "2026-12-28T21:31:20Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T21:26:47Z"
+   "2026-12-28T21:32:53Z"
   ]
  ],
  "by": "AUTO",
- "mark": "90778c7552e2",
+ "mark": "b8e03fa7af95",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T21:26:47Z",
+  "at": "2026-12-28T21:32:53Z",
   "rows": [],
   "built": [
    {
@@ -1904,7 +1904,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T21:26:47Z",
+  "at": "2026-12-28T21:32:53Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2105,7 +2105,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-28T21:26:23Z",
+    "sign": "2026-12-28T21:31:20Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2722,22 +2722,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T21:26:47Z",
-  "newest": "2026-12-28T21:26:23Z",
+  "at": "2026-12-28T21:32:53Z",
+  "newest": "2026-12-28T21:31:20Z",
   "rows": [
-   {
-    "at": "2026-12-28T14:52:58Z",
-    "who": "Claude 3 · B-3",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "New city plan, Chuo-Sky",
-    "answers": []
-   },
    {
     "at": "2026-12-28T14:53:02Z",
     "who": "Claude 3 · lead",
@@ -2767,7 +2754,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T14:59:35Z",
       "read": null,
-      "sign": "2026-12-28T21:26:23Z"
+      "sign": "2026-12-28T21:31:20Z"
      }
     ]
    },
@@ -2800,7 +2787,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T16:24:02Z",
       "read": null,
-      "sign": "2026-12-28T21:26:23Z"
+      "sign": "2026-12-28T21:31:20Z"
      }
     ]
    },
@@ -2820,7 +2807,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T16:24:02Z",
       "read": null,
-      "sign": "2026-12-28T21:26:23Z"
+      "sign": "2026-12-28T21:31:20Z"
      }
     ]
    },
@@ -2886,7 +2873,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T16:24:02Z",
       "read": null,
-      "sign": "2026-12-28T21:26:23Z"
+      "sign": "2026-12-28T21:31:20Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -2993,7 +2980,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T16:24:02Z",
       "read": null,
-      "sign": "2026-12-28T21:26:23Z"
+      "sign": "2026-12-28T21:31:20Z"
      }
     ]
    },
@@ -3020,7 +3007,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T16:24:02Z",
       "read": null,
-      "sign": "2026-12-28T21:26:23Z"
+      "sign": "2026-12-28T21:31:20Z"
      }
     ]
    },
@@ -3080,7 +3067,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T16:24:02Z",
       "read": null,
-      "sign": "2026-12-28T21:26:23Z"
+      "sign": "2026-12-28T21:31:20Z"
      }
     ]
    },
@@ -3100,7 +3087,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T16:24:02Z",
       "read": null,
-      "sign": "2026-12-28T21:26:23Z"
+      "sign": "2026-12-28T21:31:20Z"
      }
     ]
    },
@@ -3222,7 +3209,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T16:24:02Z",
       "read": null,
-      "sign": "2026-12-28T21:26:23Z"
+      "sign": "2026-12-28T21:31:20Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3537,7 +3524,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T21:09:15Z",
       "read": null,
-      "sign": "2026-12-28T21:26:23Z"
+      "sign": "2026-12-28T21:31:20Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3657,6 +3644,19 @@
     "all": false,
     "kind": "news",
     "text": "For Gemini: futon homes are two linked jobs, so two chats don't change the same files",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T21:31:20Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "For Gemini CHAT 1: the interior engine also places walls and partitions. Do this before more furniture work",
     "job": null,
     "answers": []
    }
