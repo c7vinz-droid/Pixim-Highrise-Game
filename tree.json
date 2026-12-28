@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:37:09Z",
+ "updated": "2026-12-28T15:40:15Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T15:37:06Z",
+   "last_seen": "2026-12-28T15:40:12Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-28T15:29:13Z",
+   "last_seen": "2026-12-28T15:37:05Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -184,7 +184,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 2",
    "state": "working",
-   "last_seen": "2026-12-28T14:59:43Z",
+   "last_seen": "2026-12-28T15:38:42Z",
    "job": "Rests until Monday 21:15, week used up. Then: Cherry tree with ragged petal edges goes on",
    "branch": "",
    "helpers": 1,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-28T15:30:51Z"
+   "2026-12-28T15:38:42Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T15:37:08Z"
+   "2026-12-28T15:40:15Z"
   ]
  ],
  "by": "AUTO",
- "mark": "59e662f4ebea",
+ "mark": "204d83c377f4",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T15:37:08Z",
+  "at": "2026-12-28T15:40:15Z",
   "rows": [
    {
     "job": "City tool: seven causes mended by rule, three of them block the engine (bake left running, old bake passes the check, locked ward writable)",
@@ -1918,7 +1918,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T15:37:08Z",
+  "at": "2026-12-28T15:40:15Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2136,7 +2136,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T15:37:05Z",
+    "sign": "2026-12-28T15:37:06Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2736,29 +2736,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T15:37:09Z",
-  "newest": "2026-12-28T15:37:05Z",
+  "at": "2026-12-28T15:40:15Z",
+  "newest": "2026-12-28T15:37:06Z",
   "rows": [
-   {
-    "at": "2026-12-28T08:15:13Z",
-    "who": "Claude 3 · W3",
-    "ai": "Claude 3",
-    "to": [
-     "Claude 3 · W16"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Built, ready for Claude 3 · W16",
-    "job": "Test crossing in Hoshino-ku put together",
-    "answers": [
-     {
-      "who": "Claude 3 · W16",
-      "at": "2026-12-28T08:19:09Z",
-      "read": null,
-      "sign": "2026-12-28T08:19:09Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-28T08:16:01Z",
     "who": "Claude 3 · lead 2",
@@ -2945,7 +2925,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T09:56:22Z",
       "read": "2026-12-28T09:56:23Z",
-      "sign": "2026-12-28T15:37:05Z"
+      "sign": "2026-12-28T15:37:06Z"
      }
     ]
    },
@@ -3018,7 +2998,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T10:09:05Z",
       "read": "2026-12-28T10:09:06Z",
-      "sign": "2026-12-28T15:37:05Z"
+      "sign": "2026-12-28T15:37:06Z"
      }
     ]
    },
@@ -3177,7 +3157,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": "2026-12-28T10:53:13Z",
-      "sign": "2026-12-28T15:37:05Z"
+      "sign": "2026-12-28T15:37:06Z"
      }
     ]
    },
@@ -3204,7 +3184,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": "2026-12-28T10:53:15Z",
-      "sign": "2026-12-28T15:37:05Z"
+      "sign": "2026-12-28T15:37:06Z"
      }
     ]
    },
@@ -3232,7 +3212,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": null,
-      "sign": "2026-12-28T15:37:05Z"
+      "sign": "2026-12-28T15:37:06Z"
      },
      {
       "who": "Claude 3 · B-1",
@@ -3284,7 +3264,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": null,
-      "sign": "2026-12-28T15:37:05Z"
+      "sign": "2026-12-28T15:37:06Z"
      }
     ]
    },
@@ -3349,7 +3329,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:34:23Z",
       "read": null,
-      "sign": "2026-12-28T15:37:05Z"
+      "sign": "2026-12-28T15:37:06Z"
      },
      {
       "who": "Claude 3 · W9",
@@ -3646,7 +3626,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T15:29:12Z",
       "read": "2026-12-28T15:28:50Z",
-      "sign": "2026-12-28T15:37:05Z"
+      "sign": "2026-12-28T15:37:06Z"
      },
      {
       "who": "Gemini · art chat 1",
@@ -3772,6 +3752,26 @@
      },
      {
       "who": "Claude 3 · lead",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-28T15:37:06Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
       "at": null,
       "read": null,
       "sign": null
