@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:21:14Z",
+ "updated": "2026-12-28T07:24:18Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T07:21:13Z",
+   "last_seen": "2026-12-28T07:24:16Z",
    "job": "Claude 3 works without a pause, with up to eight workers at once",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T07:21:14Z"
+   "2026-12-28T07:24:18Z"
   ]
  ],
  "by": "AUTO",
- "mark": "bbdc6e26f991",
+ "mark": "bcd7aec0d8f9",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T07:21:14Z",
+  "at": "2026-12-28T07:24:18Z",
   "rows": [
    {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
@@ -1978,7 +1978,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T07:21:14Z",
+  "at": "2026-12-28T07:24:18Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2006,7 +2006,7 @@
     "state": "working",
     "job": "Checked and passed: Haruka cut again from her original drawing, all six moods, 512 px a mood, soft edge, no line; the script that paints the brown line goes",
     "more": 0,
-    "sign": "2026-12-28T07:15:20Z",
+    "sign": "2026-12-28T07:21:48Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2794,22 +2794,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T07:21:14Z",
-  "newest": "2026-12-28T07:17:25Z",
+  "at": "2026-12-28T07:24:18Z",
+  "newest": "2026-12-28T07:21:48Z",
   "rows": [
-   {
-    "at": "2026-12-28T05:02:08Z",
-    "who": "Claude 3 · B-8",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Haruka cut again from her original drawing, all six moods, 512 px a…",
-    "answers": []
-   },
    {
     "at": "2026-12-28T05:02:14Z",
     "who": "Claude 3 · B-4",
@@ -3234,7 +3221,7 @@
       "who": "Head",
       "at": "2026-12-28T05:45:24Z",
       "read": null,
-      "sign": "2026-12-28T07:15:20Z"
+      "sign": "2026-12-28T07:21:48Z"
      },
      {
       "who": "Claude 3 · lead",
@@ -3655,7 +3642,7 @@
       "who": "Head",
       "at": "2026-12-28T06:58:53Z",
       "read": null,
-      "sign": "2026-12-28T07:15:20Z"
+      "sign": "2026-12-28T07:21:48Z"
      },
      {
       "who": "Claude 3 · W16",
@@ -3836,7 +3823,7 @@
       "who": "Head",
       "at": "2026-12-28T07:12:55Z",
       "read": null,
-      "sign": "2026-12-28T07:15:20Z"
+      "sign": "2026-12-28T07:21:48Z"
      }
     ]
    },
@@ -3983,11 +3970,22 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-28T07:21:48Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-28T07:21:48Z"
      }
     ]
+   },
+   {
+    "at": "2026-12-28T07:21:48Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "STOP on the old city plan",
+    "job": null,
+    "answers": []
    }
   ]
  }
