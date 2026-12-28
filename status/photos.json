@@ -1,35 +1,5 @@
 [
  {
-  "id": "doorsbigger",
-  "time": "2026-12-26T14:24:00Z",
-  "from": "duet",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Entrances you can see from behind (sketch)",
-  "w": 400,
-  "h": 289
- },
- {
-  "id": "doorkinds",
-  "time": "2026-12-26T15:47:00Z",
-  "from": "GOOGLE",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "All door kinds, inside and outside (drawing)",
-  "w": 400,
-  "h": 200
- },
- {
-  "id": "slidingdoors",
-  "time": "2026-12-26T17:04:00Z",
-  "from": "GOOGLE",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Glass sliding doors for shops and balconies, day and evening (drawing)",
-  "w": 400,
-  "h": 200
- },
- {
   "id": "sixrooms",
   "time": "2026-12-26T22:46:00Z",
   "from": "GOOGLE",
@@ -298,5 +268,35 @@
   "text": "Test crossing by rule: before, noon, afternoon and evening (waits for its check)",
   "w": 400,
   "h": 1084
+ },
+ {
+  "id": "own-portrait",
+  "time": "2026-12-28T05:24:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Idea for a later update: your own portrait, put together from drawn parts (sketch)",
+  "w": 400,
+  "h": 693
+ },
+ {
+  "id": "portrait-edge",
+  "time": "2026-12-28T05:31:00Z",
+  "from": "CLAUDE-A1",
+  "to": "duet",
+  "kind": "photo",
+  "text": "Haruka before and after: the new cut has no hard edge (waits for its check)",
+  "w": 400,
+  "h": 200
+ },
+ {
+  "id": "crossing-life",
+  "time": "2026-12-28T05:33:00Z",
+  "from": "CLAUDE-A1",
+  "to": "duet",
+  "kind": "photo",
+  "text": "Test crossing with cars and buses, noon to night (some faults are still being fixed)",
+  "w": 400,
+  "h": 1200
  }
 ]
