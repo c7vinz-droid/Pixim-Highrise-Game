@@ -107,7 +107,7 @@ function team(){const now=Date.now(),R=view(D.crew,now).rows,A=(D.crew?.accounts
   if(r.role==='supervisor')return li(C(r),'Supervisor',r.says,(r.holds?esc(neat(r.job))+'<br>':'')+me+' · '+sg(r));
   if(!r.holds)return li(C(r),r.job&&r.known?neat(r.job):r.short,r.says,(r.job&&r.known?me+' · ':'')+(r.tokens!=null?mio(r.tokens)+' · ':'')+sg(r));
   return li(C(r),neat(r.job)+(r.more?', and '+r.more+' more':''),r.says,me+' · '+sg(r)+'<br>'+[en?esc(en):'',since_?'since '+wd(since_):'',r.tokens!=null?mio(r.tokens):'tokens not counted yet'].filter(Boolean).join(' · ')+(rest.length?'<br>'+(rest.length>1?'Tools':'Tool')+': '+esc(rest.join(', ')):''))};
- const block=a=>{const all=R.filter(r=>r.account===a&&r.role!=='head').map(r=>({...r,short:r.who.replace(a+', ','').replace(/^lead$/,'main chat').replace(/^./,c=>c.toUpperCase())}));if(!all.some(r=>r.sign||r.holds)&&!D.crew.accounts.find(x=>x.name===a)?.rests)return '';
+ const block=a=>{const all=R.filter(r=>r.account===a&&r.role!=='head').map(r=>({...r,short:r.who.replace(a+', ','').replace(/^lead$/,'main chat').replace(/, lead$/,'').replace(/^./,c=>c.toUpperCase())}));if(!all.some(r=>r.sign||r.holds)&&!D.crew.accounts.find(x=>x.name===a)?.rests)return '';
   const own=hd?.account===a,boss=all.filter(r=>r.role==='supervisor'),men=all.filter(r=>r.role!=='supervisor'),on=men.filter(r=>r.holds||(r.known&&r.state!=='finished')),off=men.filter(r=>!on.includes(r)),k=men.filter(r=>r.busy).length,x=D.crew.accounts.find(x=>x.name===a),rest=x?.rests&&new Date(x.rests)>now;
   on.sort((p,q)=>(q.busy-p.busy)||(q.holds-p.holds));
   const help=men.flatMap(r=>r.helpers.map(j=>li('idle',neat(j),'a helper finishes this','For '+esc(r.short.toLowerCase()))));
@@ -184,7 +184,12 @@ const RAW='https://raw.githubusercontent.com/c7vinz-droid/Pixim-Highrise-Game/',
 const one=(u,h)=>fetch(u,{cache:'no-store',headers:h||{}}).then(r=>{if(!r.ok)throw r.status;return r.json()});
 const get=f=>f==='tree.json'?one(NEWS[0],{Accept:'application/vnd.github.raw+json'}).catch(()=>one(NEWS[1])):one(f+'?t='+Date.now());
 let last=0,busy=false,word='',L=null,wait=3e3,base=0,turn=Math.floor(Math.random()*24);
-const fresh=()=>{if(D&&L&&(!D.crew||L.at>=D.crew.at))Object.assign(D,{crew:L.crew,now:L.now,tokens:L.tokens,per_order:L.per_order})};
+// Data of the older script take the workers of a second computer for helpers of a "worker B" and leave them out: each gets its row back out of the list of jobs in work. Newer data have no such name, then this does nothing.
+const mend=d=>{const c=d?.crew,n=d?.now;if(!c||!n)return;for(const b of c.agents.filter(a=>a.role==='supervisor'&&/, worker [B-Z]$/.test(a.who))){const old=b.who,name=old.replace(/worker ([B-Z])$/,(_,k)=>'computer '+(k.charCodeAt(0)-64)),say=w=>String(w).split(old+', helper ').join(name+', worker ');
+  for(const r of n.rows){if(!r.who.startsWith(old+', helper '))continue;const w=say(r.who),id=b.id+'-'+w.split(' ').pop();r.who=w;if(c.agents.some(a=>a.id===id))continue;
+   c.agents.push({id,account:b.account,who:w,state:r.state==='testing'||r.state==='checking'?r.state:'working',job:r.job,more:0,sign:r.alive,until:r.until||null,helpers:[],role:'worker',since:r.since,engine:null,tools:r.tools,tokens:null,why:null})}
+  for(const r of n.built||[])r.who=say(r.who);b.who=name+', lead';b.helpers=[]}};
+const fresh=()=>{if(D&&L&&(!D.crew||L.at>=D.crew.at))Object.assign(D,{crew:L.crew,now:L.now,tokens:L.tokens,per_order:L.per_order});mend(D)};
 const tick=()=>{if(!D)return;const at=D.crew?.at||D.updated,sg=(D.crew?.agents||[]).map(a=>a.sign).filter(Boolean).sort().pop(),gone=news&&Date.now()-news>2e4,m=(Date.now()-new Date(at))/6e4;$('upd').className='dim'+(gone||!news?' bad':m>20?' late':'');
  $('upd').textContent=(news?gone?'No connection since '+jak(news)+'. ':'':'Connecting. ')+'Numbers from '+old(at)+jak(at)+', '+run(at)+(sg?'. Newest sign of an agent '+old(sg)+jak(sg):'');document.querySelectorAll('[data-t]').forEach(e=>e.textContent=run(e.dataset.t));if(state()!==sig)redraw()};
 async function live(){try{
