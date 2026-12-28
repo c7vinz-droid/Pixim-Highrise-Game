@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:20:14Z",
+ "updated": "2026-12-28T23:26:20Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T23:20:12Z",
+   "last_seen": "2026-12-28T23:26:18Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-28T23:19:35Z",
+   "last_seen": "2026-12-28T23:25:43Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T23:52:56Z",
-   "from": "CLAUDE-A1",
-   "to": "GOOGLE-CODE-3",
-   "kind": "back",
-   "issue": 6,
-   "text": "Silent for more than an hour: Gemini, Chat 3: tests and polish"
-  },
   {
    "time": "2026-12-27T00:03:04Z",
    "from": "GOOGLE-CODE",
@@ -1296,6 +1288,14 @@
    "kind": "done",
    "issue": 7,
    "text": "Built, waits for a check: parts of the city engine"
+  },
+  {
+   "time": "2026-12-28T23:24:11Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: parts of the city engine"
   }
  ],
  "phases": [
@@ -1501,19 +1501,19 @@
   ],
   [
    "Gemini",
-   "2026-12-28T23:19:35Z"
+   "2026-12-28T23:25:43Z"
   ],
   [
    "Log",
-   "2026-12-28T23:04:49Z"
+   "2026-12-28T23:24:11Z"
   ],
   [
    "Working now",
-   "2026-12-28T23:20:14Z"
+   "2026-12-28T23:26:20Z"
   ]
  ],
  "by": "AUTO",
- "mark": "70a029758d1a",
+ "mark": "7ddb4c35d959",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T23:20:14Z",
+  "at": "2026-12-28T23:26:20Z",
   "rows": [],
   "built": [
    {
@@ -1904,7 +1904,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T23:20:14Z",
+  "at": "2026-12-28T23:26:20Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2722,7 +2722,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T23:20:14Z",
+  "at": "2026-12-28T23:26:20Z",
   "newest": "2026-12-28T23:19:35Z",
   "rows": [
    {
