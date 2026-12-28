@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:23:40Z",
+ "updated": "2026-12-28T03:29:44Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T03:23:40Z",
+   "last_seen": "2026-12-28T03:29:43Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -1517,11 +1517,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T03:23:40Z"
+   "2026-12-28T03:29:44Z"
   ]
  ],
  "by": "AUTO",
- "mark": "5eb60de0cc57",
+ "mark": "f0eb29bb92aa",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1573,18 +1573,18 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T03:23:40Z",
+  "at": "2026-12-28T03:29:44Z",
   "rows": [
    {
-    "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
+    "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
     "who": "Claude 3, worker W2",
     "state": "building",
-    "since": "2026-12-28T02:38:46Z",
-    "alive": "2026-12-28T03:04:00Z",
-    "delivered": "2026-12-28T03:03:52Z",
+    "since": "2026-12-28T03:28:06Z",
+    "alive": "2026-12-28T03:29:35Z",
+    "delivered": "2026-12-28T03:26:56Z",
     "until": null,
     "tools": [
-     "Test script"
+     "City engine"
     ]
    },
    {
@@ -1617,7 +1617,7 @@
     "who": "Claude 3, worker W9",
     "state": "building",
     "since": "2026-12-28T00:41:44Z",
-    "alive": "2026-12-28T03:21:22Z",
+    "alive": "2026-12-28T03:27:14Z",
     "delivered": "2026-12-28T03:21:17Z",
     "until": null,
     "tools": [
@@ -1657,6 +1657,17 @@
     "state": "check",
     "tools": [
      "City engine"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
+    "who": "Claude 3, worker W2",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1742,16 +1753,6 @@
     ],
     "tokens": null,
     "why": "not readable"
-   },
-   {
-    "job": "One list of faults for the whole game, green yellow red",
-    "who": "Claude 3, worker W3",
-    "state": "passed",
-    "tools": [
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
    }
   ]
  },
@@ -1773,7 +1774,7 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-28T02:35:59Z",
+   "read": "2026-12-28T02:40:03Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
@@ -1783,7 +1784,7 @@
    },
    "five": {
     "used": 0,
-    "full": "2026-12-28T07:30:00Z"
+    "full": "2026-12-28T07:40:00Z"
    }
   },
   {
@@ -1954,8 +1955,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T03:23:40Z",
-  "to_check": 3,
+  "at": "2026-12-28T03:29:44Z",
+  "to_check": 4,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2156,7 +2157,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-28T02:38:30Z",
+    "sign": "2026-12-28T03:27:33Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2344,16 +2345,16 @@
     "account": "Claude 3",
     "who": "Claude 3, worker W2",
     "state": "working",
-    "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
+    "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
     "more": 0,
-    "sign": "2026-12-28T03:04:00Z",
+    "sign": "2026-12-28T03:29:35Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-28T02:38:46Z",
+    "since": "2026-12-28T03:28:06Z",
     "engine": "City engine",
     "tools": [
-     "Test script"
+     "City engine"
     ],
     "tokens": null,
     "why": "not counted"
@@ -2482,7 +2483,7 @@
     "state": "working",
     "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
     "more": 0,
-    "sign": "2026-12-28T03:21:22Z",
+    "sign": "2026-12-28T03:27:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
