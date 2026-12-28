@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:47:35Z",
+ "updated": "2026-12-28T06:50:38Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T06:47:34Z",
+   "last_seen": "2026-12-28T06:50:37Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T06:31:20Z",
+   "last_seen": "2026-12-28T06:48:58Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T06:31:20Z"
+   "2026-12-28T06:48:58Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T06:47:35Z"
+   "2026-12-28T06:50:38Z"
   ]
  ],
  "by": "AUTO",
- "mark": "9100ff20bb25",
+ "mark": "a1b46fb87386",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,8 +1565,32 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T06:47:35Z",
+  "at": "2026-12-28T06:50:38Z",
   "rows": [
+   {
+    "job": "Clean logo everywhere it is shown: menu, loading screen, opening; soft shadow by the game, mipmaps; picture of menu and loading screen before it joins",
+    "who": "Claude 3, worker W15",
+    "state": "building",
+    "since": "2026-12-28T05:04:09Z",
+    "alive": "2026-12-28T06:13:52Z",
+    "delivered": "2026-12-28T04:56:10Z",
+    "until": null,
+    "tools": [
+     "Game code"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 3, worker W3",
+    "state": "building",
+    "since": "2026-12-28T05:04:06Z",
+    "alive": "2026-12-28T06:46:00Z",
+    "delivered": "2026-12-28T06:46:00Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
    {
     "job": "What keeps last night's city out of the game: shut street, stair that holds you, lot nobody reaches, lot in walls for sale, car that can't come home; causes mended by rule, no bake of its own",
     "who": "Claude 3, worker W4",
@@ -1578,6 +1602,20 @@
     "tools": [
      "City engine",
      "Test script"
+    ]
+   },
+   {
+    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
+    "who": "Claude 3, worker W8",
+    "state": "building",
+    "since": "2026-12-28T03:47:12Z",
+    "alive": "2026-12-28T06:47:34Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1642,36 +1680,12 @@
     ]
    },
    {
-    "job": "Clean logo everywhere it is shown: menu, loading screen, opening; soft shadow by the game, mipmaps; picture of menu and loading screen before it joins",
-    "who": "Claude 3, worker W15",
-    "state": "silent",
-    "since": "2026-12-28T05:04:09Z",
-    "alive": "2026-12-28T05:04:09Z",
-    "delivered": "2026-12-28T04:56:10Z",
-    "until": null,
-    "tools": [
-     "Game code"
-    ]
-   },
-   {
     "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
     "who": "Claude 3, worker W2",
     "state": "silent",
     "since": "2026-12-28T03:28:06Z",
     "alive": "2026-12-28T05:48:24Z",
     "delivered": "2026-12-28T05:36:25Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 3, worker W3",
-    "state": "silent",
-    "since": "2026-12-28T05:04:06Z",
-    "alive": "2026-12-28T05:50:43Z",
-    "delivered": "2026-12-28T05:50:30Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1687,20 +1701,6 @@
     "until": null,
     "tools": [
      "City engine"
-    ]
-   },
-   {
-    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
-    "who": "Claude 3, worker W8",
-    "state": "silent",
-    "since": "2026-12-28T03:47:12Z",
-    "alive": "2026-12-28T05:52:24Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
     ]
    },
    {
@@ -2045,7 +2045,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T06:47:35Z",
+  "at": "2026-12-28T06:50:38Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2073,7 +2073,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-28T06:44:46Z",
+    "sign": "2026-12-28T06:50:18Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2455,7 +2455,7 @@
     "state": "working",
     "job": "Clean logo everywhere it is shown: menu, loading screen, opening; soft shadow by the game, mipmaps; picture of menu and loading screen before it joins",
     "more": 0,
-    "sign": "2026-12-28T05:04:09Z",
+    "sign": "2026-12-28T06:13:52Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2510,7 +2510,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-28T05:50:43Z",
+    "sign": "2026-12-28T06:46:00Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2606,7 +2606,7 @@
     "state": "working",
     "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
     "more": 0,
-    "sign": "2026-12-28T05:52:24Z",
+    "sign": "2026-12-28T06:47:34Z",
     "until": null,
     "helpers": [],
     "role": "worker",
