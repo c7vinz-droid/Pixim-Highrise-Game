@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:27:22Z",
+ "updated": "2026-12-28T07:30:26Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T07:27:20Z",
+   "last_seen": "2026-12-28T07:30:24Z",
    "job": "Claude 3 works without a pause, with up to eight workers at once",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T07:27:21Z"
+   "2026-12-28T07:30:26Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e6a6785fff7f",
+ "mark": "401881ae0a2f",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T07:27:21Z",
+  "at": "2026-12-28T07:30:26Z",
   "rows": [
    {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
@@ -1978,7 +1978,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T07:27:21Z",
+  "at": "2026-12-28T07:30:26Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2528,7 +2528,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T07:27:05Z",
+    "sign": "2026-12-28T07:27:34Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2794,7 +2794,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T07:27:22Z",
+  "at": "2026-12-28T07:30:26Z",
   "newest": "2026-12-28T07:27:05Z",
   "rows": [
    {
@@ -3106,7 +3106,7 @@
       "who": "Claude 3 · W15",
       "at": "2026-12-28T05:36:03Z",
       "read": null,
-      "sign": "2026-12-28T07:27:05Z"
+      "sign": "2026-12-28T07:27:34Z"
      },
      {
       "who": "Claude 3 · W16",
@@ -3703,7 +3703,7 @@
       "who": "Claude 3 · W15",
       "at": "2026-12-28T07:27:05Z",
       "read": null,
-      "sign": "2026-12-28T07:27:05Z"
+      "sign": "2026-12-28T07:27:34Z"
      },
      {
       "who": "Claude 3 · W16",
