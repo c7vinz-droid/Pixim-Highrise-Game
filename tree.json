@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:35:01Z",
+ "updated": "2026-12-28T02:38:03Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T02:35:00Z",
+   "last_seen": "2026-12-28T02:38:02Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T02:35:00Z"
+   "2026-12-28T02:38:03Z"
   ]
  ],
  "by": "AUTO",
- "mark": "acf9ab40aa4f",
+ "mark": "356da36ce086",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T02:35:00Z",
+  "at": "2026-12-28T02:38:03Z",
   "rows": [
    {
     "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
@@ -1909,7 +1909,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T02:35:00Z",
+  "at": "2026-12-28T02:38:03Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2111,10 +2111,10 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-28T02:04:56Z",
+    "sign": "2026-12-28T02:37:54Z",
     "until": null,
     "helpers": [],
-    "role": "worker",
+    "role": "supervisor",
     "since": null,
     "engine": null,
     "tools": null,
