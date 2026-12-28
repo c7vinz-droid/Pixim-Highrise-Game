@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:38:55Z",
+ "updated": "2026-12-28T07:41:58Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T07:38:53Z",
+   "last_seen": "2026-12-28T07:41:56Z",
    "job": "Claude 3 works without a pause, with up to eight workers at once",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T07:31:51Z",
+   "last_seen": "2026-12-28T07:40:51Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T07:31:51Z"
+   "2026-12-28T07:40:51Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T07:38:55Z"
+   "2026-12-28T07:41:58Z"
   ]
  ],
  "by": "AUTO",
- "mark": "bc3d61a6189e",
+ "mark": "6379ffecac47",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T07:38:55Z",
+  "at": "2026-12-28T07:41:58Z",
   "rows": [
    {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
@@ -1592,18 +1592,6 @@
     ]
    },
    {
-    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
-    "who": "Claude 3, worker W5",
-    "state": "building",
-    "since": "2026-12-28T04:39:35Z",
-    "alive": "2026-12-28T06:53:57Z",
-    "delivered": "2026-12-28T05:50:09Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
-   {
     "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
     "who": "Claude 3, worker W9",
     "state": "building",
@@ -1614,6 +1602,18 @@
     "tools": [
      "Build mode",
      "Test script"
+    ]
+   },
+   {
+    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
+    "who": "Claude 3, worker W5",
+    "state": "silent",
+    "since": "2026-12-28T04:39:35Z",
+    "alive": "2026-12-28T06:53:57Z",
+    "delivered": "2026-12-28T05:50:09Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    }
   ],
@@ -1944,7 +1944,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T07:38:55Z",
+  "at": "2026-12-28T07:41:58Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2528,7 +2528,7 @@
     "state": "finished",
     "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
     "more": 0,
-    "sign": "2026-12-28T07:25:46Z",
+    "sign": "2026-12-28T07:40:51Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2761,22 +2761,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T07:38:55Z",
-  "newest": "2026-12-28T07:32:07Z",
+  "at": "2026-12-28T07:41:58Z",
+  "newest": "2026-12-28T07:40:51Z",
   "rows": [
-   {
-    "at": "2026-12-28T05:02:39Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Is signed in",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-28T05:04:26Z",
     "who": "Claude 3 · lead",
@@ -2848,7 +2835,7 @@
       "who": "Claude 3 · W2",
       "at": "2026-12-28T05:48:17Z",
       "read": null,
-      "sign": "2026-12-28T07:25:46Z"
+      "sign": "2026-12-28T07:40:51Z"
      },
      {
       "who": "Claude 3 · W3",
@@ -2889,7 +2876,7 @@
       "who": "Claude 3 · W2",
       "at": "2026-12-28T05:48:17Z",
       "read": null,
-      "sign": "2026-12-28T07:25:46Z"
+      "sign": "2026-12-28T07:40:51Z"
      },
      {
       "who": "Claude 3 · W3",
@@ -2932,7 +2919,7 @@
       "who": "Claude 3 · W2",
       "at": "2026-12-28T05:48:17Z",
       "read": null,
-      "sign": "2026-12-28T07:25:46Z"
+      "sign": "2026-12-28T07:40:51Z"
      }
     ]
    },
@@ -3951,6 +3938,19 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-28T07:40:51Z",
+    "who": "Claude 3 · W2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "wip",
+    "text": "Read 07:32Z, stopped. Roads go on behind the border as it stands, not ready",
+    "job": "Roads go on behind the border",
+    "answers": []
    }
   ]
  }
