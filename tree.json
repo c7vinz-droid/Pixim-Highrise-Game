@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:56:04Z",
+ "updated": "2026-12-28T06:57:07Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T06:56:02Z",
+   "last_seen": "2026-12-28T06:57:06Z",
    "job": "Claude 3 works without a pause, with up to eight workers at once",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T06:56:04Z"
+   "2026-12-28T06:57:07Z"
   ]
  ],
  "by": "HOURLY",
- "mark": "bb525b266f37",
+ "mark": "388041df2be5",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T06:56:04Z",
+  "at": "2026-12-28T06:57:07Z",
   "rows": [
    {
     "job": "All 16 wards from above in 64 pieces, drawn by script out of the flat plans, with everything the checks already find marked in red and yellow; one sheet and one list",
@@ -1608,7 +1608,7 @@
     "who": "Claude 3, computer 2, worker 8",
     "state": "building",
     "since": "2026-12-28T06:54:51Z",
-    "alive": "2026-12-28T06:55:45Z",
+    "alive": "2026-12-28T06:56:14Z",
     "delivered": "2026-12-28T05:26:41Z",
     "until": null,
     "tools": [
@@ -2055,7 +2055,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T06:56:04Z",
+  "at": "2026-12-28T06:57:07Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2425,7 +2425,7 @@
     "state": "working",
     "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
     "more": 0,
-    "sign": "2026-12-28T06:55:45Z",
+    "sign": "2026-12-28T06:56:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
