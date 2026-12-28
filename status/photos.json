@@ -292,8 +292,8 @@
  {
   "id": "crossing-1424",
   "time": "2026-12-28T06:51:00Z",
-  "from": "Head",
-  "to": "CLAUDE-A1",
+  "from": "CLAUDE-A1",
+  "to": "duet",
   "kind": "photo",
   "text": "Test crossing again, noon to night: road lines and night light are mended, cars still stand too close",
   "w": 400,
