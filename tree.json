@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:16:03Z",
+ "updated": "2026-12-28T13:37:21Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T13:16:00Z",
+   "last_seen": "2026-12-28T13:37:18Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-26T13:56:19Z",
+   "last_seen": "2026-12-28T13:35:35Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1481,7 +1481,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-28T13:00:49Z",
+ "counted": "2026-12-28T13:37:15Z",
  "ages": [
   [
    "Game parts",
@@ -1493,7 +1493,7 @@
   ],
   [
    "Gemini",
-   "2026-12-28T11:42:08Z"
+   "2026-12-28T13:35:35Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T13:16:03Z"
+   "2026-12-28T13:37:21Z"
   ]
  ],
  "by": "AUTO",
- "mark": "92d449164f3c",
+ "mark": "e60fe985d7ab",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T13:16:03Z",
+  "at": "2026-12-28T13:37:21Z",
   "rows": [
    {
     "job": "At the traffic light: how each kind of person waits and crosses (pattern wait_light), and a count that bikes, turning cars and people obey the lights of a whole ward",
@@ -1910,7 +1910,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T13:16:03Z",
+  "at": "2026-12-28T13:37:21Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2731,7 +2731,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T13:16:03Z",
+  "at": "2026-12-28T13:37:21Z",
   "newest": "2026-12-28T13:15:56Z",
   "rows": [
    {
