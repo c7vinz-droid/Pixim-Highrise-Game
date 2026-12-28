@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:02:19Z",
+ "updated": "2026-12-28T03:05:24Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T03:02:18Z",
+   "last_seen": "2026-12-28T03:05:23Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T02:41:21Z",
+   "last_seen": "2026-12-28T03:02:23Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1489,7 +1489,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-28T02:34:58Z",
+ "counted": "2026-12-28T03:05:21Z",
  "ages": [
   [
    "Game parts",
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T02:41:21Z"
+   "2026-12-28T03:02:23Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T03:02:19Z"
+   "2026-12-28T03:05:24Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d7fce058178c",
+ "mark": "e2e8b8861a6a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,15 +1565,15 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T03:02:19Z",
+  "at": "2026-12-28T03:05:24Z",
   "rows": [
    {
     "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
     "who": "Claude 3, worker W2",
     "state": "building",
     "since": "2026-12-28T02:38:46Z",
-    "alive": "2026-12-28T02:38:46Z",
-    "delivered": "2026-12-28T01:15:14Z",
+    "alive": "2026-12-28T03:04:00Z",
+    "delivered": "2026-12-28T03:03:52Z",
     "until": null,
     "tools": [
      "Test script"
@@ -1609,7 +1609,7 @@
     "who": "Claude 3, worker W9",
     "state": "building",
     "since": "2026-12-28T00:41:44Z",
-    "alive": "2026-12-28T02:37:40Z",
+    "alive": "2026-12-28T03:02:23Z",
     "delivered": "2026-12-28T02:37:40Z",
     "until": null,
     "tools": [
@@ -1946,7 +1946,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T03:02:19Z",
+  "at": "2026-12-28T03:05:24Z",
   "to_check": 3,
   "accounts": [
    {
@@ -1972,9 +1972,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 2 new jobs",
+    "job": "Gave out 4 new jobs",
     "more": 0,
-    "sign": "2026-12-28T02:55:24Z",
+    "sign": "2026-12-28T03:05:03Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2338,7 +2338,7 @@
     "state": "working",
     "job": "Count by script: every road end and level crossing of both wards, how many end at a house, and does the plan check see them",
     "more": 0,
-    "sign": "2026-12-28T02:38:46Z",
+    "sign": "2026-12-28T03:04:00Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2474,7 +2474,7 @@
     "state": "working",
     "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
     "more": 0,
-    "sign": "2026-12-28T02:37:40Z",
+    "sign": "2026-12-28T03:02:23Z",
     "until": null,
     "helpers": [],
     "role": "worker",
