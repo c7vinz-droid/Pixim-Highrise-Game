@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:42:04Z",
+ "updated": "2026-12-28T21:45:09Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T21:42:02Z",
+   "last_seen": "2026-12-28T21:45:07Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T21:14:09Z",
+   "last_seen": "2026-12-28T21:43:12Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-28T21:20:09Z",
+   "last_seen": "2026-12-28T21:43:30Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-28T16:44:45Z",
+   "last_seen": "2026-12-28T21:44:35Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1497,11 +1497,11 @@
   ],
   [
    "Builders",
-   "2026-12-28T21:14:09Z"
+   "2026-12-28T21:43:12Z"
   ],
   [
    "Gemini",
-   "2026-12-28T21:41:38Z"
+   "2026-12-28T21:44:35Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T21:42:04Z"
+   "2026-12-28T21:45:09Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d1a99f358d2d",
+ "mark": "c4facf65ad80",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T21:42:04Z",
+  "at": "2026-12-28T21:45:09Z",
   "rows": [],
   "built": [
    {
@@ -1714,16 +1714,16 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-28T21:13:34Z",
+   "read": "2026-12-28T21:42:48Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 47,
+    "used": 50,
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 25,
+    "used": 48,
     "full": "2026-12-29T00:50:00Z"
    }
   },
@@ -1904,7 +1904,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T21:42:04Z",
+  "at": "2026-12-28T21:45:09Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2122,7 +2122,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T21:14:21Z",
+    "sign": "2026-12-28T21:43:16Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2230,7 +2230,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T15:07:00Z",
+    "sign": "2026-12-28T21:43:34Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2247,7 +2247,7 @@
     "state": "waits",
     "job": "Thin things stay thin from far away, by one rule for the whole kit: rods, rails, poles, wires, antennas never grow into a block, they stay thin or drop out first; laundry deck of gray wood with its door or window, clothes when it is dry; one near and one far picture",
     "more": 0,
-    "sign": "2026-12-28T21:14:25Z",
+    "sign": "2026-12-28T21:43:30Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2638,18 +2638,18 @@
     "id": "GOOGLE",
     "account": "Gemini",
     "who": "Gemini, art chat 1",
-    "state": "none",
-    "job": null,
+    "state": "finished",
+    "job": "Pictures of every ward, not only Hoshino-ku: the picture tool loads a ward once",
     "more": 0,
     "sign": null,
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": null,
+    "engine": "City engine",
     "tools": null,
     "tokens": null,
-    "why": null
+    "why": "not counted"
    },
    {
     "id": "GOOGLE-2",
@@ -2722,120 +2722,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T21:42:04Z",
-  "newest": "2026-12-28T21:41:39Z",
+  "at": "2026-12-28T21:45:09Z",
+  "newest": "2026-12-28T21:43:34Z",
   "rows": [
-   {
-    "at": "2026-12-28T15:01:15Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Claude 3 · lead"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Take our half-done work with you",
-    "job": "Interior engine, the fourth engine",
-    "answers": [
-     {
-      "who": "Claude 3 · lead",
-      "at": "2026-12-28T16:24:02Z",
-      "read": null,
-      "sign": "2026-12-28T21:41:35Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-28T15:07:02Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Behavior engine for Gemini: where it stands",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T15:07:03Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-28T15:09:54Z",
-      "read": "2026-12-28T15:09:56Z",
-      "sign": "2026-12-28T21:41:39Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-28T15:09:54Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T15:09:59Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Gemini · art chat 1",
-     "Claude 3 · lead 2",
-     "Claude 3 · lead"
-    ],
-    "all": true,
-    "kind": "order",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · lead",
-      "at": "2026-12-28T16:24:02Z",
-      "read": null,
-      "sign": "2026-12-28T21:41:35Z"
-     },
-     {
-      "who": "Claude 3 · lead 2",
-      "at": "2026-12-28T15:29:12Z",
-      "read": "2026-12-28T15:28:50Z",
-      "sign": "2026-12-28T21:14:21Z"
-     },
-     {
-      "who": "Gemini · art chat 1",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
-    "at": "2026-12-28T15:28:50Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-28T15:29:12Z",
     "who": "Claude 3 · lead 2",
@@ -3149,7 +3038,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T16:32:37Z",
       "read": "2026-12-28T16:53:06Z",
-      "sign": "2026-12-28T21:14:21Z"
+      "sign": "2026-12-28T21:43:16Z"
      },
      {
       "who": "Gemini · art chat 1",
@@ -3272,7 +3161,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T16:53:11Z",
       "read": "2026-12-28T16:53:08Z",
-      "sign": "2026-12-28T21:14:21Z"
+      "sign": "2026-12-28T21:43:16Z"
      },
      {
       "who": "Gemini · art chat 1",
@@ -3463,8 +3352,8 @@
      {
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T21:14:09Z",
-      "read": null,
-      "sign": "2026-12-28T21:14:21Z"
+      "read": "2026-12-28T21:43:16Z",
+      "sign": "2026-12-28T21:43:16Z"
      }
     ]
    },
@@ -3621,9 +3510,9 @@
     "answers": [
      {
       "who": "Claude 3 · lead 2",
-      "at": null,
+      "at": "2026-12-28T21:43:12Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-28T21:43:16Z"
      }
     ]
    },
@@ -3647,6 +3536,84 @@
     "kind": "news",
     "text": "A short note",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T21:43:12Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Checked by Claude 3 · B-6",
+    "job": "City engine, 16 wards",
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T21:43:13Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Checked by Claude 3 · B-6",
+    "job": "City engine, 16 wards",
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T21:43:16Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Done that way now for 6D, 6I, 5B, 6A",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T21:43:23Z",
+    "who": "Claude 3 · B-7",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "City engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T21:43:27Z",
+    "who": "Claude 3 · B-7",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Pictures of every ward, not only Hoshino-ku",
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T21:43:34Z",
+    "who": "Claude 3 · B-6",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "City engine, 16 wards",
     "answers": []
    }
   ]
