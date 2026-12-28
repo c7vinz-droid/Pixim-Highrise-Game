@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:35:26Z",
+ "updated": "2026-12-28T06:47:35Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T06:35:26Z",
+   "last_seen": "2026-12-28T06:47:34Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -1489,7 +1489,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-28T06:11:06Z",
+ "counted": "2026-12-28T06:47:31Z",
  "ages": [
   [
    "Game parts",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T06:35:26Z"
+   "2026-12-28T06:47:35Z"
   ]
  ],
  "by": "AUTO",
- "mark": "644f2080c37f",
+ "mark": "9100ff20bb25",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,20 +1565,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T06:35:26Z",
+  "at": "2026-12-28T06:47:35Z",
   "rows": [
-   {
-    "job": "A part of the game",
-    "who": "Claude 3, worker W3",
-    "state": "building",
-    "since": "2026-12-28T05:04:06Z",
-    "alive": "2026-12-28T05:50:43Z",
-    "delivered": "2026-12-28T05:50:30Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
    {
     "job": "What keeps last night's city out of the game: shut street, stair that holds you, lot nobody reaches, lot in walls for sale, car that can't come home; causes mended by rule, no bake of its own",
     "who": "Claude 3, worker W4",
@@ -1590,20 +1578,6 @@
     "tools": [
      "City engine",
      "Test script"
-    ]
-   },
-   {
-    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
-    "who": "Claude 3, worker W8",
-    "state": "building",
-    "since": "2026-12-28T03:47:12Z",
-    "alive": "2026-12-28T05:52:24Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
     ]
    },
    {
@@ -1693,6 +1667,18 @@
    },
    {
     "job": "A part of the game",
+    "who": "Claude 3, worker W3",
+    "state": "silent",
+    "since": "2026-12-28T05:04:06Z",
+    "alive": "2026-12-28T05:50:43Z",
+    "delivered": "2026-12-28T05:50:30Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 3, worker W5",
     "state": "silent",
     "since": "2026-12-28T04:39:35Z",
@@ -1701,6 +1687,20 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
+    "who": "Claude 3, worker W8",
+    "state": "silent",
+    "since": "2026-12-28T03:47:12Z",
+    "alive": "2026-12-28T05:52:24Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1864,7 +1864,7 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-28T05:40:00Z",
+   "read": "2026-12-28T06:42:00Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
@@ -2045,7 +2045,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T06:35:26Z",
+  "at": "2026-12-28T06:47:35Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2073,7 +2073,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-28T05:43:39Z",
+    "sign": "2026-12-28T06:44:46Z",
     "until": null,
     "helpers": [],
     "role": "head",
