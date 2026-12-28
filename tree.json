@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:38:54Z",
+ "updated": "2026-12-28T03:41:57Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T03:38:53Z",
+   "last_seen": "2026-12-28T03:41:56Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -1517,11 +1517,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T03:38:54Z"
+   "2026-12-28T03:41:57Z"
   ]
  ],
  "by": "AUTO",
- "mark": "9aec9fb109fd",
+ "mark": "1ef989e52265",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1573,7 +1573,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T03:38:54Z",
+  "at": "2026-12-28T03:41:57Z",
   "rows": [
    {
     "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
@@ -1953,7 +1953,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T03:38:54Z",
+  "at": "2026-12-28T03:41:57Z",
   "to_check": 3,
   "accounts": [
    {
@@ -1981,7 +1981,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-28T03:20:52Z",
+    "sign": "2026-12-28T03:40:34Z",
     "until": null,
     "helpers": [],
     "role": "head",
