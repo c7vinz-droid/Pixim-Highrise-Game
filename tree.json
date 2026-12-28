@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:17:15Z",
+ "updated": "2026-12-28T16:20:21Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T16:17:12Z",
+   "last_seen": "2026-12-28T16:20:18Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,8 +148,8 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-28T16:00:47Z",
-   "job": "Rests until Monday 21:15, week used up. Then: Love stories and the next bundle go on",
+   "last_seen": "2026-12-28T16:19:25Z",
+   "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": 1,
    "reserve": 0,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T23:05:05Z",
-   "from": "GOOGLE",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Built, waits for a check: petting animals"
-  },
   {
    "time": "2026-12-26T23:09:43Z",
    "from": "GOOGLE-CODE-2",
@@ -1296,6 +1288,14 @@
    "kind": "claim",
    "issue": 7,
    "text": "Works on: parts of the behavior engine"
+  },
+  {
+   "time": "2026-12-28T16:19:25Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: parts of the city engine"
   }
  ],
  "phases": [
@@ -1501,19 +1501,19 @@
   ],
   [
    "Gemini",
-   "2026-12-28T16:11:23Z"
+   "2026-12-28T16:19:25Z"
   ],
   [
    "Log",
-   "2026-12-28T15:52:34Z"
+   "2026-12-28T16:19:25Z"
   ],
   [
    "Working now",
-   "2026-12-28T16:17:15Z"
+   "2026-12-28T16:20:21Z"
   ]
  ],
  "by": "AUTO",
- "mark": "47cf3c4279a5",
+ "mark": "c33840727984",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T16:17:15Z",
+  "at": "2026-12-28T16:20:21Z",
   "rows": [],
   "built": [
    {
@@ -1905,7 +1905,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T16:17:15Z",
+  "at": "2026-12-28T16:20:21Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2724,7 +2724,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T16:17:15Z",
+  "at": "2026-12-28T16:20:21Z",
   "newest": "2026-12-28T16:07:57Z",
   "rows": [
    {
