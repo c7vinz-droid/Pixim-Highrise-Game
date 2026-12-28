@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:26:25Z",
+ "updated": "2026-12-28T00:41:36Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T00:26:24Z",
+   "last_seen": "2026-12-28T00:41:34Z",
    "job": "The status page must be right and show the work in real time",
    "branch": "",
    "helpers": 0,
@@ -1488,7 +1488,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-28T00:02:06Z",
+ "counted": "2026-12-28T00:41:32Z",
  "ages": [
   [
    "Game parts",
@@ -1508,11 +1508,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T00:26:24Z"
+   "2026-12-28T00:41:35Z"
   ]
  ],
  "by": "AUTO",
- "mark": "30bc90fa9dda",
+ "mark": "5534eabb4910",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1564,7 +1564,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T00:26:24Z",
+  "at": "2026-12-28T00:41:35Z",
   "rows": [
    {
     "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
@@ -1750,7 +1750,7 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-27T22:41:13Z",
+   "read": "2026-12-28T00:36:24Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
@@ -1760,7 +1760,7 @@
    },
    "five": {
     "used": 0,
-    "full": "2026-12-28T03:40:00Z"
+    "full": "2026-12-28T05:30:00Z"
    }
   },
   {
@@ -1931,7 +1931,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T00:26:24Z",
+  "at": "2026-12-28T00:41:35Z",
   "to_check": 0,
   "accounts": [
    {
@@ -2069,7 +2069,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-27T22:43:57Z",
+    "sign": "2026-12-28T00:40:31Z",
     "until": null,
     "helpers": []
    },
