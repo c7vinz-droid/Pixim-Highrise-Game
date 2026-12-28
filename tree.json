@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:12:43Z",
+ "updated": "2026-12-28T15:21:52Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T15:12:39Z",
+   "last_seen": "2026-12-28T15:21:49Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T15:12:43Z"
+   "2026-12-28T15:21:51Z"
   ]
  ],
  "by": "AUTO",
- "mark": "3388fcd294ab",
+ "mark": "560c346859b1",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T15:12:43Z",
+  "at": "2026-12-28T15:21:51Z",
   "rows": [
    {
     "job": "New city plan, Chuo-Sky: big crossing with the short bend, walking street, underpass, 19 lots, written into the ward's plan by the plan script; the old plan goes in the same commit",
@@ -1910,7 +1910,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T15:12:43Z",
+  "at": "2026-12-28T15:21:51Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2731,7 +2731,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T15:12:43Z",
+  "at": "2026-12-28T15:21:52Z",
   "newest": "2026-12-28T15:09:59Z",
   "rows": [
    {
