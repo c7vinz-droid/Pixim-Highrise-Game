@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:46:48Z",
+ "updated": "2026-12-28T05:49:51Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T05:46:48Z",
+   "last_seen": "2026-12-28T05:49:50Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T05:45:28Z",
+   "last_seen": "2026-12-28T05:48:17Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T05:45:28Z"
+   "2026-12-28T05:48:17Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T05:46:48Z"
+   "2026-12-28T05:49:51Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e90be20d0eec",
+ "mark": "ad4ca79bddee",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T05:46:48Z",
+  "at": "2026-12-28T05:49:51Z",
   "rows": [
    {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
@@ -1629,23 +1629,11 @@
     ]
    },
    {
-    "job": "Clean logo everywhere it is shown: menu, loading screen, opening; soft shadow by the game, mipmaps; picture of menu and loading screen before it joins",
-    "who": "Claude 3, worker W15",
-    "state": "building",
-    "since": "2026-12-28T05:04:09Z",
-    "alive": "2026-12-28T05:04:09Z",
-    "delivered": "2026-12-28T04:56:10Z",
-    "until": null,
-    "tools": [
-     "Game code"
-    ]
-   },
-   {
     "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
     "who": "Claude 3, worker W2",
     "state": "building",
     "since": "2026-12-28T03:28:06Z",
-    "alive": "2026-12-28T05:36:29Z",
+    "alive": "2026-12-28T05:48:24Z",
     "delivered": "2026-12-28T05:36:25Z",
     "until": null,
     "tools": [
@@ -1682,8 +1670,8 @@
     "who": "Claude 3, worker W5",
     "state": "building",
     "since": "2026-12-28T04:39:35Z",
-    "alive": "2026-12-28T05:42:26Z",
-    "delivered": "2026-12-28T05:27:57Z",
+    "alive": "2026-12-28T05:48:37Z",
+    "delivered": "2026-12-28T05:45:11Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1714,6 +1702,18 @@
     "tools": [
      "Build mode",
      "Test script"
+    ]
+   },
+   {
+    "job": "Clean logo everywhere it is shown: menu, loading screen, opening; soft shadow by the game, mipmaps; picture of menu and loading screen before it joins",
+    "who": "Claude 3, worker W15",
+    "state": "silent",
+    "since": "2026-12-28T05:04:09Z",
+    "alive": "2026-12-28T05:04:09Z",
+    "delivered": "2026-12-28T04:56:10Z",
+    "until": null,
+    "tools": [
+     "Game code"
     ]
    }
   ],
@@ -2045,7 +2045,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T05:46:48Z",
+  "at": "2026-12-28T05:49:51Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2491,7 +2491,7 @@
     "state": "working",
     "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
     "more": 0,
-    "sign": "2026-12-28T05:36:29Z",
+    "sign": "2026-12-28T05:48:24Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2549,7 +2549,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-28T05:42:26Z",
+    "sign": "2026-12-28T05:48:37Z",
     "until": null,
     "helpers": [],
     "role": "worker",
