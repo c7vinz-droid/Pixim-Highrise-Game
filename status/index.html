@@ -42,9 +42,15 @@ ul.wait{padding-inline-start:20px;margin:0}a{color:var(--up)}.top{display:flex;g
 .n.fold{display:none}h3{font-size:17px;margin:0}.hd.ai{margin:20px 0 2px;padding-top:12px;border-top:1px solid var(--line)}.wk .idle:before{background:var(--bg);border:3px solid var(--rest)}.wk .idle em{color:var(--dim)}
 #faults .ft{width:100%;border-collapse:collapse;font-size:15px;margin:0 0 6px;font-variant-numeric:tabular-nums}.ft th{font-weight:400;font-size:13px;color:var(--dim)}.ft th,.ft td{padding:7px 4px;border-bottom:1px solid #1f2b3f;text-align:right;width:21%}.ft th:first-child,.ft td:first-child{text-align:start;width:auto}.ft .z{color:var(--dim)}.ft .r{color:var(--bad);font-weight:700}.ft .y{color:var(--down);font-weight:700}.ft .g{color:var(--up)}.wk .red:before{background:var(--bad)}
 #ages .oldnews{color:var(--down)}.old{border:1px solid var(--down);border-radius:12px;padding:10px 14px;margin:10px 0;color:var(--ink,#fff)}.old a{color:var(--down)}
+#chat .box{max-height:min(68vh,640px);overflow-y:auto;background:#101a2a;border:1px solid var(--line);border-radius:16px;padding:10px 10px 12px}#chat .box:focus-visible{outline:2px solid var(--up)}
+.m{width:fit-content;max-width:88%;margin:8px 0 0;padding:7px 12px 8px;border-radius:4px 16px 16px 16px;background:#1a263a;font-size:15px;overflow-wrap:anywhere}.m.hd1{margin-inline-start:auto;border-radius:16px 4px 16px 16px;background:#2b2a22}
+.m header{display:flex;flex-wrap:wrap;gap:0 8px;align-items:baseline;font-size:13px;color:var(--dim)}.m header b{color:var(--c);font-size:14px}.m header time{margin-inline-start:auto}.m p{margin:2px 0 0}.m .jb{font-size:13px;color:var(--dim)}
+.m .an{margin-top:6px;padding-top:5px;border-top:1px solid #ffffff14;font-size:13px}.an div{padding-inline-start:12px;position:relative}.an div:before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;border-radius:50%;background:currentColor}.an .ok{color:var(--up)}.an .so{color:var(--down)}.an .no{color:var(--bad);font-weight:700}.an .yet{color:var(--dim)}
+.dy{text-align:center;font-size:13px;color:var(--dim);margin:12px 0 2px}#chat .btn{display:block;margin:2px auto 4px}
 @media(prefers-reduced-motion:reduce){.f,#spark{display:none}}
 </style></head><body><main>
 <h1>Pixim Bridge framework status</h1><div class="top"><div class="dim" id="upd" aria-live="polite">Loading the team…</div><button class="btn" id="re" aria-label="Refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 3v5h-5"/></svg><span id="ret">Refresh</span></button></div><div class="dim" id="ages"></div>
+<section id="chat" hidden></section>
 <section id="work" hidden></section>
 <section id="faults" hidden></section>
 <div class="nums" id="nums"></div>
@@ -126,6 +132,17 @@ function work(){const n=D.now,k=D.tokens,e=$('work');e.hidden=!n;if(!n)return;co
  +(n.built.length?`<details><summary>Finished orders and their tokens (${n.built.length})</summary><ul class="wk">${n.built.map(r=>`<li class="${/^check/.test(r.state)?'wait':''}"><strong>${esc(neat(r.job))}</strong><em>${B[r.state]||''}</em><p>${esc(r.who)} · ${r.tokens!=null?mio(r.tokens):'tokens '+esc(r.why)}${tool(r)}</p></li>`).join('')}</ul>${per}</details>`:'')
  +(k?`<div class="hd"><h2>Tokens</h2><span class="dim">White line = where it stops</span></div><div class="tk">${k.map(a=>`<div><strong>${esc(a.ai)}</strong>${a.stopped?' <span class="warn">stopped, its tokens are used up</span>':''}${a.read?meter('Week',a.week,a.stop_at)+meter('5 hours',a.five,a.stop_at):'<p><b>Not readable</b></p>'}<p>${a.read?age(a.read,'Old reading, '+wd(a.read)+', '+ago(a.read)):''}${a.rests&&new Date(a.rests)>Date.now()?(a.read?'<br>':'')+'Rests until '+wd(a.rests):''}<br><span class="dim">Stops at ${+a.stop_at} %</span></p></div>`).join('')}</div>`:'');
  [...e.querySelectorAll('details')].forEach((d,i)=>d.open=!!open[i])}
+// The team's messages as a group chat (Calvin, 28 Dec 06:57Z), out of GitHub by status_chat.py. The head's stand on the right. "Read" only where the agent wrote it; else who wrote after it, who only worked, and who gave no sign.
+let CH=30;
+function chat(){const c=D.chat,e=$('chat');e.hidden=!c?.rows?.length;if(e.hidden)return;const box=e.querySelector('.box'),end=!box||box.scrollHeight-box.scrollTop-box.clientHeight<60,top=box?.scrollTop,R=c.rows.slice(-CH),now=Date.now(),ai=(D.crew?.accounts||[]).map(a=>a.name),low=now-new Date(c.at)>10*6e4;
+ const say=(t,at)=>esc(t).replace(/\b(\d\d):(\d\d)Z/g,(_,h,m)=>jak(at.slice(0,11)+h+':'+m+':00Z')),sh=w=>esc(w.split(' · ').pop()),min=t=>Math.floor((now-new Date(t))/6e4),wait=k=>k<60?k+' min':Math.floor(k/60)+' h '+k%60+' min';let was='';
+ const an=m=>{const a=m.answers||[];if(!a.length)return '';const rd=a.filter(x=>x.read),wr=a.filter(x=>!x.read&&x.at),so=a.filter(x=>!x.read&&!x.at&&x.sign),no=a.filter(x=>!x.read&&!x.at&&!x.sign),k=min(m.at),l=(q,c,t)=>q.length?`<div class="${c}">${t}</div>`:'';
+  return '<div class="an">'+l(rd,'ok','Read: '+rd.map(x=>sh(x.who)+' '+jak(x.read)).join(', '))+l(wr,'ok','Wrote after it: '+wr.map(x=>sh(x.who)+' '+jak(x.at)).join(', '))+l(so,'so','Worked since, no answer: '+so.map(x=>sh(x.who)+' '+jak(x.sign)).join(', '))+l(no,k<15?'yet':'no',(k<15?'Not answered yet, ':'No answer for ')+wait(k)+': '+no.map(x=>sh(x.who)).join(', '))+'</div>'};
+ e.innerHTML=`<div class="hd"><h2>Team chat</h2><span class="${low?'warn':'dim'}">${low?'Last looked at ':'As of '}${wd(c.at)}</span></div><div class="box" tabindex="0" role="log" aria-label="Team chat">${CH<c.rows.length?'<button class="btn" id="older">Show older</button>':''}`
+ +R.map(m=>{const d=new Date(m.at).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}),s=d===was?'':`<p class="dy">${d}</p>`,i=ai.indexOf(m.ai);was=d;const to=m.all?'everybody':m.to.length>3?m.to.slice(0,2).map(sh).join(', ')+' and '+(m.to.length-2)+' more':m.to.map(w=>w.split(' · ')[0]===m.ai?sh(w):esc(w)).join(', ');
+  return s+`<article class="m ${m.ai==='Head'?'hd1':''}" style="--c:${m.ai==='Head'?COL['CLAUDE-A1']:AC[Math.max(0,i)%4]}"><header><b>${esc(m.who)}</b>${to?`<span>to ${to}</span>`:''}<time>${jak(m.at)}</time></header><p>${say(m.text,m.at)}</p>${m.job?`<p class="jb">${esc(neat(m.job))}</p>`:''}${an(m)}</article>`}).join('')
+ +'</div><p class="dim">Right: the head. "Read" stands only where the worker wrote it. Red: no message and no work since.</p>';
+ const b=e.querySelector('.box');b.scrollTop=end?b.scrollHeight:top;const o=$('older');if(o)o.onclick=()=>{const h=b.scrollHeight,t=b.scrollTop;CH+=30;chat();const n=e.querySelector('.box');n.scrollTop=n.scrollHeight-h+t}}
 let rest=false;
 function fold(){const r=Object.values(N).filter(n=>n.d===2&&!n.known);r.forEach(n=>{n.hid=!rest;document.querySelector('.n[data-id="'+n.id+'"]').classList.toggle('fold',n.hid)});$('rest').hidden=!r.length;$('rest').textContent=(rest?'Hide ':'Show ')+r.length+(r.length===1?' agent without news':' agents without news')}
 function build(){
@@ -178,7 +195,7 @@ $('rest').onclick=()=>{rest=!rest;fold();draw()};
 $('more').onclick=()=>{shown+=20;logs()};
 const ages=()=>{const e=$('ages');e.textContent='';[['Game parts counted',D.counted],['Log',D.log?.[0]&&all[0]?.t],['Pictures',D.pics]].filter(a=>a[1]).forEach((a,i)=>{const s=document.createElement('span'),l=Date.now()-new Date(a[1])>36e5;s.textContent=(i?' · ':'')+a[0]+' '+old(a[1])+jak(a[1]);if(l)s.className='oldnews';e.append(s)})};
 const state=()=>JSON.stringify([view(D.crew,Date.now()),(D.now?.rows||[]).map(r=>Date.now()-new Date(r.alive)<=SIGN)]);
-const redraw=()=>{const o=[...document.querySelectorAll('.n.on')].map(b=>b.dataset.id),pic=$('pics').getAttribute('aria-pressed')==='true',top=shown;N={};W={};build();o.forEach(i=>document.querySelector('.n[data-id="'+i+'"]')?.classList.add('on'));if(pic)pics(true);shown=top;logs();draw();work();faults();ages();sig=state()};
+const redraw=()=>{const o=[...document.querySelectorAll('.n.on')].map(b=>b.dataset.id),pic=$('pics').getAttribute('aria-pressed')==='true',top=shown;N={};W={};build();o.forEach(i=>document.querySelector('.n[data-id="'+i+'"]')?.classList.add('on'));if(pic)pics(true);shown=top;logs();draw();chat();work();faults();ages();sig=state()};
 // Real time (Calvin, 27 Dec 17:27Z). Every write to the order board makes one new small file with the next number on the branch status-now, under 24 names. The page asks for the next number every 3 seconds, by another name each time, because GitHub's servers remember a "not there yet" for a minute. The log and the parts come out of tree.json, slower.
 const RAW='https://raw.githubusercontent.com/c7vinz-droid/Pixim-Highrise-Game/',NEWS=['https://api.github.com/repos/c7vinz-droid/Pixim-Highrise-Game/contents/tree.json?ref=status-data',RAW+'status-data/tree.json'];
 const one=(u,h)=>fetch(u,{cache:'no-store',headers:h||{}}).then(r=>{if(!r.ok)throw r.status;return r.json()});
@@ -190,7 +207,7 @@ const mend=d=>{const c=d?.crew,n=d?.now;if(!c||!n)return;
   for(const r of n.rows){if(!r.who.startsWith(old+', helper '))continue;const w=say(r.who),id=b.id+'-'+w.split(' ').pop();r.who=w;if(c.agents.some(a=>a.id===id))continue;
    c.agents.push({id,account:b.account,who:w,state:r.state==='testing'||r.state==='checking'?r.state:'working',job:r.job,more:0,sign:r.alive,until:r.until||null,helpers:[],role:'worker',since:r.since,engine:null,tools:r.tools,tokens:null,why:null})}
   for(const r of n.built||[])r.who=say(r.who);b.who=name+', lead';b.helpers=[]}};
-const fresh=()=>{if(D&&L&&(!D.crew||L.at>=D.crew.at))Object.assign(D,{crew:L.crew,now:L.now,tokens:L.tokens,per_order:L.per_order});mend(D)};
+const fresh=()=>{if(D&&L&&(!D.crew||L.at>=D.crew.at))Object.assign(D,{crew:L.crew,now:L.now,tokens:L.tokens,per_order:L.per_order});if(D&&L?.chat&&(!D.chat||L.chat.at>D.chat.at))D.chat=L.chat;mend(D)};
 const tick=()=>{if(!D)return;const at=D.crew?.at||D.updated,sg=(D.crew?.agents||[]).map(a=>a.sign).filter(Boolean).sort().pop(),gone=news&&Date.now()-news>2e4,m=(Date.now()-new Date(at))/6e4;$('upd').className='dim'+(gone||!news?' bad':m>20?' late':'');
  $('upd').textContent=(news?gone?'No connection since '+jak(news)+'. ':'':'Connecting. ')+'Numbers from '+old(at)+jak(at)+', '+run(at)+(sg?'. Newest sign of an agent '+old(sg)+jak(sg):'');document.querySelectorAll('[data-t]').forEach(e=>e.textContent=run(e.dataset.t));if(state()!==sig)redraw()};
 async function live(){try{
@@ -201,7 +218,7 @@ async function live(){try{
 let paused=false;
 async function load(tap){if(busy)return;busy=true;$('re').classList.add('go');const t0=Date.now(),was=D?.updated;
  try{const [d,ph]=await Promise.all([get('tree.json'),get('photos.json')]);last=Date.now();word='';
-  if(d.updated!==was){d.log=d.log.concat(ph);d.pics=ph.map(x=>x.time).sort().pop();D=norm(d);fresh();redraw();play(0);clearInterval(timer);timer=setInterval(next,6500)}
+  if(d.updated!==was){if(D?.chat&&!(d.chat?.at>D.chat.at))d.chat=D.chat;d.log=d.log.concat(ph);d.pics=ph.map(x=>x.time).sort().pop();D=norm(d);fresh();redraw();play(0);clearInterval(timer);timer=setInterval(next,6500)}
  }catch(e){word='x';if(!D)$('upd').textContent='The team news did not load. Tap Refresh to try again.'}
  if(tap)await new Promise(r=>setTimeout(r,Math.max(0,700-(Date.now()-t0))));
  $('re').classList.remove('go');busy=false;tick();if(tap){$('ret').textContent=word||!D?'Try again':D.updated===was?'Newest':'New';setTimeout(()=>$('ret').textContent='Refresh',4000)}}
