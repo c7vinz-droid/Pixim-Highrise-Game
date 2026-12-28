@@ -1,15 +1,5 @@
 [
  {
-  "id": "sixrooms",
-  "time": "2026-12-26T22:46:00Z",
-  "from": "GOOGLE",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Things for six more kinds of rooms (drawing)",
-  "w": 400,
-  "h": 267
- },
- {
   "id": "summerfest",
   "time": "2026-12-26T22:46:00Z",
   "from": "GOOGLE",
@@ -298,5 +288,15 @@
   "text": "Test crossing with cars and buses, noon to night (some faults are still being fixed)",
   "w": 400,
   "h": 1200
+ },
+ {
+  "id": "crossing-1424",
+  "time": "2026-12-28T06:51:00Z",
+  "from": "Head",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "Test crossing again, noon to night: road lines and night light are mended, cars still stand too close",
+  "w": 400,
+  "h": 905
  }
 ]
