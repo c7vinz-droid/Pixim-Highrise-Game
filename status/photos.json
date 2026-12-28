@@ -1,15 +1,5 @@
 [
  {
-  "id": "gomaline",
-  "time": "2026-12-26T11:25:00Z",
-  "from": "GOOGLE-2",
-  "to": "CLAUDE-A1",
-  "kind": "photo",
-  "text": "Goma's glowing outline: before on the left, now on the right",
-  "w": 400,
-  "h": 260
- },
- {
   "id": "trainads12",
   "time": "2026-12-26T12:11:00Z",
   "from": "GOOGLE-2",
@@ -298,5 +288,15 @@
   "text": "Zoning map of Hoshino-ku: red is wrong, yellow a bit too much, green fits",
   "w": 400,
   "h": 400
+ },
+ {
+  "id": "classic-pixel",
+  "time": "2026-12-28T02:24:58Z:00Z",
+  "from": "duet",
+  "to": "CLAUDE-A1",
+  "kind": "photo",
+  "text": "The same street, modern and in two classic pixel looks. The owner chose the small pixels",
+  "w": 400,
+  "h": 204
  }
 ]
