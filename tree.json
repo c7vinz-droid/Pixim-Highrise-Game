@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:52:29Z",
+ "updated": "2026-12-28T15:55:35Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T15:52:25Z",
+   "last_seen": "2026-12-28T15:55:32Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-28T15:29:56Z",
+   "last_seen": "2026-12-28T15:52:34Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26T23:03:47Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "claim",
-   "issue": 7,
-   "text": "Works on: a bundle of finished pieces"
-  },
   {
    "time": "2026-12-26T23:05:05Z",
    "from": "GOOGLE",
@@ -1296,6 +1288,14 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Chat 2: moves and rooms"
+  },
+  {
+   "time": "2026-12-28T15:52:34Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Works on: parts of the behavior engine"
   }
  ],
  "phases": [
@@ -1501,19 +1501,19 @@
   ],
   [
    "Gemini",
-   "2026-12-28T15:50:02Z"
+   "2026-12-28T15:52:34Z"
   ],
   [
    "Log",
-   "2026-12-28T15:37:04Z"
+   "2026-12-28T15:52:34Z"
   ],
   [
    "Working now",
-   "2026-12-28T15:52:29Z"
+   "2026-12-28T15:55:35Z"
   ]
  ],
  "by": "AUTO",
- "mark": "32e8b4568912",
+ "mark": "c160fbd7a43d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,15 +1565,15 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T15:52:29Z",
+  "at": "2026-12-28T15:55:35Z",
   "rows": [
    {
     "job": "City tool: seven causes mended by rule, three of them block the engine (bake left running, old bake passes the check, locked ward writable)",
     "who": "Claude 3, computer 2, worker 1",
     "state": "building",
     "since": "2026-12-28T15:29:29Z",
-    "alive": "2026-12-28T15:51:42Z",
-    "delivered": "2026-12-28T07:16:20Z",
+    "alive": "2026-12-28T15:54:48Z",
+    "delivered": "2026-12-28T15:54:45Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1728,16 +1728,16 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-28T15:28:25Z",
+   "read": "2026-12-28T15:51:42Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 37,
+    "used": 40,
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 64,
+    "used": 83,
     "full": "2026-12-28T19:50:00Z"
    }
   },
@@ -1918,7 +1918,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T15:52:29Z",
+  "at": "2026-12-28T15:55:35Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2136,7 +2136,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T15:37:06Z",
+    "sign": "2026-12-28T15:52:43Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2153,7 +2153,7 @@
     "state": "working",
     "job": "City tool: seven causes mended by rule, three of them block the engine (bake left running, old bake passes the check, locked ward writable)",
     "more": 0,
-    "sign": "2026-12-28T15:51:42Z",
+    "sign": "2026-12-28T15:54:48Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2736,7 +2736,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T15:52:29Z",
+  "at": "2026-12-28T15:55:35Z",
   "newest": "2026-12-28T15:37:06Z",
   "rows": [
    {
@@ -2925,7 +2925,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T09:56:22Z",
       "read": "2026-12-28T09:56:23Z",
-      "sign": "2026-12-28T15:37:06Z"
+      "sign": "2026-12-28T15:52:43Z"
      }
     ]
    },
@@ -2998,7 +2998,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T10:09:05Z",
       "read": "2026-12-28T10:09:06Z",
-      "sign": "2026-12-28T15:37:06Z"
+      "sign": "2026-12-28T15:52:43Z"
      }
     ]
    },
@@ -3157,7 +3157,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": "2026-12-28T10:53:13Z",
-      "sign": "2026-12-28T15:37:06Z"
+      "sign": "2026-12-28T15:52:43Z"
      }
     ]
    },
@@ -3184,7 +3184,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": "2026-12-28T10:53:15Z",
-      "sign": "2026-12-28T15:37:06Z"
+      "sign": "2026-12-28T15:52:43Z"
      }
     ]
    },
@@ -3212,13 +3212,13 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": null,
-      "sign": "2026-12-28T15:37:06Z"
+      "sign": "2026-12-28T15:52:43Z"
      },
      {
       "who": "Claude 3 · B-1",
       "at": "2026-12-28T15:29:29Z",
       "read": null,
-      "sign": "2026-12-28T15:51:42Z"
+      "sign": "2026-12-28T15:54:48Z"
      }
     ]
    },
@@ -3264,7 +3264,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:24:02Z",
       "read": null,
-      "sign": "2026-12-28T15:37:06Z"
+      "sign": "2026-12-28T15:52:43Z"
      }
     ]
    },
@@ -3329,7 +3329,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T11:34:23Z",
       "read": null,
-      "sign": "2026-12-28T15:37:06Z"
+      "sign": "2026-12-28T15:52:43Z"
      },
      {
       "who": "Claude 3 · W9",
@@ -3626,7 +3626,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T15:29:12Z",
       "read": "2026-12-28T15:28:50Z",
-      "sign": "2026-12-28T15:37:06Z"
+      "sign": "2026-12-28T15:52:43Z"
      },
      {
       "who": "Gemini · art chat 1",
