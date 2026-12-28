@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:45:01Z",
+ "updated": "2026-12-28T07:48:05Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T07:45:00Z",
+   "last_seen": "2026-12-28T07:48:03Z",
    "job": "Claude 3 works without a pause, with up to eight workers at once",
    "branch": "",
    "helpers": 0,
@@ -32,7 +32,7 @@
    "account": "Claude 1",
    "name": "Claude 1, builder 2",
    "state": "working",
-   "last_seen": "2026-12-28T07:42:32Z",
+   "last_seen": "2026-12-28T07:45:00Z",
    "job": "Joined into the game: parts of the behavior engine",
    "branch": "",
    "helpers": null,
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T07:44:02Z"
+   "2026-12-28T07:45:00Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T07:45:01Z"
+   "2026-12-28T07:48:05Z"
   ]
  ],
  "by": "AUTO",
- "mark": "7898f5c482d5",
+ "mark": "feec5b9ae24b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T07:45:01Z",
+  "at": "2026-12-28T07:48:05Z",
   "rows": [
    {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
@@ -1781,7 +1781,7 @@
    "read": null,
    "stop_at": 95,
    "stopped": false,
-   "rests": "2026-12-28T13:15:00Z",
+   "rests": "2026-12-28T13:00:00Z",
    "week": null,
    "five": null
   }
@@ -1944,7 +1944,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T07:45:01Z",
+  "at": "2026-12-28T07:48:05Z",
   "to_check": 4,
   "accounts": [
    {
@@ -1961,7 +1961,7 @@
    },
    {
     "name": "Gemini",
-    "rests": "2026-12-28T13:15:00Z"
+    "rests": "2026-12-28T13:00:00Z"
    }
   ],
   "agents": [
@@ -1972,7 +1972,7 @@
     "state": "working",
     "job": "Gave out 4 new jobs",
     "more": 0,
-    "sign": "2026-12-28T07:32:07Z",
+    "sign": "2026-12-28T07:46:52Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2761,7 +2761,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-28T07:45:01Z",
+  "at": "2026-12-28T07:48:05Z",
   "newest": "2026-12-28T07:44:02Z",
   "rows": [
    {
@@ -3136,7 +3136,7 @@
       "who": "Head",
       "at": "2026-12-28T05:45:24Z",
       "read": null,
-      "sign": "2026-12-28T07:32:07Z"
+      "sign": "2026-12-28T07:46:52Z"
      },
      {
       "who": "Claude 3 · lead",
@@ -3502,7 +3502,7 @@
       "who": "Head",
       "at": "2026-12-28T06:58:53Z",
       "read": null,
-      "sign": "2026-12-28T07:32:07Z"
+      "sign": "2026-12-28T07:46:52Z"
      },
      {
       "who": "Claude 3 · W16",
@@ -3683,7 +3683,7 @@
       "who": "Head",
       "at": "2026-12-28T07:12:55Z",
       "read": null,
-      "sign": "2026-12-28T07:32:07Z"
+      "sign": "2026-12-28T07:46:52Z"
      }
     ]
    },
@@ -3832,7 +3832,7 @@
       "who": "Head",
       "at": "2026-12-28T07:21:48Z",
       "read": null,
-      "sign": "2026-12-28T07:32:07Z"
+      "sign": "2026-12-28T07:46:52Z"
      }
     ]
    },
