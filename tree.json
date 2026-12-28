@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:22:25Z",
+ "updated": "2026-12-28T01:25:28Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T01:22:24Z",
+   "last_seen": "2026-12-28T01:25:27Z",
    "job": "The status page must be right and show the work in real time",
    "branch": "",
    "helpers": 0,
@@ -1508,11 +1508,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T01:22:25Z"
+   "2026-12-28T01:25:28Z"
   ]
  ],
  "by": "AUTO",
- "mark": "220134ab85c5",
+ "mark": "8a5fb72bf080",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1564,8 +1564,22 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T01:22:25Z",
+  "at": "2026-12-28T01:25:28Z",
   "rows": [
+   {
+    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
+    "who": "Claude 3, worker W10",
+    "state": "checking",
+    "since": "2026-12-28T01:23:14Z",
+    "alive": "2026-12-28T01:23:14Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Game code",
+     "Test script"
+    ]
+   },
    {
     "job": "Crossing part: one piece where roads meet, one height, closed sidewalk corners; hooks for lines, lights, table, edges, wear in the first push",
     "who": "Claude 3, worker W7",
@@ -1585,8 +1599,8 @@
     "who": "Claude 3, worker W9",
     "state": "building",
     "since": "2026-12-28T00:41:44Z",
-    "alive": "2026-12-28T00:49:20Z",
-    "delivered": "2026-12-28T00:49:15Z",
+    "alive": "2026-12-28T01:20:44Z",
+    "delivered": "2026-12-28T01:20:44Z",
     "until": null,
     "tools": [
      "Build mode",
@@ -1610,7 +1624,7 @@
    {
     "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
     "who": "Claude 1, worker M, Claude 3, worker W2",
-    "state": "check",
+    "state": "checking",
     "tools": [
      "City engine",
      "Game code",
@@ -1924,8 +1938,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T01:22:25Z",
-  "to_check": 3,
+  "at": "2026-12-28T01:25:28Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2144,6 +2158,17 @@
     "helpers": []
    },
    {
+    "id": "CLAUDE-C1-W10",
+    "account": "Claude 3",
+    "who": "Claude 3, worker W10",
+    "state": "checking",
+    "job": "Lines at crossings and on roads with lanes: zebra, stop line, middle line and lane lines end at the crossing part, out of the same lanes the cars drive",
+    "more": 0,
+    "sign": "2026-12-28T01:23:14Z",
+    "until": null,
+    "helpers": []
+   },
+   {
     "id": "CLAUDE-C1-W2",
     "account": "Claude 3",
     "who": "Claude 3, worker W2",
@@ -2227,7 +2252,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-28T00:49:20Z",
+    "sign": "2026-12-28T01:20:44Z",
     "until": null,
     "helpers": []
    },
