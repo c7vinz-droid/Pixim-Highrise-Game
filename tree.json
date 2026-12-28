@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:26:20Z",
+ "updated": "2026-12-28T06:32:24Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-28T06:26:20Z",
+   "last_seen": "2026-12-28T06:32:23Z",
    "job": "The status page shows the new team",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-28T06:09:56Z",
+   "last_seen": "2026-12-28T06:31:20Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-28T06:09:56Z"
+   "2026-12-28T06:31:20Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-28T06:26:20Z"
+   "2026-12-28T06:32:24Z"
   ]
  ],
  "by": "AUTO",
- "mark": "8e46275825cb",
+ "mark": "0df03ef02264",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-28T06:26:20Z",
+  "at": "2026-12-28T06:32:24Z",
   "rows": [
    {
     "job": "Roads go on behind the border: 33 car roads end at a house, wall or lot in the ring around the ward; the ring gets a piece of road at every border road, or a square that has one there",
@@ -1628,19 +1628,6 @@
      "City engine",
      "Test script",
      "Game code"
-    ]
-   },
-   {
-    "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
-    "who": "Claude 3, worker W9",
-    "state": "building",
-    "since": "2026-12-28T00:41:44Z",
-    "alive": "2026-12-28T05:42:45Z",
-    "delivered": "2026-12-28T05:42:32Z",
-    "until": null,
-    "tools": [
-     "Build mode",
-     "Test script"
     ]
    },
    {
@@ -1714,6 +1701,19 @@
     "until": null,
     "tools": [
      "Game code"
+    ]
+   },
+   {
+    "job": "Interior engine, the fourth engine: one call place_room for tenants, Auto decorate, city homes, shops, offices, hotel rooms; one worker with 4 helpers",
+    "who": "Claude 3, worker W9",
+    "state": "silent",
+    "since": "2026-12-28T00:41:44Z",
+    "alive": "2026-12-28T05:42:45Z",
+    "delivered": "2026-12-28T05:42:32Z",
+    "until": null,
+    "tools": [
+     "Build mode",
+     "Test script"
     ]
    }
   ],
@@ -2045,7 +2045,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-28T06:26:20Z",
+  "at": "2026-12-28T06:32:24Z",
   "to_check": 4,
   "accounts": [
    {
