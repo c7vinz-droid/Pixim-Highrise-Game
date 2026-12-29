@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:46:29Z",
+ "updated": "2026-12-29T12:49:34Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T12:46:26Z",
+   "last_seen": "2026-12-29T12:49:31Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -111,7 +111,7 @@
    "account": "Claude 2",
    "name": "Claude 2, lead",
    "state": "off",
-   "last_seen": "2026-12-29T12:05:52Z",
+   "last_seen": "2026-12-29T12:49:15Z",
    "job": "Not started again yet",
    "branch": "",
    "helpers": 0,
@@ -184,7 +184,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T12:29:33Z",
+   "last_seen": "2026-12-29T12:49:16Z",
    "job": "Rests until Monday 21:15, week used up. Then: Cherry tree with ragged petal edges goes on",
    "branch": "",
    "helpers": null,
@@ -1489,11 +1489,11 @@
   ],
   [
    "Builders",
-   "2026-12-29T12:05:52Z"
+   "2026-12-29T12:49:15Z"
   ],
   [
    "Gemini",
-   "2026-12-29T12:29:33Z"
+   "2026-12-29T12:49:16Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T12:46:29Z"
+   "2026-12-29T12:49:34Z"
   ]
  ],
  "by": "AUTO",
- "mark": "764063984d2a",
+ "mark": "84844af99044",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T12:46:29Z",
+  "at": "2026-12-29T12:49:34Z",
   "rows": [],
   "built": [
    {
@@ -1900,7 +1900,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T12:46:29Z",
+  "at": "2026-12-29T12:49:34Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2075,7 +2075,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-29T12:05:52Z",
+    "sign": "2026-12-29T12:49:16Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2093,7 +2093,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T12:05:52Z",
+    "sign": "2026-12-29T12:49:16Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2111,7 +2111,7 @@
     "state": "waits",
     "job": "33 cards, card book, and the capsule machine in the mini market, joined with today's game",
     "more": 1,
-    "sign": "2026-12-29T12:27:55Z",
+    "sign": "2026-12-29T12:49:30Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2798,35 +2798,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T12:46:29Z",
-  "newest": "2026-12-29T12:29:50Z",
+  "at": "2026-12-29T12:49:34Z",
+  "newest": "2026-12-29T12:49:16Z",
   "rows": [
-   {
-    "at": "2026-12-29T03:52:45Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Claude 2 · lead"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T04:17:17Z",
-    "who": "Claude 3 · B-4",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Road wear",
-    "answers": []
-   },
    {
     "at": "2026-12-29T04:17:50Z",
     "who": "Claude 3 · B-4",
@@ -3228,7 +3202,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T10:57:34Z",
       "read": null,
-      "sign": "2026-12-29T12:05:52Z"
+      "sign": "2026-12-29T12:49:16Z"
      }
     ]
    },
@@ -3528,7 +3502,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T12:00:27Z",
       "read": "2026-12-29T12:03:59Z",
-      "sign": "2026-12-29T12:05:52Z"
+      "sign": "2026-12-29T12:49:16Z"
      }
     ]
    },
@@ -3648,6 +3622,32 @@
     "kind": "pass",
     "text": "Checked and passed",
     "job": "Capsule machine sounds",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T12:49:15Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T12:49:16Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
     "answers": []
    }
   ]
