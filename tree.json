@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:03:47Z",
+ "updated": "2026-12-29T16:06:52Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T16:03:44Z",
+   "last_seen": "2026-12-29T16:06:49Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-29T15:53:36Z",
+   "last_seen": "2026-12-29T16:04:14Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-29T15:04:15Z",
+   "last_seen": "2026-12-29T16:04:14Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1497,11 +1497,11 @@
   ],
   [
    "Builders",
-   "2026-12-29T15:53:36Z"
+   "2026-12-29T16:04:14Z"
   ],
   [
    "Gemini",
-   "2026-12-29T16:02:36Z"
+   "2026-12-29T16:04:14Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T16:03:47Z"
+   "2026-12-29T16:06:52Z"
   ]
  ],
  "by": "AUTO",
- "mark": "8842acfabb05",
+ "mark": "28878358bb7b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T16:03:47Z",
+  "at": "2026-12-29T16:06:52Z",
   "rows": [
    {
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
@@ -1584,7 +1584,7 @@
     "who": "Claude 3, computer 2, lead",
     "state": "checking",
     "since": "2026-12-29T15:53:14Z",
-    "alive": "2026-12-29T15:53:36Z",
+    "alive": "2026-12-29T16:04:14Z",
     "delivered": "2026-12-29T15:30:36Z",
     "until": null,
     "tools": [
@@ -1948,7 +1948,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T16:03:47Z",
+  "at": "2026-12-29T16:06:52Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2380,7 +2380,7 @@
     "state": "checking",
     "job": "Daily routines: every type of person and cat from morning to night, by rule, one new script and one table, tested alone",
     "more": 0,
-    "sign": "2026-12-29T15:53:36Z",
+    "sign": "2026-12-29T16:04:14Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -3013,42 +3013,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T16:03:47Z",
-  "newest": "2026-12-29T15:55:01Z",
+  "at": "2026-12-29T16:06:52Z",
+  "newest": "2026-12-29T16:04:14Z",
   "rows": [
-   {
-    "at": "2026-12-29T13:32:59Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Claude 3 · lead 2"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Head: answers to T26 and T27, for Claude 3 · lead 2, CHAT 2",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · lead 2",
-      "at": "2026-12-29T13:34:42Z",
-      "read": null,
-      "sign": "2026-12-29T15:53:36Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-29T13:34:42Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "All open fails and where their correction stands",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-29T13:36:26Z",
     "who": "Claude 2 · W10",
@@ -3803,6 +3770,32 @@
     "all": false,
     "kind": "news",
     "text": "DESIGNS TO LOOK AT",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T16:04:14Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T16:04:14Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
     "job": null,
     "answers": []
    }
