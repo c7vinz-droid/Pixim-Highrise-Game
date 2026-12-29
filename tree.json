@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:26:45Z",
+ "updated": "2026-12-29T15:29:50Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T15:26:42Z",
+   "last_seen": "2026-12-29T15:29:47Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-29T15:23:22Z",
+   "last_seen": "2026-12-29T15:28:33Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-29T15:23:22Z"
+   "2026-12-29T15:28:33Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T15:26:45Z"
+   "2026-12-29T15:29:50Z"
   ]
  ],
  "by": "AUTO",
- "mark": "95c6b1655bbe",
+ "mark": "6dbd7be9b99b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T15:26:45Z",
+  "at": "2026-12-29T15:29:50Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
@@ -1622,7 +1622,7 @@
     "who": "Claude 3, computer 2, lead",
     "state": "checking",
     "since": "2026-12-29T14:53:13Z",
-    "alive": "2026-12-29T15:23:22Z",
+    "alive": "2026-12-29T15:28:33Z",
     "delivered": "2026-12-29T13:26:39Z",
     "until": null,
     "tools": [
@@ -1985,7 +1985,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T15:26:45Z",
+  "at": "2026-12-29T15:29:50Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2424,7 +2424,7 @@
     "state": "checking",
     "job": "33 cards, card book, and the capsule machine in the mini market, joined with today's game",
     "more": 0,
-    "sign": "2026-12-29T15:23:22Z",
+    "sign": "2026-12-29T15:28:33Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -3057,22 +3057,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T15:26:45Z",
-  "newest": "2026-12-29T15:26:32Z",
+  "at": "2026-12-29T15:29:50Z",
+  "newest": "2026-12-29T15:28:33Z",
   "rows": [
-   {
-    "at": "2026-12-29T12:52:30Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "NOT YET, 7, two small rests",
-    "job": "City engine, 16 wards",
-    "answers": []
-   },
    {
     "at": "2026-12-29T12:52:32Z",
     "who": "Claude 3 · B-6",
@@ -3181,7 +3168,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T13:34:42Z",
       "read": null,
-      "sign": "2026-12-29T15:23:22Z"
+      "sign": "2026-12-29T15:28:33Z"
      }
     ]
    },
@@ -3201,7 +3188,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T13:34:42Z",
       "read": null,
-      "sign": "2026-12-29T15:23:22Z"
+      "sign": "2026-12-29T15:28:33Z"
      }
     ]
    },
@@ -3871,6 +3858,19 @@
     "kind": "news",
     "text": "2 new jobs are on the board",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T15:28:33Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · R"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "33 cards, card book, and the capsule machine in the mini market,…",
     "answers": []
    }
   ]
