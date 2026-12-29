@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:55:07Z",
+ "updated": "2026-12-29T22:01:16Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T21:55:04Z",
+   "last_seen": "2026-12-29T22:01:13Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T21:30:12Z",
+   "last_seen": "2026-12-29T22:00:44Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1481,7 +1481,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-29T21:30:47Z",
+ "counted": "2026-12-29T22:01:11Z",
  "ages": [
   [
    "Game parts",
@@ -1493,7 +1493,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T21:30:12Z"
+   "2026-12-29T22:00:44Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T21:55:07Z"
+   "2026-12-29T22:01:16Z"
   ]
  ],
  "by": "AUTO",
- "mark": "846fdf575abb",
+ "mark": "dc3b6b1547b6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T21:55:07Z",
+  "at": "2026-12-29T22:01:16Z",
   "rows": [
    {
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
@@ -1927,7 +1927,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T21:55:07Z",
+  "at": "2026-12-29T22:01:16Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2992,9 +2992,35 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T21:55:07Z",
+  "at": "2026-12-29T22:01:16Z",
   "newest": "2026-12-29T19:41:04Z",
   "rows": [
+   {
+    "at": "2026-12-29T13:59:09Z",
+    "who": "Claude 2 · R",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "33 cards, card book, and the capsule machine in the mini market,…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:59:23Z",
+    "who": "Claude 2 · R",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "33 cards, card book, and the capsule machine in the mini market,…",
+    "answers": []
+   },
    {
     "at": "2026-12-29T14:17:18Z",
     "who": "Claude 2 · W3",
@@ -3090,32 +3116,6 @@
     "all": true,
     "kind": "news",
     "text": "1 new job is on the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T15:23:22Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T15:23:22Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
     "job": null,
     "answers": []
    },
