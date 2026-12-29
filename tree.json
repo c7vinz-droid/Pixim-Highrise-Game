@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:43:28Z",
+ "updated": "2026-12-29T08:46:33Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T08:43:26Z",
+   "last_seen": "2026-12-29T08:46:31Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-29T08:37:20Z",
+   "last_seen": "2026-12-29T08:44:03Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -1493,7 +1493,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T08:37:20Z"
+   "2026-12-29T08:44:03Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T08:43:28Z"
+   "2026-12-29T08:46:33Z"
   ]
  ],
  "by": "AUTO",
- "mark": "da267f2ab82b",
+ "mark": "b99cd73beae7",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T08:43:28Z",
+  "at": "2026-12-29T08:46:33Z",
   "rows": [],
   "built": [
    {
@@ -1899,7 +1899,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T08:43:28Z",
+  "at": "2026-12-29T08:46:33Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2734,7 +2734,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T08:43:28Z",
+  "at": "2026-12-29T08:46:33Z",
   "newest": "2026-12-29T08:24:36Z",
   "rows": [
    {
