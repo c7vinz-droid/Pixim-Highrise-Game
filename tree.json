@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:20:49Z",
+ "updated": "2026-12-29T20:26:58Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T20:20:47Z",
+   "last_seen": "2026-12-29T20:26:53Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T20:19:38Z",
+   "last_seen": "2026-12-29T20:26:16Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1493,7 +1493,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T20:19:38Z"
+   "2026-12-29T20:26:16Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T20:20:49Z"
+   "2026-12-29T20:26:58Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e6afe511925b",
+ "mark": "6ffbe5f8ac99",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,21 +1557,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T20:20:49Z",
+  "at": "2026-12-29T20:26:58Z",
   "rows": [
-   {
-    "job": "The shared pieces of the new menus: rounded box, section, row of fact boxes, bars, icon rows, app bar, phone frame, and the color table",
-    "who": "Claude 2, worker W8",
-    "state": "building",
-    "since": "2026-12-29T16:25:26Z",
-    "alive": "2026-12-29T19:41:13Z",
-    "delivered": "2026-12-29T19:30:31Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Pictures"
-    ]
-   },
    {
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
     "who": "Claude 2, worker W2",
@@ -1582,6 +1569,19 @@
     "until": null,
     "tools": [
      "Game code"
+    ]
+   },
+   {
+    "job": "The shared pieces of the new menus: rounded box, section, row of fact boxes, bars, icon rows, app bar, phone frame, and the color table",
+    "who": "Claude 2, worker W8",
+    "state": "silent",
+    "since": "2026-12-29T16:25:26Z",
+    "alive": "2026-12-29T19:41:13Z",
+    "delivered": "2026-12-29T19:30:31Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Pictures"
     ]
    }
   ],
@@ -1927,7 +1927,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T20:20:49Z",
+  "at": "2026-12-29T20:26:58Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2992,9 +2992,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T20:20:49Z",
+  "at": "2026-12-29T20:26:58Z",
   "newest": "2026-12-29T19:41:04Z",
   "rows": [
+   {
+    "at": "2026-12-29T13:59:09Z",
+    "who": "Claude 2 · R",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "33 cards, card book, and the capsule machine in the mini market,…",
+    "answers": []
+   },
    {
     "at": "2026-12-29T13:59:23Z",
     "who": "Claude 2 · R",
@@ -3043,19 +3056,6 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Three save copies that are really opened again",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T15:05:43Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Head: UI-DESIGN for the UI designer of the ten-worker pool, and the bicycles",
-    "job": null,
     "answers": []
    },
    {
