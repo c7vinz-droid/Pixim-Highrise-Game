@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:01:16Z",
+ "updated": "2026-12-29T22:04:22Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T22:01:13Z",
+   "last_seen": "2026-12-29T22:04:19Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T22:00:44Z",
+   "last_seen": "2026-12-29T22:01:26Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1493,7 +1493,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T22:00:44Z"
+   "2026-12-29T22:01:26Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T22:01:16Z"
+   "2026-12-29T22:04:22Z"
   ]
  ],
  "by": "AUTO",
- "mark": "dc3b6b1547b6",
+ "mark": "a417c002d80b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T22:01:16Z",
+  "at": "2026-12-29T22:04:22Z",
   "rows": [
    {
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
@@ -1927,7 +1927,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T22:01:16Z",
+  "at": "2026-12-29T22:04:22Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2992,9 +2992,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T22:01:16Z",
+  "at": "2026-12-29T22:04:22Z",
   "newest": "2026-12-29T19:41:04Z",
   "rows": [
+   {
+    "at": "2026-12-29T13:59:06Z",
+    "who": "Claude 2 · R",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Game map",
+    "answers": []
+   },
    {
     "at": "2026-12-29T13:59:09Z",
     "who": "Claude 2 · R",
@@ -3128,19 +3141,6 @@
     "kind": "news",
     "text": "2 new jobs are on the board",
     "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T15:28:33Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Claude 2 · R"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "33 cards, card book, and the capsule machine in the mini market,…",
     "answers": []
    },
    {
