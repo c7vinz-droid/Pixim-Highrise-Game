@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:04:22Z",
+ "updated": "2026-12-29T22:34:41Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T22:04:19Z",
+   "last_seen": "2026-12-29T22:34:39Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1481,7 +1481,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-29T22:01:11Z",
+ "counted": "2026-12-29T22:34:36Z",
  "ages": [
   [
    "Game parts",
@@ -1501,7 +1501,7 @@
   ],
   [
    "Working now",
-   "2026-12-29T22:04:22Z"
+   "2026-12-29T22:34:41Z"
   ]
  ],
  "by": "AUTO",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T22:04:22Z",
+  "at": "2026-12-29T22:34:41Z",
   "rows": [
    {
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
@@ -1927,7 +1927,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T22:04:22Z",
+  "at": "2026-12-29T22:34:41Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2992,7 +2992,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T22:04:22Z",
+  "at": "2026-12-29T22:34:41Z",
   "newest": "2026-12-29T19:41:04Z",
   "rows": [
    {
