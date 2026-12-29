@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:20:18Z",
+ "updated": "2026-12-29T23:23:24Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T23:20:15Z",
+   "last_seen": "2026-12-29T23:23:21Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -111,7 +111,7 @@
    "account": "Claude 2",
    "name": "Claude 2, lead",
    "state": "off",
-   "last_seen": "2026-12-29T17:52:36Z",
+   "last_seen": "2026-12-29T23:20:40Z",
    "job": "Not started again yet",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-29T16:40:08Z",
+   "last_seen": "2026-12-29T23:20:40Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1489,11 +1489,11 @@
   ],
   [
    "Builders",
-   "2026-12-29T17:52:36Z"
+   "2026-12-29T23:20:40Z"
   ],
   [
    "Gemini",
-   "2026-12-29T22:01:26Z"
+   "2026-12-29T23:20:40Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T23:20:18Z"
+   "2026-12-29T23:23:24Z"
   ]
  ],
  "by": "AUTO",
- "mark": "0cc79eb78249",
+ "mark": "da156e4cf06f",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T23:20:18Z",
+  "at": "2026-12-29T23:23:24Z",
   "rows": [
    {
     "job": "Bag, home, kitchen, fridge, cupboard, lessons, repairs, money, month, game menu, room and tenant in the new look",
@@ -1566,6 +1566,19 @@
     "since": "2026-12-29T23:18:46Z",
     "alive": "2026-12-29T23:18:53Z",
     "delivered": "2026-12-29T23:18:36Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Pictures"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 2, worker W2",
+    "state": "building",
+    "since": "2026-12-29T23:21:46Z",
+    "alive": "2026-12-29T23:21:46Z",
+    "delivered": "2026-12-29T23:21:26Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1679,45 +1692,39 @@
     "why": "not readable"
    },
    {
-    "job": "Game map: one file of the whole city by script: roads with class and name, highways, parks, water, stations, shops with name and kind, bus, subway and train lines",
-    "who": "Claude 2, worker R",
-    "state": "check",
+    "job": "List of a ward: add and take plants and decoration, every entry is asked first",
+    "who": "Claude 3, worker D, Claude 3, worker W1",
+    "state": "passed",
     "tools": [
-     "Test script",
-     "Game code"
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 2, worker R",
-    "state": "check",
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
+    "job": "Bushes stand still at the foot",
+    "who": "Claude 3, lead",
+    "state": "passed",
+    "tools": null,
     "tokens": null,
-    "why": "not readable"
+    "why": "not counted"
    },
    {
-    "job": "Every lot has a full address, number, street and ward, shown in the property details and on the map",
-    "who": "Claude 2, worker R",
-    "state": "check",
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
+    "job": "Limit test 3: second check, then the packed file",
+    "who": "Claude 1, speed builder",
+    "state": "passed",
+    "tools": null,
     "tokens": null,
-    "why": "not readable"
+    "why": "not counted"
    },
    {
-    "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
-    "who": "Claude 2, worker R",
-    "state": "check",
+    "job": "City engine, core: ends that fit, every road reached, green yellow red",
+    "who": "Claude 3, worker C",
+    "state": "passed",
     "tools": [
-     "Test script",
-     "Game code"
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1938,8 +1945,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T23:20:18Z",
-  "to_check": 13,
+  "at": "2026-12-29T23:23:24Z",
+  "to_check": 8,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2113,7 +2120,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-29T23:17:41Z",
+    "sign": "2026-12-29T23:20:40Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2131,7 +2138,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T23:17:41Z",
+    "sign": "2026-12-29T23:20:40Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2146,9 +2153,9 @@
     "id": "CLAUDE-D1-R",
     "account": "Claude 2",
     "who": "Claude 2, worker R",
-    "state": "waits",
-    "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
-    "more": 3,
+    "state": "finished",
+    "job": "33 cards, card book, and the capsule machine in the mini market, joined with today's game",
+    "more": 0,
     "sign": "2026-12-29T17:54:30Z",
     "until": null,
     "helpers": [],
@@ -2191,7 +2198,7 @@
     "state": "waits",
     "job": "Animals: swarms where one thinks, cats and dogs think for themselves",
     "more": 0,
-    "sign": "2026-12-29T23:19:53Z",
+    "sign": "2026-12-29T23:20:30Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2210,21 +2217,21 @@
     "id": "CLAUDE-D1-W2",
     "account": "Claude 2",
     "who": "Claude 2, worker W2",
-    "state": "waits",
-    "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
+    "state": "working",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-29T23:19:56Z",
+    "sign": "2026-12-29T23:21:46Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-29T23:21:46Z",
     "engine": null,
     "tools": [
-     "Game code",
-     "Test script"
+     "Test script",
+     "Pictures"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2234,7 +2241,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T23:20:00Z",
+    "sign": "2026-12-29T23:22:56Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2273,7 +2280,7 @@
     "state": "waits",
     "job": "Thin things stay thin from far away, by one rule for the whole kit: rods, rails, poles, wires, antennas never grow into a block, they stay thin or drop out first; laundry deck of gray wood with its door or window, clothes when it is dry; one near and one far picture",
     "more": 0,
-    "sign": "2026-12-29T23:20:03Z",
+    "sign": "2026-12-29T23:21:34Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2295,7 +2302,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T23:20:07Z",
+    "sign": "2026-12-29T23:21:38Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2313,7 +2320,7 @@
     "state": "waits",
     "job": "Pictures as in the running game: cars, people, traffic lights and lamps on; five things chosen by the script at random and enlarged in every hand-in",
     "more": 0,
-    "sign": "2026-12-29T23:19:39Z",
+    "sign": "2026-12-29T23:21:42Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2331,21 +2338,18 @@
     "id": "CLAUDE-D1-W8",
     "account": "Claude 2",
     "who": "Claude 2, worker W8",
-    "state": "waits",
-    "job": "The shared pieces of the new menus: rounded box, section, row of fact boxes, bars, icon rows, app bar, phone frame, and the color table",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-29T23:19:44Z",
+    "sign": "2026-12-29T23:20:21Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
     "engine": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2355,7 +2359,7 @@
     "state": "waits",
     "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
     "more": 0,
-    "sign": "2026-12-29T23:19:48Z",
+    "sign": "2026-12-29T23:20:25Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3037,46 +3041,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T23:20:18Z",
-  "newest": "2026-12-29T23:19:34Z",
+  "at": "2026-12-29T23:23:24Z",
+  "newest": "2026-12-29T23:21:42Z",
   "rows": [
-   {
-    "at": "2026-12-29T15:32:33Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Fault for Gemini: small roads and stairs cut through each other",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T15:32:34Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Fault for Gemini: small roads and stairs cut through each other",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T15:40:39Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-29T15:53:35Z",
     "who": "Claude 3 · lead 2",
@@ -3273,7 +3240,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T16:37:56Z",
       "read": null,
-      "sign": "2026-12-29T23:17:41Z"
+      "sign": "2026-12-29T23:20:40Z"
      }
     ]
    },
@@ -3319,7 +3286,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T16:42:04Z",
       "read": null,
-      "sign": "2026-12-29T23:17:41Z"
+      "sign": "2026-12-29T23:20:40Z"
      }
     ]
    },
@@ -3366,7 +3333,7 @@
       "who": "Claude 2 · W6",
       "at": "2026-12-29T16:44:29Z",
       "read": null,
-      "sign": "2026-12-29T23:20:07Z"
+      "sign": "2026-12-29T23:21:38Z"
      },
      {
       "who": "Claude 3 · W8",
@@ -3672,45 +3639,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-29T23:17:11Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "City engine, 16 wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T23:17:18Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Rows for the street things of big roads and the building site",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T23:17:41Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Lamps by kind of street",
-    "answers": []
-   },
-   {
     "at": "2026-12-29T23:17:52Z",
     "who": "Claude 2 · W8",
     "ai": "Claude 2",
@@ -3838,6 +3766,84 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Thin things stay thin from far away, by one rule for the whole kit",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T23:20:40Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Second round for the ten workers, start now",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T23:20:40Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Second round for the ten workers, start now",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T23:21:26Z",
+    "who": "Claude 2 · W2",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Wheels and shoes stand on the road one sees",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T23:21:30Z",
+    "who": "Claude 2 · W3",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "The shared pieces of the new menus",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T23:21:34Z",
+    "who": "Claude 2 · W5",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Game map",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T23:21:42Z",
+    "who": "Claude 2 · W7",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Every lot has a full address, number, street and ward, shown in the…",
     "answers": []
    }
   ]
