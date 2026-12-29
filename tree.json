@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:18:14Z",
+ "updated": "2026-12-29T00:30:23Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T00:18:12Z",
+   "last_seen": "2026-12-29T00:30:20Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-29T00:10:00Z",
+   "last_seen": "2026-12-29T00:28:36Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T00:09:58Z",
+   "last_seen": "2026-12-29T00:28:36Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1497,11 +1497,11 @@
   ],
   [
    "Builders",
-   "2026-12-29T00:10:00Z"
+   "2026-12-29T00:28:36Z"
   ],
   [
    "Gemini",
-   "2026-12-29T00:16:20Z"
+   "2026-12-29T00:28:36Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T00:18:14Z"
+   "2026-12-29T00:30:23Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6c4c55ed6632",
+ "mark": "319d811b09e0",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T00:18:14Z",
+  "at": "2026-12-29T00:30:23Z",
   "rows": [],
   "built": [
    {
@@ -1714,16 +1714,16 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-28T23:52:38Z",
+   "read": "2026-12-29T00:28:13Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 55,
+    "used": 56,
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 75,
+    "used": 83,
     "full": "2026-12-29T00:50:00Z"
    }
   },
@@ -1904,7 +1904,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T00:18:14Z",
+  "at": "2026-12-29T00:30:23Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2122,7 +2122,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-28T23:53:22Z",
+    "sign": "2026-12-29T00:28:37Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2247,7 +2247,7 @@
     "state": "waits",
     "job": "Thin things stay thin from far away, by one rule for the whole kit: rods, rails, poles, wires, antennas never grow into a block, they stay thin or drop out first; laundry deck of gray wood with its door or window, clothes when it is dry; one near and one far picture",
     "more": 0,
-    "sign": "2026-12-28T21:43:30Z",
+    "sign": "2026-12-29T00:28:43Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2722,8 +2722,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T00:18:14Z",
-  "newest": "2026-12-29T00:10:00Z",
+  "at": "2026-12-29T00:30:23Z",
+  "newest": "2026-12-29T00:28:36Z",
   "rows": [
    {
     "at": "2026-12-28T16:53:08Z",
@@ -2735,28 +2735,6 @@
     "all": false,
     "kind": "news",
     "text": "Answers",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T20:11:22Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [],
-    "all": false,
-    "kind": "pass",
-    "text": "Test passed, ramen shop to fix",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T20:11:23Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [],
-    "all": false,
-    "kind": "pass",
-    "text": "For Gemini: Interior engine, Shop rooms of the interior engine, one job",
     "job": null,
     "answers": []
    },
@@ -2855,7 +2833,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T21:14:09Z",
       "read": "2026-12-28T21:43:16Z",
-      "sign": "2026-12-28T23:53:22Z"
+      "sign": "2026-12-29T00:28:37Z"
      }
     ]
    },
@@ -3014,7 +2992,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T21:43:12Z",
       "read": null,
-      "sign": "2026-12-28T23:53:22Z"
+      "sign": "2026-12-29T00:28:37Z"
      }
     ]
    },
@@ -3134,7 +3112,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T22:53:04Z",
       "read": null,
-      "sign": "2026-12-28T23:53:22Z"
+      "sign": "2026-12-29T00:28:37Z"
      }
     ]
    },
@@ -3161,7 +3139,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T22:53:04Z",
       "read": null,
-      "sign": "2026-12-28T23:53:22Z"
+      "sign": "2026-12-29T00:28:37Z"
      }
     ]
    },
@@ -3188,7 +3166,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T22:53:04Z",
       "read": null,
-      "sign": "2026-12-28T23:53:22Z"
+      "sign": "2026-12-29T00:28:37Z"
      }
     ]
    },
@@ -3215,7 +3193,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T22:53:04Z",
       "read": "2026-12-28T22:53:02Z",
-      "sign": "2026-12-28T23:53:22Z"
+      "sign": "2026-12-29T00:28:37Z"
      }
     ]
    },
@@ -3281,7 +3259,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T22:53:04Z",
       "read": null,
-      "sign": "2026-12-28T23:53:22Z"
+      "sign": "2026-12-29T00:28:37Z"
      }
     ]
    },
@@ -3403,7 +3381,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T23:53:22Z",
       "read": null,
-      "sign": "2026-12-28T23:53:22Z"
+      "sign": "2026-12-29T00:28:37Z"
      }
     ]
    },
@@ -3514,7 +3492,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T23:53:22Z",
       "read": null,
-      "sign": "2026-12-28T23:53:22Z"
+      "sign": "2026-12-29T00:28:37Z"
      }
     ]
    },
@@ -3604,11 +3582,37 @@
      },
      {
       "who": "Claude 3 · lead 2",
-      "at": null,
+      "at": "2026-12-29T00:28:36Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-29T00:28:37Z"
      }
     ]
+   },
+   {
+    "at": "2026-12-29T00:28:36Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Both NOT YET",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T00:28:36Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Both NOT YET",
+    "job": null,
+    "answers": []
    }
   ]
  }
