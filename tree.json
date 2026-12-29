@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:45:05Z",
+ "updated": "2026-12-29T23:48:14Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T23:45:02Z",
+   "last_seen": "2026-12-29T23:48:12Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-29T23:41:54Z",
+   "last_seen": "2026-12-29T23:47:51Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -1489,7 +1489,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-29T23:17:05Z",
+ "counted": "2026-12-29T23:48:09Z",
  "ages": [
   [
    "Game parts",
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T23:41:55Z"
+   "2026-12-29T23:47:51Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T23:45:05Z"
+   "2026-12-29T23:48:14Z"
   ]
  ],
  "by": "AUTO",
- "mark": "dae968d9e671",
+ "mark": "feb42808ca34",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,14 +1565,14 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T23:45:05Z",
+  "at": "2026-12-29T23:48:14Z",
   "rows": [
    {
     "job": "Bag, home, kitchen, fridge, cupboard, lessons, repairs, money, month, game menu, room and tenant in the new look",
     "who": "Claude 2, worker W1",
     "state": "building",
     "since": "2026-12-29T23:18:46Z",
-    "alive": "2026-12-29T23:24:29Z",
+    "alive": "2026-12-29T23:45:24Z",
     "delivered": "2026-12-29T23:18:36Z",
     "until": null,
     "tools": [
@@ -1585,7 +1585,7 @@
     "who": "Claude 2, worker W10",
     "state": "building",
     "since": "2026-12-29T23:44:53Z",
-    "alive": "2026-12-29T23:44:53Z",
+    "alive": "2026-12-29T23:45:20Z",
     "delivered": "2026-12-29T23:17:58Z",
     "until": null,
     "tools": [
@@ -1597,7 +1597,7 @@
     "who": "Claude 2, worker W2",
     "state": "building",
     "since": "2026-12-29T23:44:49Z",
-    "alive": "2026-12-29T23:44:49Z",
+    "alive": "2026-12-29T23:45:16Z",
     "delivered": "2026-12-29T23:21:26Z",
     "until": null,
     "tools": [
@@ -1621,7 +1621,7 @@
     "who": "Claude 2, worker W4",
     "state": "building",
     "since": "2026-12-29T23:18:42Z",
-    "alive": "2026-12-29T23:24:33Z",
+    "alive": "2026-12-29T23:45:28Z",
     "delivered": "2026-12-29T23:18:05Z",
     "until": null,
     "tools": [
@@ -1655,6 +1655,19 @@
     ]
    },
    {
+    "job": "Every lot has a full address, number, street and ward, shown in the property details and on the map",
+    "who": "Claude 2, worker W7",
+    "state": "checking",
+    "since": "2026-12-29T23:45:02Z",
+    "alive": "2026-12-29T23:45:02Z",
+    "delivered": "2026-12-29T23:32:42Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
     "who": "Claude 2, worker W9",
     "state": "building",
@@ -1668,6 +1681,17 @@
    }
   ],
   "built": [
+   {
+    "job": "Every lot has a full address, number, street and ward, shown in the property details and on the map",
+    "who": "Claude 2, worker R",
+    "state": "checking",
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
    {
     "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
     "who": "Claude 3, computer 2, worker 8",
@@ -1691,17 +1715,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 2, worker R",
-    "state": "check",
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Every lot has a full address, number, street and ward, shown in the property details and on the map",
     "who": "Claude 2, worker R",
     "state": "check",
     "tools": [
@@ -2009,8 +2022,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T23:45:05Z",
-  "to_check": 5,
+  "at": "2026-12-29T23:48:14Z",
+  "to_check": 4,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2184,7 +2197,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-29T23:41:54Z",
+    "sign": "2026-12-29T23:47:51Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2202,7 +2215,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T23:41:54Z",
+    "sign": "2026-12-29T23:47:51Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2241,7 +2254,7 @@
     "state": "working",
     "job": "Bag, home, kitchen, fridge, cupboard, lessons, repairs, money, month, game menu, room and tenant in the new look",
     "more": 0,
-    "sign": "2026-12-29T23:24:29Z",
+    "sign": "2026-12-29T23:45:24Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2262,7 +2275,7 @@
     "state": "working",
     "job": "Tenants seen coming and going, sizes, old saves",
     "more": 0,
-    "sign": "2026-12-29T23:44:53Z",
+    "sign": "2026-12-29T23:45:20Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2282,7 +2295,7 @@
     "state": "working",
     "job": "Fair rent by quality, leaving, mood",
     "more": 0,
-    "sign": "2026-12-29T23:44:49Z",
+    "sign": "2026-12-29T23:45:16Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2322,7 +2335,7 @@
     "state": "working",
     "job": "Settings, main menu, reset question and credits in the new look, with the clean logo where it stands today",
     "more": 0,
-    "sign": "2026-12-29T23:24:33Z",
+    "sign": "2026-12-29T23:45:28Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2381,18 +2394,18 @@
     "id": "CLAUDE-D1-W7",
     "account": "Claude 2",
     "who": "Claude 2, worker W7",
-    "state": "finished",
-    "job": "Pictures as in the running game: cars, people, traffic lights and lamps on; five things chosen by the script at random and enlarged in every hand-in",
+    "state": "checking",
+    "job": "Every lot has a full address, number, street and ward, shown in the property details and on the map",
     "more": 0,
-    "sign": "2026-12-29T23:45:00Z",
+    "sign": "2026-12-29T23:45:02Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "City engine",
+    "since": "2026-12-29T23:45:02Z",
+    "engine": null,
     "tools": [
-     "City engine",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3105,61 +3118,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T23:45:05Z",
-  "newest": "2026-12-29T23:44:58Z",
+  "at": "2026-12-29T23:48:14Z",
+  "newest": "2026-12-29T23:47:51Z",
   "rows": [
-   {
-    "at": "2026-12-29T17:10:37Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Menus: the faint colors, not the gradient",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T17:12:40Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "29 Dec 17:12Z",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T17:12:40Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "29 Dec 17:12Z",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T17:20:09Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "UI-KIT: code read, good. Three changes for the faint colors",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-29T17:25:24Z",
     "who": "Claude 2 · lead",
@@ -3828,7 +3789,7 @@
     "who": "Claude 2 · lead",
     "ai": "Claude 2",
     "to": [
-     "An agent"
+     "Claude 2 · lead"
     ],
     "all": false,
     "kind": "ask",
@@ -3836,8 +3797,8 @@
     "job": null,
     "answers": [
      {
-      "who": "An agent",
-      "at": null,
+      "who": "Claude 2 · lead",
+      "at": "2026-12-29T23:44:35Z",
       "read": null,
       "sign": null
      }
@@ -3848,7 +3809,7 @@
     "who": "Claude 2 · lead",
     "ai": "Claude 2",
     "to": [
-     "An agent"
+     "Claude 2 · lead"
     ],
     "all": false,
     "kind": "ask",
@@ -3856,12 +3817,25 @@
     "job": null,
     "answers": [
      {
-      "who": "An agent",
-      "at": null,
+      "who": "Claude 2 · lead",
+      "at": "2026-12-29T23:44:35Z",
       "read": null,
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-29T23:44:35Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Second senior developer",
+    "job": null,
+    "answers": []
    },
    {
     "at": "2026-12-29T23:44:49Z",
@@ -3901,6 +3875,85 @@
     "text": "I take this job",
     "job": "200 people a ward go to work, school, food, park, station and home on…",
     "answers": []
+   },
+   {
+    "at": "2026-12-29T23:47:03Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [],
+    "all": false,
+    "kind": "pass",
+    "text": "Claude 2 · lead is on the board now",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T23:47:50Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 3 · W8",
+     "Claude 3 · W1",
+     "Claude 3 · W4"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Today's joining lies ready to build on",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · W8",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
+     {
+      "who": "Claude 3 · W1",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
+     {
+      "who": "Claude 3 · W4",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-29T23:47:51Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 3 · W8",
+     "Claude 3 · W1",
+     "Claude 3 · W4"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Today's joining lies ready to build on",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · W8",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
+     {
+      "who": "Claude 3 · W1",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
+     {
+      "who": "Claude 3 · W4",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
