@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:28:03Z",
+ "updated": "2026-12-29T12:31:08Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T12:28:00Z",
+   "last_seen": "2026-12-29T12:31:05Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T12:22:22Z",
+   "last_seen": "2026-12-29T12:29:32Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -184,7 +184,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T12:00:28Z",
+   "last_seen": "2026-12-29T12:29:33Z",
    "job": "Rests until Monday 21:15, week used up. Then: Cherry tree with ragged petal edges goes on",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T07:53:06Z",
-   "from": "CLAUDE-A1",
-   "to": "owner",
-   "kind": "check",
-   "issue": 6,
-   "text": "Known faults: 53 fixed in the game, 59 fixed and waiting, 82 open"
-  },
   {
    "time": "2026-12-27T08:56:00Z",
    "from": "owner",
@@ -1501,7 +1493,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T12:27:55Z"
+   "2026-12-29T12:29:33Z"
   ],
   [
    "Log",
@@ -1509,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T12:28:03Z"
+   "2026-12-29T12:31:08Z"
   ]
  ],
  "by": "AUTO",
- "mark": "684ac3c7529e",
+ "mark": "f955c5d4d6e0",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,21 +1557,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T12:28:03Z",
-  "rows": [
-   {
-    "job": "Filter Commerce with Shop, Food, Hotel in Build and Furnish",
-    "who": "Claude 2, worker W1",
-    "state": "silent",
-    "since": "2026-12-29T10:57:37Z",
-    "alive": "2026-12-29T10:57:37Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "Build mode"
-    ]
-   }
-  ],
+  "at": "2026-12-29T12:31:08Z",
+  "rows": [],
   "built": [
    {
     "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
@@ -1597,16 +1576,6 @@
     "state": "check",
     "tools": [
      "People engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Capsule machine sounds: knob, roll, one opening for each rank",
-    "who": "Claude 2, worker R",
-    "state": "check",
-    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -1704,6 +1673,16 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "One list of faults for the whole game, green yellow red",
+    "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    }
   ]
  },
@@ -1725,16 +1704,16 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-29T11:52:52Z",
+   "read": "2026-12-29T12:28:45Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 74,
+    "used": 75,
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 17,
+    "used": 26,
     "full": "2026-12-29T15:50:00Z"
    }
   },
@@ -1921,8 +1900,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T12:28:03Z",
-  "to_check": 4,
+  "at": "2026-12-29T12:31:08Z",
+  "to_check": 3,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2131,7 +2110,7 @@
     "who": "Claude 2, worker R",
     "state": "waits",
     "job": "33 cards, card book, and the capsule machine in the mini market, joined with today's game",
-    "more": 2,
+    "more": 1,
     "sign": "2026-12-29T12:27:55Z",
     "until": null,
     "helpers": [],
@@ -2150,20 +2129,18 @@
     "id": "CLAUDE-D1-W1",
     "account": "Claude 2",
     "who": "Claude 2, worker W1",
-    "state": "working",
-    "job": "Filter Commerce with Shop, Food, Hotel in Build and Furnish",
+    "state": "none",
+    "job": null,
     "more": 0,
     "sign": "2026-12-29T10:57:37Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-29T10:57:37Z",
-    "engine": "Build mode",
-    "tools": [
-     "Build mode"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not counted",
+    "why": null,
     "runs": "Sonnet 5.6, medium effort"
    },
    {
@@ -2191,7 +2168,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T11:58:41Z",
+    "sign": "2026-12-29T12:29:50Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2324,7 +2301,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T11:28:20Z",
+    "sign": "2026-12-29T12:29:35Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2821,9 +2798,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T12:28:03Z",
-  "newest": "2026-12-29T12:27:55Z",
+  "at": "2026-12-29T12:31:08Z",
+  "newest": "2026-12-29T12:29:50Z",
   "rows": [
+   {
+    "at": "2026-12-29T03:52:45Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
+   },
    {
     "at": "2026-12-29T04:17:17Z",
     "who": "Claude 3 · B-4",
@@ -2967,32 +2957,6 @@
       "sign": "2026-12-29T12:22:22Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-29T09:21:37Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T09:21:38Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
    },
    {
     "at": "2026-12-29T09:30:52Z",
@@ -3140,7 +3104,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T10:53:22Z",
       "read": null,
-      "sign": "2026-12-29T11:58:41Z"
+      "sign": "2026-12-29T12:29:50Z"
      },
      {
       "who": "Claude 3 · lead",
@@ -3172,7 +3136,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T10:53:22Z",
       "read": null,
-      "sign": "2026-12-29T11:58:41Z"
+      "sign": "2026-12-29T12:29:50Z"
      }
     ]
    },
@@ -3647,9 +3611,9 @@
     "answers": [
      {
       "who": "Claude 3 · lead 2",
-      "at": null,
+      "at": "2026-12-29T12:29:47Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-29T12:29:50Z"
      }
     ]
    },
@@ -3667,11 +3631,24 @@
     "answers": [
      {
       "who": "Claude 3 · lead 2",
-      "at": null,
+      "at": "2026-12-29T12:29:47Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-29T12:29:50Z"
      }
     ]
+   },
+   {
+    "at": "2026-12-29T12:29:50Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Capsule machine sounds",
+    "answers": []
    }
   ]
  }
