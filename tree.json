@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:54:31Z",
+ "updated": "2026-12-29T15:57:37Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T15:54:28Z",
+   "last_seen": "2026-12-29T15:57:34Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T15:54:31Z"
+   "2026-12-29T15:57:37Z"
   ]
  ],
  "by": "AUTO",
- "mark": "81c4e72cd482",
+ "mark": "2adf25e2c039",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T15:54:31Z",
+  "at": "2026-12-29T15:57:37Z",
   "rows": [
    {
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
@@ -1948,7 +1948,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T15:54:31Z",
+  "at": "2026-12-29T15:57:37Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2290,7 +2290,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T13:36:36Z",
+    "sign": "2026-12-29T15:55:01Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3013,29 +3013,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T15:54:31Z",
-  "newest": "2026-12-29T15:53:36Z",
+  "at": "2026-12-29T15:57:37Z",
+  "newest": "2026-12-29T15:55:01Z",
   "rows": [
-   {
-    "at": "2026-12-29T13:32:59Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Claude 3 · lead 2"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Head: answers to T26 and T27, for Claude 3 · lead 2, CHAT 2",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · lead 2",
-      "at": "2026-12-29T13:34:42Z",
-      "read": null,
-      "sign": "2026-12-29T15:53:36Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-29T13:32:59Z",
     "who": "Claude 2 · lead",
@@ -3810,6 +3790,19 @@
     "all": false,
     "kind": "news",
     "text": "Look of 15:52Z",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T15:55:01Z",
+    "who": "Claude 2 · W6",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "DESIGNS TO LOOK AT",
     "job": null,
     "answers": []
    }
