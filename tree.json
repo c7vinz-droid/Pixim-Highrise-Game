@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:49:48Z",
+ "updated": "2026-12-29T14:52:53Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T14:49:45Z",
+   "last_seen": "2026-12-29T14:52:51Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T14:39:47Z",
+   "last_seen": "2026-12-29T14:52:36Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T14:39:47Z"
+   "2026-12-29T14:52:36Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T14:49:48Z"
+   "2026-12-29T14:52:53Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a4fd9e9897d5",
+ "mark": "03b184ea2b6c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T14:49:48Z",
+  "at": "2026-12-29T14:52:53Z",
   "rows": [
    {
     "job": "Filter Commerce with Shop, Food, Hotel in Build and Furnish",
@@ -1985,7 +1985,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T14:49:48Z",
+  "at": "2026-12-29T14:52:53Z",
   "to_check": 5,
   "accounts": [
    {
@@ -3060,7 +3060,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T14:49:48Z",
+  "at": "2026-12-29T14:52:53Z",
   "newest": "2026-12-29T14:47:08Z",
   "rows": [
    {
