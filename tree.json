@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:19:02Z",
+ "updated": "2026-12-29T08:25:08Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T08:18:59Z",
+   "last_seen": "2026-12-29T08:25:06Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -111,7 +111,7 @@
    "account": "Claude 2",
    "name": "Claude 2, lead",
    "state": "off",
-   "last_seen": "2026-12-29T08:15:12Z",
+   "last_seen": "2026-12-29T08:24:28Z",
    "job": "Not started again yet",
    "branch": "",
    "helpers": 0,
@@ -1489,7 +1489,7 @@
   ],
   [
    "Builders",
-   "2026-12-29T08:15:12Z"
+   "2026-12-29T08:24:28Z"
   ],
   [
    "Gemini",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T08:19:01Z"
+   "2026-12-29T08:25:08Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6338e025449d",
+ "mark": "054c454b04b6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T08:19:01Z",
+  "at": "2026-12-29T08:25:08Z",
   "rows": [],
   "built": [
    {
@@ -1899,7 +1899,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T08:19:01Z",
+  "at": "2026-12-29T08:25:08Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2066,7 +2066,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-29T08:15:13Z",
+    "sign": "2026-12-29T08:24:36Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2083,7 +2083,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T08:15:13Z",
+    "sign": "2026-12-29T08:24:36Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2734,35 +2734,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T08:19:02Z",
-  "newest": "2026-12-29T08:17:12Z",
+  "at": "2026-12-29T08:25:08Z",
+  "newest": "2026-12-29T08:24:36Z",
   "rows": [
-   {
-    "at": "2026-12-28T23:10:20Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "For ART 2 and CHAT 2: real Japanese rules for the road decoration",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T23:19:34Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-28T23:19:35Z",
     "who": "Claude 3 · lead",
@@ -3440,7 +3414,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T06:38:41Z",
       "read": null,
-      "sign": "2026-12-29T08:15:13Z"
+      "sign": "2026-12-29T08:24:36Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3654,6 +3628,39 @@
     "text": "Finished, waits for a check",
     "job": "Daily routines",
     "answers": []
+   },
+   {
+    "at": "2026-12-29T08:24:28Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Head: freezes first",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T08:24:36Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 3 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
