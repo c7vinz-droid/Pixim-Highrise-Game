@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:11:43Z",
+ "updated": "2026-12-29T17:14:48Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T17:11:40Z",
+   "last_seen": "2026-12-29T17:14:46Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T16:40:49Z",
+   "last_seen": "2026-12-29T17:13:07Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -184,7 +184,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T16:45:58Z",
+   "last_seen": "2026-12-29T17:12:40Z",
    "job": "Rests until Monday 21:15, week used up. Then: Cherry tree with ragged petal edges goes on",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T16:45:58Z"
+   "2026-12-29T17:13:07Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T17:11:43Z"
+   "2026-12-29T17:14:48Z"
   ]
  ],
  "by": "AUTO",
- "mark": "267b7c76e474",
+ "mark": "7b4061d08926",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T17:11:43Z",
+  "at": "2026-12-29T17:14:48Z",
   "rows": [
    {
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
@@ -1948,7 +1948,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T17:11:43Z",
+  "at": "2026-12-29T17:14:48Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2123,7 +2123,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-29T17:10:37Z",
+    "sign": "2026-12-29T17:12:40Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2141,7 +2141,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T17:10:37Z",
+    "sign": "2026-12-29T17:12:40Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3016,35 +3016,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T17:11:43Z",
-  "newest": "2026-12-29T17:10:37Z",
+  "at": "2026-12-29T17:14:48Z",
+  "newest": "2026-12-29T17:12:40Z",
   "rows": [
-   {
-    "at": "2026-12-29T14:10:02Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Correction to the lot list of for CHAT 2 and Claude 2 · lead",
-    "job": "City engine, 16 wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T14:10:03Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Correction to the lot list of for CHAT 2 and Claude 2 · lead",
-    "job": "City engine, 16 wards",
-    "answers": []
-   },
    {
     "at": "2026-12-29T14:12:20Z",
     "who": "Claude 3 · lead 2",
@@ -3640,7 +3614,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T16:37:56Z",
       "read": null,
-      "sign": "2026-12-29T17:10:37Z"
+      "sign": "2026-12-29T17:12:40Z"
      }
     ]
    },
@@ -3686,7 +3660,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T16:42:04Z",
       "read": null,
-      "sign": "2026-12-29T17:10:37Z"
+      "sign": "2026-12-29T17:12:40Z"
      }
     ]
    },
@@ -3814,6 +3788,32 @@
     "all": false,
     "kind": "news",
     "text": "Menus: the faint colors, not the gradient",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T17:12:40Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "29 Dec 17:12Z",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T17:12:40Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "29 Dec 17:12Z",
     "job": null,
     "answers": []
    }
