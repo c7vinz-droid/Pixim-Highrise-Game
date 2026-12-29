@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:02:27Z",
+ "updated": "2026-12-29T17:05:33Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T17:02:24Z",
+   "last_seen": "2026-12-29T17:05:31Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T17:02:27Z"
+   "2026-12-29T17:05:33Z"
   ]
  ],
  "by": "AUTO",
- "mark": "c89acaf01906",
+ "mark": "488bf39add29",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T17:02:27Z",
+  "at": "2026-12-29T17:05:33Z",
   "rows": [
    {
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
@@ -1948,7 +1948,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T17:02:27Z",
+  "at": "2026-12-29T17:05:33Z",
   "to_check": 4,
   "accounts": [
    {
@@ -3016,7 +3016,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T17:02:27Z",
+  "at": "2026-12-29T17:05:33Z",
   "newest": "2026-12-29T16:53:35Z",
   "rows": [
    {
