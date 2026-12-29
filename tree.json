@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:29:21Z",
+ "updated": "2026-12-29T06:38:27Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T06:29:18Z",
+   "last_seen": "2026-12-29T06:38:25Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-29T06:26:22Z",
+   "last_seen": "2026-12-29T06:38:17Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1489,7 +1489,7 @@
   ],
   [
    "Builders",
-   "2026-12-29T06:26:22Z"
+   "2026-12-29T06:38:17Z"
   ],
   [
    "Gemini",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T06:29:20Z"
+   "2026-12-29T06:38:27Z"
   ]
  ],
  "by": "AUTO",
- "mark": "8128842170f2",
+ "mark": "5f32480f900e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T06:29:20Z",
+  "at": "2026-12-29T06:38:27Z",
   "rows": [],
   "built": [
    {
@@ -1901,7 +1901,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T06:29:20Z",
+  "at": "2026-12-29T06:38:27Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2102,7 +2102,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-29T06:26:22Z",
+    "sign": "2026-12-29T06:38:17Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2717,22 +2717,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T06:29:21Z",
-  "newest": "2026-12-29T06:26:22Z",
+  "at": "2026-12-29T06:38:27Z",
+  "newest": "2026-12-29T06:38:17Z",
   "rows": [
-   {
-    "at": "2026-12-28T22:58:15Z",
-    "who": "Claude 3 · B-8",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "City tool, rest",
-    "answers": []
-   },
    {
     "at": "2026-12-28T22:58:17Z",
     "who": "Claude 3 · lead 2",
@@ -3100,7 +3087,7 @@
     ],
     "all": false,
     "kind": "news",
-    "text": "Writes about this job",
+    "text": "NOT YET, one small fault",
     "job": "One call for everybody",
     "answers": []
    },
@@ -3113,7 +3100,7 @@
     ],
     "all": false,
     "kind": "news",
-    "text": "NOT YET, one small fault",
+    "text": "Writes about this job",
     "job": "One call for everybody",
     "answers": []
    },
@@ -3416,7 +3403,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-29T04:05:32Z",
       "read": null,
-      "sign": "2026-12-29T06:26:22Z"
+      "sign": "2026-12-29T06:38:17Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3586,6 +3573,26 @@
       "read": null,
       "sign": null
      },
+     {
+      "who": "Claude 3 · lead 2",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-29T06:38:17Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 3 · lead 2"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Daily routines, what I had found when I stopped",
+    "job": null,
+    "answers": [
      {
       "who": "Claude 3 · lead 2",
       "at": null,
