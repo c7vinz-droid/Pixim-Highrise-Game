@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:41:59Z",
+ "updated": "2026-12-29T23:45:05Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T23:41:56Z",
+   "last_seen": "2026-12-29T23:45:02Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T23:35:06Z",
+   "last_seen": "2026-12-29T23:41:55Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T23:41:54Z"
+   "2026-12-29T23:41:55Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T23:41:58Z"
+   "2026-12-29T23:45:05Z"
   ]
  ],
  "by": "AUTO",
- "mark": "5d60cbcbef54",
+ "mark": "dae968d9e671",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T23:41:58Z",
+  "at": "2026-12-29T23:45:05Z",
   "rows": [
    {
     "job": "Bag, home, kitchen, fridge, cupboard, lessons, repairs, money, month, game menu, room and tenant in the new look",
@@ -1578,6 +1578,30 @@
     "tools": [
      "Test script",
      "Pictures"
+    ]
+   },
+   {
+    "job": "Tenants seen coming and going, sizes, old saves",
+    "who": "Claude 2, worker W10",
+    "state": "building",
+    "since": "2026-12-29T23:44:53Z",
+    "alive": "2026-12-29T23:44:53Z",
+    "delivered": "2026-12-29T23:17:58Z",
+    "until": null,
+    "tools": [
+     "Landlord"
+    ]
+   },
+   {
+    "job": "Fair rent by quality, leaving, mood",
+    "who": "Claude 2, worker W2",
+    "state": "building",
+    "since": "2026-12-29T23:44:49Z",
+    "alive": "2026-12-29T23:44:49Z",
+    "delivered": "2026-12-29T23:21:26Z",
+    "until": null,
+    "tools": [
+     "Landlord"
     ]
    },
    {
@@ -1616,6 +1640,18 @@
     "tools": [
      "Test script",
      "Game code"
+    ]
+   },
+   {
+    "job": "200 people a ward go to work, school, food, park, station and home on the flat plan; who can't arrive or goes far round marks a fault",
+    "who": "Claude 2, worker W6",
+    "state": "building",
+    "since": "2026-12-29T23:44:58Z",
+    "alive": "2026-12-29T23:44:58Z",
+    "delivered": "2026-12-29T23:21:38Z",
+    "until": null,
+    "tools": [
+     "Test script"
     ]
    },
    {
@@ -1801,16 +1837,16 @@
   },
   {
    "ai": "Claude 2",
-   "read": "2026-12-29T23:33:02Z",
+   "read": "2026-12-29T23:44:19Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 21,
+    "used": 22,
     "full": "2027-01-05T03:00:00Z"
    },
    "five": {
-    "used": 27,
+    "used": 36,
     "full": "2026-12-30T04:10:00Z"
    }
   }
@@ -1973,7 +2009,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T23:41:58Z",
+  "at": "2026-12-29T23:45:05Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2223,43 +2259,40 @@
     "id": "CLAUDE-D1-W10",
     "account": "Claude 2",
     "who": "Claude 2, worker W10",
-    "state": "finished",
-    "job": "Animals: swarms where one thinks, cats and dogs think for themselves",
+    "state": "working",
+    "job": "Tenants seen coming and going, sizes, old saves",
     "more": 0,
-    "sign": "2026-12-29T23:24:43Z",
+    "sign": "2026-12-29T23:44:53Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "Behavior engine",
+    "since": "2026-12-29T23:44:53Z",
+    "engine": null,
     "tools": [
-     "People engine",
-     "Game code",
-     "Test script"
+     "Landlord"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
     "id": "CLAUDE-D1-W2",
     "account": "Claude 2",
     "who": "Claude 2, worker W2",
-    "state": "finished",
-    "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
+    "state": "working",
+    "job": "Fair rent by quality, leaving, mood",
     "more": 0,
-    "sign": "2026-12-29T23:24:40Z",
+    "sign": "2026-12-29T23:44:49Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-29T23:44:49Z",
     "engine": null,
     "tools": [
-     "Game code",
-     "Test script"
+     "Landlord"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2328,18 +2361,20 @@
     "id": "CLAUDE-D1-W6",
     "account": "Claude 2",
     "who": "Claude 2, worker W6",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "200 people a ward go to work, school, food, park, station and home on the flat plan; who can't arrive or goes far round marks a fault",
     "more": 0,
-    "sign": "2026-12-29T23:24:36Z",
+    "sign": "2026-12-29T23:44:58Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-29T23:44:58Z",
+    "engine": "City engine",
+    "tools": [
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2349,7 +2384,7 @@
     "state": "finished",
     "job": "Pictures as in the running game: cars, people, traffic lights and lamps on; five things chosen by the script at random and enlarged in every hand-in",
     "more": 0,
-    "sign": "2026-12-29T23:32:42Z",
+    "sign": "2026-12-29T23:45:00Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2370,7 +2405,7 @@
     "state": "finished",
     "job": "The shared pieces of the new menus: rounded box, section, row of fact boxes, bars, icon rows, app bar, phone frame, and the color table",
     "more": 0,
-    "sign": "2026-12-29T23:33:22Z",
+    "sign": "2026-12-29T23:44:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3070,46 +3105,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T23:41:58Z",
-  "newest": "2026-12-29T23:41:54Z",
+  "at": "2026-12-29T23:45:05Z",
+  "newest": "2026-12-29T23:44:58Z",
   "rows": [
-   {
-    "at": "2026-12-29T16:45:59Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [],
-    "all": false,
-    "kind": "pass",
-    "text": "ROAD-MERGE: handed to Gemini, build it. My own try stops here",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T16:48:14Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T16:53:35Z",
-    "who": "Claude 2 · W6",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-29T17:10:37Z",
     "who": "Claude 2 · lead",
@@ -3864,6 +3862,45 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-29T23:44:49Z",
+    "who": "Claude 2 · W2",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Fair rent by quality, leaving, mood",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T23:44:53Z",
+    "who": "Claude 2 · W10",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Tenants seen coming and going, sizes, old saves",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T23:44:58Z",
+    "who": "Claude 2 · W6",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "200 people a ward go to work, school, food, park, station and home on…",
+    "answers": []
    }
   ]
  }
