@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:06:52Z",
+ "updated": "2026-12-29T16:12:59Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T16:06:49Z",
+   "last_seen": "2026-12-29T16:12:56Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -111,7 +111,7 @@
    "account": "Claude 2",
    "name": "Claude 2, lead",
    "state": "off",
-   "last_seen": "2026-12-29T15:07:31Z",
+   "last_seen": "2026-12-29T16:12:23Z",
    "job": "Not started again yet",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-29T16:04:14Z",
+   "last_seen": "2026-12-29T16:12:15Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -184,7 +184,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T12:49:16Z",
+   "last_seen": "2026-12-29T16:12:14Z",
    "job": "Rests until Monday 21:15, week used up. Then: Cherry tree with ragged petal edges goes on",
    "branch": "",
    "helpers": null,
@@ -1497,11 +1497,11 @@
   ],
   [
    "Builders",
-   "2026-12-29T16:04:14Z"
+   "2026-12-29T16:12:23Z"
   ],
   [
    "Gemini",
-   "2026-12-29T16:04:14Z"
+   "2026-12-29T16:12:14Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T16:06:52Z"
+   "2026-12-29T16:12:59Z"
   ]
  ],
  "by": "AUTO",
- "mark": "28878358bb7b",
+ "mark": "7733b951b901",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T16:06:52Z",
+  "at": "2026-12-29T16:12:59Z",
   "rows": [
    {
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
@@ -1584,7 +1584,7 @@
     "who": "Claude 3, computer 2, lead",
     "state": "checking",
     "since": "2026-12-29T15:53:14Z",
-    "alive": "2026-12-29T16:04:14Z",
+    "alive": "2026-12-29T16:12:15Z",
     "delivered": "2026-12-29T15:30:36Z",
     "until": null,
     "tools": [
@@ -1948,7 +1948,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T16:06:52Z",
+  "at": "2026-12-29T16:12:59Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2123,7 +2123,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-29T15:40:39Z",
+    "sign": "2026-12-29T16:12:23Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2141,7 +2141,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T15:40:39Z",
+    "sign": "2026-12-29T16:12:23Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2380,7 +2380,7 @@
     "state": "checking",
     "job": "Daily routines: every type of person and cat from morning to night, by rule, one new script and one table, tested alone",
     "more": 0,
-    "sign": "2026-12-29T16:04:14Z",
+    "sign": "2026-12-29T16:12:15Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -3013,74 +3013,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T16:06:52Z",
-  "newest": "2026-12-29T16:04:14Z",
+  "at": "2026-12-29T16:12:59Z",
+  "newest": "2026-12-29T16:12:23Z",
   "rows": [
-   {
-    "at": "2026-12-29T13:36:26Z",
-    "who": "Claude 2 · W10",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Animals",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T13:39:58Z",
-    "who": "Claude 2 · W1",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T13:40:06Z",
-    "who": "Claude 2 · W8",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "Road wear",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T13:40:13Z",
-    "who": "Claude 2 · W5",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "Thin things stay thin from far away, by one rule for the whole kit",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T13:40:21Z",
-    "who": "Claude 2 · W9",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "Edges of houses",
-    "answers": []
-   },
    {
     "at": "2026-12-29T13:40:26Z",
     "who": "Claude 2 · W7",
@@ -3253,7 +3188,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T14:19:34Z",
       "read": null,
-      "sign": "2026-12-29T15:40:39Z"
+      "sign": "2026-12-29T16:12:23Z"
      }
     ]
    },
@@ -3790,6 +3725,71 @@
     "at": "2026-12-29T16:04:14Z",
     "who": "Claude 3 · lead 2",
     "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T16:11:13Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T16:11:14Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T16:12:14Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "ART 2: don't start the joint triangles of ROAD-MERGE yet",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T16:12:15Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "ART 2: don't start the joint triangles of ROAD-MERGE yet",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T16:12:23Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
     "to": [
      "Head"
     ],
