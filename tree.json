@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:35:35Z",
+ "updated": "2026-12-29T13:38:40Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T13:35:32Z",
+   "last_seen": "2026-12-29T13:38:37Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T13:34:42Z",
+   "last_seen": "2026-12-29T13:36:01Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T13:34:42Z"
+   "2026-12-29T13:36:01Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T13:35:34Z"
+   "2026-12-29T13:38:40Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e671d38b7be9",
+ "mark": "6af06119eb26",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T13:35:34Z",
+  "at": "2026-12-29T13:38:40Z",
   "rows": [
    {
     "job": "Game map: one file of the whole city by script: roads with class and name, highways, parks, water, stations, shops with name and kind, bus, subway and train lines",
@@ -1578,6 +1578,93 @@
     "tools": [
      "Test script",
      "Game code"
+    ]
+   },
+   {
+    "job": "Filter Commerce with Shop, Food, Hotel in Build and Furnish",
+    "who": "Claude 2, worker W1",
+    "state": "building",
+    "since": "2026-12-29T13:35:59Z",
+    "alive": "2026-12-29T13:35:59Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Build mode"
+    ]
+   },
+   {
+    "job": "Animals: swarms where one thinks, cats and dogs think for themselves",
+    "who": "Claude 2, worker W10",
+    "state": "building",
+    "since": "2026-12-29T13:36:26Z",
+    "alive": "2026-12-29T13:36:26Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "People engine"
+    ]
+   },
+   {
+    "job": "Clean logo everywhere it is shown: menu, loading screen, opening; soft shadow by the game, mipmaps; picture of menu and loading screen before it joins",
+    "who": "Claude 2, worker W4",
+    "state": "building",
+    "since": "2026-12-29T13:36:04Z",
+    "alive": "2026-12-29T13:36:04Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Game code"
+    ]
+   },
+   {
+    "job": "Thin things stay thin from far away, by one rule for the whole kit: rods, rails, poles, wires, antennas never grow into a block, they stay thin or drop out first; laundry deck of gray wood with its door or window, clothes when it is dry; one near and one far picture",
+    "who": "Claude 2, worker W5",
+    "state": "building",
+    "since": "2026-12-29T13:36:06Z",
+    "alive": "2026-12-29T13:36:06Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Pictures as in the running game: cars, people, traffic lights and lamps on; five things chosen by the script at random and enlarged in every hand-in",
+    "who": "Claude 2, worker W7",
+    "state": "building",
+    "since": "2026-12-29T13:36:20Z",
+    "alive": "2026-12-29T13:36:20Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
+    "who": "Claude 2, worker W8",
+    "state": "building",
+    "since": "2026-12-29T13:36:23Z",
+    "alive": "2026-12-29T13:36:23Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
+    "who": "Claude 2, worker W9",
+    "state": "building",
+    "since": "2026-12-29T13:36:25Z",
+    "alive": "2026-12-29T13:36:25Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    }
   ],
@@ -1749,17 +1836,17 @@
   },
   {
    "ai": "Claude 2",
-   "read": "2026-12-29T03:02:52Z",
+   "read": "2026-12-29T13:18:09Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 0,
+    "used": 2,
     "full": "2027-01-05T03:00:00Z"
    },
    "five": {
-    "used": null,
-    "full": "2026-12-29T08:00:00Z"
+    "used": 16,
+    "full": "2026-12-29T15:40:00Z"
    }
   }
  ],
@@ -1921,7 +2008,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T13:35:34Z",
+  "at": "2026-12-29T13:38:40Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2150,10 +2237,50 @@
     "id": "CLAUDE-D1-W1",
     "account": "Claude 2",
     "who": "Claude 2, worker W1",
+    "state": "working",
+    "job": "Filter Commerce with Shop, Food, Hotel in Build and Furnish",
+    "more": 0,
+    "sign": "2026-12-29T13:35:59Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-29T13:35:59Z",
+    "engine": "Build mode",
+    "tools": [
+     "Build mode"
+    ],
+    "tokens": null,
+    "why": "not counted",
+    "runs": "Sonnet 5.6, medium effort"
+   },
+   {
+    "id": "CLAUDE-D1-W10",
+    "account": "Claude 2",
+    "who": "Claude 2, worker W10",
+    "state": "working",
+    "job": "Animals: swarms where one thinks, cats and dogs think for themselves",
+    "more": 0,
+    "sign": "2026-12-29T13:36:26Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-29T13:36:26Z",
+    "engine": "Behavior engine",
+    "tools": [
+     "People engine"
+    ],
+    "tokens": null,
+    "why": "not counted",
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-D1-W2",
+    "account": "Claude 2",
+    "who": "Claude 2, worker W2",
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T10:57:37Z",
+    "sign": "2026-12-29T13:36:55Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2162,7 +2289,146 @@
     "tools": null,
     "tokens": null,
     "why": null,
-    "runs": "Sonnet 5.6, medium effort"
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-D1-W3",
+    "account": "Claude 2",
+    "who": "Claude 2, worker W3",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2026-12-29T13:36:57Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null,
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-D1-W4",
+    "account": "Claude 2",
+    "who": "Claude 2, worker W4",
+    "state": "working",
+    "job": "Clean logo everywhere it is shown: menu, loading screen, opening; soft shadow by the game, mipmaps; picture of menu and loading screen before it joins",
+    "more": 0,
+    "sign": "2026-12-29T13:36:04Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-29T13:36:04Z",
+    "engine": null,
+    "tools": [
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not counted",
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-D1-W5",
+    "account": "Claude 2",
+    "who": "Claude 2, worker W5",
+    "state": "working",
+    "job": "Thin things stay thin from far away, by one rule for the whole kit: rods, rails, poles, wires, antennas never grow into a block, they stay thin or drop out first; laundry deck of gray wood with its door or window, clothes when it is dry; one near and one far picture",
+    "more": 0,
+    "sign": "2026-12-29T13:36:06Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-29T13:36:06Z",
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": 4595839,
+    "why": null,
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-D1-W6",
+    "account": "Claude 2",
+    "who": "Claude 2, worker W6",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2026-12-29T13:36:36Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null,
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-D1-W7",
+    "account": "Claude 2",
+    "who": "Claude 2, worker W7",
+    "state": "working",
+    "job": "Pictures as in the running game: cars, people, traffic lights and lamps on; five things chosen by the script at random and enlarged in every hand-in",
+    "more": 0,
+    "sign": "2026-12-29T13:36:20Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-29T13:36:20Z",
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not counted",
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-D1-W8",
+    "account": "Claude 2",
+    "who": "Claude 2, worker W8",
+    "state": "working",
+    "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
+    "more": 0,
+    "sign": "2026-12-29T13:36:23Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-29T13:36:23Z",
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable",
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-D1-W9",
+    "account": "Claude 2",
+    "who": "Claude 2, worker W9",
+    "state": "working",
+    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
+    "more": 0,
+    "sign": "2026-12-29T13:36:25Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-29T13:36:25Z",
+    "engine": "City engine",
+    "tools": [
+     "City engine"
+    ],
+    "tokens": null,
+    "why": "not counted",
+    "runs": "model and effort not reported"
    },
    {
     "id": "CLAUDE-C1",
@@ -2819,107 +3085,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T13:35:35Z",
-  "newest": "2026-12-29T13:34:42Z",
+  "at": "2026-12-29T13:38:40Z",
+  "newest": "2026-12-29T13:36:26Z",
   "rows": [
-   {
-    "at": "2026-12-29T08:24:36Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Claude 3 · lead"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · lead",
-      "at": "2026-12-29T10:41:00Z",
-      "read": null,
-      "sign": "2026-12-29T12:22:22Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-29T10:16:50Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T10:19:30Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T10:22:31Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "NOT YET, 6, only the car ways are left",
-    "job": "City engine, 16 wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T10:22:32Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "NOT YET, 6, only the car ways are left",
-    "job": "City engine, 16 wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T10:22:34Z",
-    "who": "Claude 3 · B-6",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "City engine, 16 wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T10:33:09Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Head: one log line and one picture for every job",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-29T10:33:10Z",
     "who": "Claude 2 · lead",
@@ -3705,6 +3873,97 @@
     "kind": "news",
     "text": "All open fails and where their correction stands",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:35:59Z",
+    "who": "Claude 2 · W1",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Filter Commerce with Shop, Food, Hotel in Build and Furnish",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:36:04Z",
+    "who": "Claude 2 · W4",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Clean logo everywhere it is shown",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:36:06Z",
+    "who": "Claude 2 · W5",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Thin things stay thin from far away, by one rule for the whole kit",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:36:20Z",
+    "who": "Claude 2 · W7",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Pictures as in the running game",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:36:23Z",
+    "who": "Claude 2 · W8",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Road wear",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:36:25Z",
+    "who": "Claude 2 · W9",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Edges of houses",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:36:26Z",
+    "who": "Claude 2 · W10",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Animals",
     "answers": []
    }
   ]
