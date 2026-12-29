@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:38:05Z",
+ "updated": "2026-12-29T19:41:11Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T19:38:03Z",
+   "last_seen": "2026-12-29T19:41:08Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T19:38:05Z"
+   "2026-12-29T19:41:11Z"
   ]
  ],
  "by": "AUTO",
- "mark": "14b4c4cd3611",
+ "mark": "d195832274ea",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T19:38:05Z",
+  "at": "2026-12-29T19:41:11Z",
   "rows": [
    {
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
@@ -1576,7 +1576,7 @@
     "who": "Claude 2, worker W8",
     "state": "building",
     "since": "2026-12-29T16:25:26Z",
-    "alive": "2026-12-29T19:30:31Z",
+    "alive": "2026-12-29T19:41:04Z",
     "delivered": "2026-12-29T19:30:31Z",
     "until": null,
     "tools": [
@@ -1927,7 +1927,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T19:38:05Z",
+  "at": "2026-12-29T19:41:11Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2305,7 +2305,7 @@
     "state": "working",
     "job": "The shared pieces of the new menus: rounded box, section, row of fact boxes, bars, icon rows, app bar, phone frame, and the color table",
     "more": 0,
-    "sign": "2026-12-29T19:30:31Z",
+    "sign": "2026-12-29T19:41:04Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2992,22 +2992,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T19:38:05Z",
-  "newest": "2026-12-29T19:22:12Z",
+  "at": "2026-12-29T19:41:11Z",
+  "newest": "2026-12-29T19:41:04Z",
   "rows": [
-   {
-    "at": "2026-12-29T14:53:40Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Nearly, two small things to mend",
-    "job": "Lamps by kind of street",
-    "answers": []
-   },
    {
     "at": "2026-12-29T14:53:41Z",
     "who": "Claude 3 · lead 2",
@@ -3775,6 +3762,19 @@
    {
     "at": "2026-12-29T19:22:12Z",
     "who": "Claude 2 · W2",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Ready FOR CHECK",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T19:41:04Z",
+    "who": "Claude 2 · W8",
     "ai": "Claude 2",
     "to": [
      "Head"
