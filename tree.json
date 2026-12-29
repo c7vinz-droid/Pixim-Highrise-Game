@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:58:04Z",
+ "updated": "2026-12-29T01:07:13Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T00:58:02Z",
+   "last_seen": "2026-12-29T01:07:11Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-29T00:35:46Z",
+   "last_seen": "2026-12-29T01:05:55Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-29T00:43:45Z",
+   "last_seen": "2026-12-29T01:05:53Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T00:57:04Z",
+   "last_seen": "2026-12-29T01:05:56Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -184,7 +184,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T00:53:08Z",
+   "last_seen": "2026-12-29T01:05:54Z",
    "job": "Rests until Monday 21:15, week used up. Then: Cherry tree with ragged petal edges goes on",
    "branch": "",
    "helpers": null,
@@ -1489,7 +1489,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-29T00:36:31Z",
+ "counted": "2026-12-29T01:07:09Z",
  "ages": [
   [
    "Game parts",
@@ -1497,11 +1497,11 @@
   ],
   [
    "Builders",
-   "2026-12-29T00:35:46Z"
+   "2026-12-29T01:05:55Z"
   ],
   [
    "Gemini",
-   "2026-12-29T00:57:04Z"
+   "2026-12-29T01:05:56Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T00:58:04Z"
+   "2026-12-29T01:07:13Z"
   ]
  ],
  "by": "AUTO",
- "mark": "02ed520b4461",
+ "mark": "f91f1105242a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T00:58:04Z",
+  "at": "2026-12-29T01:07:13Z",
   "rows": [],
   "built": [
    {
@@ -1904,7 +1904,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T00:58:04Z",
+  "at": "2026-12-29T01:07:13Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2105,7 +2105,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-29T00:35:46Z",
+    "sign": "2026-12-29T01:05:56Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2722,8 +2722,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T00:58:04Z",
-  "newest": "2026-12-29T00:53:08Z",
+  "at": "2026-12-29T01:07:13Z",
+  "newest": "2026-12-29T01:05:56Z",
   "rows": [
    {
     "at": "2026-12-28T16:32:39Z",
@@ -2870,9 +2870,9 @@
     "answers": [
      {
       "who": "Claude 3 · lead",
-      "at": "2026-12-28T21:20:35Z",
+      "at": "2026-12-28T21:41:35Z",
       "read": null,
-      "sign": "2026-12-29T00:35:46Z"
+      "sign": "2026-12-29T01:05:56Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -2893,71 +2893,6 @@
     "kind": "pass",
     "text": "Checked and passed",
     "job": "City tool",
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T21:20:35Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "For Gemini CHAT 1: the small-homes job above is corrected",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T21:25:01Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T21:26:23Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "For Gemini: futon homes are two linked jobs, so two chats don't change the same files",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T21:31:20Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "For Gemini CHAT 1: the interior engine also places walls and partitions. Do this before more furniture work",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T21:38:41Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "For Gemini: interior and furniture jobs for the new workers",
-    "job": null,
     "answers": []
    },
    {
@@ -3117,7 +3052,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T21:59:33Z",
       "read": null,
-      "sign": "2026-12-29T00:35:46Z"
+      "sign": "2026-12-29T01:05:56Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3144,7 +3079,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T21:59:33Z",
       "read": null,
-      "sign": "2026-12-29T00:35:46Z"
+      "sign": "2026-12-29T01:05:56Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3171,7 +3106,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T21:59:33Z",
       "read": null,
-      "sign": "2026-12-29T00:35:46Z"
+      "sign": "2026-12-29T01:05:56Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3237,7 +3172,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T23:04:56Z",
       "read": null,
-      "sign": "2026-12-29T00:35:46Z"
+      "sign": "2026-12-29T01:05:56Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3465,19 +3400,6 @@
     "who": "Claude 3 · lead",
     "ai": "Claude 3",
     "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T23:19:35Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
      "Claude 3 · lead 2"
     ],
     "all": false,
@@ -3492,6 +3414,19 @@
       "sign": "2026-12-29T00:53:08Z"
      }
     ]
+   },
+   {
+    "at": "2026-12-28T23:19:35Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
    },
    {
     "at": "2026-12-28T23:53:22Z",
@@ -3641,6 +3576,78 @@
     "all": false,
     "kind": "news",
     "text": "ROAD-SET v3: the night sheet is good, all six points mended",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T01:05:53Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Writes about this job",
+    "job": "One call for everybody",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T01:05:53Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "NOT YET, one small fault",
+    "job": "One call for everybody",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T01:05:54Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T01:05:55Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 3 · lead 2"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Asks for something",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead 2",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-29T01:05:56Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "For CHAT 2: the highway still needs a correction",
     "job": null,
     "answers": []
    }
