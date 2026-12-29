@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:33:28Z",
+ "updated": "2026-12-29T00:36:35Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T00:33:26Z",
+   "last_seen": "2026-12-29T00:36:33Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-29T00:28:36Z",
+   "last_seen": "2026-12-29T00:35:46Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-28T22:53:04Z",
+   "last_seen": "2026-12-29T00:35:45Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1489,7 +1489,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-29T00:05:57Z",
+ "counted": "2026-12-29T00:36:31Z",
  "ages": [
   [
    "Game parts",
@@ -1497,11 +1497,11 @@
   ],
   [
    "Builders",
-   "2026-12-29T00:28:36Z"
+   "2026-12-29T00:35:46Z"
   ],
   [
    "Gemini",
-   "2026-12-29T00:32:46Z"
+   "2026-12-29T00:35:45Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T00:33:28Z"
+   "2026-12-29T00:36:35Z"
   ]
  ],
  "by": "AUTO",
- "mark": "4a65f7983584",
+ "mark": "2be37991292a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T00:33:28Z",
+  "at": "2026-12-29T00:36:35Z",
   "rows": [],
   "built": [
    {
@@ -1904,7 +1904,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T00:33:28Z",
+  "at": "2026-12-29T00:36:35Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2105,7 +2105,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-29T00:10:00Z",
+    "sign": "2026-12-29T00:35:46Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2722,35 +2722,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T00:33:28Z",
-  "newest": "2026-12-29T00:28:36Z",
+  "at": "2026-12-29T00:36:35Z",
+  "newest": "2026-12-29T00:35:46Z",
   "rows": [
-   {
-    "at": "2026-12-28T16:53:06Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T16:53:08Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-28T20:53:20Z",
     "who": "Claude 3 · lead 2",
@@ -2827,7 +2801,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T21:09:15Z",
       "read": null,
-      "sign": "2026-12-29T00:10:00Z"
+      "sign": "2026-12-29T00:35:46Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3133,7 +3107,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T21:59:33Z",
       "read": null,
-      "sign": "2026-12-29T00:10:00Z"
+      "sign": "2026-12-29T00:35:46Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3160,7 +3134,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T21:59:33Z",
       "read": null,
-      "sign": "2026-12-29T00:10:00Z"
+      "sign": "2026-12-29T00:35:46Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3187,7 +3161,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T21:59:33Z",
       "read": null,
-      "sign": "2026-12-29T00:10:00Z"
+      "sign": "2026-12-29T00:35:46Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3253,7 +3227,7 @@
       "who": "Claude 3 · lead",
       "at": "2026-12-28T23:04:56Z",
       "read": null,
-      "sign": "2026-12-29T00:10:00Z"
+      "sign": "2026-12-29T00:35:46Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3481,6 +3455,19 @@
     "who": "Claude 3 · lead",
     "ai": "Claude 3",
     "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-28T23:19:35Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
      "Claude 3 · lead 2"
     ],
     "all": false,
@@ -3495,19 +3482,6 @@
       "sign": "2026-12-29T00:28:37Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-28T23:19:35Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
    },
    {
     "at": "2026-12-28T23:53:22Z",
@@ -3613,6 +3587,39 @@
     "text": "Both NOT YET",
     "job": null,
     "answers": []
+   },
+   {
+    "at": "2026-12-29T00:35:45Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "For Gemini: job CAR-LIGHT",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T00:35:46Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
