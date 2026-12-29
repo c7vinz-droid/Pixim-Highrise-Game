@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:29:35Z",
+ "updated": "2026-12-29T23:32:41Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T23:29:33Z",
+   "last_seen": "2026-12-29T23:32:38Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T23:29:35Z"
+   "2026-12-29T23:32:41Z"
   ]
  ],
  "by": "AUTO",
- "mark": "bc0c1a8ca488",
+ "mark": "969e030d5a08",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T23:29:35Z",
+  "at": "2026-12-29T23:32:41Z",
   "rows": [
    {
     "job": "Bag, home, kitchen, fridge, cupboard, lessons, repairs, money, month, game menu, room and tenant in the new look",
@@ -1619,6 +1619,19 @@
     ]
    },
    {
+    "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
+    "who": "Claude 2, worker W7",
+    "state": "checking",
+    "since": "2026-12-29T23:32:34Z",
+    "alive": "2026-12-29T23:32:34Z",
+    "delivered": "2026-12-29T23:21:42Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
     "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
     "who": "Claude 2, worker W9",
     "state": "building",
@@ -1635,7 +1648,7 @@
    {
     "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
     "who": "Claude 3, worker W5, Claude 2, worker W8",
-    "state": "check",
+    "state": "checking",
     "tools": [
      "City engine",
      "Test script"
@@ -1972,8 +1985,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T23:29:35Z",
-  "to_check": 2,
+  "at": "2026-12-29T23:32:41Z",
+  "to_check": 1,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2345,14 +2358,14 @@
     "id": "CLAUDE-D1-W7",
     "account": "Claude 2",
     "who": "Claude 2, worker W7",
-    "state": "finished",
-    "job": "Pictures as in the running game: cars, people, traffic lights and lamps on; five things chosen by the script at random and enlarged in every hand-in",
+    "state": "checking",
+    "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
     "more": 0,
-    "sign": "2026-12-29T23:24:50Z",
+    "sign": "2026-12-29T23:32:34Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-29T23:32:34Z",
     "engine": "City engine",
     "tools": [
      "City engine",
@@ -3069,7 +3082,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T23:29:35Z",
+  "at": "2026-12-29T23:32:41Z",
   "newest": "2026-12-29T23:29:04Z",
   "rows": [
    {
