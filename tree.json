@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:44:54Z",
+ "updated": "2026-12-29T11:47:59Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T11:44:52Z",
+   "last_seen": "2026-12-29T11:47:57Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -111,7 +111,7 @@
    "account": "Claude 2",
    "name": "Claude 2, lead",
    "state": "off",
-   "last_seen": "2026-12-29T11:21:15Z",
+   "last_seen": "2026-12-29T11:47:05Z",
    "job": "Not started again yet",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-29T11:29:48Z",
+   "last_seen": "2026-12-29T11:47:06Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1497,11 +1497,11 @@
   ],
   [
    "Builders",
-   "2026-12-29T11:28:17Z"
+   "2026-12-29T11:47:05Z"
   ],
   [
    "Gemini",
-   "2026-12-29T11:34:08Z"
+   "2026-12-29T11:47:06Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T11:44:54Z"
+   "2026-12-29T11:47:59Z"
   ]
  ],
  "by": "AUTO",
- "mark": "5d3486590270",
+ "mark": "ea49e5761dd6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,8 +1565,20 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T11:44:54Z",
+  "at": "2026-12-29T11:47:59Z",
   "rows": [
+   {
+    "job": "33 cards, card book, and the capsule machine in the mini market, joined with today's game",
+    "who": "Claude 2, worker R",
+    "state": "building",
+    "since": "2026-12-29T11:47:17Z",
+    "alive": "2026-12-29T11:47:17Z",
+    "delivered": "2026-12-29T11:47:15Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
    {
     "job": "Filter Commerce with Shop, Food, Hotel in Build and Furnish",
     "who": "Claude 2, worker W1",
@@ -1597,6 +1609,16 @@
     "state": "check",
     "tools": [
      "People engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Capsule machine sounds: knob, roll, one opening for each rank",
+    "who": "Claude 2, worker R",
+    "state": "check",
+    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -1690,16 +1712,6 @@
     "state": "passed",
     "tools": [
      "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "City engine: one command to set a rule, check and see it, one page how",
-    "who": "Claude 3, worker W1",
-    "state": "passed",
-    "tools": [
-     "City engine"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1920,8 +1932,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T11:44:54Z",
-  "to_check": 2,
+  "at": "2026-12-29T11:47:59Z",
+  "to_check": 3,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2095,7 +2107,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-29T11:21:16Z",
+    "sign": "2026-12-29T11:47:06Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2113,7 +2125,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T11:21:16Z",
+    "sign": "2026-12-29T11:47:06Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2128,21 +2140,20 @@
     "id": "CLAUDE-D1-R",
     "account": "Claude 2",
     "who": "Claude 2, worker R",
-    "state": "waits",
-    "job": "Daily routines: every type of person and cat from morning to night, by rule, one new script and one table, tested alone",
+    "state": "working",
+    "job": "33 cards, card book, and the capsule machine in the mini market, joined with today's game",
     "more": 0,
-    "sign": "2026-12-29T08:17:12Z",
+    "sign": "2026-12-29T11:47:17Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "Behavior engine",
+    "since": "2026-12-29T11:47:17Z",
+    "engine": null,
     "tools": [
-     "People engine",
      "Test script"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "Opus 5.6, high effort (your order: medium)"
    },
    {
@@ -2820,101 +2831,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T11:44:54Z",
-  "newest": "2026-12-29T11:28:18Z",
+  "at": "2026-12-29T11:47:59Z",
+  "newest": "2026-12-29T11:47:17Z",
   "rows": [
-   {
-    "at": "2026-12-28T21:43:23Z",
-    "who": "Claude 3 · B-7",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "City engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T21:43:27Z",
-    "who": "Claude 3 · B-7",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Pictures of every ward, not only Hoshino-ku",
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T21:43:34Z",
-    "who": "Claude 3 · B-6",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "City engine, 16 wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T21:55:59Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 3 · lead",
-     "Claude 3 · lead 2"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · lead",
-      "at": "2026-12-29T08:15:41Z",
-      "read": null,
-      "sign": "2026-12-29T10:43:04Z"
-     },
-     {
-      "who": "Claude 3 · lead 2",
-      "at": "2026-12-29T09:14:14Z",
-      "read": "2026-12-28T22:53:02Z",
-      "sign": "2026-12-29T11:28:18Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-28T22:53:02Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T22:58:15Z",
-    "who": "Claude 3 · B-8",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "City tool, rest",
-    "answers": []
-   },
    {
     "at": "2026-12-29T01:16:16Z",
     "who": "Claude 3 · B-6",
@@ -3050,6 +2969,17 @@
     "answers": []
    },
    {
+    "at": "2026-12-29T08:14:35Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "3 new jobs are on the board",
+    "job": null,
+    "answers": []
+   },
+   {
     "at": "2026-12-29T08:15:44Z",
     "who": "Claude 3 · lead",
     "ai": "Claude 3",
@@ -3102,15 +3032,13 @@
     "answers": []
    },
    {
-    "at": "2026-12-29T08:24:28Z",
+    "at": "2026-12-29T08:24:23Z",
     "who": "Claude 2 · lead",
     "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
+    "to": [],
+    "all": true,
     "kind": "news",
-    "text": "Head: freezes first",
+    "text": "1 new job is on the board",
     "job": null,
     "answers": []
    },
@@ -3482,7 +3410,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T10:57:34Z",
       "read": null,
-      "sign": "2026-12-29T11:21:16Z"
+      "sign": "2026-12-29T11:47:06Z"
      }
     ]
    },
@@ -3686,6 +3614,71 @@
     "kind": "news",
     "text": "NOT YET, 4",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T11:46:46Z",
+    "who": "Claude 2 · R",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Capsule machine sounds",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T11:47:05Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Capsule machine sounds",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T11:47:06Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Capsule machine sounds",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T11:47:15Z",
+    "who": "Claude 2 · R",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Capsule machine sounds",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T11:47:17Z",
+    "who": "Claude 2 · R",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "33 cards, card book, and the capsule machine in the mini market,…",
     "answers": []
    }
   ]
