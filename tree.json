@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:53:48Z",
+ "updated": "2026-12-29T07:09:00Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T06:53:46Z",
+   "last_seen": "2026-12-29T07:08:57Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1481,7 +1481,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-29T06:26:11Z",
+ "counted": "2026-12-29T07:08:55Z",
  "ages": [
   [
    "Game parts",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T06:53:48Z"
+   "2026-12-29T07:08:59Z"
   ]
  ],
  "by": "AUTO",
- "mark": "685c55bc08cf",
+ "mark": "a1b124e23ea8",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,15 +1557,15 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T06:53:48Z",
+  "at": "2026-12-29T07:08:59Z",
   "rows": [
    {
     "job": "Daily routines: every type of person and cat from morning to night, by rule, one new script and one table, tested alone",
     "who": "Claude 2, worker R",
     "state": "building",
     "since": "2026-12-29T06:39:33Z",
-    "alive": "2026-12-29T06:39:33Z",
-    "delivered": null,
+    "alive": "2026-12-29T07:06:38Z",
+    "delivered": "2026-12-29T07:06:19Z",
     "until": null,
     "tools": [
      "People engine"
@@ -1914,7 +1914,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T06:53:48Z",
+  "at": "2026-12-29T07:08:59Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2115,7 +2115,7 @@
     "state": "working",
     "job": "Daily routines: every type of person and cat from morning to night, by rule, one new script and one table, tested alone",
     "more": 0,
-    "sign": "2026-12-29T06:39:33Z",
+    "sign": "2026-12-29T07:06:38Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2749,7 +2749,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T06:53:48Z",
+  "at": "2026-12-29T07:08:59Z",
   "newest": "2026-12-29T06:52:40Z",
   "rows": [
    {
@@ -3351,7 +3351,7 @@
       "who": "Claude 2 · R",
       "at": "2026-12-29T06:39:33Z",
       "read": null,
-      "sign": "2026-12-29T06:39:33Z"
+      "sign": "2026-12-29T07:06:38Z"
      }
     ]
    },
@@ -3378,7 +3378,7 @@
       "who": "Claude 2 · R",
       "at": "2026-12-29T06:39:33Z",
       "read": null,
-      "sign": "2026-12-29T06:39:33Z"
+      "sign": "2026-12-29T07:06:38Z"
      }
     ]
    },
@@ -3647,7 +3647,7 @@
       "who": "Claude 2 · R",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-29T07:06:38Z"
      }
     ]
    },
