@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:33:27Z",
+ "updated": "2026-12-29T08:03:44Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T07:33:25Z",
+   "last_seen": "2026-12-29T08:03:42Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T00:53:23Z",
-   "from": "GOOGLE-CODE",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 7,
-   "text": "Checked: a bundle of finished pieces"
-  },
   {
    "time": "2026-12-27T00:58:44Z",
    "from": "GOOGLE-CODE-2",
@@ -1489,7 +1481,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-29T07:08:55Z",
+ "counted": "2026-12-29T08:03:39Z",
  "ages": [
   [
    "Game parts",
@@ -1509,7 +1501,7 @@
   ],
   [
    "Working now",
-   "2026-12-29T07:33:27Z"
+   "2026-12-29T08:03:44Z"
   ]
  ],
  "by": "AUTO",
@@ -1565,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T07:33:27Z",
+  "at": "2026-12-29T08:03:44Z",
   "rows": [
    {
     "job": "Daily routines: every type of person and cat from morning to night, by rule, one new script and one table, tested alone",
@@ -1759,7 +1751,7 @@
     "full": "2027-01-05T03:00:00Z"
    },
    "five": {
-    "used": 0,
+    "used": null,
     "full": "2026-12-29T08:00:00Z"
    }
   }
@@ -1922,7 +1914,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T07:33:27Z",
+  "at": "2026-12-29T08:03:44Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2757,7 +2749,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T07:33:27Z",
+  "at": "2026-12-29T08:03:44Z",
   "newest": "2026-12-29T07:27:10Z",
   "rows": [
    {
