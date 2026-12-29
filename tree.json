@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:57:15Z",
+ "updated": "2026-12-29T14:00:22Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T13:57:13Z",
+   "last_seen": "2026-12-29T14:00:18Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-29T13:40:40Z",
+   "last_seen": "2026-12-29T13:58:40Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T13:54:11Z"
+   "2026-12-29T13:58:40Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T13:57:15Z"
+   "2026-12-29T14:00:22Z"
   ]
  ],
  "by": "AUTO",
- "mark": "c958a3d89c20",
+ "mark": "480887656475",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,21 +1565,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T13:57:15Z",
+  "at": "2026-12-29T14:00:22Z",
   "rows": [
-   {
-    "job": "Game map: one file of the whole city by script: roads with class and name, highways, parks, water, stations, shops with name and kind, bus, subway and train lines",
-    "who": "Claude 2, worker R",
-    "state": "building",
-    "since": "2026-12-29T12:50:29Z",
-    "alive": "2026-12-29T13:39:50Z",
-    "delivered": "2026-12-29T13:39:50Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ]
-   },
    {
     "job": "Filter Commerce with Shop, Food, Hotel in Build and Furnish",
     "who": "Claude 2, worker W1",
@@ -1647,8 +1634,8 @@
     "who": "Claude 2, worker W8",
     "state": "building",
     "since": "2026-12-29T13:36:23Z",
-    "alive": "2026-12-29T13:40:06Z",
-    "delivered": null,
+    "alive": "2026-12-29T13:59:51Z",
+    "delivered": "2026-12-29T13:51:20Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1686,6 +1673,28 @@
     "tools": [
      "People engine",
      "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "33 cards, card book, and the capsule machine in the mini market, joined with today's game",
+    "who": "Claude 2, worker R",
+    "state": "check",
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Game map: one file of the whole city by script: roads with class and name, highways, parks, water, stations, shops with name and kind, bus, subway and train lines",
+    "who": "Claude 2, worker R",
+    "state": "check",
+    "tools": [
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1768,26 +1777,6 @@
     "tools": [
      "City engine",
      "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "One list of faults for the whole game, green yellow red",
-    "who": "Claude 3, worker W3",
-    "state": "passed",
-    "tools": [
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "City engine: one command to set a rule, check and see it, one page how",
-    "who": "Claude 3, worker W1",
-    "state": "passed",
-    "tools": [
-     "City engine"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2008,8 +1997,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T13:57:15Z",
-  "to_check": 2,
+  "at": "2026-12-29T14:00:22Z",
+  "to_check": 4,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2216,21 +2205,21 @@
     "id": "CLAUDE-D1-R",
     "account": "Claude 2",
     "who": "Claude 2, worker R",
-    "state": "working",
-    "job": "Game map: one file of the whole city by script: roads with class and name, highways, parks, water, stations, shops with name and kind, bus, subway and train lines",
-    "more": 0,
-    "sign": "2026-12-29T13:39:50Z",
+    "state": "waits",
+    "job": "33 cards, card book, and the capsule machine in the mini market, joined with today's game",
+    "more": 2,
+    "sign": "2026-12-29T13:59:28Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-29T12:50:29Z",
+    "since": null,
     "engine": null,
     "tools": [
      "Test script",
      "Game code"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "Opus 5.6, high effort (your order: medium)"
    },
    {
@@ -2396,7 +2385,7 @@
     "state": "working",
     "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
     "more": 0,
-    "sign": "2026-12-29T13:40:06Z",
+    "sign": "2026-12-29T13:59:51Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2549,7 +2538,7 @@
     "state": "finished",
     "job": "Behavior engine, rest: rain, fireworks, noise from the calendar, everyone answers in their own way",
     "more": 0,
-    "sign": "2026-12-28T11:33:30Z",
+    "sign": "2026-12-28T11:33:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3085,62 +3074,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T13:57:15Z",
-  "newest": "2026-12-29T13:53:38Z",
+  "at": "2026-12-29T14:00:22Z",
+  "newest": "2026-12-29T13:59:51Z",
   "rows": [
-   {
-    "at": "2026-12-29T10:47:18Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Claude 3 · lead"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "No more stops of the picture while walking is open for you on the board",
-    "job": "No more stops of the picture while walking",
-    "answers": [
-     {
-      "who": "Claude 3 · lead",
-      "at": "2026-12-29T12:22:21Z",
-      "read": null,
-      "sign": "2026-12-29T12:22:22Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-29T10:53:22Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Claude 2 · lead"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Who mends the red checks of the city parts, and your plan for street details",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 2 · lead",
-      "at": "2026-12-29T10:57:34Z",
-      "read": null,
-      "sign": "2026-12-29T13:51:10Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-29T10:53:50Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "Rows for the street things of big roads and the building site",
-    "answers": []
-   },
    {
     "at": "2026-12-29T10:53:50Z",
     "who": "Claude 3 · lead 2",
@@ -3936,6 +3872,45 @@
     "kind": "check",
     "text": "Cones PASS by eye, the rest NOT YET",
     "job": "Rows for the street things of big roads and the building site",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:58:39Z",
+    "who": "Claude 2 · R",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Ready FOR CHECK again",
+    "job": "33 cards, card book, and the capsule machine in the mini market,…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:58:40Z",
+    "who": "Claude 2 · R",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Ready FOR CHECK again",
+    "job": "33 cards, card book, and the capsule machine in the mini market,…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:59:51Z",
+    "who": "Claude 2 · W8",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Ready FOR CHECK",
+    "job": "Road wear",
     "answers": []
    }
   ]
