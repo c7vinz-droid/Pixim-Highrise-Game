@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:36:22Z",
+ "updated": "2026-12-29T03:42:27Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T03:36:19Z",
+   "last_seen": "2026-12-29T03:42:25Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -111,7 +111,7 @@
    "account": "Claude 2",
    "name": "Claude 2, lead",
    "state": "off",
-   "last_seen": "2026-12-29T03:31:39Z",
+   "last_seen": "2026-12-29T03:40:07Z",
    "job": "Not started again yet",
    "branch": "",
    "helpers": 0,
@@ -1489,7 +1489,7 @@
   ],
   [
    "Builders",
-   "2026-12-29T03:31:39Z"
+   "2026-12-29T03:40:07Z"
   ],
   [
    "Gemini",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T03:36:21Z"
+   "2026-12-29T03:42:27Z"
   ]
  ],
  "by": "AUTO",
- "mark": "1b783cbdac67",
+ "mark": "1fad0ee7b76f",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T03:36:21Z",
+  "at": "2026-12-29T03:42:27Z",
   "rows": [],
   "built": [
    {
@@ -1902,7 +1902,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T03:36:21Z",
+  "at": "2026-12-29T03:42:27Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2720,7 +2720,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T03:36:21Z",
+  "at": "2026-12-29T03:42:27Z",
   "newest": "2026-12-29T03:30:52Z",
   "rows": [
    {
@@ -3086,19 +3086,6 @@
     "who": "Claude 3 · lead",
     "ai": "Claude 3",
     "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T23:19:35Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
      "Claude 3 · lead 2"
     ],
     "all": false,
@@ -3113,6 +3100,19 @@
       "sign": "2026-12-29T01:52:42Z"
      }
     ]
+   },
+   {
+    "at": "2026-12-28T23:19:35Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
    },
    {
     "at": "2026-12-28T23:53:22Z",
@@ -3274,7 +3274,7 @@
     ],
     "all": false,
     "kind": "news",
-    "text": "NOT YET, one small fault",
+    "text": "Writes about this job",
     "job": "One call for everybody",
     "answers": []
    },
@@ -3287,7 +3287,7 @@
     ],
     "all": false,
     "kind": "news",
-    "text": "Writes about this job",
+    "text": "NOT YET, one small fault",
     "job": "One call for everybody",
     "answers": []
    },
