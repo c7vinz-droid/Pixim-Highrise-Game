@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:28:54Z",
+ "updated": "2026-12-29T19:31:59Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T19:28:51Z",
+   "last_seen": "2026-12-29T19:31:57Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T18:56:37Z",
+   "last_seen": "2026-12-29T19:29:42Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1493,7 +1493,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T18:56:37Z"
+   "2026-12-29T19:29:42Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T19:28:54Z"
+   "2026-12-29T19:31:59Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ffe0114406d6",
+ "mark": "76b07a232816",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T19:28:54Z",
+  "at": "2026-12-29T19:31:59Z",
   "rows": [
    {
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
@@ -1576,8 +1576,8 @@
     "who": "Claude 2, worker W8",
     "state": "building",
     "since": "2026-12-29T16:25:26Z",
-    "alive": "2026-12-29T19:12:57Z",
-    "delivered": "2026-12-29T19:01:35Z",
+    "alive": "2026-12-29T19:30:31Z",
+    "delivered": "2026-12-29T19:30:31Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1927,7 +1927,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T19:28:54Z",
+  "at": "2026-12-29T19:31:59Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2305,7 +2305,7 @@
     "state": "working",
     "job": "The shared pieces of the new menus: rounded box, section, row of fact boxes, bars, icon rows, app bar, phone frame, and the color table",
     "more": 0,
-    "sign": "2026-12-29T19:12:57Z",
+    "sign": "2026-12-29T19:30:31Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2992,7 +2992,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T19:28:54Z",
+  "at": "2026-12-29T19:31:59Z",
   "newest": "2026-12-29T19:22:12Z",
   "rows": [
    {
