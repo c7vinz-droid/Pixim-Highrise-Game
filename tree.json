@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:12:29Z",
+ "updated": "2026-12-29T21:15:35Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T21:12:26Z",
+   "last_seen": "2026-12-29T21:15:32Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T20:26:16Z",
+   "last_seen": "2026-12-29T21:12:34Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1493,7 +1493,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T20:26:16Z"
+   "2026-12-29T21:12:34Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T21:12:29Z"
+   "2026-12-29T21:15:35Z"
   ]
  ],
  "by": "AUTO",
- "mark": "5a7bd406d20f",
+ "mark": "d44afd072840",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T21:12:29Z",
+  "at": "2026-12-29T21:15:35Z",
   "rows": [
    {
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
@@ -1927,7 +1927,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T21:12:29Z",
+  "at": "2026-12-29T21:15:35Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2992,22 +2992,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T21:12:29Z",
+  "at": "2026-12-29T21:15:35Z",
   "newest": "2026-12-29T19:41:04Z",
   "rows": [
-   {
-    "at": "2026-12-29T13:59:09Z",
-    "who": "Claude 2 · R",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "33 cards, card book, and the capsule machine in the mini market,…",
-    "answers": []
-   },
    {
     "at": "2026-12-29T13:59:23Z",
     "who": "Claude 2 · R",
@@ -3046,6 +3033,17 @@
     "answers": []
    },
    {
+    "at": "2026-12-29T14:58:37Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "2 new jobs are on the board",
+    "job": null,
+    "answers": []
+   },
+   {
     "at": "2026-12-29T15:02:48Z",
     "who": "Claude 2 · W2",
     "ai": "Claude 2",
@@ -3056,19 +3054,6 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Three save copies that are really opened again",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T15:07:31Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Head: answers to the pool",
-    "job": null,
     "answers": []
    },
    {
@@ -3095,6 +3080,17 @@
     "kind": "done",
     "text": "Ready FOR CHECK",
     "job": "Thin things stay thin from far away, by one rule for the whole kit",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T15:13:42Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
     "answers": []
    },
    {
