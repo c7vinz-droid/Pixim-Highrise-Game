@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:15:46Z",
+ "updated": "2026-12-29T14:18:55Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T14:15:44Z",
+   "last_seen": "2026-12-29T14:18:53Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-29T13:58:40Z",
+   "last_seen": "2026-12-29T14:18:25Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1489,7 +1489,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-29T13:47:55Z",
+ "counted": "2026-12-29T14:18:49Z",
  "ages": [
   [
    "Game parts",
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T14:15:22Z"
+   "2026-12-29T14:18:25Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T14:15:46Z"
+   "2026-12-29T14:18:55Z"
   ]
  ],
  "by": "AUTO",
- "mark": "c28b4ca2bcb1",
+ "mark": "c1cb89dfa187",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T14:15:46Z",
+  "at": "2026-12-29T14:18:55Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1585,8 +1585,8 @@
     "who": "Claude 2, worker W1",
     "state": "building",
     "since": "2026-12-29T13:35:59Z",
-    "alive": "2026-12-29T13:39:58Z",
-    "delivered": null,
+    "alive": "2026-12-29T14:16:07Z",
+    "delivered": "2026-12-29T14:14:24Z",
     "until": null,
     "tools": [
      "Build mode"
@@ -1597,11 +1597,23 @@
     "who": "Claude 2, worker W10",
     "state": "building",
     "since": "2026-12-29T13:36:26Z",
-    "alive": "2026-12-29T13:36:26Z",
+    "alive": "2026-12-29T14:17:48Z",
     "delivered": null,
     "until": null,
     "tools": [
      "People engine"
+    ]
+   },
+   {
+    "job": "Cool phone: a switch for 40 or 30 pictures a second",
+    "who": "Claude 2, worker W3",
+    "state": "building",
+    "since": "2026-12-29T14:17:18Z",
+    "alive": "2026-12-29T14:18:25Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Game code"
     ]
    },
    {
@@ -1622,7 +1634,7 @@
     "state": "building",
     "since": "2026-12-29T13:36:06Z",
     "alive": "2026-12-29T14:03:08Z",
-    "delivered": null,
+    "delivered": "2026-12-29T14:01:54Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1838,7 +1850,7 @@
   },
   {
    "ai": "Claude 2",
-   "read": "2026-12-29T13:18:09Z",
+   "read": "2026-12-29T13:37:09Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
@@ -1847,7 +1859,7 @@
     "full": "2027-01-05T03:00:00Z"
    },
    "five": {
-    "used": 16,
+    "used": 17,
     "full": "2026-12-29T15:40:00Z"
    }
   }
@@ -2010,7 +2022,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T14:15:46Z",
+  "at": "2026-12-29T14:18:55Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2242,7 +2254,7 @@
     "state": "working",
     "job": "Filter Commerce with Shop, Food, Hotel in Build and Furnish",
     "more": 0,
-    "sign": "2026-12-29T13:39:58Z",
+    "sign": "2026-12-29T14:16:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2262,7 +2274,7 @@
     "state": "working",
     "job": "Animals: swarms where one thinks, cats and dogs think for themselves",
     "more": 0,
-    "sign": "2026-12-29T13:36:26Z",
+    "sign": "2026-12-29T14:17:48Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2282,7 +2294,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T13:36:55Z",
+    "sign": "2026-12-29T14:17:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2297,18 +2309,20 @@
     "id": "CLAUDE-D1-W3",
     "account": "Claude 2",
     "who": "Claude 2, worker W3",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "Cool phone: a switch for 40 or 30 pictures a second",
     "more": 0,
-    "sign": "2026-12-29T13:36:57Z",
+    "sign": "2026-12-29T14:18:25Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-29T14:17:18Z",
     "engine": null,
-    "tools": null,
+    "tools": [
+     "Game code"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3087,48 +3101,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T14:15:46Z",
-  "newest": "2026-12-29T14:15:22Z",
+  "at": "2026-12-29T14:18:55Z",
+  "newest": "2026-12-29T14:18:25Z",
   "rows": [
-   {
-    "at": "2026-12-29T11:21:16Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "The festivals have guests, but nothing stands there",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T11:28:17Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "NOT YET, 4",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T11:28:18Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "NOT YET, 4",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-29T11:46:46Z",
     "who": "Claude 2 · R",
@@ -3923,6 +3898,45 @@
     "all": false,
     "kind": "news",
     "text": "Sora-machi, ring and tower: the tower may move",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T14:16:07Z",
+    "who": "Claude 2 · W1",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Ready FOR CHECK",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T14:17:48Z",
+    "who": "Claude 2 · W10",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Writes about this job",
+    "job": "Animals",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T14:18:25Z",
+    "who": "Claude 2 · W3",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
     "job": null,
     "answers": []
    }
