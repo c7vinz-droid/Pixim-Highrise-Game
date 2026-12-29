@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:48:18Z",
+ "updated": "2026-12-29T15:51:22Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T15:48:15Z",
+   "last_seen": "2026-12-29T15:51:20Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T15:38:37Z",
+   "last_seen": "2026-12-29T15:49:37Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T15:38:37Z"
+   "2026-12-29T15:49:37Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T15:48:18Z"
+   "2026-12-29T15:51:22Z"
   ]
  ],
  "by": "AUTO",
- "mark": "962f9690bac9",
+ "mark": "6e4e37ad4f97",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T15:48:18Z",
+  "at": "2026-12-29T15:51:22Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
@@ -1760,7 +1760,7 @@
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 65,
+    "used": null,
     "full": "2026-12-29T15:50:00Z"
    }
   },
@@ -1947,7 +1947,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T15:48:18Z",
+  "at": "2026-12-29T15:51:22Z",
   "to_check": 5,
   "accounts": [
    {
@@ -3011,7 +3011,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T15:48:18Z",
+  "at": "2026-12-29T15:51:22Z",
   "newest": "2026-12-29T15:40:39Z",
   "rows": [
    {
