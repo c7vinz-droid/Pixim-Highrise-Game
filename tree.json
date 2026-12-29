@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:07:59Z",
+ "updated": "2026-12-29T09:14:05Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T09:07:57Z",
+   "last_seen": "2026-12-29T09:14:03Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-29T08:49:50Z",
+   "last_seen": "2026-12-29T09:11:42Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T01:43:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "Every pool of light has a thing one can see that makes it, every lamp makes light"
-  },
   {
    "time": "2026-12-27T01:56:00Z",
    "from": "owner",
@@ -1288,6 +1280,14 @@
    "kind": "done",
    "issue": 7,
    "text": "Built, waits for a check: parts of the city engine"
+  },
+  {
+   "time": "2026-12-29T09:11:42Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: parts of the behavior engine"
   }
  ],
  "phases": [
@@ -1493,19 +1493,19 @@
   ],
   [
    "Gemini",
-   "2026-12-29T09:06:04Z"
+   "2026-12-29T09:11:42Z"
   ],
   [
    "Log",
-   "2026-12-29T08:51:36Z"
+   "2026-12-29T09:11:42Z"
   ],
   [
    "Working now",
-   "2026-12-29T09:07:59Z"
+   "2026-12-29T09:14:05Z"
   ]
  ],
  "by": "AUTO",
- "mark": "0a12fa5ed816",
+ "mark": "cd810b22cb0c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T09:07:59Z",
+  "at": "2026-12-29T09:14:05Z",
   "rows": [],
   "built": [
    {
@@ -1899,7 +1899,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T09:07:59Z",
+  "at": "2026-12-29T09:14:05Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2734,28 +2734,21 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T09:07:59Z",
+  "at": "2026-12-29T09:14:05Z",
   "newest": "2026-12-29T08:24:36Z",
   "rows": [
    {
-    "at": "2026-12-28T23:19:35Z",
-    "who": "Claude 3 · lead",
+    "at": "2026-12-28T22:58:15Z",
+    "who": "Claude 3 · B-8",
     "ai": "Claude 3",
     "to": [
-     "Claude 3 · lead 2"
+     "Head"
     ],
     "all": false,
-    "kind": "ask",
-    "text": "Asks for something",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · lead 2",
-      "at": "2026-12-28T23:53:22Z",
-      "read": null,
-      "sign": "2026-12-29T08:53:00Z"
-     }
-    ]
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "City tool, rest",
+    "answers": []
    },
    {
     "at": "2026-12-28T23:19:35Z",
@@ -2930,7 +2923,7 @@
     ],
     "all": false,
     "kind": "news",
-    "text": "NOT YET, one small fault",
+    "text": "Writes about this job",
     "job": "One call for everybody",
     "answers": []
    },
@@ -2943,7 +2936,7 @@
     ],
     "all": false,
     "kind": "news",
-    "text": "Writes about this job",
+    "text": "NOT YET, one small fault",
     "job": "One call for everybody",
     "answers": []
    },
