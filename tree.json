@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:38:27Z",
+ "updated": "2026-12-29T06:41:33Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T06:38:25Z",
+   "last_seen": "2026-12-29T06:41:30Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T06:38:27Z"
+   "2026-12-29T06:41:33Z"
   ]
  ],
  "by": "AUTO",
- "mark": "5f32480f900e",
+ "mark": "9eadbaed747b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,8 +1557,21 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T06:38:27Z",
-  "rows": [],
+  "at": "2026-12-29T06:41:33Z",
+  "rows": [
+   {
+    "job": "Daily routines: every type of person and cat from morning to night, by rule, one new script and one table, tested alone",
+    "who": "Claude 2, worker R",
+    "state": "building",
+    "since": "2026-12-29T06:39:33Z",
+    "alive": "2026-12-29T06:39:33Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "People engine"
+    ]
+   }
+  ],
   "built": [
    {
     "job": "Behavior engine, rest: rain, fireworks, noise from the calendar, everyone answers in their own way",
@@ -1901,7 +1914,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T06:38:27Z",
+  "at": "2026-12-29T06:41:33Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2085,7 +2098,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T03:30:52Z",
+    "sign": "2026-12-29T06:38:41Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2094,6 +2107,25 @@
     "tools": null,
     "tokens": null,
     "why": null
+   },
+   {
+    "id": "CLAUDE-D1-R",
+    "account": "Claude 2",
+    "who": "Claude 2, worker R",
+    "state": "working",
+    "job": "Daily routines: every type of person and cat from morning to night, by rule, one new script and one table, tested alone",
+    "more": 0,
+    "sign": "2026-12-29T06:39:33Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-29T06:39:33Z",
+    "engine": "Behavior engine",
+    "tools": [
+     "People engine"
+    ],
+    "tokens": null,
+    "why": "not counted"
    },
    {
     "id": "CLAUDE-C1",
@@ -2717,35 +2749,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T06:38:27Z",
-  "newest": "2026-12-29T06:38:17Z",
+  "at": "2026-12-29T06:41:33Z",
+  "newest": "2026-12-29T06:39:33Z",
   "rows": [
-   {
-    "at": "2026-12-28T22:58:17Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Gemini · art chat 1"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked by Claude 3 · B-8",
-    "job": "City tool, rest",
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T22:58:18Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Gemini · art chat 1"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked by Claude 3 · B-8",
-    "job": "City tool, rest",
-    "answers": []
-   },
    {
     "at": "2026-12-28T22:58:53Z",
     "who": "Claude 3 · lead 2",
@@ -3351,7 +3357,8 @@
     "who": "Claude 3 · lead",
     "ai": "Claude 3",
     "to": [
-     "Claude 3 · lead 2"
+     "Claude 3 · lead 2",
+     "Claude 2 · R"
     ],
     "all": true,
     "kind": "news",
@@ -3363,6 +3370,12 @@
       "at": "2026-12-29T03:53:06Z",
       "read": null,
       "sign": "2026-12-29T04:17:52Z"
+     },
+     {
+      "who": "Claude 2 · R",
+      "at": "2026-12-29T06:39:33Z",
+      "read": null,
+      "sign": "2026-12-29T06:39:33Z"
      }
     ]
    },
@@ -3371,7 +3384,8 @@
     "who": "Claude 3 · lead",
     "ai": "Claude 3",
     "to": [
-     "Claude 3 · lead 2"
+     "Claude 3 · lead 2",
+     "Claude 2 · R"
     ],
     "all": true,
     "kind": "news",
@@ -3383,6 +3397,12 @@
       "at": "2026-12-29T03:53:06Z",
       "read": null,
       "sign": "2026-12-29T04:17:52Z"
+     },
+     {
+      "who": "Claude 2 · R",
+      "at": "2026-12-29T06:39:33Z",
+      "read": null,
+      "sign": "2026-12-29T06:39:33Z"
      }
     ]
    },
@@ -3569,9 +3589,9 @@
     "answers": [
      {
       "who": "Claude 2 · lead",
-      "at": null,
+      "at": "2026-12-29T06:38:41Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-29T06:38:41Z"
      },
      {
       "who": "Claude 3 · lead 2",
@@ -3600,6 +3620,30 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-29T06:38:41Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "2 new jobs are on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T06:39:33Z",
+    "who": "Claude 2 · R",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Daily routines",
+    "answers": []
    }
   ]
  }
