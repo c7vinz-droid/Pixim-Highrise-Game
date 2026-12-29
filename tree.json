@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:47:43Z",
+ "updated": "2026-12-29T06:53:48Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T06:47:40Z",
+   "last_seen": "2026-12-29T06:53:46Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-29T06:38:17Z",
+   "last_seen": "2026-12-29T06:52:40Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1489,7 +1489,7 @@
   ],
   [
    "Builders",
-   "2026-12-29T06:44:34Z"
+   "2026-12-29T06:52:40Z"
   ],
   [
    "Gemini",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T06:47:42Z"
+   "2026-12-29T06:53:48Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d5c686c73749",
+ "mark": "685c55bc08cf",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T06:47:42Z",
+  "at": "2026-12-29T06:53:48Z",
   "rows": [
    {
     "job": "Daily routines: every type of person and cat from morning to night, by rule, one new script and one table, tested alone",
@@ -1914,7 +1914,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T06:47:42Z",
+  "at": "2026-12-29T06:53:48Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2151,7 +2151,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T04:17:52Z",
+    "sign": "2026-12-29T06:52:40Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2749,20 +2749,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T06:47:42Z",
-  "newest": "2026-12-29T06:44:35Z",
+  "at": "2026-12-29T06:53:48Z",
+  "newest": "2026-12-29T06:52:40Z",
   "rows": [
-   {
-    "at": "2026-12-28T23:04:56Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "One call for everybody",
-    "answers": []
-   },
    {
     "at": "2026-12-28T23:04:57Z",
     "who": "Claude 3 · lead",
@@ -2792,7 +2781,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T23:53:22Z",
       "read": null,
-      "sign": "2026-12-29T04:17:52Z"
+      "sign": "2026-12-29T06:52:40Z"
      }
     ]
    },
@@ -2903,7 +2892,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T23:53:22Z",
       "read": null,
-      "sign": "2026-12-29T04:17:52Z"
+      "sign": "2026-12-29T06:52:40Z"
      }
     ]
    },
@@ -2955,7 +2944,7 @@
     ],
     "all": false,
     "kind": "news",
-    "text": "For CHAT 1: I1 and I3 are offered to you",
+    "text": "For CHAT 3: three things",
     "job": null,
     "answers": []
    },
@@ -2968,7 +2957,7 @@
     ],
     "all": false,
     "kind": "news",
-    "text": "For CHAT 3: three things",
+    "text": "For CHAT 1: I1 and I3 are offered to you",
     "job": null,
     "answers": []
    },
@@ -2995,7 +2984,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T00:28:36Z",
       "read": null,
-      "sign": "2026-12-29T04:17:52Z"
+      "sign": "2026-12-29T06:52:40Z"
      }
     ]
    },
@@ -3126,7 +3115,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T01:16:13Z",
       "read": null,
-      "sign": "2026-12-29T04:17:52Z"
+      "sign": "2026-12-29T06:52:40Z"
      }
     ]
    },
@@ -3356,7 +3345,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T03:53:06Z",
       "read": null,
-      "sign": "2026-12-29T04:17:52Z"
+      "sign": "2026-12-29T06:52:40Z"
      },
      {
       "who": "Claude 2 · R",
@@ -3383,7 +3372,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T03:53:06Z",
       "read": null,
-      "sign": "2026-12-29T04:17:52Z"
+      "sign": "2026-12-29T06:52:40Z"
      },
      {
       "who": "Claude 2 · R",
@@ -3416,7 +3405,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T03:53:06Z",
       "read": "2026-12-29T03:52:45Z",
-      "sign": "2026-12-29T04:17:52Z"
+      "sign": "2026-12-29T06:52:40Z"
      }
     ]
    },
@@ -3582,9 +3571,9 @@
      },
      {
       "who": "Claude 3 · lead 2",
-      "at": null,
+      "at": "2026-12-29T06:52:40Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-29T06:52:40Z"
      }
     ]
    },
@@ -3602,9 +3591,9 @@
     "answers": [
      {
       "who": "Claude 3 · lead 2",
-      "at": null,
+      "at": "2026-12-29T06:52:40Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-29T06:52:40Z"
      }
     ]
    },
@@ -3644,9 +3633,9 @@
      },
      {
       "who": "Claude 3 · lead 2",
-      "at": null,
+      "at": "2026-12-29T06:52:40Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-29T06:52:40Z"
      },
      {
       "who": "Claude 2 · S",
@@ -3673,6 +3662,19 @@
     "kind": "news",
     "text": "For CHAT 3: daily routines are built by Claude 2 · R",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T06:52:40Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Daily routines daily routines: Claude 2 · R builds it, not us",
+    "job": "Daily routines",
     "answers": []
    }
   ]
