@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:57:14Z",
+ "updated": "2026-12-29T12:00:19Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T11:57:11Z",
+   "last_seen": "2026-12-29T12:00:16Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T11:34:08Z",
+   "last_seen": "2026-12-29T11:59:42Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T11:52:47Z"
+   "2026-12-29T11:59:42Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T11:57:13Z"
+   "2026-12-29T12:00:19Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f3a3abbdd2fc",
+ "mark": "e499dcba29a0",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,15 +1565,15 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T11:57:13Z",
+  "at": "2026-12-29T12:00:19Z",
   "rows": [
    {
     "job": "33 cards, card book, and the capsule machine in the mini market, joined with today's game",
     "who": "Claude 2, worker R",
     "state": "building",
     "since": "2026-12-29T11:47:17Z",
-    "alive": "2026-12-29T11:47:17Z",
-    "delivered": "2026-12-29T11:47:15Z",
+    "alive": "2026-12-29T12:00:03Z",
+    "delivered": "2026-12-29T12:00:03Z",
     "until": null,
     "tools": [
      "Test script"
@@ -1736,16 +1736,16 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-29T10:52:33Z",
+   "read": "2026-12-29T11:52:52Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 71,
+    "used": 74,
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 1,
+    "used": 17,
     "full": "2026-12-29T15:50:00Z"
    }
   },
@@ -1932,7 +1932,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T11:57:13Z",
+  "at": "2026-12-29T12:00:19Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2143,7 +2143,7 @@
     "state": "working",
     "job": "33 cards, card book, and the capsule machine in the mini market, joined with today's game",
     "more": 0,
-    "sign": "2026-12-29T11:47:17Z",
+    "sign": "2026-12-29T12:00:03Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2201,7 +2201,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T11:28:18Z",
+    "sign": "2026-12-29T11:58:41Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2831,29 +2831,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T11:57:14Z",
-  "newest": "2026-12-29T11:51:58Z",
+  "at": "2026-12-29T12:00:19Z",
+  "newest": "2026-12-29T11:58:41Z",
   "rows": [
-   {
-    "at": "2026-12-29T01:16:20Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
    {
     "at": "2026-12-29T03:07:37Z",
     "who": "Claude 2 · lead",
@@ -2877,7 +2857,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T09:14:14Z",
       "read": "2026-12-29T03:52:45Z",
-      "sign": "2026-12-29T11:28:18Z"
+      "sign": "2026-12-29T11:58:41Z"
      }
     ]
    },
@@ -3273,7 +3253,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T10:53:22Z",
       "read": null,
-      "sign": "2026-12-29T11:28:18Z"
+      "sign": "2026-12-29T11:58:41Z"
      },
      {
       "who": "Claude 3 · lead",
@@ -3305,7 +3285,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T10:53:22Z",
       "read": null,
-      "sign": "2026-12-29T11:28:18Z"
+      "sign": "2026-12-29T11:58:41Z"
      }
     ]
    },
@@ -3680,6 +3660,26 @@
     "text": "Sound worker: two files we both touch",
     "job": null,
     "answers": []
+   },
+   {
+    "at": "2026-12-29T11:58:41Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 2 · lead",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
