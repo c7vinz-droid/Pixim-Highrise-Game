@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:28:26Z",
+ "updated": "2026-12-29T16:31:31Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T16:28:23Z",
+   "last_seen": "2026-12-29T16:31:29Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T16:28:26Z"
+   "2026-12-29T16:31:31Z"
   ]
  ],
  "by": "AUTO",
- "mark": "30cdd708d122",
+ "mark": "6b161000cb48",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,14 +1565,26 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T16:28:26Z",
+  "at": "2026-12-29T16:31:31Z",
   "rows": [
+   {
+    "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
+    "who": "Claude 2, worker W2",
+    "state": "building",
+    "since": "2026-12-29T15:02:48Z",
+    "alive": "2026-12-29T16:30:32Z",
+    "delivered": "2026-12-29T15:37:37Z",
+    "until": null,
+    "tools": [
+     "Game code"
+    ]
+   },
    {
     "job": "A part of the game",
     "who": "Claude 2, worker W6",
     "state": "building",
     "since": "2026-12-29T16:25:29Z",
-    "alive": "2026-12-29T16:25:29Z",
+    "alive": "2026-12-29T16:30:39Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1604,18 +1616,6 @@
     "tools": [
      "People engine",
      "Test script"
-    ]
-   },
-   {
-    "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
-    "who": "Claude 2, worker W2",
-    "state": "silent",
-    "since": "2026-12-29T15:02:48Z",
-    "alive": "2026-12-29T15:37:37Z",
-    "delivered": "2026-12-29T15:37:37Z",
-    "until": null,
-    "tools": [
-     "Game code"
     ]
    }
   ],
@@ -1961,7 +1961,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T16:28:26Z",
+  "at": "2026-12-29T16:31:31Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2229,7 +2229,7 @@
     "state": "working",
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
     "more": 0,
-    "sign": "2026-12-29T15:37:37Z",
+    "sign": "2026-12-29T16:30:32Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2303,7 +2303,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-29T16:25:29Z",
+    "sign": "2026-12-29T16:30:39Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3032,35 +3032,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T16:28:26Z",
-  "newest": "2026-12-29T16:25:26Z",
+  "at": "2026-12-29T16:31:31Z",
+  "newest": "2026-12-29T16:30:39Z",
   "rows": [
-   {
-    "at": "2026-12-29T13:43:44Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T13:51:10Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Head, for the WORKER POOL: seven plans read, all seven: go",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-29T13:53:16Z",
     "who": "Claude 3 · lead 2",
@@ -3815,6 +3789,39 @@
     "text": "I take this job",
     "job": "The shared pieces of the new menus",
     "answers": []
+   },
+   {
+    "at": "2026-12-29T16:30:32Z",
+    "who": "Claude 2 · W2",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Ready FOR CHECK",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T16:30:39Z",
+    "who": "Claude 2 · W6",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Asks for something",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 2 · lead",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
