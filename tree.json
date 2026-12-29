@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:16:05Z",
+ "updated": "2026-12-29T16:22:11Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T16:16:03Z",
+   "last_seen": "2026-12-29T16:22:09Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T16:16:05Z"
+   "2026-12-29T16:22:11Z"
   ]
  ],
  "by": "AUTO",
- "mark": "5547123fe0b0",
+ "mark": "b6125fca1176",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,20 +1565,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T16:16:05Z",
+  "at": "2026-12-29T16:22:11Z",
   "rows": [
-   {
-    "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
-    "who": "Claude 2, worker W2",
-    "state": "building",
-    "since": "2026-12-29T15:02:48Z",
-    "alive": "2026-12-29T15:34:37Z",
-    "delivered": "2026-12-29T15:34:37Z",
-    "until": null,
-    "tools": [
-     "Game code"
-    ]
-   },
    {
     "job": "Daily routines: every type of person and cat from morning to night, by rule, one new script and one table, tested alone",
     "who": "Claude 3, computer 2, lead",
@@ -1602,6 +1590,18 @@
     "until": null,
     "tools": [
      "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
+    "who": "Claude 2, worker W2",
+    "state": "silent",
+    "since": "2026-12-29T15:02:48Z",
+    "alive": "2026-12-29T15:34:37Z",
+    "delivered": "2026-12-29T15:34:37Z",
+    "until": null,
+    "tools": [
      "Game code"
     ]
    }
@@ -1948,7 +1948,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T16:16:05Z",
+  "at": "2026-12-29T16:22:11Z",
   "to_check": 4,
   "accounts": [
    {
@@ -3013,7 +3013,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T16:16:05Z",
+  "at": "2026-12-29T16:22:11Z",
   "newest": "2026-12-29T16:12:23Z",
   "rows": [
    {
