@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:11:21Z",
+ "updated": "2026-12-29T15:14:27Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T15:11:18Z",
+   "last_seen": "2026-12-29T15:14:24Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T15:11:21Z"
+   "2026-12-29T15:14:27Z"
   ]
  ],
  "by": "AUTO",
- "mark": "8d275ce80fcf",
+ "mark": "7aa553d7a25c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T15:11:21Z",
+  "at": "2026-12-29T15:14:27Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
@@ -1985,7 +1985,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T15:11:21Z",
+  "at": "2026-12-29T15:14:27Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2160,7 +2160,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-29T15:08:05Z",
+    "sign": "2026-12-29T15:13:42Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2178,7 +2178,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T15:08:05Z",
+    "sign": "2026-12-29T15:13:42Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3057,7 +3057,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T15:11:21Z",
+  "at": "2026-12-29T15:14:27Z",
   "newest": "2026-12-29T15:08:51Z",
   "rows": [
    {
@@ -3141,7 +3141,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T13:03:28Z",
       "read": "2026-12-29T13:30:45Z",
-      "sign": "2026-12-29T15:08:05Z"
+      "sign": "2026-12-29T15:13:42Z"
      }
     ]
    },
@@ -3200,7 +3200,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T13:32:59Z",
       "read": "2026-12-29T13:30:47Z",
-      "sign": "2026-12-29T15:08:05Z"
+      "sign": "2026-12-29T15:13:42Z"
      }
     ]
    },
@@ -3494,7 +3494,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T14:19:34Z",
       "read": null,
-      "sign": "2026-12-29T15:08:05Z"
+      "sign": "2026-12-29T15:13:42Z"
      }
     ]
    },
