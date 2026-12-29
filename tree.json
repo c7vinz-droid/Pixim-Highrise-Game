@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:51:05Z",
+ "updated": "2026-12-29T13:54:10Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T13:51:03Z",
+   "last_seen": "2026-12-29T13:54:08Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -111,7 +111,7 @@
    "account": "Claude 2",
    "name": "Claude 2, lead",
    "state": "off",
-   "last_seen": "2026-12-29T13:32:59Z",
+   "last_seen": "2026-12-29T13:51:10Z",
    "job": "Not started again yet",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-29T13:43:43Z",
+   "last_seen": "2026-12-29T13:53:37Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T13:49:55Z",
+   "last_seen": "2026-12-29T13:53:38Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1497,11 +1497,11 @@
   ],
   [
    "Builders",
-   "2026-12-29T13:43:43Z"
+   "2026-12-29T13:53:37Z"
   ],
   [
    "Gemini",
-   "2026-12-29T13:49:55Z"
+   "2026-12-29T13:53:38Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T13:51:05Z"
+   "2026-12-29T13:54:10Z"
   ]
  ],
  "by": "AUTO",
- "mark": "bc0b2b54a988",
+ "mark": "017f73b17cb4",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T13:51:05Z",
+  "at": "2026-12-29T13:54:10Z",
   "rows": [
    {
     "job": "Game map: one file of the whole city by script: roads with class and name, highways, parks, water, stations, shops with name and kind, bus, subway and train lines",
@@ -2008,7 +2008,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T13:51:05Z",
+  "at": "2026-12-29T13:54:10Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2183,7 +2183,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-29T13:32:59Z",
+    "sign": "2026-12-29T13:51:10Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2201,7 +2201,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T13:32:59Z",
+    "sign": "2026-12-29T13:51:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2455,7 +2455,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T13:43:44Z",
+    "sign": "2026-12-29T13:53:38Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -3085,74 +3085,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T13:51:05Z",
-  "newest": "2026-12-29T13:43:44Z",
+  "at": "2026-12-29T13:54:10Z",
+  "newest": "2026-12-29T13:53:38Z",
   "rows": [
-   {
-    "at": "2026-12-29T10:22:34Z",
-    "who": "Claude 3 · B-6",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "City engine, 16 wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T10:41:37Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "No more stops of the picture while walking",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T10:43:04Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "No more stops of the picture while walking",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T10:43:21Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Head: skill first, then the job, under strict rules. BINDING for every supervisor, lead and Gemini chat",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T10:43:22Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Head: skill first, then the job, under strict rules. BINDING for every supervisor, lead and Gemini chat",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-29T10:47:18Z",
     "who": "Claude 2 · lead",
@@ -3189,7 +3124,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T10:57:34Z",
       "read": null,
-      "sign": "2026-12-29T13:32:59Z"
+      "sign": "2026-12-29T13:51:10Z"
      }
     ]
    },
@@ -3489,7 +3424,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T12:00:27Z",
       "read": "2026-12-29T12:03:59Z",
-      "sign": "2026-12-29T13:32:59Z"
+      "sign": "2026-12-29T13:51:10Z"
      }
     ]
    },
@@ -3574,7 +3509,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T12:29:47Z",
       "read": null,
-      "sign": "2026-12-29T13:43:44Z"
+      "sign": "2026-12-29T13:53:38Z"
      }
     ]
    },
@@ -3594,7 +3529,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T12:29:47Z",
       "read": null,
-      "sign": "2026-12-29T13:43:44Z"
+      "sign": "2026-12-29T13:53:38Z"
      }
     ]
    },
@@ -3705,7 +3640,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T13:03:28Z",
       "read": "2026-12-29T13:30:45Z",
-      "sign": "2026-12-29T13:32:59Z"
+      "sign": "2026-12-29T13:51:10Z"
      }
     ]
    },
@@ -3764,7 +3699,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T13:32:59Z",
       "read": "2026-12-29T13:30:47Z",
-      "sign": "2026-12-29T13:32:59Z"
+      "sign": "2026-12-29T13:51:10Z"
      }
     ]
    },
@@ -3784,7 +3719,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T13:34:42Z",
       "read": null,
-      "sign": "2026-12-29T13:43:44Z"
+      "sign": "2026-12-29T13:53:38Z"
      }
     ]
    },
@@ -3804,7 +3739,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T13:34:42Z",
       "read": null,
-      "sign": "2026-12-29T13:43:44Z"
+      "sign": "2026-12-29T13:53:38Z"
      }
     ]
    },
@@ -3936,6 +3871,71 @@
     "kind": "news",
     "text": "Writes about this job",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:51:10Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Head, for the WORKER POOL: seven plans read, all seven: go",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:53:16Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:53:16Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:53:37Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "check",
+    "text": "Cones PASS by eye, the rest NOT YET",
+    "job": "Rows for the street things of big roads and the building site",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T13:53:38Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "check",
+    "text": "Cones PASS by eye, the rest NOT YET",
+    "job": "Rows for the street things of big roads and the building site",
     "answers": []
    }
   ]
