@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:49:34Z",
+ "updated": "2026-12-29T12:52:40Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T12:49:31Z",
+   "last_seen": "2026-12-29T12:52:37Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-29T11:28:17Z",
+   "last_seen": "2026-12-29T12:52:30Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T12:29:32Z",
+   "last_seen": "2026-12-29T12:52:30Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1489,11 +1489,11 @@
   ],
   [
    "Builders",
-   "2026-12-29T12:49:15Z"
+   "2026-12-29T12:52:30Z"
   ],
   [
    "Gemini",
-   "2026-12-29T12:49:16Z"
+   "2026-12-29T12:52:30Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T12:49:34Z"
+   "2026-12-29T12:52:40Z"
   ]
  ],
  "by": "AUTO",
- "mark": "84844af99044",
+ "mark": "c01a71f0556f",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,8 +1557,22 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T12:49:34Z",
-  "rows": [],
+  "at": "2026-12-29T12:52:40Z",
+  "rows": [
+   {
+    "job": "Game map: one file of the whole city by script: roads with class and name, highways, parks, water, stations, shops with name and kind, bus, subway and train lines",
+    "who": "Claude 2, worker R",
+    "state": "building",
+    "since": "2026-12-29T12:50:29Z",
+    "alive": "2026-12-29T12:50:29Z",
+    "delivered": "2026-12-29T12:27:50Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ]
+   }
+  ],
   "built": [
    {
     "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
@@ -1900,7 +1914,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T12:49:34Z",
+  "at": "2026-12-29T12:52:40Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2075,7 +2089,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-29T12:49:16Z",
+    "sign": "2026-12-29T12:50:26Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2093,7 +2107,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T12:49:16Z",
+    "sign": "2026-12-29T12:50:26Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2108,21 +2122,21 @@
     "id": "CLAUDE-D1-R",
     "account": "Claude 2",
     "who": "Claude 2, worker R",
-    "state": "waits",
-    "job": "33 cards, card book, and the capsule machine in the mini market, joined with today's game",
-    "more": 1,
-    "sign": "2026-12-29T12:49:30Z",
+    "state": "working",
+    "job": "Game map: one file of the whole city by script: roads with class and name, highways, parks, water, stations, shops with name and kind, bus, subway and train lines",
+    "more": 0,
+    "sign": "2026-12-29T12:50:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-29T12:50:29Z",
     "engine": null,
     "tools": [
      "Test script",
      "Game code"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "Opus 5.6, high effort (your order: medium)"
    },
    {
@@ -2168,7 +2182,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T12:29:50Z",
+    "sign": "2026-12-29T12:52:35Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2283,7 +2297,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T10:22:34Z",
+    "sign": "2026-12-29T12:52:32Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2798,46 +2812,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T12:49:34Z",
-  "newest": "2026-12-29T12:49:16Z",
+  "at": "2026-12-29T12:52:40Z",
+  "newest": "2026-12-29T12:52:35Z",
   "rows": [
-   {
-    "at": "2026-12-29T04:17:50Z",
-    "who": "Claude 3 · B-4",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Test crossing in Hoshino-ku put together",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T06:38:41Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "2 new jobs are on the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T06:39:33Z",
-    "who": "Claude 2 · R",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Daily routines",
-    "answers": []
-   },
    {
     "at": "2026-12-29T08:14:35Z",
     "who": "Claude 2 · lead",
@@ -2926,35 +2903,11 @@
     "answers": [
      {
       "who": "Claude 3 · lead",
-      "at": "2026-12-29T09:30:52Z",
+      "at": "2026-12-29T10:41:00Z",
       "read": null,
       "sign": "2026-12-29T12:22:22Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-29T09:30:52Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Corrections for today's fails, CHAT 3 and whoever owns the branch",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T09:30:53Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": null,
-    "answers": []
    },
    {
     "at": "2026-12-29T10:13:18Z",
@@ -3078,7 +3031,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T10:53:22Z",
       "read": null,
-      "sign": "2026-12-29T12:29:50Z"
+      "sign": "2026-12-29T12:52:35Z"
      },
      {
       "who": "Claude 3 · lead",
@@ -3110,7 +3063,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T10:53:22Z",
       "read": null,
-      "sign": "2026-12-29T12:29:50Z"
+      "sign": "2026-12-29T12:52:35Z"
      }
     ]
    },
@@ -3202,7 +3155,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T10:57:34Z",
       "read": null,
-      "sign": "2026-12-29T12:49:16Z"
+      "sign": "2026-12-29T12:50:26Z"
      }
     ]
    },
@@ -3502,7 +3455,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T12:00:27Z",
       "read": "2026-12-29T12:03:59Z",
-      "sign": "2026-12-29T12:49:16Z"
+      "sign": "2026-12-29T12:50:26Z"
      }
     ]
    },
@@ -3587,7 +3540,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T12:29:47Z",
       "read": null,
-      "sign": "2026-12-29T12:29:50Z"
+      "sign": "2026-12-29T12:52:35Z"
      }
     ]
    },
@@ -3607,7 +3560,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T12:29:47Z",
       "read": null,
-      "sign": "2026-12-29T12:29:50Z"
+      "sign": "2026-12-29T12:52:35Z"
      }
     ]
    },
@@ -3649,6 +3602,78 @@
     "text": "A short note",
     "job": null,
     "answers": []
+   },
+   {
+    "at": "2026-12-29T12:50:29Z",
+    "who": "Claude 2 · R",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Game map",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T12:52:30Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "NOT YET, 7, two small rests",
+    "job": "City engine, 16 wards",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T12:52:30Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "NOT YET, 7, two small rests",
+    "job": "City engine, 16 wards",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T12:52:32Z",
+    "who": "Claude 3 · B-6",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "City engine, 16 wards",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T12:52:35Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Floors, lots, borders, ramps are right. One yes or no from you",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 2 · lead",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
