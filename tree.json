@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:53:08Z",
+ "updated": "2026-12-29T16:56:16Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T16:53:06Z",
+   "last_seen": "2026-12-29T16:56:14Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1489,7 +1489,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-29T16:25:14Z",
+ "counted": "2026-12-29T16:56:11Z",
  "ages": [
   [
    "Game parts",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T16:53:08Z"
+   "2026-12-29T16:56:16Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ae41d225cd0e",
+ "mark": "abaa69bad8b3",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T16:53:08Z",
+  "at": "2026-12-29T16:56:16Z",
   "rows": [
    {
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
@@ -1584,7 +1584,7 @@
     "who": "Claude 2, worker W6",
     "state": "building",
     "since": "2026-12-29T16:25:29Z",
-    "alive": "2026-12-29T16:44:29Z",
+    "alive": "2026-12-29T16:53:35Z",
     "delivered": "2026-12-29T16:28:28Z",
     "until": null,
     "tools": [
@@ -1948,7 +1948,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T16:53:08Z",
+  "at": "2026-12-29T16:56:16Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2290,7 +2290,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-29T16:44:29Z",
+    "sign": "2026-12-29T16:53:35Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3016,22 +3016,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T16:53:08Z",
-  "newest": "2026-12-29T16:48:14Z",
+  "at": "2026-12-29T16:56:16Z",
+  "newest": "2026-12-29T16:53:35Z",
   "rows": [
-   {
-    "at": "2026-12-29T14:09:46Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-29T14:09:47Z",
     "who": "Claude 3 · lead 2",
@@ -3759,7 +3746,7 @@
       "who": "Claude 2 · W6",
       "at": "2026-12-29T16:44:29Z",
       "read": null,
-      "sign": "2026-12-29T16:44:29Z"
+      "sign": "2026-12-29T16:53:35Z"
      },
      {
       "who": "Claude 3 · W8",
@@ -3807,6 +3794,19 @@
    {
     "at": "2026-12-29T16:48:14Z",
     "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T16:53:35Z",
+    "who": "Claude 2 · W6",
     "ai": "Claude 2",
     "to": [
      "Head"
