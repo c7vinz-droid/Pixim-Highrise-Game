@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:14:48Z",
+ "updated": "2026-12-29T17:20:54Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T17:14:46Z",
+   "last_seen": "2026-12-29T17:20:52Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T17:13:07Z",
+   "last_seen": "2026-12-29T17:20:30Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-29T17:13:07Z"
+   "2026-12-29T17:20:30Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T17:14:48Z"
+   "2026-12-29T17:20:54Z"
   ]
  ],
  "by": "AUTO",
- "mark": "7b4061d08926",
+ "mark": "3e28505d7deb",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,20 +1565,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T17:14:48Z",
+  "at": "2026-12-29T17:20:54Z",
   "rows": [
-   {
-    "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
-    "who": "Claude 2, worker W2",
-    "state": "building",
-    "since": "2026-12-29T15:02:48Z",
-    "alive": "2026-12-29T16:30:32Z",
-    "delivered": "2026-12-29T15:37:37Z",
-    "until": null,
-    "tools": [
-     "Game code"
-    ]
-   },
    {
     "job": "A part of the game",
     "who": "Claude 2, worker W6",
@@ -1590,6 +1578,18 @@
     "tools": [
      "Test script",
      "Pictures"
+    ]
+   },
+   {
+    "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
+    "who": "Claude 2, worker W2",
+    "state": "silent",
+    "since": "2026-12-29T15:02:48Z",
+    "alive": "2026-12-29T16:30:32Z",
+    "delivered": "2026-12-29T15:37:37Z",
+    "until": null,
+    "tools": [
+     "Game code"
     ]
    },
    {
@@ -1948,7 +1948,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T17:14:48Z",
+  "at": "2026-12-29T17:20:54Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2123,7 +2123,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-29T17:12:40Z",
+    "sign": "2026-12-29T17:20:09Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2141,7 +2141,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T17:12:40Z",
+    "sign": "2026-12-29T17:20:09Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3016,22 +3016,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T17:14:48Z",
-  "newest": "2026-12-29T17:12:40Z",
+  "at": "2026-12-29T17:20:54Z",
+  "newest": "2026-12-29T17:20:09Z",
   "rows": [
-   {
-    "at": "2026-12-29T14:12:20Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-29T14:12:20Z",
     "who": "Claude 3 · lead 2",
@@ -3614,7 +3601,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T16:37:56Z",
       "read": null,
-      "sign": "2026-12-29T17:12:40Z"
+      "sign": "2026-12-29T17:20:09Z"
      }
     ]
    },
@@ -3660,7 +3647,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T16:42:04Z",
       "read": null,
-      "sign": "2026-12-29T17:12:40Z"
+      "sign": "2026-12-29T17:20:09Z"
      }
     ]
    },
@@ -3814,6 +3801,19 @@
     "all": false,
     "kind": "news",
     "text": "29 Dec 17:12Z",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T17:20:09Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "UI-KIT: code read, good. Three changes for the faint colors",
     "job": null,
     "answers": []
    }
