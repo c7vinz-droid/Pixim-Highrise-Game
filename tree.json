@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:15:57Z",
+ "updated": "2026-12-29T04:19:02Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T04:15:54Z",
+   "last_seen": "2026-12-29T04:18:59Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -111,7 +111,7 @@
    "account": "Claude 2",
    "name": "Claude 2, lead",
    "state": "off",
-   "last_seen": "2026-12-29T04:07:15Z",
+   "last_seen": "2026-12-29T04:18:49Z",
    "job": "Not started again yet",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-29T03:53:06Z",
+   "last_seen": "2026-12-29T04:17:52Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1489,7 +1489,7 @@
   ],
   [
    "Builders",
-   "2026-12-29T04:07:15Z"
+   "2026-12-29T04:18:49Z"
   ],
   [
    "Gemini",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T04:15:56Z"
+   "2026-12-29T04:19:02Z"
   ]
  ],
  "by": "AUTO",
- "mark": "2b4c67a405e2",
+ "mark": "1ff72e968984",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,34 +1557,9 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T04:15:56Z",
-  "rows": [
-   {
-    "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
-    "who": "Claude 3, computer 2, worker 4",
-    "state": "checking",
-    "since": "2026-12-29T03:53:04Z",
-    "alive": "2026-12-29T03:53:04Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   }
-  ],
+  "at": "2026-12-29T04:19:02Z",
+  "rows": [],
   "built": [
-   {
-    "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
-    "who": "Claude 3, worker W5",
-    "state": "checking",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
    {
     "job": "Behavior engine, rest: rain, fireworks, noise from the calendar, everyone answers in their own way",
     "who": "Claude 3, computer 2, worker 5",
@@ -1606,18 +1581,6 @@
     ],
     "tokens": 1686679,
     "why": null
-   },
-   {
-    "job": "Test crossing in Hoshino-ku put together, due 28 Dec 09:00Z, W3 is on it; before beside after, marks",
-    "who": "Claude 3, worker W3",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "People engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
    },
    {
     "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
@@ -1699,6 +1662,28 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "City engine: checks on the written plan, in seconds",
+    "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: a ward is loaded from a list of things",
+    "who": "Claude 3, worker C",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    }
   ]
  },
@@ -1720,7 +1705,7 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-29T03:52:38Z",
+   "read": "2026-12-29T04:17:15Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
@@ -1729,7 +1714,7 @@
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 33,
+    "used": 37,
     "full": "2026-12-29T05:50:00Z"
    }
   },
@@ -1916,8 +1901,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T04:15:56Z",
-  "to_check": 5,
+  "at": "2026-12-29T04:19:02Z",
+  "to_check": 4,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2134,7 +2119,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T03:53:06Z",
+    "sign": "2026-12-29T04:17:52Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -2202,21 +2187,18 @@
     "id": "CLAUDE-C1-B-4",
     "account": "Claude 3",
     "who": "Claude 3, computer 2, worker 4",
-    "state": "checking",
-    "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-29T03:53:04Z",
+    "sign": "2026-12-29T04:17:50Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-29T03:53:04Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable"
+    "why": null
    },
    {
     "id": "CLAUDE-C1-B-5",
@@ -2522,8 +2504,8 @@
     "account": "Claude 3",
     "who": "Claude 3, worker W3",
     "state": "waits",
-    "job": "Test crossing in Hoshino-ku put together, due 28 Dec 09:00Z, W3 is on it; before beside after, marks",
-    "more": 1,
+    "job": "The placing rule reads the table: signs by the road's function, rails, bollards, mirrors by sight line, lamps in dark spots; flat signs made by script",
+    "more": 0,
     "sign": "2026-12-28T11:37:39Z",
     "until": null,
     "helpers": [],
@@ -2532,11 +2514,10 @@
     "engine": "City engine",
     "tools": [
      "City engine",
-     "People engine",
      "Test script"
     ],
-    "tokens": null,
-    "why": "not readable"
+    "tokens": 1686679,
+    "why": null
    },
    {
     "id": "CLAUDE-C1-W4",
@@ -2561,18 +2542,17 @@
     "id": "CLAUDE-C1-W5",
     "account": "Claude 3",
     "who": "Claude 3, worker W5",
-    "state": "waits",
-    "job": "Road wear: worn lines, tyre marks before stop lines, oil spots where cars stand",
+    "state": "finished",
+    "job": "Behavior engine, rest: everyone leaves by their own door and uses the city's paths",
     "more": 0,
     "sign": "2026-12-28T08:13:20Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "City engine",
+    "engine": "People engine",
     "tools": [
-     "City engine",
-     "Test script"
+     "People engine"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2737,88 +2717,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T04:15:57Z",
-  "newest": "2026-12-29T04:05:32Z",
+  "at": "2026-12-29T04:19:02Z",
+  "newest": "2026-12-29T04:18:49Z",
   "rows": [
-   {
-    "at": "2026-12-28T21:43:23Z",
-    "who": "Claude 3 · B-7",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "City engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T21:43:27Z",
-    "who": "Claude 3 · B-7",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Pictures of every ward, not only Hoshino-ku",
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T21:43:34Z",
-    "who": "Claude 3 · B-6",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "City engine, 16 wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T21:55:59Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 3 · lead",
-     "Claude 3 · lead 2"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · lead",
-      "at": "2026-12-28T22:28:25Z",
-      "read": null,
-      "sign": "2026-12-29T04:05:32Z"
-     },
-     {
-      "who": "Claude 3 · lead 2",
-      "at": "2026-12-28T22:53:04Z",
-      "read": "2026-12-28T22:53:02Z",
-      "sign": "2026-12-29T03:53:06Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-28T22:28:25Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-28T22:48:01Z",
     "who": "Head",
@@ -2842,7 +2743,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T22:53:04Z",
       "read": null,
-      "sign": "2026-12-29T03:53:06Z"
+      "sign": "2026-12-29T04:17:52Z"
      }
     ]
    },
@@ -2953,19 +2854,6 @@
     "who": "Claude 3 · lead",
     "ai": "Claude 3",
     "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "For Gemini: add to ROAD-SET, before step 2",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T23:07:31Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
      "Claude 3 · lead 2"
     ],
     "all": false,
@@ -2977,9 +2865,22 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T23:53:22Z",
       "read": null,
-      "sign": "2026-12-29T03:53:06Z"
+      "sign": "2026-12-29T04:17:52Z"
      }
     ]
+   },
+   {
+    "at": "2026-12-28T23:07:31Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "For Gemini: add to ROAD-SET, before step 2",
+    "job": null,
+    "answers": []
    },
    {
     "at": "2026-12-28T23:08:05Z",
@@ -3075,7 +2976,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-28T23:53:22Z",
       "read": null,
-      "sign": "2026-12-29T03:53:06Z"
+      "sign": "2026-12-29T04:17:52Z"
      }
     ]
    },
@@ -3167,7 +3068,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T00:28:36Z",
       "read": null,
-      "sign": "2026-12-29T03:53:06Z"
+      "sign": "2026-12-29T04:17:52Z"
      }
     ]
    },
@@ -3298,7 +3199,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T01:16:13Z",
       "read": null,
-      "sign": "2026-12-29T03:53:06Z"
+      "sign": "2026-12-29T04:17:52Z"
      }
     ]
    },
@@ -3473,19 +3374,6 @@
      "Head"
     ],
     "all": false,
-    "kind": "news",
-    "text": "For Gemini: job CLOSET-BUTTON",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T01:31:19Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
     "kind": "ask",
     "text": "Asks for something",
     "job": null,
@@ -3497,6 +3385,19 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-29T01:31:19Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "For Gemini: job CLOSET-BUTTON",
+    "job": null,
+    "answers": []
    },
    {
     "at": "2026-12-29T02:19:40Z",
@@ -3527,7 +3428,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T03:53:06Z",
       "read": null,
-      "sign": "2026-12-29T03:53:06Z"
+      "sign": "2026-12-29T04:17:52Z"
      }
     ]
    },
@@ -3547,7 +3448,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T03:53:06Z",
       "read": null,
-      "sign": "2026-12-29T03:53:06Z"
+      "sign": "2026-12-29T04:17:52Z"
      }
     ]
    },
@@ -3574,7 +3475,7 @@
       "who": "Claude 3 · lead 2",
       "at": "2026-12-29T03:53:06Z",
       "read": "2026-12-29T03:52:45Z",
-      "sign": "2026-12-29T03:53:06Z"
+      "sign": "2026-12-29T04:17:52Z"
      }
     ]
    },
@@ -3625,6 +3526,71 @@
     "all": false,
     "kind": "news",
     "text": "For CHAT 3 and CHAT 1: early looks at what is pushed. Not passes",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T04:17:17Z",
+    "who": "Claude 3 · B-4",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Road wear",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T04:17:50Z",
+    "who": "Claude 3 · B-4",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Test crossing in Hoshino-ku put together",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T04:17:52Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "check",
+    "text": "Checks this, no result yet",
+    "job": "Test crossing in Hoshino-ku put together",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T04:17:52Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "check",
+    "text": "Checks this, no result yet",
+    "job": "Test crossing in Hoshino-ku put together",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T04:18:49Z",
+    "who": "Claude 2 · S",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
     "job": null,
     "answers": []
    }
