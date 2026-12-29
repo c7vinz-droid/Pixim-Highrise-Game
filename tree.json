@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:03:44Z",
+ "updated": "2026-12-29T08:12:51Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T08:03:42Z",
+   "last_seen": "2026-12-29T08:12:49Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-29T01:16:14Z",
+   "last_seen": "2026-12-29T08:10:42Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-29T06:44:35Z",
+   "last_seen": "2026-12-29T08:10:44Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T00:58:44Z",
-   "from": "GOOGLE-CODE-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 7,
-   "text": "Built, waits for a check: a bundle of finished pieces"
-  },
   {
    "time": "2026-12-27T01:37:00Z",
    "from": "owner",
@@ -1288,6 +1280,14 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Chat 1: missions"
+  },
+  {
+   "time": "2026-12-29T08:10:42Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "claim",
+   "issue": 7,
+   "text": "Back at work: parts of the city engine"
   }
  ],
  "phases": [
@@ -1493,19 +1493,19 @@
   ],
   [
    "Gemini",
-   "2026-12-29T06:44:35Z"
+   "2026-12-29T08:10:44Z"
   ],
   [
    "Log",
-   "2026-12-29T07:27:14Z"
+   "2026-12-29T08:10:42Z"
   ],
   [
    "Working now",
-   "2026-12-29T08:03:44Z"
+   "2026-12-29T08:12:51Z"
   ]
  ],
  "by": "AUTO",
- "mark": "df927bcc1e73",
+ "mark": "c37c7c6df295",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,12 +1557,12 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T08:03:44Z",
+  "at": "2026-12-29T08:12:51Z",
   "rows": [
    {
     "job": "Daily routines: every type of person and cat from morning to night, by rule, one new script and one table, tested alone",
     "who": "Claude 2, worker R",
-    "state": "building",
+    "state": "silent",
     "since": "2026-12-29T06:39:33Z",
     "alive": "2026-12-29T07:23:47Z",
     "delivered": "2026-12-29T07:06:19Z",
@@ -1914,7 +1914,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T08:03:44Z",
+  "at": "2026-12-29T08:12:51Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2749,22 +2749,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T08:03:44Z",
+  "at": "2026-12-29T08:12:51Z",
   "newest": "2026-12-29T07:27:10Z",
   "rows": [
-   {
-    "at": "2026-12-28T23:07:31Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "For Gemini: add to ROAD-SET, before step 2",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-28T23:07:31Z",
     "who": "Claude 3 · lead",
@@ -2784,6 +2771,19 @@
       "sign": "2026-12-29T06:52:40Z"
      }
     ]
+   },
+   {
+    "at": "2026-12-28T23:07:31Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "For Gemini: add to ROAD-SET, before step 2",
+    "job": null,
+    "answers": []
    },
    {
     "at": "2026-12-28T23:08:05Z",
