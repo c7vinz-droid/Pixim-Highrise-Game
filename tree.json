@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:46:58Z",
+ "updated": "2026-12-29T16:50:03Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T16:46:56Z",
+   "last_seen": "2026-12-29T16:50:01Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T16:46:58Z"
+   "2026-12-29T16:50:03Z"
   ]
  ],
  "by": "AUTO",
- "mark": "01ba03bbbe32",
+ "mark": "cbf84c20d07f",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T16:46:58Z",
+  "at": "2026-12-29T16:50:03Z",
   "rows": [
    {
     "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
@@ -1948,7 +1948,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T16:46:58Z",
+  "at": "2026-12-29T16:50:03Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2123,7 +2123,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-29T16:42:04Z",
+    "sign": "2026-12-29T16:48:14Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2141,7 +2141,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T16:42:04Z",
+    "sign": "2026-12-29T16:48:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3016,22 +3016,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T16:46:58Z",
-  "newest": "2026-12-29T16:45:59Z",
+  "at": "2026-12-29T16:50:03Z",
+  "newest": "2026-12-29T16:48:14Z",
   "rows": [
-   {
-    "at": "2026-12-29T14:08:28Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "City engine, 16 wards",
-    "answers": []
-   },
    {
     "at": "2026-12-29T14:09:46Z",
     "who": "Claude 3 · lead 2",
@@ -3679,7 +3666,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T16:37:56Z",
       "read": null,
-      "sign": "2026-12-29T16:42:04Z"
+      "sign": "2026-12-29T16:48:14Z"
      }
     ]
    },
@@ -3725,7 +3712,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T16:42:04Z",
       "read": null,
-      "sign": "2026-12-29T16:42:04Z"
+      "sign": "2026-12-29T16:48:14Z"
      }
     ]
    },
@@ -3814,6 +3801,19 @@
     "all": false,
     "kind": "pass",
     "text": "ROAD-MERGE: handed to Gemini, build it. My own try stops here",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T16:48:14Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
     "job": null,
     "answers": []
    }
