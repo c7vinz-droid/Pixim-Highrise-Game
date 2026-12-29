@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:00:22Z",
+ "updated": "2026-12-29T14:03:27Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T14:00:18Z",
+   "last_seen": "2026-12-29T14:03:24Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T14:00:22Z"
+   "2026-12-29T14:03:26Z"
   ]
  ],
  "by": "AUTO",
- "mark": "480887656475",
+ "mark": "57f11969acc0",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T14:00:22Z",
+  "at": "2026-12-29T14:03:26Z",
   "rows": [
    {
     "job": "Filter Commerce with Shop, Food, Hotel in Build and Furnish",
@@ -1608,7 +1608,7 @@
     "who": "Claude 2, worker W5",
     "state": "building",
     "since": "2026-12-29T13:36:06Z",
-    "alive": "2026-12-29T13:40:13Z",
+    "alive": "2026-12-29T14:03:08Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1997,7 +1997,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T14:00:22Z",
+  "at": "2026-12-29T14:03:27Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2208,7 +2208,7 @@
     "state": "waits",
     "job": "33 cards, card book, and the capsule machine in the mini market, joined with today's game",
     "more": 2,
-    "sign": "2026-12-29T13:59:28Z",
+    "sign": "2026-12-29T14:02:25Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2325,7 +2325,7 @@
     "state": "working",
     "job": "Thin things stay thin from far away, by one rule for the whole kit: rods, rails, poles, wires, antennas never grow into a block, they stay thin or drop out first; laundry deck of gray wood with its door or window, clothes when it is dry; one near and one far picture",
     "more": 0,
-    "sign": "2026-12-29T13:40:13Z",
+    "sign": "2026-12-29T14:03:08Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3074,22 +3074,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T14:00:22Z",
-  "newest": "2026-12-29T13:59:51Z",
+  "at": "2026-12-29T14:03:27Z",
+  "newest": "2026-12-29T14:03:08Z",
   "rows": [
-   {
-    "at": "2026-12-29T10:53:50Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "Rows for the street things of big roads and the building site",
-    "answers": []
-   },
    {
     "at": "2026-12-29T10:53:52Z",
     "who": "Claude 3 · B-4",
@@ -3912,6 +3899,26 @@
     "text": "Ready FOR CHECK",
     "job": "Road wear",
     "answers": []
+   },
+   {
+    "at": "2026-12-29T14:03:08Z",
+    "who": "Claude 2 · W5",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "wip",
+    "text": "A decision for Claude 2 · lead and senior developer",
+    "job": "Thin things stay thin from far away, by one rule for the whole kit",
+    "answers": [
+     {
+      "who": "Claude 2 · lead",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
