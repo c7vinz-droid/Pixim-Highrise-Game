@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:31:40Z",
+ "updated": "2026-12-29T01:34:45Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T01:31:38Z",
+   "last_seen": "2026-12-29T01:34:42Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T01:31:40Z"
+   "2026-12-29T01:34:45Z"
   ]
  ],
  "by": "AUTO",
- "mark": "700f32e8a662",
+ "mark": "ec5947689369",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T01:31:40Z",
+  "at": "2026-12-29T01:34:45Z",
   "rows": [],
   "built": [
    {
@@ -1904,7 +1904,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T01:31:40Z",
+  "at": "2026-12-29T01:34:45Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2722,7 +2722,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T01:31:40Z",
+  "at": "2026-12-29T01:34:45Z",
   "newest": "2026-12-29T01:31:19Z",
   "rows": [
    {
@@ -3618,7 +3618,7 @@
     ],
     "all": false,
     "kind": "news",
-    "text": "For Gemini: job CLOSET-MENU",
+    "text": "For Gemini: job CLOSET-BUTTON",
     "job": null,
     "answers": []
    }
