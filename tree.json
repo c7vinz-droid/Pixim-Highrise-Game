@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:03:24Z",
+ "updated": "2026-12-29T12:06:30Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T12:03:22Z",
+   "last_seen": "2026-12-29T12:06:27Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -111,7 +111,7 @@
    "account": "Claude 2",
    "name": "Claude 2, lead",
    "state": "off",
-   "last_seen": "2026-12-29T12:00:27Z",
+   "last_seen": "2026-12-29T12:05:52Z",
    "job": "Not started again yet",
    "branch": "",
    "helpers": 0,
@@ -1497,7 +1497,7 @@
   ],
   [
    "Builders",
-   "2026-12-29T12:00:27Z"
+   "2026-12-29T12:05:52Z"
   ],
   [
    "Gemini",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T12:03:24Z"
+   "2026-12-29T12:06:30Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f56866124198",
+ "mark": "8659f7251f5a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T12:03:24Z",
+  "at": "2026-12-29T12:06:30Z",
   "rows": [
    {
     "job": "33 cards, card book, and the capsule machine in the mini market, joined with today's game",
@@ -1932,7 +1932,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T12:03:24Z",
+  "at": "2026-12-29T12:06:30Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2107,7 +2107,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-29T12:00:28Z",
+    "sign": "2026-12-29T12:05:52Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2125,7 +2125,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T12:00:28Z",
+    "sign": "2026-12-29T12:05:52Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2831,22 +2831,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T12:03:24Z",
-  "newest": "2026-12-29T12:00:28Z",
+  "at": "2026-12-29T12:06:30Z",
+  "newest": "2026-12-29T12:05:52Z",
   "rows": [
-   {
-    "at": "2026-12-29T03:52:45Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Claude 2 · lead"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-29T04:17:17Z",
     "who": "Claude 3 · B-4",
@@ -3339,7 +3326,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T10:57:34Z",
       "read": null,
-      "sign": "2026-12-29T12:00:28Z"
+      "sign": "2026-12-29T12:05:52Z"
      }
     ]
    },
@@ -3638,8 +3625,8 @@
      {
       "who": "Claude 2 · lead",
       "at": "2026-12-29T12:00:27Z",
-      "read": null,
-      "sign": "2026-12-29T12:00:28Z"
+      "read": "2026-12-29T12:03:59Z",
+      "sign": "2026-12-29T12:05:52Z"
      }
     ]
    },
@@ -3666,6 +3653,19 @@
     "all": false,
     "kind": "news",
     "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T12:05:52Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Claude 3 · lead 2, answer to T25",
     "job": null,
     "answers": []
    }
