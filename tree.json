@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:35:47Z",
+ "updated": "2026-12-29T23:38:52Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T23:35:44Z",
+   "last_seen": "2026-12-29T23:38:50Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T23:35:47Z"
+   "2026-12-29T23:38:52Z"
   ]
  ],
  "by": "AUTO",
- "mark": "dc726d3eae9c",
+ "mark": "2f540b8b33f1",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T23:35:47Z",
+  "at": "2026-12-29T23:38:52Z",
   "rows": [
    {
     "job": "Bag, home, kitchen, fridge, cupboard, lessons, repairs, money, month, game menu, room and tenant in the new look",
@@ -1973,7 +1973,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T23:35:47Z",
+  "at": "2026-12-29T23:38:52Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2148,7 +2148,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-29T23:35:39Z",
+    "sign": "2026-12-29T23:38:14Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2166,7 +2166,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T23:35:39Z",
+    "sign": "2026-12-29T23:38:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3070,36 +3070,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T23:35:47Z",
-  "newest": "2026-12-29T23:35:33Z",
+  "at": "2026-12-29T23:38:52Z",
+  "newest": "2026-12-29T23:38:14Z",
   "rows": [
-   {
-    "at": "2026-12-29T16:42:04Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Claude 2 · W6",
-     "Claude 3 · W8"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 2 · W6",
-      "at": "2026-12-29T16:44:29Z",
-      "read": null,
-      "sign": "2026-12-29T23:24:36Z"
-     },
-     {
-      "who": "Claude 3 · W8",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
    {
     "at": "2026-12-29T16:44:29Z",
     "who": "Claude 2 · W6",
@@ -3861,6 +3834,19 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Every lot has a full address, number, street and ward, shown in the…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T23:38:14Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers to and",
+    "job": null,
     "answers": []
    }
   ]
