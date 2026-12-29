@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:11:05Z",
+ "updated": "2026-12-29T13:17:12Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-29T13:11:02Z",
+   "last_seen": "2026-12-29T13:17:10Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1481,7 +1481,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-29T12:46:24Z",
+ "counted": "2026-12-29T13:17:08Z",
  "ages": [
   [
    "Game parts",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-29T13:11:05Z"
+   "2026-12-29T13:17:12Z"
   ]
  ],
  "by": "AUTO",
- "mark": "867e09819cc5",
+ "mark": "29ff9d5e3562",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-29T13:11:05Z",
+  "at": "2026-12-29T13:17:12Z",
   "rows": [
    {
     "job": "Game map: one file of the whole city by script: roads with class and name, highways, parks, water, stations, shops with name and kind, bus, subway and train lines",
@@ -1914,7 +1914,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-29T13:11:05Z",
+  "at": "2026-12-29T13:17:12Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2812,7 +2812,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-29T13:11:05Z",
+  "at": "2026-12-29T13:17:12Z",
   "newest": "2026-12-29T13:03:31Z",
   "rows": [
    {
