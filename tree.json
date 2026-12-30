@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:54:46Z",
+ "updated": "2026-12-30T06:25:06Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T05:54:43Z",
+   "last_seen": "2026-12-30T06:25:03Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T15:16:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "A new app icon: the P in front of an evening skyline"
-  },
   {
    "time": "2026-12-27T15:22:00Z",
    "from": "owner",
@@ -1288,6 +1280,14 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Art 2: 3D workshop"
+  },
+  {
+   "time": "2026-12-30T06:24:59Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-CODE",
+   "kind": "back",
+   "issue": 6,
+   "text": "Silent for more than an hour: Gemini, Chat 1: missions"
   }
  ],
  "phases": [
@@ -1481,7 +1481,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-30T05:48:32Z",
+ "counted": "2026-12-30T06:25:00Z",
  "ages": [
   [
    "Game parts",
@@ -1497,11 +1497,11 @@
   ],
   [
    "Log",
-   "2026-12-30T05:48:31Z"
+   "2026-12-30T06:24:59Z"
   ],
   [
    "Working now",
-   "2026-12-30T05:54:46Z"
+   "2026-12-30T06:25:06Z"
   ]
  ],
  "by": "AUTO",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T05:54:46Z",
+  "at": "2026-12-30T06:25:06Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1915,7 +1915,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T05:54:46Z",
+  "at": "2026-12-30T06:25:06Z",
   "to_check": 3,
   "accounts": [
    {
@@ -3035,7 +3035,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T05:54:46Z",
+  "at": "2026-12-30T06:25:06Z",
   "newest": "2026-12-30T05:17:52Z",
   "rows": [
    {
