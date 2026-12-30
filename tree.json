@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:16:28Z",
+ "updated": "2026-12-30T18:22:34Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T18:16:25Z",
+   "last_seen": "2026-12-30T18:22:31Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-30T17:43:10Z",
+   "last_seen": "2026-12-30T18:21:28Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T17:51:45Z"
+   "2026-12-30T18:21:28Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T18:16:28Z"
+   "2026-12-30T18:22:34Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f721d7b0354b",
+ "mark": "c1f57a9f8d5f",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,21 +1576,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T18:16:28Z",
+  "at": "2026-12-30T18:22:34Z",
   "rows": [
-   {
-    "job": "Shops fit the room and its windows",
-    "who": "Claude 1, worker W1",
-    "state": "building",
-    "since": "2026-12-30T17:36:25Z",
-    "alive": "2026-12-30T17:36:40Z",
-    "delivered": "2026-12-30T17:36:22Z",
-    "until": null,
-    "tools": [
-     "Landlord",
-     "Test script"
-    ]
-   },
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W2",
@@ -1603,6 +1590,19 @@
      "City engine",
      "Blender",
      "Game code",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Shops fit the room and its windows",
+    "who": "Claude 1, worker W1",
+    "state": "silent",
+    "since": "2026-12-30T17:36:25Z",
+    "alive": "2026-12-30T17:36:40Z",
+    "delivered": "2026-12-30T17:36:22Z",
+    "until": null,
+    "tools": [
+     "Landlord",
      "Test script"
     ]
    }
@@ -1947,7 +1947,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T18:16:28Z",
+  "at": "2026-12-30T18:22:34Z",
   "to_check": 2,
   "accounts": [
    {
@@ -3225,7 +3225,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T18:16:28Z",
+  "at": "2026-12-30T18:22:34Z",
   "newest": "2026-12-30T18:16:10Z",
   "rows": [
    {
