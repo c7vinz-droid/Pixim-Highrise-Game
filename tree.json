@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:16:27Z",
+ "updated": "2026-12-30T16:19:32Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T16:16:24Z",
+   "last_seen": "2026-12-30T16:19:29Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T16:16:27Z"
+   "2026-12-30T16:19:32Z"
   ]
  ],
  "by": "AUTO",
- "mark": "56f488f2b55e",
+ "mark": "0eb37b9a9537",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T16:16:27Z",
+  "at": "2026-12-30T16:19:32Z",
   "rows": [
    {
     "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
@@ -1592,29 +1592,16 @@
     ]
    },
    {
-    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
-    "who": "Claude 1, worker W2",
-    "state": "building",
-    "since": "2026-12-30T15:31:48Z",
-    "alive": "2026-12-30T15:31:48Z",
-    "delivered": "2026-12-30T15:31:40Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
+    "job": "A part of the game",
     "who": "Claude 1, worker W6",
     "state": "checking",
-    "since": "2026-12-30T16:14:44Z",
-    "alive": "2026-12-30T16:14:44Z",
-    "delivered": "2026-12-30T16:14:38Z",
+    "since": "2026-12-30T16:17:53Z",
+    "alive": "2026-12-30T16:17:53Z",
+    "delivered": "2026-12-30T16:17:48Z",
     "until": null,
     "tools": [
      "Test script",
-     "Build mode"
+     "Landlord"
     ]
    },
    {
@@ -1654,6 +1641,19 @@
      "Landlord",
      "Test script"
     ]
+   },
+   {
+    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
+    "who": "Claude 1, worker W2",
+    "state": "silent",
+    "since": "2026-12-30T15:31:48Z",
+    "alive": "2026-12-30T15:31:48Z",
+    "delivered": "2026-12-30T15:31:40Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ]
    }
   ],
   "built": [
@@ -1679,12 +1679,12 @@
     "why": "not readable"
    },
    {
-    "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
+    "job": "A part of the game",
     "who": "Claude 1, worker W1",
     "state": "checking",
     "tools": [
      "Test script",
-     "Build mode"
+     "Landlord"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1696,17 +1696,6 @@
     "tools": [
      "Game code",
      "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W1",
-    "state": "check",
-    "tools": [
-     "Test script",
-     "Landlord"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1774,6 +1763,17 @@
    {
     "job": "City engine: checks on the written plan, in seconds",
     "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: a ward is loaded from a list of things",
+    "who": "Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -1998,8 +1998,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T16:16:27Z",
-  "to_check": 1,
+  "at": "2026-12-30T16:19:32Z",
+  "to_check": 0,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2024,7 +2024,7 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 1 new job",
+    "job": null,
     "more": 0,
     "sign": "2026-12-30T13:53:24Z",
     "until": null,
@@ -2161,17 +2161,17 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
     "state": "checking",
-    "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T16:14:44Z",
+    "sign": "2026-12-30T16:17:53Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T16:14:44Z",
-    "engine": "Build mode",
+    "since": "2026-12-30T16:17:53Z",
+    "engine": null,
     "tools": [
      "Test script",
-     "Build mode"
+     "Landlord"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3276,9 +3276,36 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T16:16:27Z",
-  "newest": "2026-12-30T16:14:38Z",
+  "at": "2026-12-30T16:19:32Z",
+  "newest": "2026-12-30T16:17:48Z",
   "rows": [
+   {
+    "at": "2026-12-28T21:55:59Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 3 · lead",
+     "Claude 3 · lead 2"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-29T10:41:17Z"
+     },
+     {
+      "who": "Claude 3 · lead 2",
+      "at": "2026-12-30T14:28:25Z",
+      "read": "2026-12-28T22:53:02Z",
+      "sign": "2026-12-30T15:52:42Z"
+     }
+    ]
+   },
    {
     "at": "2026-12-28T22:53:02Z",
     "who": "Claude 3 · lead 2",
@@ -3306,7 +3333,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T13:09:33Z",
+      "at": null,
       "read": "2026-12-30T08:31:33Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3459,7 +3486,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T13:09:33Z",
+      "at": null,
       "read": "2026-12-30T09:16:36Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3479,7 +3506,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T13:09:33Z",
+      "at": null,
       "read": "2026-12-30T09:16:38Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3525,7 +3552,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T13:09:33Z",
+      "at": null,
       "read": "2026-12-30T09:29:24Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3545,7 +3572,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T13:09:33Z",
+      "at": null,
       "read": "2026-12-30T09:29:26Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3565,7 +3592,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T13:09:33Z",
+      "at": null,
       "read": "2026-12-30T09:29:29Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3624,7 +3651,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T13:09:33Z",
+      "at": null,
       "read": "2026-12-30T10:58:17Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3644,7 +3671,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T13:09:33Z",
+      "at": null,
       "read": "2026-12-30T10:49:40Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3664,7 +3691,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T13:09:33Z",
+      "at": null,
       "read": "2026-12-30T10:49:42Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3684,7 +3711,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T13:09:33Z",
+      "at": null,
       "read": "2026-12-30T10:59:20Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3704,35 +3731,11 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T13:09:33Z",
+      "at": null,
       "read": "2026-12-30T12:30:13Z",
       "sign": "2026-12-30T13:53:24Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-30T13:04:26Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "The 33 finished portraits of story people go into the game, and a…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T13:09:33Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
-    "answers": []
    },
    {
     "at": "2026-12-30T13:23:40Z",
@@ -4176,7 +4179,7 @@
       "who": "Claude 1 · W6",
       "at": "2026-12-30T16:14:38Z",
       "read": null,
-      "sign": "2026-12-30T16:14:44Z"
+      "sign": "2026-12-30T16:17:53Z"
      }
     ]
    },
@@ -4251,6 +4254,19 @@
     "kind": "back",
     "text": "Checked, sent back for fixes",
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T16:17:48Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Air conditioner, the pair",
     "answers": []
    }
   ]
