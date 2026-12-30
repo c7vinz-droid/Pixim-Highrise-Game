@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:33:30Z",
+ "updated": "2026-12-30T17:36:35Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T17:33:26Z",
+   "last_seen": "2026-12-30T17:36:32Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T17:32:50Z",
+   "last_seen": "2026-12-30T17:36:20Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T17:32:50Z"
+   "2026-12-30T17:36:20Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T17:33:29Z"
+   "2026-12-30T17:36:35Z"
   ]
  ],
  "by": "AUTO",
- "mark": "c9601e7f2143",
+ "mark": "346c6b88b185",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,18 +1576,18 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T17:33:29Z",
+  "at": "2026-12-30T17:36:35Z",
   "rows": [
    {
-    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
+    "job": "Shops fit the room and its windows",
     "who": "Claude 1, worker W1",
     "state": "building",
-    "since": "2026-12-30T17:16:48Z",
-    "alive": "2026-12-30T17:16:48Z",
-    "delivered": "2026-12-30T17:16:45Z",
+    "since": "2026-12-30T17:36:25Z",
+    "alive": "2026-12-30T17:36:25Z",
+    "delivered": "2026-12-30T17:36:22Z",
     "until": null,
     "tools": [
-     "Game code",
+     "Landlord",
      "Test script"
     ]
    },
@@ -1628,6 +1628,17 @@
    {
     "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
     "who": "Claude 1, worker W2",
+    "state": "check",
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
+    "who": "Claude 1, worker W1",
     "state": "check",
     "tools": [
      "Test script",
@@ -1713,16 +1724,6 @@
     "state": "passed",
     "tools": [
      "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "One list of faults for the whole game, green yellow red",
-    "who": "Claude 3, worker W3",
-    "state": "passed",
-    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -1944,8 +1945,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T17:33:29Z",
-  "to_check": 2,
+  "at": "2026-12-30T17:36:35Z",
+  "to_check": 3,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2009,16 +2010,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
     "state": "working",
-    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
+    "job": "Shops fit the room and its windows",
     "more": 0,
-    "sign": "2026-12-30T17:16:48Z",
+    "sign": "2026-12-30T17:36:25Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T17:16:48Z",
+    "since": "2026-12-30T17:36:25Z",
     "engine": null,
     "tools": [
-     "Game code",
+     "Landlord",
      "Test script"
     ],
     "tokens": null,
@@ -3219,9 +3220,36 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T17:33:30Z",
-  "newest": "2026-12-30T17:20:06Z",
+  "at": "2026-12-30T17:36:35Z",
+  "newest": "2026-12-30T17:36:20Z",
   "rows": [
+   {
+    "at": "2026-12-28T21:55:59Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 3 · lead",
+     "Claude 3 · lead 2"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-29T10:41:17Z"
+     },
+     {
+      "who": "Claude 3 · lead 2",
+      "at": null,
+      "read": "2026-12-28T22:53:02Z",
+      "sign": "2026-12-30T16:52:36Z"
+     }
+    ]
+   },
    {
     "at": "2026-12-28T22:53:02Z",
     "who": "Claude 3 · lead 2",
@@ -3687,19 +3715,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-30T13:54:25Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
-    "answers": []
-   },
-   {
     "at": "2026-12-30T13:57:21Z",
     "who": "Claude 1 · W6",
     "ai": "Claude 1",
@@ -3736,19 +3751,6 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Tenants seen coming and going, sizes, old saves",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T14:50:54Z",
-    "who": "Claude 2 · S",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "CHECK BEGUN",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
     "answers": []
    },
    {
@@ -3904,7 +3906,7 @@
       "who": "Claude 1 · W1",
       "at": "2026-12-30T16:13:24Z",
       "read": null,
-      "sign": "2026-12-30T17:16:48Z"
+      "sign": "2026-12-30T17:36:25Z"
      }
     ]
    },
@@ -4182,6 +4184,19 @@
     "kind": "pass",
     "text": "Checked and passed",
     "job": "The 33 finished portraits of story people go into the game, and a…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T17:36:20Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Writes about this job",
+    "job": "Capsule machine",
     "answers": []
    }
   ]
