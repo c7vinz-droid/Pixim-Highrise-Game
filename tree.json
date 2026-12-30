@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:44:11Z",
+ "updated": "2026-12-30T04:47:18Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T04:44:08Z",
+   "last_seen": "2026-12-30T04:47:15Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-30T04:26:08Z",
+   "last_seen": "2026-12-30T04:44:49Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T04:43:56Z"
+   "2026-12-30T04:44:49Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T04:44:11Z"
+   "2026-12-30T04:47:18Z"
   ]
  ],
  "by": "AUTO",
- "mark": "5fd29041cedc",
+ "mark": "b83bbf0dac12",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T04:44:11Z",
+  "at": "2026-12-30T04:47:18Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1583,75 +1583,14 @@
    {
     "job": "Bag, home, kitchen, fridge, cupboard, lessons, repairs, money, month, game menu, room and tenant in the new look",
     "who": "Claude 2, worker W1",
-    "state": "silent",
+    "state": "building",
     "since": "2026-12-29T23:18:46Z",
-    "alive": "2026-12-29T23:56:54Z",
-    "delivered": "2026-12-29T23:56:54Z",
+    "alive": "2026-12-30T04:34:58Z",
+    "delivered": "2026-12-30T04:34:58Z",
     "until": null,
     "tools": [
      "Test script",
      "Pictures"
-    ]
-   },
-   {
-    "job": "Tenants seen coming and going, sizes, old saves",
-    "who": "Claude 2, worker W10",
-    "state": "silent",
-    "since": "2026-12-29T23:44:53Z",
-    "alive": "2026-12-30T00:04:44Z",
-    "delivered": "2026-12-30T00:04:44Z",
-    "until": null,
-    "tools": [
-     "Landlord"
-    ]
-   },
-   {
-    "job": "Fair rent by quality, leaving, mood",
-    "who": "Claude 2, worker W2",
-    "state": "silent",
-    "since": "2026-12-29T23:44:49Z",
-    "alive": "2026-12-30T00:07:10Z",
-    "delivered": "2026-12-30T00:07:10Z",
-    "until": null,
-    "tools": [
-     "Landlord"
-    ]
-   },
-   {
-    "job": "All 148 people, every mood, cut again by the same script; no tint of the ground left, list of those it can't do, real MB, picture of five from the real game",
-    "who": "Claude 2, worker W5",
-    "state": "silent",
-    "since": "2026-12-29T23:24:55Z",
-    "alive": "2026-12-30T00:08:59Z",
-    "delivered": "2026-12-30T00:08:59Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "200 people a ward go to work, school, food, park, station and home on the flat plan; who can't arrive or goes far round marks a fault",
-    "who": "Claude 2, worker W6",
-    "state": "silent",
-    "since": "2026-12-29T23:44:58Z",
-    "alive": "2026-12-29T23:44:58Z",
-    "delivered": "2026-12-29T23:21:38Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
-    "who": "Claude 2, worker W9",
-    "state": "silent",
-    "since": "2026-12-29T23:24:47Z",
-    "alive": "2026-12-29T23:45:08Z",
-    "delivered": "2026-12-29T23:45:08Z",
-    "until": null,
-    "tools": [
-     "City engine"
     ]
    }
   ],
@@ -1997,7 +1936,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T04:44:11Z",
+  "at": "2026-12-30T04:47:18Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2208,7 +2147,7 @@
     "state": "waits",
     "job": "Every lot has a full address, number, street and ward, shown in the property details and on the map",
     "more": 2,
-    "sign": "2026-12-29T23:35:33Z",
+    "sign": "2026-12-30T04:44:49Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2229,7 +2168,7 @@
     "state": "working",
     "job": "Bag, home, kitchen, fridge, cupboard, lessons, repairs, money, month, game menu, room and tenant in the new look",
     "more": 0,
-    "sign": "2026-12-29T23:56:54Z",
+    "sign": "2026-12-30T04:34:58Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2247,40 +2186,43 @@
     "id": "CLAUDE-D1-W10",
     "account": "Claude 2",
     "who": "Claude 2, worker W10",
-    "state": "working",
-    "job": "Tenants seen coming and going, sizes, old saves",
+    "state": "finished",
+    "job": "Animals: swarms where one thinks, cats and dogs think for themselves",
     "more": 0,
-    "sign": "2026-12-30T00:04:44Z",
+    "sign": "2026-12-30T04:13:58Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-29T23:44:53Z",
-    "engine": null,
+    "since": null,
+    "engine": "Behavior engine",
     "tools": [
-     "Landlord"
+     "People engine",
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
     "id": "CLAUDE-D1-W2",
     "account": "Claude 2",
     "who": "Claude 2, worker W2",
-    "state": "working",
-    "job": "Fair rent by quality, leaving, mood",
+    "state": "finished",
+    "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
     "more": 0,
-    "sign": "2026-12-30T00:07:10Z",
+    "sign": "2026-12-30T04:13:40Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-29T23:44:49Z",
+    "since": null,
     "engine": null,
     "tools": [
-     "Landlord"
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2326,41 +2268,40 @@
     "id": "CLAUDE-D1-W5",
     "account": "Claude 2",
     "who": "Claude 2, worker W5",
-    "state": "working",
-    "job": "All 148 people, every mood, cut again by the same script; no tint of the ground left, list of those it can't do, real MB, picture of five from the real game",
+    "state": "finished",
+    "job": "Thin things stay thin from far away, by one rule for the whole kit: rods, rails, poles, wires, antennas never grow into a block, they stay thin or drop out first; laundry deck of gray wood with its door or window, clothes when it is dry; one near and one far picture",
     "more": 0,
-    "sign": "2026-12-30T00:08:59Z",
+    "sign": "2026-12-30T04:12:54Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-29T23:24:55Z",
-    "engine": null,
+    "since": null,
+    "engine": "City engine",
     "tools": [
-     "Test script",
-     "Game code"
+     "City engine",
+     "Game code",
+     "Test script"
     ],
-    "tokens": null,
-    "why": "not counted",
+    "tokens": 4595839,
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
     "id": "CLAUDE-D1-W6",
     "account": "Claude 2",
     "who": "Claude 2, worker W6",
-    "state": "working",
-    "job": "200 people a ward go to work, school, food, park, station and home on the flat plan; who can't arrive or goes far round marks a fault",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-29T23:44:58Z",
+    "sign": "2026-12-30T04:12:56Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-29T23:44:58Z",
-    "engine": "City engine",
-    "tools": [
-     "Test script"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not counted",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2409,20 +2350,22 @@
     "id": "CLAUDE-D1-W9",
     "account": "Claude 2",
     "who": "Claude 2, worker W9",
-    "state": "working",
-    "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
+    "state": "finished",
+    "job": "Edges of houses: fence, path to the door, bike spot, bins, by kind of house and who lives there",
     "more": 0,
     "sign": "2026-12-29T23:45:08Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-29T23:24:47Z",
+    "since": null,
     "engine": "City engine",
     "tools": [
-     "City engine"
+     "City engine",
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3112,9 +3055,62 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T04:44:11Z",
-  "newest": "2026-12-30T04:29:28Z",
+  "at": "2026-12-30T04:47:18Z",
+  "newest": "2026-12-30T04:44:49Z",
   "rows": [
+   {
+    "at": "2026-12-29T03:52:45Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T08:24:36Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 3 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-29T10:41:17Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-29T11:58:41Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 2 · lead",
+      "at": "2026-12-29T23:20:37Z",
+      "read": "2026-12-29T12:03:59Z",
+      "sign": "2026-12-30T04:29:28Z"
+     }
+    ]
+   },
    {
     "at": "2026-12-29T12:52:35Z",
     "who": "Claude 3 · lead 2",
@@ -3129,7 +3125,7 @@
     "answers": [
      {
       "who": "Claude 2 · lead",
-      "at": "2026-12-29T23:17:41Z",
+      "at": "2026-12-29T23:20:37Z",
       "read": "2026-12-29T13:30:45Z",
       "sign": "2026-12-30T04:29:28Z"
      }
@@ -3149,76 +3145,11 @@
     "answers": [
      {
       "who": "Claude 2 · lead",
-      "at": "2026-12-29T23:17:41Z",
+      "at": "2026-12-29T23:20:37Z",
       "read": "2026-12-29T13:30:47Z",
       "sign": "2026-12-30T04:29:28Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-29T23:17:41Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Lamps by kind of street",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T23:17:52Z",
-    "who": "Claude 2 · W8",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "The shared pieces of the new menus",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T23:17:58Z",
-    "who": "Claude 2 · W10",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Animals",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T23:18:05Z",
-    "who": "Claude 2 · W4",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Clean logo everywhere it is shown",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T23:18:09Z",
-    "who": "Claude 2 · W9",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Edges of houses",
-    "answers": []
    },
    {
     "at": "2026-12-29T23:18:13Z",
@@ -3916,6 +3847,32 @@
     "all": false,
     "kind": "news",
     "text": "A find in the pictures of SMALL-HOME",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T04:44:48Z",
+    "who": "Claude 2 · R",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "ADDRESS mended",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T04:44:49Z",
+    "who": "Claude 2 · R",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "ADDRESS mended",
     "job": null,
     "answers": []
    }
