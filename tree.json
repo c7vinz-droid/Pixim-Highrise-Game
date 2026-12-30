@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:04:05Z",
+ "updated": "2026-12-30T02:07:11Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T02:04:02Z",
+   "last_seen": "2026-12-30T02:07:08Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T13:37:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "One list of faults for the whole game, in red, yellow and green"
-  },
   {
    "time": "2026-12-27T13:38:00Z",
    "from": "owner",
@@ -1509,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T02:04:05Z"
+   "2026-12-30T02:07:11Z"
   ]
  ],
  "by": "AUTO",
- "mark": "4352b81ad47f",
+ "mark": "40dd092483ee",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T02:04:05Z",
+  "at": "2026-12-30T02:07:11Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
@@ -2035,7 +2027,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T02:04:05Z",
+  "at": "2026-12-30T02:07:11Z",
   "to_check": 3,
   "accounts": [
    {
@@ -3152,7 +3144,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T02:04:05Z",
+  "at": "2026-12-30T02:07:11Z",
   "newest": "2026-12-30T01:06:51Z",
   "rows": [
    {
