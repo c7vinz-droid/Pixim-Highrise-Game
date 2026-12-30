@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:03:27Z",
+ "updated": "2026-12-30T10:06:32Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T10:03:25Z",
+   "last_seen": "2026-12-30T10:06:30Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-30T09:57:44Z",
+   "last_seen": "2026-12-30T10:05:40Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T10:02:42Z"
+   "2026-12-30T10:05:40Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T10:03:27Z"
+   "2026-12-30T10:06:32Z"
   ]
  ],
  "by": "AUTO",
- "mark": "8bdce13902c1",
+ "mark": "ea1f4d2c1d8c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T10:03:27Z",
+  "at": "2026-12-30T10:06:32Z",
   "rows": [
    {
     "job": "Shops fit the room and its windows",
@@ -1987,7 +1987,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T10:03:27Z",
+  "at": "2026-12-30T10:06:32Z",
   "to_check": 3,
   "accounts": [
    {
@@ -3228,9 +3228,36 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T10:03:27Z",
+  "at": "2026-12-30T10:06:32Z",
   "newest": "2026-12-30T10:02:42Z",
   "rows": [
+   {
+    "at": "2026-12-28T20:59:04Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 3 · lead",
+     "Claude 3 · lead 2"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-29T10:41:17Z"
+     },
+     {
+      "who": "Claude 3 · lead 2",
+      "at": null,
+      "read": "2026-12-28T21:43:16Z",
+      "sign": "2026-12-30T09:52:51Z"
+     }
+    ]
+   },
    {
     "at": "2026-12-28T21:43:16Z",
     "who": "Claude 3 · lead 2",
@@ -3435,19 +3462,6 @@
     "kind": "pass",
     "text": "Checked and passed",
     "job": "Small homes 3x4 and 4x4",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T04:29:28Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A find in the pictures of SMALL-HOME",
-    "job": null,
     "answers": []
    },
    {
