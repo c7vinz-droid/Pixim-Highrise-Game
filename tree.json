@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:17:39Z",
+ "updated": "2026-12-30T11:20:44Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T11:17:36Z",
+   "last_seen": "2026-12-30T11:20:41Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T11:17:38Z"
+   "2026-12-30T11:20:44Z"
   ]
  ],
  "by": "AUTO",
- "mark": "0c15cd73b5f9",
+ "mark": "7663572e9257",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T11:17:38Z",
+  "at": "2026-12-30T11:20:44Z",
   "rows": [
    {
     "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
@@ -1988,7 +1988,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T11:17:38Z",
+  "at": "2026-12-30T11:20:44Z",
   "to_check": 3,
   "accounts": [
    {
@@ -3233,7 +3233,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T11:17:39Z",
+  "at": "2026-12-30T11:20:44Z",
   "newest": "2026-12-30T11:13:26Z",
   "rows": [
    {
