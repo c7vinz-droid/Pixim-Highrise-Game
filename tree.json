@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:32:31Z",
+ "updated": "2026-12-30T09:35:36Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T09:32:28Z",
+   "last_seen": "2026-12-30T09:35:33Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T09:32:31Z"
+   "2026-12-30T09:35:36Z"
   ]
  ],
  "by": "AUTO",
- "mark": "b5a2cc94ab73",
+ "mark": "c3c2e70c5e05",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T09:32:31Z",
+  "at": "2026-12-30T09:35:36Z",
   "rows": [
    {
     "job": "Tenants seen coming and going, sizes, old saves",
@@ -1572,16 +1572,16 @@
     ]
    },
    {
-    "job": "A part of the game",
+    "job": "Auto decorate reads the painted color zones of a room: sleep, sit, eat, cook, wash, and furnishes each zone by its size and the free path",
     "who": "Claude 1, worker W2",
     "state": "building",
-    "since": "2026-12-30T09:22:54Z",
-    "alive": "2026-12-30T09:23:54Z",
-    "delivered": null,
+    "since": "2026-12-30T09:32:52Z",
+    "alive": "2026-12-30T09:33:51Z",
+    "delivered": "2026-12-30T09:32:49Z",
     "until": null,
     "tools": [
-     "Interior engine",
-     "Test script"
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1638,6 +1638,17 @@
    }
   ],
   "built": [
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "check",
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
    {
     "job": "List of a ward: add and take plants and decoration, every entry is asked first",
     "who": "Claude 3, worker D, Claude 3, worker W1",
@@ -1747,17 +1758,6 @@
     "state": "passed",
     "tools": [
      "City engine"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Behavior engine, rest: rain, fireworks, noise from the calendar, everyone answers in their own way",
-    "who": "Claude 3, computer 2, worker 5",
-    "state": "passed",
-    "tools": [
-     "People engine",
-     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1978,8 +1978,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T09:32:31Z",
-  "to_check": 0,
+  "at": "2026-12-30T09:35:36Z",
+  "to_check": 1,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2063,17 +2063,17 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "working",
-    "job": "A part of the game",
+    "job": "Auto decorate reads the painted color zones of a room: sleep, sit, eat, cook, wash, and furnishes each zone by its size and the free path",
     "more": 0,
-    "sign": "2026-12-30T09:23:54Z",
+    "sign": "2026-12-30T09:33:51Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T09:22:54Z",
+    "since": "2026-12-30T09:32:52Z",
     "engine": "Interior engine",
     "tools": [
-     "Interior engine",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not counted",
@@ -3221,35 +3221,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T09:32:31Z",
-  "newest": "2026-12-30T09:29:33Z",
+  "at": "2026-12-30T09:35:36Z",
+  "newest": "2026-12-30T09:33:51Z",
   "rows": [
-   {
-    "at": "2026-12-29T23:41:12Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "City engine, 16 wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T23:44:49Z",
-    "who": "Claude 2 · W2",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Fair rent by quality, leaving, mood",
-    "answers": []
-   },
    {
     "at": "2026-12-29T23:44:53Z",
     "who": "Claude 2 · W10",
@@ -3645,10 +3619,10 @@
      "Claude 3 · lead 2",
      "Claude 1 · W1",
      "Claude 1 · W4",
-     "Claude 1 · W2",
      "Claude 1 · W5",
      "Claude 1 · W6",
-     "Claude 1 · W3"
+     "Claude 1 · W3",
+     "Claude 1 · W2"
     ],
     "all": true,
     "kind": "order",
@@ -3680,12 +3654,6 @@
       "sign": "2026-12-30T09:07:59Z"
      },
      {
-      "who": "Claude 1 · W2",
-      "at": "2026-12-30T09:05:06Z",
-      "read": null,
-      "sign": "2026-12-30T09:23:54Z"
-     },
-     {
       "who": "Claude 1 · W5",
       "at": "2026-12-30T09:22:15Z",
       "read": null,
@@ -3702,6 +3670,12 @@
       "at": "2026-12-30T09:04:46Z",
       "read": null,
       "sign": "2026-12-30T09:29:33Z"
+     },
+     {
+      "who": "Claude 1 · W2",
+      "at": "2026-12-30T09:05:06Z",
+      "read": null,
+      "sign": "2026-12-30T09:33:51Z"
      }
     ]
    },
@@ -3714,10 +3688,10 @@
      "Claude 3 · lead 2",
      "Claude 1 · W1",
      "Claude 1 · W4",
-     "Claude 1 · W2",
      "Claude 1 · W5",
      "Claude 1 · W6",
-     "Claude 1 · W3"
+     "Claude 1 · W3",
+     "Claude 1 · W2"
     ],
     "all": true,
     "kind": "order",
@@ -3749,12 +3723,6 @@
       "sign": "2026-12-30T09:07:59Z"
      },
      {
-      "who": "Claude 1 · W2",
-      "at": "2026-12-30T09:05:06Z",
-      "read": null,
-      "sign": "2026-12-30T09:23:54Z"
-     },
-     {
       "who": "Claude 1 · W5",
       "at": "2026-12-30T09:22:15Z",
       "read": null,
@@ -3771,6 +3739,12 @@
       "at": "2026-12-30T09:04:46Z",
       "read": null,
       "sign": "2026-12-30T09:29:33Z"
+     },
+     {
+      "who": "Claude 1 · W2",
+      "at": "2026-12-30T09:05:06Z",
+      "read": null,
+      "sign": "2026-12-30T09:33:51Z"
      }
     ]
    },
@@ -3796,10 +3770,10 @@
      "Claude 3 · lead 2",
      "Claude 1 · W1",
      "Claude 1 · W4",
-     "Claude 1 · W2",
      "Claude 1 · W5",
      "Claude 1 · W6",
-     "Claude 1 · W3"
+     "Claude 1 · W3",
+     "Claude 1 · W2"
     ],
     "all": true,
     "kind": "order",
@@ -3831,12 +3805,6 @@
       "sign": "2026-12-30T09:07:59Z"
      },
      {
-      "who": "Claude 1 · W2",
-      "at": "2026-12-30T09:05:06Z",
-      "read": null,
-      "sign": "2026-12-30T09:23:54Z"
-     },
-     {
       "who": "Claude 1 · W5",
       "at": "2026-12-30T09:22:15Z",
       "read": null,
@@ -3853,6 +3821,12 @@
       "at": "2026-12-30T09:04:46Z",
       "read": null,
       "sign": "2026-12-30T09:29:33Z"
+     },
+     {
+      "who": "Claude 1 · W2",
+      "at": "2026-12-30T09:05:06Z",
+      "read": null,
+      "sign": "2026-12-30T09:33:51Z"
      }
     ]
    },
@@ -3865,10 +3839,10 @@
      "Claude 3 · lead 2",
      "Claude 1 · W1",
      "Claude 1 · W4",
-     "Claude 1 · W2",
      "Claude 1 · W5",
      "Claude 1 · W6",
-     "Claude 1 · W3"
+     "Claude 1 · W3",
+     "Claude 1 · W2"
     ],
     "all": true,
     "kind": "order",
@@ -3900,12 +3874,6 @@
       "sign": "2026-12-30T09:07:59Z"
      },
      {
-      "who": "Claude 1 · W2",
-      "at": "2026-12-30T09:05:06Z",
-      "read": null,
-      "sign": "2026-12-30T09:23:54Z"
-     },
-     {
       "who": "Claude 1 · W5",
       "at": "2026-12-30T09:22:15Z",
       "read": null,
@@ -3922,6 +3890,12 @@
       "at": "2026-12-30T09:04:46Z",
       "read": null,
       "sign": "2026-12-30T09:29:33Z"
+     },
+     {
+      "who": "Claude 1 · W2",
+      "at": "2026-12-30T09:05:06Z",
+      "read": null,
+      "sign": "2026-12-30T09:33:51Z"
      }
     ]
    },
@@ -4295,6 +4269,32 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Scene engine of the stories",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T09:32:40Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Ready FOR CHECK",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T09:33:51Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "DECOR-ZONES plan",
+    "job": null,
     "answers": []
    }
   ]
