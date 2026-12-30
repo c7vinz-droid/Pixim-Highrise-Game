@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:05:25Z",
+ "updated": "2026-12-30T03:08:31Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T03:05:23Z",
+   "last_seen": "2026-12-30T03:08:28Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-30T02:11:25Z",
+   "last_seen": "2026-12-30T03:07:27Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -1493,7 +1493,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T03:04:39Z"
+   "2026-12-30T03:07:27Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T03:05:25Z"
+   "2026-12-30T03:08:30Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6b486620942d",
+ "mark": "ac7b1ceedf55",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T03:05:25Z",
+  "at": "2026-12-30T03:08:30Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
@@ -2027,7 +2027,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T03:05:25Z",
+  "at": "2026-12-30T03:08:30Z",
   "to_check": 3,
   "accounts": [
    {
@@ -3144,9 +3144,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T03:05:25Z",
+  "at": "2026-12-30T03:08:31Z",
   "newest": "2026-12-30T01:06:51Z",
   "rows": [
+   {
+    "at": "2026-12-29T16:25:26Z",
+    "who": "Claude 2 · W8",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "The shared pieces of the new menus",
+    "answers": []
+   },
    {
     "at": "2026-12-29T16:35:34Z",
     "who": "Claude 3 · lead 2",
@@ -3187,29 +3200,16 @@
     "answers": []
    },
    {
-    "at": "2026-12-29T19:12:57Z",
-    "who": "Claude 2 · W8",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T19:22:12Z",
+    "at": "2026-12-29T19:12:50Z",
     "who": "Claude 2 · W2",
     "ai": "Claude 2",
     "to": [
      "Head"
     ],
     "all": false,
-    "kind": "done",
-    "text": "Ready FOR CHECK",
-    "job": null,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Three save copies that are really opened again",
     "answers": []
    },
    {
