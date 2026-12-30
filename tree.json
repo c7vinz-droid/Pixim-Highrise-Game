@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:06:59Z",
+ "updated": "2026-12-30T21:10:06Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T21:06:57Z",
+   "last_seen": "2026-12-30T21:10:02Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T20:57:52Z",
+   "last_seen": "2026-12-30T21:09:03Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T20:57:52Z"
+   "2026-12-30T21:09:03Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T21:06:59Z"
+   "2026-12-30T21:10:05Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ec8ed11093e8",
+ "mark": "91ac56d3a185",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,14 +1576,14 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T21:06:59Z",
+  "at": "2026-12-30T21:10:05Z",
   "rows": [
    {
     "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
     "who": "Claude 1, worker W1",
     "state": "building",
     "since": "2026-12-30T20:58:06Z",
-    "alive": "2026-12-30T20:58:27Z",
+    "alive": "2026-12-30T21:09:11Z",
     "delivered": "2026-12-30T20:57:55Z",
     "until": null,
     "tools": [
@@ -1949,7 +1949,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T21:06:59Z",
+  "at": "2026-12-30T21:10:05Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2016,7 +2016,7 @@
     "state": "working",
     "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
     "more": 0,
-    "sign": "2026-12-30T20:58:27Z",
+    "sign": "2026-12-30T21:09:11Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3224,29 +3224,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T21:06:59Z",
-  "newest": "2026-12-30T20:59:49Z",
+  "at": "2026-12-30T21:10:06Z",
+  "newest": "2026-12-30T21:09:03Z",
   "rows": [
-   {
-    "at": "2026-12-29T01:16:20Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": null,
-      "read": "2026-12-30T08:31:33Z",
-      "sign": "2026-12-30T13:53:24Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-29T03:07:37Z",
     "who": "Claude 2 · lead",
@@ -3831,7 +3811,7 @@
       "who": "Claude 1 · W1",
       "at": "2026-12-30T16:13:24Z",
       "read": null,
-      "sign": "2026-12-30T20:58:27Z"
+      "sign": "2026-12-30T21:09:11Z"
      }
     ]
    },
@@ -4186,6 +4166,19 @@
     "all": false,
     "kind": "news",
     "text": "One job built. This note should have come before building, not after",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T21:09:03Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
     "job": null,
     "answers": []
    }
