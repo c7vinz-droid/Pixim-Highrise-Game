@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:10:15Z",
+ "updated": "2026-12-30T16:13:21Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T16:10:12Z",
+   "last_seen": "2026-12-30T16:13:18Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T15:37:01Z",
+   "last_seen": "2026-12-30T16:12:50Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T16:01:46Z"
+   "2026-12-30T16:12:50Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T16:10:15Z"
+   "2026-12-30T16:13:21Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ce87488d038e",
+ "mark": "f58a621cfd8b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,21 +1576,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T16:10:15Z",
+  "at": "2026-12-30T16:13:21Z",
   "rows": [
-   {
-    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
-    "who": "Claude 1, worker W1",
-    "state": "building",
-    "since": "2026-12-30T15:37:05Z",
-    "alive": "2026-12-30T16:07:23Z",
-    "delivered": "2026-12-30T15:37:02Z",
-    "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ]
-   },
    {
     "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
     "who": "Claude 1, worker W2",
@@ -1614,19 +1601,6 @@
     "until": null,
     "tools": [
      "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
-    "who": "Claude 2, lead",
-    "state": "checking",
-    "since": "2026-12-30T14:50:13Z",
-    "alive": "2026-12-30T14:50:18Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "Blender",
      "Test script"
     ]
    },
@@ -1690,28 +1664,6 @@
     "why": "not readable"
    },
    {
-    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
-    "who": "Claude 1, worker W2, Claude 1, worker W4",
-    "state": "checking",
-    "tools": [
-     "Blender",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Shops fit the room and its windows",
-    "who": "Claude 1, worker W1",
-    "state": "check",
-    "tools": [
-     "Landlord",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
     "who": "Claude 1, worker W1",
     "state": "check",
@@ -1729,6 +1681,17 @@
     "tools": [
      "Test script",
      "Landlord"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
+    "who": "Claude 1, worker W1",
+    "state": "check",
+    "tools": [
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1774,6 +1737,17 @@
    {
     "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
     "who": "Claude 3, worker C, Claude 3, worker W1",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
+    "who": "Head, Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -1998,7 +1972,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T16:10:15Z",
+  "at": "2026-12-30T16:13:21Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2062,21 +2036,21 @@
     "id": "CLAUDE-A1-W1",
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
-    "state": "working",
+    "state": "waits",
     "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
-    "more": 0,
-    "sign": "2026-12-30T16:07:23Z",
+    "more": 3,
+    "sign": "2026-12-30T16:13:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T15:37:05Z",
+    "since": null,
     "engine": null,
     "tools": [
      "Game code",
      "Test script"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2124,7 +2098,7 @@
     "who": "Claude 1, worker W4",
     "state": "waits",
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
-    "more": 1,
+    "more": 0,
     "sign": "2026-12-30T15:03:28Z",
     "until": null,
     "helpers": [],
@@ -2591,21 +2565,18 @@
     "id": "CLAUDE-D2",
     "account": "Claude 2",
     "who": "Claude 2, lead",
-    "state": "checking",
-    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-30T14:50:18Z",
+    "sign": "2026-12-30T16:12:59Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T14:50:13Z",
-    "engine": "City engine",
-    "tools": [
-     "Blender",
-     "Test script"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3277,62 +3248,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T16:10:15Z",
-  "newest": "2026-12-30T15:54:00Z",
+  "at": "2026-12-30T16:13:21Z",
+  "newest": "2026-12-30T16:12:49Z",
   "rows": [
-   {
-    "at": "2026-12-28T21:43:16Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Done that way now for 6D, 6I, 5B, 6A",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-28T21:55:59Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 3 · lead",
-     "Claude 3 · lead 2"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · lead",
-      "at": null,
-      "read": null,
-      "sign": "2026-12-29T10:41:17Z"
-     },
-     {
-      "who": "Claude 3 · lead 2",
-      "at": "2026-12-30T14:28:25Z",
-      "read": "2026-12-28T22:53:02Z",
-      "sign": "2026-12-30T15:52:42Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-28T22:53:02Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-29T01:16:20Z",
     "who": "Claude 3 · lead 2",
@@ -3347,7 +3265,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:15Z",
+      "at": "2026-12-30T12:59:24Z",
       "read": "2026-12-30T08:31:33Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3500,7 +3418,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:15Z",
+      "at": "2026-12-30T12:59:24Z",
       "read": "2026-12-30T09:16:36Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3520,7 +3438,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:15Z",
+      "at": "2026-12-30T12:59:24Z",
       "read": "2026-12-30T09:16:38Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3566,7 +3484,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:15Z",
+      "at": "2026-12-30T12:59:24Z",
       "read": "2026-12-30T09:29:24Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3586,7 +3504,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:15Z",
+      "at": "2026-12-30T12:59:24Z",
       "read": "2026-12-30T09:29:26Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3606,7 +3524,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:15Z",
+      "at": "2026-12-30T12:59:24Z",
       "read": "2026-12-30T09:29:29Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3665,7 +3583,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:15Z",
+      "at": "2026-12-30T12:59:24Z",
       "read": "2026-12-30T10:58:17Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3685,7 +3603,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:15Z",
+      "at": "2026-12-30T12:59:24Z",
       "read": "2026-12-30T10:49:40Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3705,7 +3623,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:15Z",
+      "at": "2026-12-30T12:59:24Z",
       "read": "2026-12-30T10:49:42Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3725,7 +3643,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:15Z",
+      "at": "2026-12-30T12:59:24Z",
       "read": "2026-12-30T10:59:20Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3745,22 +3663,11 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:15Z",
+      "at": "2026-12-30T12:59:24Z",
       "read": "2026-12-30T12:30:13Z",
       "sign": "2026-12-30T13:53:24Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-30T12:59:15Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
-    "answers": []
    },
    {
     "at": "2026-12-30T13:03:14Z",
@@ -3834,19 +3741,6 @@
     "kind": "back",
     "text": "Checked, sent back for fixes",
     "job": "Painted room zones usable by the player",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T13:38:58Z",
-    "who": "Claude 1 · W7",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Ready FOR CHECK",
-    "job": null,
     "answers": []
    },
    {
@@ -4213,6 +4107,120 @@
     "kind": "back",
     "text": "Checked, sent back for fixes",
     "job": "Living water",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T16:12:15Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head",
+     "Claude 1 · W1"
+    ],
+    "all": false,
+    "kind": "check",
+    "text": "NOT YET, 6",
+    "job": "Shops fit the room and its windows",
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
+     {
+      "who": "Claude 1 · W1",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-30T16:13:07Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-30T16:12:16Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head",
+     "Claude 1 · W6"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "NOT YET, 5",
+    "job": "New play screen",
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
+     {
+      "who": "Claude 1 · W6",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-30T16:12:17Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 2 · R"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "NAMES-FREE: NOT YET, 7",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 2 · R",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-30T16:12:18Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head",
+     "Claude 1 · W4"
+    ],
+    "all": false,
+    "kind": "check",
+    "text": "NOT YET, 7",
+    "job": "The parts of the bridge made in Blender by script",
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
+     {
+      "who": "Claude 1 · W4",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-30T16:12:49Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Writes about this job",
+    "job": "Capsule machine",
     "answers": []
    }
   ]
