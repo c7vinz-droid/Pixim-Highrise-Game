@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:25:05Z",
+ "updated": "2026-12-30T10:28:10Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T10:25:03Z",
+   "last_seen": "2026-12-30T10:28:08Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -32,7 +32,7 @@
    "account": "Claude 1",
    "name": "Claude 1, builder 2",
    "state": "working",
-   "last_seen": "2026-12-28T08:02:36Z",
+   "last_seen": "2026-12-29T23:48:27Z",
    "job": "Joined into the game: parts of the behavior engine",
    "branch": "",
    "helpers": null,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T10:02:42Z",
+   "last_seen": "2026-12-30T10:27:50Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T16:58:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "An agent on a useless job is stopped at once and gets a better one"
-  },
   {
    "time": "2026-12-27T17:16:00Z",
    "from": "owner",
@@ -1296,6 +1288,14 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Art 2: 3D workshop"
+  },
+  {
+   "time": "2026-12-30T10:27:50Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: parts of the mission engine"
   }
  ],
  "phases": [
@@ -1501,19 +1501,19 @@
   ],
   [
    "Gemini",
-   "2026-12-30T10:14:09Z"
+   "2026-12-30T10:27:50Z"
   ],
   [
    "Log",
-   "2026-12-30T10:25:01Z"
+   "2026-12-30T10:27:50Z"
   ],
   [
    "Working now",
-   "2026-12-30T10:25:05Z"
+   "2026-12-30T10:28:10Z"
   ]
  ],
  "by": "AUTO",
- "mark": "b25ea574aaa5",
+ "mark": "8750d30f7e91",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T10:25:05Z",
+  "at": "2026-12-30T10:28:10Z",
   "rows": [
    {
     "job": "Shops fit the room and its windows",
@@ -1606,18 +1606,6 @@
     ]
    },
    {
-    "job": "Mission engine, rest: the 36 side tasks and Chuo-Sky's missions as pieces; buy, build, wait, choose",
-    "who": "Claude 1, worker W4",
-    "state": "silent",
-    "since": "2026-12-30T09:38:37Z",
-    "alive": "2026-12-30T09:38:37Z",
-    "delivered": "2026-12-30T09:37:15Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
-   {
     "job": "A part of the game",
     "who": "Claude 1, worker W6",
     "state": "silent",
@@ -1649,6 +1637,16 @@
     "state": "check",
     "tools": [
      "Landlord",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Mission engine, rest: the 36 side tasks and Chuo-Sky's missions as pieces; buy, build, wait, choose",
+    "who": "Claude 1, worker W4, Claude 3, computer 2, worker 6",
+    "state": "check",
+    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -1702,17 +1700,6 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
-   },
-   {
-    "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
-    "who": "Claude 2, worker W2",
-    "state": "passed",
-    "tools": [
-     "Game code",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
    },
    {
     "job": "City engine, core: ends that fit, every road reached, green yellow red",
@@ -1974,8 +1961,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T10:25:05Z",
-  "to_check": 3,
+  "at": "2026-12-30T10:28:10Z",
+  "to_check": 4,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2000,9 +1987,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Checked and passed: one job",
+    "job": "Put into the game: 8 jobs",
     "more": 0,
-    "sign": "2026-12-30T10:06:52Z",
+    "sign": "2026-12-30T10:27:44Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2100,20 +2087,20 @@
     "id": "CLAUDE-A1-W4",
     "account": "Claude 1",
     "who": "Claude 1, worker W4",
-    "state": "working",
+    "state": "waits",
     "job": "Mission engine, rest: the 36 side tasks and Chuo-Sky's missions as pieces; buy, build, wait, choose",
-    "more": 0,
-    "sign": "2026-12-30T09:38:37Z",
+    "more": 1,
+    "sign": "2026-12-30T10:28:06Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T09:38:37Z",
+    "since": null,
     "engine": "Mission engine",
     "tools": [
      "Test script"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2685,18 +2672,20 @@
     "id": "CLAUDE-C1-B-6",
     "account": "Claude 3",
     "who": "Claude 3, computer 2, worker 6",
-    "state": "finished",
-    "job": "At the traffic light: how each kind of person waits and crosses (pattern wait_light), and a count that bikes, turning cars and people obey the lights of a whole ward",
+    "state": "waits",
+    "job": "Mission engine, rest: the 36 side tasks and Chuo-Sky's missions as pieces; buy, build, wait, choose",
     "more": 0,
     "sign": "2026-12-29T12:52:32Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "Behavior engine",
-    "tools": null,
+    "engine": "Mission engine",
+    "tools": [
+     "Test script"
+    ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3212,22 +3201,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T10:25:05Z",
-  "newest": "2026-12-30T10:20:27Z",
+  "at": "2026-12-30T10:28:10Z",
+  "newest": "2026-12-30T10:27:48Z",
   "rows": [
-   {
-    "at": "2026-12-28T21:43:16Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Done that way now for 6D, 6I, 5B, 6A",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-28T21:55:59Z",
     "who": "Head",
@@ -3284,7 +3260,7 @@
       "who": "Head",
       "at": "2026-12-30T08:31:08Z",
       "read": "2026-12-30T08:31:33Z",
-      "sign": "2026-12-30T10:06:52Z"
+      "sign": "2026-12-30T10:27:44Z"
      }
     ]
    },
@@ -3487,7 +3463,7 @@
       "who": "Head",
       "at": "2026-12-30T08:31:08Z",
       "read": null,
-      "sign": "2026-12-30T10:06:52Z"
+      "sign": "2026-12-30T10:27:44Z"
      }
     ]
    },
@@ -3507,7 +3483,7 @@
       "who": "Head",
       "at": "2026-12-30T08:31:08Z",
       "read": null,
-      "sign": "2026-12-30T10:06:52Z"
+      "sign": "2026-12-30T10:27:44Z"
      }
     ]
    },
@@ -3519,7 +3495,6 @@
      "Claude 3 · lead",
      "Claude 3 · lead 2",
      "Claude 1 · W1",
-     "Claude 1 · W4",
      "Claude 1 · W6",
      "Claude 1 · W3"
     ],
@@ -3545,12 +3520,6 @@
       "at": "2026-12-30T09:04:00Z",
       "read": null,
       "sign": "2026-12-30T10:02:45Z"
-     },
-     {
-      "who": "Claude 1 · W4",
-      "at": "2026-12-30T09:04:20Z",
-      "read": null,
-      "sign": "2026-12-30T09:38:37Z"
      },
      {
       "who": "Claude 1 · W6",
@@ -3574,7 +3543,6 @@
      "Claude 3 · lead",
      "Claude 3 · lead 2",
      "Claude 1 · W1",
-     "Claude 1 · W4",
      "Claude 1 · W6",
      "Claude 1 · W3"
     ],
@@ -3600,12 +3568,6 @@
       "at": "2026-12-30T09:04:00Z",
       "read": null,
       "sign": "2026-12-30T10:02:45Z"
-     },
-     {
-      "who": "Claude 1 · W4",
-      "at": "2026-12-30T09:04:20Z",
-      "read": null,
-      "sign": "2026-12-30T09:38:37Z"
      },
      {
       "who": "Claude 1 · W6",
@@ -3642,7 +3604,6 @@
      "Claude 3 · lead",
      "Claude 3 · lead 2",
      "Claude 1 · W1",
-     "Claude 1 · W4",
      "Claude 1 · W6",
      "Claude 1 · W3"
     ],
@@ -3668,12 +3629,6 @@
       "at": "2026-12-30T09:04:00Z",
       "read": null,
       "sign": "2026-12-30T10:02:45Z"
-     },
-     {
-      "who": "Claude 1 · W4",
-      "at": "2026-12-30T09:04:20Z",
-      "read": null,
-      "sign": "2026-12-30T09:38:37Z"
      },
      {
       "who": "Claude 1 · W6",
@@ -3697,7 +3652,6 @@
      "Claude 3 · lead",
      "Claude 3 · lead 2",
      "Claude 1 · W1",
-     "Claude 1 · W4",
      "Claude 1 · W6",
      "Claude 1 · W3"
     ],
@@ -3723,12 +3677,6 @@
       "at": "2026-12-30T09:04:00Z",
       "read": null,
       "sign": "2026-12-30T10:02:45Z"
-     },
-     {
-      "who": "Claude 1 · W4",
-      "at": "2026-12-30T09:04:20Z",
-      "read": null,
-      "sign": "2026-12-30T09:38:37Z"
      },
      {
       "who": "Claude 1 · W6",
@@ -3760,7 +3708,7 @@
       "who": "Head",
       "at": "2026-12-30T09:15:59Z",
       "read": "2026-12-30T09:16:36Z",
-      "sign": "2026-12-30T10:06:52Z"
+      "sign": "2026-12-30T10:27:44Z"
      }
     ]
    },
@@ -3806,7 +3754,7 @@
       "who": "Head",
       "at": "2026-12-30T09:15:59Z",
       "read": "2026-12-30T09:16:38Z",
-      "sign": "2026-12-30T10:06:52Z"
+      "sign": "2026-12-30T10:27:44Z"
      }
     ]
    },
@@ -3944,7 +3892,7 @@
       "who": "Head",
       "at": "2026-12-30T09:29:21Z",
       "read": "2026-12-30T09:29:24Z",
-      "sign": "2026-12-30T10:06:52Z"
+      "sign": "2026-12-30T10:27:44Z"
      }
     ]
    },
@@ -3964,7 +3912,7 @@
       "who": "Head",
       "at": "2026-12-30T09:29:21Z",
       "read": "2026-12-30T09:29:26Z",
-      "sign": "2026-12-30T10:06:52Z"
+      "sign": "2026-12-30T10:27:44Z"
      }
     ]
    },
@@ -3984,7 +3932,7 @@
       "who": "Head",
       "at": "2026-12-30T09:29:21Z",
       "read": "2026-12-30T09:29:29Z",
-      "sign": "2026-12-30T10:06:52Z"
+      "sign": "2026-12-30T10:27:44Z"
      }
     ]
    },
@@ -4267,9 +4215,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-30T10:27:44Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-30T10:27:44Z"
      }
     ]
    },
@@ -4284,6 +4232,19 @@
     "kind": "done",
     "text": "Ready FOR CHECK",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T10:27:48Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Mission engine, rest",
     "answers": []
    }
   ]
