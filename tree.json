@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:18:12Z",
+ "updated": "2026-12-30T17:21:18Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T17:18:09Z",
+   "last_seen": "2026-12-30T17:21:15Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-30T17:01:53Z",
+   "last_seen": "2026-12-30T17:19:35Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T17:16:41Z",
+   "last_seen": "2026-12-30T17:20:04Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T17:16:41Z"
+   "2026-12-30T17:20:04Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T17:18:12Z"
+   "2026-12-30T17:21:18Z"
   ]
  ],
  "by": "AUTO",
- "mark": "7b5e30b20908",
+ "mark": "a987a6219d37",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T17:18:12Z",
+  "at": "2026-12-30T17:21:18Z",
   "rows": [
    {
     "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
@@ -1592,16 +1592,15 @@
     ]
    },
    {
-    "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
+    "job": "A part of the game",
     "who": "Claude 1, worker W2",
     "state": "checking",
-    "since": "2026-12-30T17:10:48Z",
-    "alive": "2026-12-30T17:10:48Z",
-    "delivered": "2026-12-30T17:10:39Z",
+    "since": "2026-12-30T17:20:10Z",
+    "alive": "2026-12-30T17:20:10Z",
+    "delivered": "2026-12-30T17:20:06Z",
     "until": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ]
    },
    {
@@ -1641,12 +1640,11 @@
     "why": "not readable"
    },
    {
-    "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
+    "job": "A part of the game",
     "who": "Claude 1, worker W1",
     "state": "checking",
     "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1668,16 +1666,6 @@
     "tools": [
      "Test script",
      "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W1",
-    "state": "check",
-    "tools": [
-     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1745,6 +1733,17 @@
    {
     "job": "City engine: checks on the written plan, in seconds",
     "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: a ward is loaded from a list of things",
+    "who": "Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -1969,8 +1968,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T17:18:12Z",
-  "to_check": 3,
+  "at": "2026-12-30T17:21:18Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2055,17 +2054,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "checking",
-    "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T17:10:48Z",
+    "sign": "2026-12-30T17:20:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T17:10:48Z",
+    "since": "2026-12-30T17:20:10Z",
     "engine": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3243,29 +3241,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T17:18:12Z",
-  "newest": "2026-12-30T17:16:41Z",
+  "at": "2026-12-30T17:21:18Z",
+  "newest": "2026-12-30T17:20:06Z",
   "rows": [
-   {
-    "at": "2026-12-29T08:24:36Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Claude 3 · lead"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · lead",
-      "at": null,
-      "read": null,
-      "sign": "2026-12-29T10:41:17Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-29T11:58:41Z",
     "who": "Claude 3 · lead 2",
@@ -3729,16 +3707,16 @@
     "answers": []
    },
    {
-    "at": "2026-12-30T14:43:41Z",
+    "at": "2026-12-30T14:43:47Z",
     "who": "Claude 1 · W1",
     "ai": "Claude 1",
     "to": [
      "Head"
     ],
     "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": null,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Tenants seen coming and going, sizes, old saves",
     "answers": []
    },
    {
@@ -4185,6 +4163,19 @@
     "kind": "news",
     "text": "Writes about this job",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T17:20:06Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "The 33 finished portraits of story people go into the game, and a…",
     "answers": []
    }
   ]
