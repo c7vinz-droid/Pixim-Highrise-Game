@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:44:31Z",
+ "updated": "2026-12-30T12:47:37Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T12:44:29Z",
+   "last_seen": "2026-12-30T12:47:35Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T12:26:48Z",
+   "last_seen": "2026-12-30T12:46:28Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1520,7 +1520,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T12:35:56Z"
+   "2026-12-30T12:46:28Z"
   ],
   [
    "Log",
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T12:44:31Z"
+   "2026-12-30T12:47:37Z"
   ]
  ],
  "by": "AUTO",
- "mark": "76f442486385",
+ "mark": "3ad45e393ad6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,7 +1584,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T12:44:31Z",
+  "at": "2026-12-30T12:47:37Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1600,12 +1600,25 @@
     ]
    },
    {
-    "job": "The drawn pictures on the cards instead of street faces: 33 are finished, the ten new ones follow",
+    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
     "who": "Claude 1, worker W2",
     "state": "building",
-    "since": "2026-12-30T11:46:17Z",
-    "alive": "2026-12-30T12:14:51Z",
-    "delivered": "2026-12-30T11:46:02Z",
+    "since": "2026-12-30T12:44:56Z",
+    "alive": "2026-12-30T12:47:10Z",
+    "delivered": "2026-12-30T12:44:41Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
+    "who": "Claude 1, worker W3",
+    "state": "building",
+    "since": "2026-12-30T09:29:33Z",
+    "alive": "2026-12-30T12:19:42Z",
+    "delivered": "2026-12-30T12:19:42Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1617,8 +1630,8 @@
     "who": "Claude 1, worker W4",
     "state": "building",
     "since": "2026-12-30T12:12:32Z",
-    "alive": "2026-12-30T12:12:32Z",
-    "delivered": "2026-12-30T11:58:15Z",
+    "alive": "2026-12-30T12:14:03Z",
+    "delivered": "2026-12-30T12:14:03Z",
     "until": null,
     "tools": [
      "Blender",
@@ -1626,16 +1639,15 @@
     ]
    },
    {
-    "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
-    "who": "Claude 1, worker W3",
-    "state": "silent",
-    "since": "2026-12-30T09:29:33Z",
-    "alive": "2026-12-30T11:56:57Z",
-    "delivered": "2026-12-30T11:56:57Z",
+    "job": "A part of the game",
+    "who": "Claude 1, worker W6",
+    "state": "building",
+    "since": "2026-12-30T12:45:07Z",
+    "alive": "2026-12-30T12:45:07Z",
+    "delivered": "2026-12-30T10:38:58Z",
     "until": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ]
    }
   ],
@@ -1696,6 +1708,17 @@
     "why": "not readable"
    },
    {
+    "job": "The drawn pictures on the cards instead of street faces: 33 are finished, the ten new ones follow",
+    "who": "Claude 1, worker W2",
+    "state": "check",
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "List of a ward: add and take plants and decoration, every entry is asked first",
     "who": "Claude 3, worker D, Claude 3, worker W1",
     "state": "passed",
@@ -1747,17 +1770,6 @@
    {
     "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
     "who": "Head, Claude 3, worker C",
-    "state": "passed",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "City engine: checks on the written plan, in seconds",
-    "who": "Claude 3, worker W3",
     "state": "passed",
     "tools": [
      "City engine",
@@ -1982,8 +1994,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T12:44:31Z",
-  "to_check": 5,
+  "at": "2026-12-30T12:47:37Z",
+  "to_check": 6,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2010,7 +2022,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-30T12:41:15Z",
+    "sign": "2026-12-30T12:46:12Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2068,14 +2080,14 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "working",
-    "job": "The drawn pictures on the cards instead of street faces: 33 are finished, the ten new ones follow",
+    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
     "more": 0,
-    "sign": "2026-12-30T12:14:51Z",
+    "sign": "2026-12-30T12:47:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T11:46:17Z",
-    "engine": null,
+    "since": "2026-12-30T12:44:56Z",
+    "engine": "Interior engine",
     "tools": [
      "Test script",
      "Game code"
@@ -2091,7 +2103,7 @@
     "state": "working",
     "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
     "more": 0,
-    "sign": "2026-12-30T11:56:57Z",
+    "sign": "2026-12-30T12:19:42Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2112,7 +2124,7 @@
     "state": "working",
     "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
     "more": 0,
-    "sign": "2026-12-30T12:12:32Z",
+    "sign": "2026-12-30T12:14:03Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2151,18 +2163,20 @@
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T11:32:38Z",
+    "sign": "2026-12-30T12:45:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-30T12:45:07Z",
     "engine": null,
-    "tools": null,
+    "tools": [
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3224,49 +3238,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T12:44:31Z",
-  "newest": "2026-12-30T12:41:12Z",
+  "at": "2026-12-30T12:47:37Z",
+  "newest": "2026-12-30T12:44:56Z",
   "rows": [
-   {
-    "at": "2026-12-29T12:52:35Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Claude 2 · lead"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Floors, lots, borders, ramps are right. One yes or no from you",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 2 · lead",
-      "at": "2026-12-30T12:12:22Z",
-      "read": "2026-12-29T13:30:45Z",
-      "sign": "2026-12-30T12:16:40Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-29T13:26:41Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Claude 2 · lead"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 2 · lead",
-      "at": "2026-12-30T12:12:22Z",
-      "read": "2026-12-29T13:30:47Z",
-      "sign": "2026-12-30T12:16:40Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-30T08:31:33Z",
     "who": "Head",
@@ -3296,7 +3270,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:16:36Z",
-      "sign": "2026-12-30T12:41:15Z"
+      "sign": "2026-12-30T12:46:12Z"
      }
     ]
    },
@@ -3316,7 +3290,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:16:38Z",
-      "sign": "2026-12-30T12:41:15Z"
+      "sign": "2026-12-30T12:46:12Z"
      }
     ]
    },
@@ -3362,7 +3336,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:29:24Z",
-      "sign": "2026-12-30T12:41:15Z"
+      "sign": "2026-12-30T12:46:12Z"
      }
     ]
    },
@@ -3382,7 +3356,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:29:26Z",
-      "sign": "2026-12-30T12:41:15Z"
+      "sign": "2026-12-30T12:46:12Z"
      }
     ]
    },
@@ -3402,7 +3376,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:29:29Z",
-      "sign": "2026-12-30T12:41:15Z"
+      "sign": "2026-12-30T12:46:12Z"
      }
     ]
    },
@@ -3461,7 +3435,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:58:17Z",
-      "sign": "2026-12-30T12:41:15Z"
+      "sign": "2026-12-30T12:46:12Z"
      }
     ]
    },
@@ -3507,7 +3481,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:40Z",
-      "sign": "2026-12-30T12:41:15Z"
+      "sign": "2026-12-30T12:46:12Z"
      }
     ]
    },
@@ -3540,7 +3514,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:42Z",
-      "sign": "2026-12-30T12:41:15Z"
+      "sign": "2026-12-30T12:46:12Z"
      }
     ]
    },
@@ -3586,7 +3560,7 @@
       "who": "Head",
       "at": "2026-12-30T10:58:09Z",
       "read": "2026-12-30T10:59:20Z",
-      "sign": "2026-12-30T12:41:15Z"
+      "sign": "2026-12-30T12:46:12Z"
      }
     ]
    },
@@ -3685,9 +3659,10 @@
      "Claude 3 · lead",
      "Claude 3 · lead 2",
      "Claude 1 · W3",
-     "Claude 1 · W4",
      "Claude 1 · W2",
-     "Claude 1 · W1"
+     "Claude 1 · W4",
+     "Claude 1 · W1",
+     "Claude 1 · W6"
     ],
     "all": true,
     "kind": "order",
@@ -3710,25 +3685,31 @@
       "who": "Claude 1 · W3",
       "at": null,
       "read": null,
-      "sign": "2026-12-30T11:56:57Z"
-     },
-     {
-      "who": "Claude 1 · W4",
-      "at": "2026-12-30T11:48:40Z",
-      "read": null,
-      "sign": "2026-12-30T12:12:32Z"
+      "sign": "2026-12-30T12:19:42Z"
      },
      {
       "who": "Claude 1 · W2",
       "at": "2026-12-30T11:39:21Z",
       "read": null,
-      "sign": "2026-12-30T12:14:51Z"
+      "sign": "2026-12-30T12:47:10Z"
+     },
+     {
+      "who": "Claude 1 · W4",
+      "at": "2026-12-30T11:48:40Z",
+      "read": null,
+      "sign": "2026-12-30T12:14:03Z"
      },
      {
       "who": "Claude 1 · W1",
       "at": "2026-12-30T11:45:06Z",
       "read": null,
       "sign": "2026-12-30T12:24:44Z"
+     },
+     {
+      "who": "Claude 1 · W6",
+      "at": "2026-12-30T12:45:07Z",
+      "read": null,
+      "sign": "2026-12-30T12:45:07Z"
      }
     ]
    },
@@ -4057,7 +4038,7 @@
       "who": "Head",
       "at": "2026-12-30T12:21:47Z",
       "read": null,
-      "sign": "2026-12-30T12:41:15Z"
+      "sign": "2026-12-30T12:46:12Z"
      }
     ]
    },
@@ -4077,7 +4058,7 @@
       "who": "Head",
       "at": "2026-12-30T12:21:47Z",
       "read": null,
-      "sign": "2026-12-30T12:41:15Z"
+      "sign": "2026-12-30T12:46:12Z"
      }
     ]
    },
@@ -4110,7 +4091,7 @@
       "who": "Head",
       "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T12:30:13Z",
-      "sign": "2026-12-30T12:41:15Z"
+      "sign": "2026-12-30T12:46:12Z"
      }
     ]
    },
@@ -4123,6 +4104,32 @@
     "kind": "news",
     "text": "1 new job is on the board",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T12:44:41Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "The drawn pictures on the cards instead of street faces",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T12:44:56Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Painted room zones usable by the player",
     "answers": []
    }
   ]
