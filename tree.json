@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:04:40Z",
+ "updated": "2026-12-30T09:07:45Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T09:04:37Z",
+   "last_seen": "2026-12-30T09:07:42Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-30T08:44:00Z",
+   "last_seen": "2026-12-30T09:07:28Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T05:17:52Z",
+   "last_seen": "2026-12-30T09:05:55Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1493,7 +1493,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T09:00:56Z"
+   "2026-12-30T09:07:28Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T09:04:40Z"
+   "2026-12-30T09:07:45Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6078c5640671",
+ "mark": "fba08e75ea53",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,27 +1557,26 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T09:04:40Z",
+  "at": "2026-12-30T09:07:45Z",
   "rows": [
    {
-    "job": "Game map: one file of the whole city by script: roads with class and name, highways, parks, water, stations, shops with name and kind, bus, subway and train lines",
+    "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
     "who": "Claude 1, worker W1",
     "state": "checking",
-    "since": "2026-12-30T09:04:28Z",
-    "alive": "2026-12-30T09:04:28Z",
+    "since": "2026-12-30T09:05:09Z",
+    "alive": "2026-12-30T09:05:09Z",
     "delivered": null,
     "until": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ]
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
+    "job": "Game map: one file of the whole city by script: roads with class and name, highways, parks, water, stations, shops with name and kind, bus, subway and train lines",
+    "who": "Claude 1, worker W6",
     "state": "checking",
-    "since": "2026-12-30T09:04:20Z",
-    "alive": "2026-12-30T09:04:20Z",
+    "since": "2026-12-30T09:04:58Z",
+    "alive": "2026-12-30T09:04:58Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1588,6 +1587,16 @@
   ],
   "built": [
    {
+    "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
+    "who": "Claude 3, computer 2, worker 8",
+    "state": "checking",
+    "tools": [
+     "Test script"
+    ],
+    "tokens": 2003917,
+    "why": null
+   },
+   {
     "job": "Game map: one file of the whole city by script: roads with class and name, highways, parks, water, stations, shops with name and kind, bus, subway and train lines",
     "who": "Claude 2, worker R",
     "state": "checking",
@@ -1600,27 +1609,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 2, worker R",
-    "state": "checking",
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
-    "who": "Claude 3, computer 2, worker 8",
-    "state": "check",
-    "tools": [
-     "Test script"
-    ],
-    "tokens": 2003917,
-    "why": null
-   },
-   {
-    "job": "Every lot has a full address, number, street and ward, shown in the property details and on the map",
     "who": "Claude 2, worker R",
     "state": "check",
     "tools": [
@@ -1704,6 +1692,17 @@
    {
     "job": "City engine: checks on the written plan, in seconds",
     "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: a ward is loaded from a list of things",
+    "who": "Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -1928,8 +1927,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T09:04:40Z",
-  "to_check": 2,
+  "at": "2026-12-30T09:07:45Z",
+  "to_check": 1,
   "accounts": [
    {
     "name": "Claude 1",
@@ -1993,34 +1992,87 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
     "state": "checking",
-    "job": "Game map: one file of the whole city by script: roads with class and name, highways, parks, water, stations, shops with name and kind, bus, subway and train lines",
+    "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
     "more": 0,
-    "sign": "2026-12-30T09:04:28Z",
+    "sign": "2026-12-30T09:05:09Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T09:04:28Z",
+    "since": "2026-12-30T09:05:09Z",
     "engine": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ],
+    "tokens": 2003917,
+    "why": null,
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-W2",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W2",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2026-12-30T09:05:31Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-W3",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W3",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2026-12-30T09:05:52Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
     "id": "CLAUDE-A1-W4",
     "account": "Claude 1",
     "who": "Claude 1, worker W4",
-    "state": "checking",
-    "job": "A part of the game",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-30T09:04:20Z",
+    "sign": "2026-12-30T09:05:02Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T09:04:20Z",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null,
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-W6",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W6",
+    "state": "checking",
+    "job": "Game map: one file of the whole city by script: roads with class and name, highways, parks, water, stations, shops with name and kind, bus, subway and train lines",
+    "more": 0,
+    "sign": "2026-12-30T09:04:58Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-30T09:04:58Z",
     "engine": null,
     "tools": [
      "Test script",
@@ -2179,8 +2231,8 @@
     "account": "Claude 2",
     "who": "Claude 2, worker R",
     "state": "waits",
-    "job": "Every lot has a full address, number, street and ward, shown in the property details and on the map",
-    "more": 2,
+    "job": "A part of the game",
+    "more": 1,
     "sign": "2026-12-30T04:44:49Z",
     "until": null,
     "helpers": [],
@@ -3087,9 +3139,69 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T09:04:40Z",
-  "newest": "2026-12-30T09:04:25Z",
+  "at": "2026-12-30T09:07:45Z",
+  "newest": "2026-12-30T09:05:12Z",
   "rows": [
+   {
+    "at": "2026-12-29T03:07:37Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 3 · lead",
+     "Claude 3 · lead 2"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Claude 2 · lead is temporary director and head since 03:07Z",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-29T10:41:17Z"
+     },
+     {
+      "who": "Claude 3 · lead 2",
+      "at": "2026-12-30T04:16:03Z",
+      "read": "2026-12-29T03:52:45Z",
+      "sign": "2026-12-30T08:52:46Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-29T03:52:45Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T08:24:36Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 3 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-29T10:41:17Z"
+     }
+    ]
+   },
    {
     "at": "2026-12-29T11:58:41Z",
     "who": "Claude 3 · lead 2",
@@ -3104,7 +3216,7 @@
     "answers": [
      {
       "who": "Claude 2 · lead",
-      "at": "2026-12-29T23:23:45Z",
+      "at": "2026-12-29T23:24:11Z",
       "read": "2026-12-29T12:03:59Z",
       "sign": "2026-12-30T05:17:52Z"
      }
@@ -3124,7 +3236,7 @@
     "answers": [
      {
       "who": "Claude 2 · lead",
-      "at": "2026-12-29T23:23:45Z",
+      "at": "2026-12-29T23:24:11Z",
       "read": "2026-12-29T13:30:45Z",
       "sign": "2026-12-30T05:17:52Z"
      }
@@ -3144,63 +3256,11 @@
     "answers": [
      {
       "who": "Claude 2 · lead",
-      "at": "2026-12-29T23:23:45Z",
+      "at": "2026-12-29T23:24:11Z",
       "read": "2026-12-29T13:30:47Z",
       "sign": "2026-12-30T05:17:52Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-29T23:23:45Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Animals",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T23:23:51Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Filter Commerce with Shop, Food, Hotel in Build and Furnish",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T23:23:58Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Edges of houses",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T23:24:04Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Clean logo everywhere it is shown",
-    "answers": []
    },
    {
     "at": "2026-12-29T23:24:11Z",
@@ -3975,6 +4035,19 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-30T09:05:12Z",
+    "who": "Claude 1 · W3",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Check of ADDRESS",
+    "job": null,
+    "answers": []
    }
   ]
  }
