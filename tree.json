@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:29:01Z",
+ "updated": "2026-12-30T12:32:07Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T12:28:58Z",
+   "last_seen": "2026-12-30T12:32:04Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-30T12:19:15Z",
+   "last_seen": "2026-12-30T12:29:51Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -184,7 +184,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 2",
    "state": "working",
-   "last_seen": "2026-12-30T12:10:32Z",
+   "last_seen": "2026-12-30T12:29:53Z",
    "job": "Rests until Monday 21:15, week used up. Then: Cherry tree with ragged petal edges goes on",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T17:35:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "All three engines finished by Monday at 7 in the morning"
-  },
   {
    "time": "2026-12-27T21:02:27Z",
    "from": "SENIOR-DEV-2",
@@ -1304,6 +1296,14 @@
    "kind": "done",
    "issue": 7,
    "text": "Built, waits for a check: parts of the city engine"
+  },
+  {
+   "time": "2026-12-30T12:29:27Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: parts of the city engine"
   }
  ],
  "phases": [
@@ -1520,19 +1520,19 @@
   ],
   [
    "Gemini",
-   "2026-12-30T12:28:14Z"
+   "2026-12-30T12:29:53Z"
   ],
   [
    "Log",
-   "2026-12-30T12:12:27Z"
+   "2026-12-30T12:29:27Z"
   ],
   [
    "Working now",
-   "2026-12-30T12:29:00Z"
+   "2026-12-30T12:32:07Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e940352a5b08",
+ "mark": "27265c70f3ba",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,7 +1584,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T12:29:00Z",
+  "at": "2026-12-30T12:32:07Z",
   "rows": [
    {
     "job": "S and A cards get better numbers by one ladder, every rank beats the one below; number and line both count; days of the plan measured",
@@ -1982,7 +1982,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T12:29:00Z",
+  "at": "2026-12-30T12:32:07Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2010,7 +2010,7 @@
     "state": "working",
     "job": "Gave out 2 new jobs",
     "more": 0,
-    "sign": "2026-12-30T12:27:07Z",
+    "sign": "2026-12-30T12:30:15Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3224,9 +3224,49 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T12:29:01Z",
+  "at": "2026-12-30T12:32:07Z",
   "newest": "2026-12-30T12:24:44Z",
   "rows": [
+   {
+    "at": "2026-12-30T09:04:25Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": "2026-12-30T10:06:52Z",
+      "read": "2026-12-30T09:16:36Z",
+      "sign": "2026-12-30T12:30:15Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-30T09:08:57Z",
+    "who": "Claude 1 · W3",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": "2026-12-30T10:06:52Z",
+      "read": "2026-12-30T09:16:38Z",
+      "sign": "2026-12-30T12:30:15Z"
+     }
+    ]
+   },
    {
     "at": "2026-12-30T09:16:36Z",
     "who": "Head",
@@ -3267,9 +3307,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T09:58:07Z",
+      "at": "2026-12-30T10:06:52Z",
       "read": "2026-12-30T09:29:24Z",
-      "sign": "2026-12-30T12:27:07Z"
+      "sign": "2026-12-30T12:30:15Z"
      }
     ]
    },
@@ -3287,9 +3327,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T09:58:07Z",
+      "at": "2026-12-30T10:06:52Z",
       "read": "2026-12-30T09:29:26Z",
-      "sign": "2026-12-30T12:27:07Z"
+      "sign": "2026-12-30T12:30:15Z"
      }
     ]
    },
@@ -3307,9 +3347,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T09:58:07Z",
+      "at": "2026-12-30T10:06:52Z",
       "read": "2026-12-30T09:29:29Z",
-      "sign": "2026-12-30T12:27:07Z"
+      "sign": "2026-12-30T12:30:15Z"
      }
     ]
    },
@@ -3349,30 +3389,6 @@
     "all": false,
     "kind": "news",
     "text": "Done, see the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T09:57:52Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Tenants seen coming and going, sizes, old saves",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T09:58:07Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "CHAT 2: a fault in the city plan that comes first",
     "job": null,
     "answers": []
    },
@@ -3429,7 +3445,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:58:17Z",
-      "sign": "2026-12-30T12:27:07Z"
+      "sign": "2026-12-30T12:30:15Z"
      }
     ]
    },
@@ -3475,7 +3491,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:40Z",
-      "sign": "2026-12-30T12:27:07Z"
+      "sign": "2026-12-30T12:30:15Z"
      }
     ]
    },
@@ -3508,7 +3524,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:42Z",
-      "sign": "2026-12-30T12:27:07Z"
+      "sign": "2026-12-30T12:30:15Z"
      }
     ]
    },
@@ -3554,7 +3570,7 @@
       "who": "Head",
       "at": "2026-12-30T10:58:09Z",
       "read": "2026-12-30T10:59:20Z",
-      "sign": "2026-12-30T12:27:07Z"
+      "sign": "2026-12-30T12:30:15Z"
      }
     ]
    },
@@ -4025,7 +4041,7 @@
       "who": "Head",
       "at": "2026-12-30T12:21:47Z",
       "read": null,
-      "sign": "2026-12-30T12:27:07Z"
+      "sign": "2026-12-30T12:30:15Z"
      }
     ]
    },
@@ -4045,7 +4061,7 @@
       "who": "Head",
       "at": "2026-12-30T12:21:47Z",
       "read": null,
-      "sign": "2026-12-30T12:27:07Z"
+      "sign": "2026-12-30T12:30:15Z"
      }
     ]
    },
@@ -4076,9 +4092,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
-      "read": null,
-      "sign": "2026-12-30T12:27:07Z"
+      "at": "2026-12-30T12:30:11Z",
+      "read": "2026-12-30T12:30:13Z",
+      "sign": "2026-12-30T12:30:15Z"
      }
     ]
    },
