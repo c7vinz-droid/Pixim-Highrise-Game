@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:55:08Z",
+ "updated": "2026-12-30T18:10:21Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T17:55:05Z",
+   "last_seen": "2026-12-30T18:10:18Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-30T17:39:38Z",
+ "counted": "2026-12-30T18:10:16Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T17:55:08Z"
+   "2026-12-30T18:10:21Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a26356a7ff98",
+ "mark": "b6ffa8d2914c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T17:55:08Z",
+  "at": "2026-12-30T18:10:21Z",
   "rows": [
    {
     "job": "Shops fit the room and its windows",
@@ -1947,7 +1947,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T17:55:08Z",
+  "at": "2026-12-30T18:10:21Z",
   "to_check": 2,
   "accounts": [
    {
@@ -3225,7 +3225,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T17:55:08Z",
+  "at": "2026-12-30T18:10:21Z",
   "newest": "2026-12-30T17:51:47Z",
   "rows": [
    {
