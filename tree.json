@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:37:59Z",
+ "updated": "2026-12-30T16:41:05Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T16:37:55Z",
+   "last_seen": "2026-12-30T16:41:01Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T16:37:59Z"
+   "2026-12-30T16:41:04Z"
   ]
  ],
  "by": "AUTO",
- "mark": "4755d554e4de",
+ "mark": "6674843f35de",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T16:37:59Z",
+  "at": "2026-12-30T16:41:04Z",
   "rows": [
    {
     "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
@@ -1597,23 +1597,10 @@
     "state": "building",
     "since": "2026-12-30T16:28:59Z",
     "alive": "2026-12-30T16:31:22Z",
-    "delivered": "2026-12-30T16:28:54Z",
+    "delivered": "2026-12-30T16:31:01Z",
     "until": null,
     "tools": [
      "People engine"
-    ]
-   },
-   {
-    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
-    "who": "Claude 2, lead",
-    "state": "checking",
-    "since": "2026-12-30T16:13:35Z",
-    "alive": "2026-12-30T16:37:54Z",
-    "delivered": "2026-12-30T16:12:59Z",
-    "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
     ]
    },
    {
@@ -1660,17 +1647,6 @@
     "state": "checking",
     "tools": [
      "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
-    "who": "Claude 1, worker W1",
-    "state": "checking",
-    "tools": [
-     "Game code",
-     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1762,6 +1738,16 @@
     "state": "passed",
     "tools": [
      "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "One list of faults for the whole game, green yellow red",
+    "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -1983,7 +1969,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T16:37:59Z",
+  "at": "2026-12-30T16:41:04Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2574,21 +2560,18 @@
     "id": "CLAUDE-D2",
     "account": "Claude 2",
     "who": "Claude 2, lead",
-    "state": "checking",
-    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-30T16:37:54Z",
+    "sign": "2026-12-30T16:37:56Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T16:13:35Z",
+    "since": null,
     "engine": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3259,7 +3242,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T16:37:59Z",
+  "at": "2026-12-30T16:41:05Z",
   "newest": "2026-12-30T16:37:54Z",
   "rows": [
    {
