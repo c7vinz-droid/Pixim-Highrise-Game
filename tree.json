@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:19:28Z",
+ "updated": "2026-12-30T04:22:34Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T04:19:25Z",
+   "last_seen": "2026-12-30T04:22:31Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -184,7 +184,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 2",
    "state": "working",
-   "last_seen": "2026-12-30T04:18:26Z",
+   "last_seen": "2026-12-30T04:20:47Z",
    "job": "Rests until Monday 21:15, week used up. Then: Cherry tree with ragged petal edges goes on",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T04:18:26Z"
+   "2026-12-30T04:20:47Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T04:19:28Z"
+   "2026-12-30T04:22:34Z"
   ]
  ],
  "by": "AUTO",
- "mark": "0c31a6a35146",
+ "mark": "a29fc5a77a52",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T04:19:28Z",
+  "at": "2026-12-30T04:22:34Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1997,7 +1997,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T04:19:28Z",
+  "at": "2026-12-30T04:22:34Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2172,7 +2172,7 @@
     "state": "working",
     "job": "Claude 2 stands in as head",
     "more": 0,
-    "sign": "2026-12-30T04:16:55Z",
+    "sign": "2026-12-30T04:20:47Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2190,7 +2190,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-30T04:16:55Z",
+    "sign": "2026-12-30T04:20:47Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3112,42 +3112,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T04:19:28Z",
-  "newest": "2026-12-30T04:19:16Z",
+  "at": "2026-12-30T04:22:34Z",
+  "newest": "2026-12-30T04:20:47Z",
   "rows": [
-   {
-    "at": "2026-12-29T03:52:45Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Claude 2 · lead"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T08:24:36Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Claude 3 · lead"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · lead",
-      "at": null,
-      "read": null,
-      "sign": "2026-12-29T10:41:17Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-29T11:58:41Z",
     "who": "Claude 3 · lead 2",
@@ -3164,7 +3131,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T23:17:41Z",
       "read": "2026-12-29T12:03:59Z",
-      "sign": "2026-12-30T04:16:55Z"
+      "sign": "2026-12-30T04:20:47Z"
      }
     ]
    },
@@ -3184,7 +3151,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T23:17:41Z",
       "read": "2026-12-29T13:30:45Z",
-      "sign": "2026-12-30T04:16:55Z"
+      "sign": "2026-12-30T04:20:47Z"
      }
     ]
    },
@@ -3204,7 +3171,7 @@
       "who": "Claude 2 · lead",
       "at": "2026-12-29T23:17:41Z",
       "read": "2026-12-29T13:30:47Z",
-      "sign": "2026-12-30T04:16:55Z"
+      "sign": "2026-12-30T04:20:47Z"
      }
     ]
    },
@@ -3925,9 +3892,9 @@
     "answers": [
      {
       "who": "Claude 2 · lead",
-      "at": null,
+      "at": "2026-12-30T04:20:47Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-30T04:20:47Z"
      },
      {
       "who": "Head",
@@ -3936,6 +3903,28 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-30T04:20:47Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T04:20:47Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": null,
+    "answers": []
    }
   ]
  }
