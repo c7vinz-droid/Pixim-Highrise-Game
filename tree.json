@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:12:44Z",
+ "updated": "2026-12-30T10:15:49Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T10:12:41Z",
+   "last_seen": "2026-12-30T10:15:47Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-30T09:48:04Z",
+   "last_seen": "2026-12-30T10:14:09Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T10:11:39Z"
+   "2026-12-30T10:14:09Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T10:12:44Z"
+   "2026-12-30T10:15:49Z"
   ]
  ],
  "by": "AUTO",
- "mark": "2f8565bf12ca",
+ "mark": "d240bbb8a4bf",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T10:12:44Z",
+  "at": "2026-12-30T10:15:49Z",
   "rows": [
    {
     "job": "Shops fit the room and its windows",
@@ -1987,7 +1987,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T10:12:44Z",
+  "at": "2026-12-30T10:15:49Z",
   "to_check": 3,
   "accounts": [
    {
@@ -3228,9 +3228,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T10:12:44Z",
+  "at": "2026-12-30T10:15:49Z",
   "newest": "2026-12-30T10:06:52Z",
   "rows": [
+   {
+    "at": "2026-12-28T21:43:16Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Done that way now for 6D, 6I, 5B, 6A",
+    "job": null,
+    "answers": []
+   },
    {
     "at": "2026-12-28T21:55:59Z",
     "who": "Head",
@@ -3410,19 +3423,6 @@
       "sign": "2026-12-30T09:14:17Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-30T04:44:48Z",
-    "who": "Claude 2 · R",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "ADDRESS mended",
-    "job": null,
-    "answers": []
    },
    {
     "at": "2026-12-30T04:44:49Z",
