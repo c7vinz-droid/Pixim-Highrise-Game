@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:10:21Z",
+ "updated": "2026-12-30T18:16:28Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T18:10:18Z",
+   "last_seen": "2026-12-30T18:16:25Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T18:10:21Z"
+   "2026-12-30T18:16:28Z"
   ]
  ],
  "by": "AUTO",
- "mark": "b6ffa8d2914c",
+ "mark": "f721d7b0354b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T18:10:21Z",
+  "at": "2026-12-30T18:16:28Z",
   "rows": [
    {
     "job": "Shops fit the room and its windows",
@@ -1596,7 +1596,7 @@
     "who": "Claude 1, worker W2",
     "state": "building",
     "since": "2026-12-30T17:51:53Z",
-    "alive": "2026-12-30T17:51:53Z",
+    "alive": "2026-12-30T18:16:10Z",
     "delivered": "2026-12-30T17:51:47Z",
     "until": null,
     "tools": [
@@ -1947,7 +1947,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T18:10:21Z",
+  "at": "2026-12-30T18:16:28Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2035,7 +2035,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T17:51:53Z",
+    "sign": "2026-12-30T18:16:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3225,36 +3225,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T18:10:21Z",
-  "newest": "2026-12-30T17:51:47Z",
+  "at": "2026-12-30T18:16:28Z",
+  "newest": "2026-12-30T18:16:10Z",
   "rows": [
-   {
-    "at": "2026-12-28T21:55:59Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 3 · lead",
-     "Claude 3 · lead 2"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · lead",
-      "at": null,
-      "read": null,
-      "sign": "2026-12-29T10:41:17Z"
-     },
-     {
-      "who": "Claude 3 · lead 2",
-      "at": null,
-      "read": "2026-12-28T22:53:02Z",
-      "sign": "2026-12-30T17:52:44Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-28T22:53:02Z",
     "who": "Claude 3 · lead 2",
@@ -4202,6 +4175,19 @@
     "kind": "pass",
     "text": "Checked and passed",
     "job": "Capsule machine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T18:16:10Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "One job plan",
+    "job": null,
     "answers": []
    }
   ]
