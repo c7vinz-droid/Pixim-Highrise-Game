@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:02:07Z",
+ "updated": "2026-12-30T19:05:13Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T19:02:05Z",
+   "last_seen": "2026-12-30T19:05:10Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T19:02:07Z"
+   "2026-12-30T19:05:13Z"
   ]
  ],
  "by": "AUTO",
- "mark": "788e8612ecdd",
+ "mark": "4af28c89bcd2",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,19 +1576,17 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T19:02:07Z",
+  "at": "2026-12-30T19:05:13Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W2",
     "state": "building",
-    "since": "2026-12-30T17:51:53Z",
-    "alive": "2026-12-30T19:02:03Z",
-    "delivered": "2026-12-30T17:51:47Z",
+    "since": "2026-12-30T19:02:16Z",
+    "alive": "2026-12-30T19:02:16Z",
+    "delivered": "2026-12-30T19:02:08Z",
     "until": null,
     "tools": [
-     "City engine",
-     "Blender",
      "Game code",
      "Test script"
     ]
@@ -1625,6 +1623,19 @@
     "tools": [
      "Test script",
      "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Blender",
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1717,16 +1728,6 @@
     "state": "passed",
     "tools": [
      "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "City engine: one command to set a rule, check and see it, one page how",
-    "who": "Claude 3, worker W1",
-    "state": "passed",
-    "tools": [
-     "City engine"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1947,8 +1948,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T19:02:07Z",
-  "to_check": 2,
+  "at": "2026-12-30T19:05:13Z",
+  "to_check": 3,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2035,15 +2036,13 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T19:02:03Z",
+    "sign": "2026-12-30T19:02:16Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T17:51:53Z",
-    "engine": "City engine",
+    "since": "2026-12-30T19:02:16Z",
+    "engine": null,
     "tools": [
-     "City engine",
-     "Blender",
      "Game code",
      "Test script"
     ],
@@ -3225,7 +3224,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T19:02:07Z",
+  "at": "2026-12-30T19:05:13Z",
   "newest": "2026-12-30T18:16:10Z",
   "rows": [
    {
