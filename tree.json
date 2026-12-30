@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:20:09Z",
+ "updated": "2026-12-30T09:23:14Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T09:20:06Z",
+   "last_seen": "2026-12-30T09:23:12Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-30T09:17:41Z",
+   "last_seen": "2026-12-30T09:22:01Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T09:14:17Z",
+   "last_seen": "2026-12-30T09:22:07Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -184,7 +184,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 2",
    "state": "working",
-   "last_seen": "2026-12-30T09:16:34Z",
+   "last_seen": "2026-12-30T09:22:25Z",
    "job": "Rests until Monday 21:15, week used up. Then: Cherry tree with ragged petal edges goes on",
    "branch": "",
    "helpers": null,
@@ -1493,7 +1493,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T09:17:47Z"
+   "2026-12-30T09:22:25Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T09:20:09Z"
+   "2026-12-30T09:23:14Z"
   ]
  ],
  "by": "AUTO",
- "mark": "0024228373ea",
+ "mark": "5795c7c62248",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T09:20:09Z",
+  "at": "2026-12-30T09:23:14Z",
   "rows": [
    {
     "job": "Shops fit the room and its windows",
@@ -1572,6 +1572,19 @@
     ]
    },
    {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "building",
+    "since": "2026-12-30T09:22:54Z",
+    "alive": "2026-12-30T09:22:54Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Interior engine",
+     "Test script"
+    ]
+   },
+   {
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
     "who": "Claude 1, worker W4",
     "state": "building",
@@ -1582,6 +1595,32 @@
     "tools": [
      "City engine",
      "Test script"
+    ]
+   },
+   {
+    "job": "Wheels and shoes stand on the road one sees, car wheels too: bikes, player, people, parked and driving cars, with a check against the drawn ground",
+    "who": "Claude 1, worker W5",
+    "state": "building",
+    "since": "2026-12-30T09:22:15Z",
+    "alive": "2026-12-30T09:22:15Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W6",
+    "state": "building",
+    "since": "2026-12-30T09:20:47Z",
+    "alive": "2026-12-30T09:22:07Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Test script",
+     "Pictures"
     ]
    }
   ],
@@ -1715,7 +1754,7 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2026-12-30T08:58:27Z",
+   "read": "2026-12-30T09:19:10Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
@@ -1926,7 +1965,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T09:20:09Z",
+  "at": "2026-12-30T09:23:14Z",
   "to_check": 0,
   "accounts": [
    {
@@ -2010,18 +2049,21 @@
     "id": "CLAUDE-A1-W2",
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T09:11:37Z",
+    "sign": "2026-12-30T09:22:54Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-30T09:22:54Z",
+    "engine": "Interior engine",
+    "tools": [
+     "Interior engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2031,7 +2073,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-30T09:09:00Z",
+    "sign": "2026-12-30T09:23:03Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2067,36 +2109,42 @@
     "id": "CLAUDE-A1-W5",
     "account": "Claude 1",
     "who": "Claude 1, worker W5",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "Wheels and shoes stand on the road one sees, car wheels too: bikes, player, people, parked and driving cars, with a check against the drawn ground",
     "more": 0,
-    "sign": "2026-12-30T09:13:09Z",
+    "sign": "2026-12-30T09:22:15Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-30T09:22:15Z",
     "engine": null,
-    "tools": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T09:04:58Z",
+    "sign": "2026-12-30T09:22:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-30T09:20:47Z",
     "engine": null,
-    "tools": null,
+    "tools": [
+     "Test script",
+     "Pictures"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3157,49 +3205,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T09:20:09Z",
-  "newest": "2026-12-30T09:19:02Z",
+  "at": "2026-12-30T09:23:14Z",
+  "newest": "2026-12-30T09:22:15Z",
   "rows": [
-   {
-    "at": "2026-12-29T11:58:41Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Claude 2 · lead"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 2 · lead",
-      "at": "2026-12-29T23:34:08Z",
-      "read": "2026-12-29T12:03:59Z",
-      "sign": "2026-12-30T09:14:17Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-29T12:52:35Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Claude 2 · lead"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Floors, lots, borders, ramps are right. One yes or no from you",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 2 · lead",
-      "at": "2026-12-29T23:34:08Z",
-      "read": "2026-12-29T13:30:45Z",
-      "sign": "2026-12-30T09:14:17Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-29T13:26:41Z",
     "who": "Claude 3 · lead 2",
@@ -3214,37 +3222,11 @@
     "answers": [
      {
       "who": "Claude 2 · lead",
-      "at": "2026-12-29T23:34:08Z",
+      "at": "2026-12-29T23:34:16Z",
       "read": "2026-12-29T13:30:47Z",
       "sign": "2026-12-30T09:14:17Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-29T23:33:22Z",
-    "who": "Claude 2 · W8",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "The shared pieces of the new menus",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T23:34:12Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Every door has a way to a street",
-    "answers": []
    },
    {
     "at": "2026-12-29T23:34:16Z",
@@ -3390,16 +3372,16 @@
     "answers": []
    },
    {
-    "at": "2026-12-30T04:12:07Z",
+    "at": "2026-12-30T04:11:53Z",
     "who": "Claude 2 · lead",
     "ai": "Claude 2",
     "to": [
      "Head"
     ],
     "all": false,
-    "kind": "news",
-    "text": "SINK: NOT YET, 6",
-    "job": null,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Wheels and shoes stand on the road one sees, car wheels too",
     "answers": []
    },
    {
@@ -3757,7 +3739,10 @@
      "Claude 3 · lead",
      "Claude 3 · lead 2",
      "Claude 1 · W1",
-     "Claude 1 · W4"
+     "Claude 1 · W4",
+     "Claude 1 · W2",
+     "Claude 1 · W5",
+     "Claude 1 · W6"
     ],
     "all": true,
     "kind": "order",
@@ -3787,6 +3772,24 @@
       "at": "2026-12-30T09:04:20Z",
       "read": null,
       "sign": "2026-12-30T09:07:59Z"
+     },
+     {
+      "who": "Claude 1 · W2",
+      "at": "2026-12-30T09:05:06Z",
+      "read": null,
+      "sign": "2026-12-30T09:22:54Z"
+     },
+     {
+      "who": "Claude 1 · W5",
+      "at": "2026-12-30T09:22:15Z",
+      "read": null,
+      "sign": "2026-12-30T09:22:15Z"
+     },
+     {
+      "who": "Claude 1 · W6",
+      "at": "2026-12-30T09:04:58Z",
+      "read": null,
+      "sign": "2026-12-30T09:22:07Z"
      }
     ]
    },
@@ -3798,7 +3801,10 @@
      "Claude 3 · lead",
      "Claude 3 · lead 2",
      "Claude 1 · W1",
-     "Claude 1 · W4"
+     "Claude 1 · W4",
+     "Claude 1 · W2",
+     "Claude 1 · W5",
+     "Claude 1 · W6"
     ],
     "all": true,
     "kind": "order",
@@ -3828,6 +3834,24 @@
       "at": "2026-12-30T09:04:20Z",
       "read": null,
       "sign": "2026-12-30T09:07:59Z"
+     },
+     {
+      "who": "Claude 1 · W2",
+      "at": "2026-12-30T09:05:06Z",
+      "read": null,
+      "sign": "2026-12-30T09:22:54Z"
+     },
+     {
+      "who": "Claude 1 · W5",
+      "at": "2026-12-30T09:22:15Z",
+      "read": null,
+      "sign": "2026-12-30T09:22:15Z"
+     },
+     {
+      "who": "Claude 1 · W6",
+      "at": "2026-12-30T09:04:58Z",
+      "read": null,
+      "sign": "2026-12-30T09:22:07Z"
      }
     ]
    },
@@ -3852,7 +3876,10 @@
      "Claude 3 · lead",
      "Claude 3 · lead 2",
      "Claude 1 · W1",
-     "Claude 1 · W4"
+     "Claude 1 · W4",
+     "Claude 1 · W2",
+     "Claude 1 · W5",
+     "Claude 1 · W6"
     ],
     "all": true,
     "kind": "order",
@@ -3882,6 +3909,24 @@
       "at": "2026-12-30T09:04:20Z",
       "read": null,
       "sign": "2026-12-30T09:07:59Z"
+     },
+     {
+      "who": "Claude 1 · W2",
+      "at": "2026-12-30T09:05:06Z",
+      "read": null,
+      "sign": "2026-12-30T09:22:54Z"
+     },
+     {
+      "who": "Claude 1 · W5",
+      "at": "2026-12-30T09:22:15Z",
+      "read": null,
+      "sign": "2026-12-30T09:22:15Z"
+     },
+     {
+      "who": "Claude 1 · W6",
+      "at": "2026-12-30T09:04:58Z",
+      "read": null,
+      "sign": "2026-12-30T09:22:07Z"
      }
     ]
    },
@@ -3893,7 +3938,10 @@
      "Claude 3 · lead",
      "Claude 3 · lead 2",
      "Claude 1 · W1",
-     "Claude 1 · W4"
+     "Claude 1 · W4",
+     "Claude 1 · W2",
+     "Claude 1 · W5",
+     "Claude 1 · W6"
     ],
     "all": true,
     "kind": "order",
@@ -3923,6 +3971,24 @@
       "at": "2026-12-30T09:04:20Z",
       "read": null,
       "sign": "2026-12-30T09:07:59Z"
+     },
+     {
+      "who": "Claude 1 · W2",
+      "at": "2026-12-30T09:05:06Z",
+      "read": null,
+      "sign": "2026-12-30T09:22:54Z"
+     },
+     {
+      "who": "Claude 1 · W5",
+      "at": "2026-12-30T09:22:15Z",
+      "read": null,
+      "sign": "2026-12-30T09:22:15Z"
+     },
+     {
+      "who": "Claude 1 · W6",
+      "at": "2026-12-30T09:04:58Z",
+      "read": null,
+      "sign": "2026-12-30T09:22:07Z"
      }
     ]
    },
@@ -4129,6 +4195,72 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-30T09:20:33Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-30T09:20:43Z",
+    "who": "Claude 1 · W3",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-30T09:22:07Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T09:22:15Z",
+    "who": "Claude 1 · W5",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Wheels and shoes stand on the road one sees, car wheels too",
+    "answers": []
    }
   ]
  }
