@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:35:36Z",
+ "updated": "2026-12-30T09:38:41Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T09:35:33Z",
+   "last_seen": "2026-12-30T09:38:39Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-30T09:22:01Z",
+   "last_seen": "2026-12-30T09:38:24Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T09:23:54Z",
+   "last_seen": "2026-12-30T09:37:17Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T15:22:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "The part of the city engine that Gemini needs comes first, with more helpers"
-  },
   {
    "time": "2026-12-27T15:38:00Z",
    "from": "owner",
@@ -1288,6 +1280,14 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Chat 1: missions"
+  },
+  {
+   "time": "2026-12-30T09:37:17Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: parts of the city engine"
   }
  ],
  "phases": [
@@ -1493,19 +1493,19 @@
   ],
   [
    "Gemini",
-   "2026-12-30T09:23:54Z"
+   "2026-12-30T09:38:24Z"
   ],
   [
    "Log",
-   "2026-12-30T06:24:59Z"
+   "2026-12-30T09:37:17Z"
   ],
   [
    "Working now",
-   "2026-12-30T09:35:36Z"
+   "2026-12-30T09:38:41Z"
   ]
  ],
  "by": "AUTO",
- "mark": "c3c2e70c5e05",
+ "mark": "056fc2060e22",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T09:35:36Z",
+  "at": "2026-12-30T09:38:41Z",
   "rows": [
    {
     "job": "Tenants seen coming and going, sizes, old saves",
@@ -1598,15 +1598,14 @@
     ]
    },
    {
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "job": "Mission engine, rest: the 36 side tasks and Chuo-Sky's missions as pieces; buy, build, wait, choose",
     "who": "Claude 1, worker W4",
     "state": "building",
-    "since": "2026-12-30T09:07:59Z",
-    "alive": "2026-12-30T09:07:59Z",
-    "delivered": null,
+    "since": "2026-12-30T09:38:37Z",
+    "alive": "2026-12-30T09:38:37Z",
+    "delivered": "2026-12-30T09:37:15Z",
     "until": null,
     "tools": [
-     "City engine",
      "Test script"
     ]
    },
@@ -1628,8 +1627,8 @@
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2026-12-30T09:20:47Z",
-    "alive": "2026-12-30T09:27:53Z",
-    "delivered": null,
+    "alive": "2026-12-30T09:37:07Z",
+    "delivered": "2026-12-30T09:37:07Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1638,6 +1637,17 @@
    }
   ],
   "built": [
+   {
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "who": "Claude 1, worker M, Claude 1, worker W4",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W2",
@@ -1751,23 +1761,13 @@
     ],
     "tokens": null,
     "why": "not readable"
-   },
-   {
-    "job": "City engine: one command to set a rule, check and see it, one page how",
-    "who": "Claude 3, worker W1",
-    "state": "passed",
-    "tools": [
-     "City engine"
-    ],
-    "tokens": null,
-    "why": "not readable"
    }
   ]
  },
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2026-12-30T09:19:10Z",
+   "read": "2026-12-30T09:33:04Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
@@ -1978,8 +1978,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T09:35:36Z",
-  "to_check": 1,
+  "at": "2026-12-30T09:38:41Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2021,17 +2021,17 @@
     "id": "CLAUDE-A1-M",
     "account": "Claude 1",
     "who": "Claude 1, worker M",
-    "state": "finished",
-    "job": "Mission engine, core 1: every step of the main story read as a piece by rule, a step without its thing is refused",
+    "state": "waits",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
     "more": 0,
     "sign": "2026-12-27T23:17:47Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "Mission engine",
+    "engine": "City engine",
     "tools": [
-     "Mission engine",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2105,20 +2105,19 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W4",
     "state": "working",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "job": "Mission engine, rest: the 36 side tasks and Chuo-Sky's missions as pieces; buy, build, wait, choose",
     "more": 0,
-    "sign": "2026-12-30T09:07:59Z",
+    "sign": "2026-12-30T09:38:37Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T09:07:59Z",
-    "engine": "City engine",
+    "since": "2026-12-30T09:38:37Z",
+    "engine": "Mission engine",
     "tools": [
-     "City engine",
      "Test script"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2149,7 +2148,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T09:27:53Z",
+    "sign": "2026-12-30T09:37:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3221,8 +3220,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T09:35:36Z",
-  "newest": "2026-12-30T09:33:51Z",
+  "at": "2026-12-30T09:38:41Z",
+  "newest": "2026-12-30T09:38:37Z",
   "rows": [
    {
     "at": "2026-12-29T23:44:53Z",
@@ -3261,32 +3260,6 @@
     "kind": "back",
     "text": "Checked, sent back for fixes",
     "job": "Wheels and shoes stand on the road one sees, car wheels too",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T04:16:03Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T04:16:03Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
     "answers": []
    },
    {
@@ -3651,7 +3624,7 @@
       "who": "Claude 1 · W4",
       "at": "2026-12-30T09:04:20Z",
       "read": null,
-      "sign": "2026-12-30T09:07:59Z"
+      "sign": "2026-12-30T09:38:37Z"
      },
      {
       "who": "Claude 1 · W5",
@@ -3663,7 +3636,7 @@
       "who": "Claude 1 · W6",
       "at": "2026-12-30T09:04:58Z",
       "read": null,
-      "sign": "2026-12-30T09:27:53Z"
+      "sign": "2026-12-30T09:37:07Z"
      },
      {
       "who": "Claude 1 · W3",
@@ -3720,7 +3693,7 @@
       "who": "Claude 1 · W4",
       "at": "2026-12-30T09:04:20Z",
       "read": null,
-      "sign": "2026-12-30T09:07:59Z"
+      "sign": "2026-12-30T09:38:37Z"
      },
      {
       "who": "Claude 1 · W5",
@@ -3732,7 +3705,7 @@
       "who": "Claude 1 · W6",
       "at": "2026-12-30T09:04:58Z",
       "read": null,
-      "sign": "2026-12-30T09:27:53Z"
+      "sign": "2026-12-30T09:37:07Z"
      },
      {
       "who": "Claude 1 · W3",
@@ -3802,7 +3775,7 @@
       "who": "Claude 1 · W4",
       "at": "2026-12-30T09:04:20Z",
       "read": null,
-      "sign": "2026-12-30T09:07:59Z"
+      "sign": "2026-12-30T09:38:37Z"
      },
      {
       "who": "Claude 1 · W5",
@@ -3814,7 +3787,7 @@
       "who": "Claude 1 · W6",
       "at": "2026-12-30T09:04:58Z",
       "read": null,
-      "sign": "2026-12-30T09:27:53Z"
+      "sign": "2026-12-30T09:37:07Z"
      },
      {
       "who": "Claude 1 · W3",
@@ -3871,7 +3844,7 @@
       "who": "Claude 1 · W4",
       "at": "2026-12-30T09:04:20Z",
       "read": null,
-      "sign": "2026-12-30T09:07:59Z"
+      "sign": "2026-12-30T09:38:37Z"
      },
      {
       "who": "Claude 1 · W5",
@@ -3883,7 +3856,7 @@
       "who": "Claude 1 · W6",
       "at": "2026-12-30T09:04:58Z",
       "read": null,
-      "sign": "2026-12-30T09:27:53Z"
+      "sign": "2026-12-30T09:37:07Z"
      },
      {
       "who": "Claude 1 · W3",
@@ -4295,6 +4268,32 @@
     "kind": "news",
     "text": "DECOR-ZONES plan",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T09:37:15Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T09:38:37Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Mission engine, rest",
     "answers": []
    }
   ]
