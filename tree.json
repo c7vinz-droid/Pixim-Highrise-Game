@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:13:21Z",
+ "updated": "2026-12-30T16:16:27Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T16:13:18Z",
+   "last_seen": "2026-12-30T16:16:24Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-30T16:01:46Z",
+   "last_seen": "2026-12-30T16:14:45Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T16:12:50Z"
+   "2026-12-30T16:14:45Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T16:13:21Z"
+   "2026-12-30T16:16:27Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f58a621cfd8b",
+ "mark": "56f488f2b55e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,8 +1576,21 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T16:13:21Z",
+  "at": "2026-12-30T16:16:27Z",
   "rows": [
+   {
+    "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
+    "who": "Claude 1, worker W1",
+    "state": "building",
+    "since": "2026-12-30T16:13:24Z",
+    "alive": "2026-12-30T16:13:24Z",
+    "delivered": "2026-12-30T16:13:05Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ]
+   },
    {
     "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
     "who": "Claude 1, worker W2",
@@ -1592,15 +1605,28 @@
     ]
    },
    {
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
     "who": "Claude 1, worker W6",
     "state": "checking",
-    "since": "2026-12-30T15:53:13Z",
-    "alive": "2026-12-30T15:53:13Z",
-    "delivered": "2026-12-30T15:53:08Z",
+    "since": "2026-12-30T16:14:44Z",
+    "alive": "2026-12-30T16:14:44Z",
+    "delivered": "2026-12-30T16:14:38Z",
     "until": null,
     "tools": [
-     "City engine",
+     "Test script",
+     "Build mode"
+    ]
+   },
+   {
+    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
+    "who": "Claude 2, lead",
+    "state": "checking",
+    "since": "2026-12-30T16:13:35Z",
+    "alive": "2026-12-30T16:13:35Z",
+    "delivered": "2026-12-30T16:12:59Z",
+    "until": null,
+    "tools": [
+     "Game code",
      "Test script"
     ]
    },
@@ -1643,17 +1669,6 @@
     "why": "not readable"
    },
    {
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
-    "who": "Claude 1, worker M, Claude 1, worker W4",
-    "state": "checking",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "A part of the game",
     "who": "Claude 1, worker W6",
     "state": "checking",
@@ -1666,10 +1681,21 @@
    {
     "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
     "who": "Claude 1, worker W1",
-    "state": "check",
+    "state": "checking",
     "tools": [
      "Test script",
      "Build mode"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
+    "who": "Claude 1, worker W1",
+    "state": "checking",
+    "tools": [
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1681,17 +1707,6 @@
     "tools": [
      "Test script",
      "Landlord"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
-    "who": "Claude 1, worker W1",
-    "state": "check",
-    "tools": [
-     "Game code",
-     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1748,6 +1763,17 @@
    {
     "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
     "who": "Head, Claude 3, worker C",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: checks on the written plan, in seconds",
+    "who": "Claude 3, worker W3",
     "state": "passed",
     "tools": [
      "City engine",
@@ -1972,8 +1998,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T16:13:21Z",
-  "to_check": 3,
+  "at": "2026-12-30T16:16:27Z",
+  "to_check": 1,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2015,17 +2041,17 @@
     "id": "CLAUDE-A1-M",
     "account": "Claude 1",
     "who": "Claude 1, worker M",
-    "state": "waits",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "state": "finished",
+    "job": "Mission engine, core 1: every step of the main story read as a piece by rule, a step without its thing is refused",
     "more": 0,
     "sign": "2026-12-27T23:17:47Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "City engine",
+    "engine": "Mission engine",
     "tools": [
-     "City engine",
+     "Mission engine",
      "Test script"
     ],
     "tokens": null,
@@ -2036,18 +2062,18 @@
     "id": "CLAUDE-A1-W1",
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
-    "state": "waits",
-    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
-    "more": 3,
-    "sign": "2026-12-30T16:13:07Z",
+    "state": "working",
+    "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
+    "more": 0,
+    "sign": "2026-12-30T16:13:24Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-30T16:13:24Z",
     "engine": null,
     "tools": [
-     "Game code",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2096,17 +2122,16 @@
     "id": "CLAUDE-A1-W4",
     "account": "Claude 1",
     "who": "Claude 1, worker W4",
-    "state": "waits",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "state": "finished",
+    "job": "Mission engine, rest: the 36 side tasks and Chuo-Sky's missions as pieces; buy, build, wait, choose",
     "more": 0,
     "sign": "2026-12-30T15:03:28Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "City engine",
+    "engine": "Mission engine",
     "tools": [
-     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2136,17 +2161,17 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
     "state": "checking",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
     "more": 0,
-    "sign": "2026-12-30T15:53:13Z",
+    "sign": "2026-12-30T16:14:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T15:53:13Z",
-    "engine": "City engine",
+    "since": "2026-12-30T16:14:44Z",
+    "engine": "Build mode",
     "tools": [
-     "City engine",
-     "Test script"
+     "Test script",
+     "Build mode"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2565,18 +2590,21 @@
     "id": "CLAUDE-D2",
     "account": "Claude 2",
     "who": "Claude 2, lead",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
     "more": 0,
-    "sign": "2026-12-30T16:12:59Z",
+    "sign": "2026-12-30T16:13:35Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-30T16:13:35Z",
     "engine": null,
-    "tools": null,
+    "tools": [
+     "Game code",
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3248,9 +3276,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T16:13:21Z",
-  "newest": "2026-12-30T16:12:49Z",
+  "at": "2026-12-30T16:16:27Z",
+  "newest": "2026-12-30T16:14:38Z",
   "rows": [
+   {
+    "at": "2026-12-28T22:53:02Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
+   },
    {
     "at": "2026-12-29T01:16:20Z",
     "who": "Claude 3 · lead 2",
@@ -3265,7 +3306,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:24Z",
+      "at": "2026-12-30T13:09:33Z",
       "read": "2026-12-30T08:31:33Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3418,7 +3459,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:24Z",
+      "at": "2026-12-30T13:09:33Z",
       "read": "2026-12-30T09:16:36Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3438,7 +3479,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:24Z",
+      "at": "2026-12-30T13:09:33Z",
       "read": "2026-12-30T09:16:38Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3484,7 +3525,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:24Z",
+      "at": "2026-12-30T13:09:33Z",
       "read": "2026-12-30T09:29:24Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3504,7 +3545,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:24Z",
+      "at": "2026-12-30T13:09:33Z",
       "read": "2026-12-30T09:29:26Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3524,7 +3565,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:24Z",
+      "at": "2026-12-30T13:09:33Z",
       "read": "2026-12-30T09:29:29Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3583,7 +3624,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:24Z",
+      "at": "2026-12-30T13:09:33Z",
       "read": "2026-12-30T10:58:17Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3603,7 +3644,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:24Z",
+      "at": "2026-12-30T13:09:33Z",
       "read": "2026-12-30T10:49:40Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3623,7 +3664,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:24Z",
+      "at": "2026-12-30T13:09:33Z",
       "read": "2026-12-30T10:49:42Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3643,7 +3684,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:24Z",
+      "at": "2026-12-30T13:09:33Z",
       "read": "2026-12-30T10:59:20Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3663,22 +3704,11 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:59:24Z",
+      "at": "2026-12-30T13:09:33Z",
       "read": "2026-12-30T12:30:13Z",
       "sign": "2026-12-30T13:53:24Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-30T13:03:14Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
-    "answers": []
    },
    {
     "at": "2026-12-30T13:04:26Z",
@@ -3793,19 +3823,6 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T13:46:32Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": null,
     "answers": []
    },
    {
@@ -4130,9 +4147,9 @@
      },
      {
       "who": "Claude 1 · W1",
-      "at": null,
+      "at": "2026-12-30T16:13:24Z",
       "read": null,
-      "sign": "2026-12-30T16:13:07Z"
+      "sign": "2026-12-30T16:13:24Z"
      }
     ]
    },
@@ -4157,9 +4174,9 @@
      },
      {
       "who": "Claude 1 · W6",
-      "at": null,
+      "at": "2026-12-30T16:14:38Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-30T16:14:44Z"
      }
     ]
    },
@@ -4221,6 +4238,19 @@
     "kind": "news",
     "text": "Writes about this job",
     "job": "Capsule machine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T16:14:38Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
     "answers": []
    }
   ]
