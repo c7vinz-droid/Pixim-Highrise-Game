@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:53:41Z",
+ "updated": "2026-12-30T01:05:50Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T00:53:36Z",
+   "last_seen": "2026-12-30T01:05:47Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T00:53:40Z"
+   "2026-12-30T01:05:49Z"
   ]
  ],
  "by": "AUTO",
- "mark": "1a19924fea8c",
+ "mark": "0f54f57be67e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T00:53:40Z",
+  "at": "2026-12-30T01:05:49Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
@@ -1566,19 +1566,6 @@
     "since": "2026-12-29T23:55:15Z",
     "alive": "2026-12-29T23:55:15Z",
     "delivered": null,
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "All 148 people, every mood, cut again by the same script; no tint of the ground left, list of those it can't do, real MB, picture of five from the real game",
-    "who": "Claude 2, worker W5",
-    "state": "building",
-    "since": "2026-12-29T23:24:55Z",
-    "alive": "2026-12-30T00:08:59Z",
-    "delivered": "2026-12-30T00:08:59Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1658,6 +1645,19 @@
     "tools": [
      "Test script",
      "Pictures"
+    ]
+   },
+   {
+    "job": "All 148 people, every mood, cut again by the same script; no tint of the ground left, list of those it can't do, real MB, picture of five from the real game",
+    "who": "Claude 2, worker W5",
+    "state": "silent",
+    "since": "2026-12-29T23:24:55Z",
+    "alive": "2026-12-30T00:08:59Z",
+    "delivered": "2026-12-30T00:08:59Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -2027,7 +2027,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T00:53:40Z",
+  "at": "2026-12-30T01:05:49Z",
   "to_check": 3,
   "accounts": [
    {
@@ -3144,7 +3144,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T00:53:40Z",
+  "at": "2026-12-30T01:05:50Z",
   "newest": "2026-12-30T00:11:31Z",
   "rows": [
    {
