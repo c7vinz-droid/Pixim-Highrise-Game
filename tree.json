@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:12:59Z",
+ "updated": "2026-12-30T00:43:18Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T00:12:56Z",
+   "last_seen": "2026-12-30T00:43:15Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -193,22 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T13:28:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "Scripts become engines: after the city come people, then missions"
-  },
-  {
-   "time": "2026-12-27T13:30:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "What an engine can do is made only with that engine, by every agent"
-  },
   {
    "time": "2026-12-27T13:37:00Z",
    "from": "owner",
@@ -1296,6 +1280,14 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Chat 2: moves and rooms"
+  },
+  {
+   "time": "2026-12-30T00:43:11Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-CODE-2",
+   "kind": "back",
+   "issue": 6,
+   "text": "Silent for more than an hour: Gemini, Chat 2: moves and rooms"
   }
  ],
  "phases": [
@@ -1489,7 +1481,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-29T23:48:09Z",
+ "counted": "2026-12-30T00:43:12Z",
  "ages": [
   [
    "Game parts",
@@ -1505,11 +1497,11 @@
   ],
   [
    "Log",
-   "2026-12-29T23:17:04Z"
+   "2026-12-30T00:43:11Z"
   ],
   [
    "Working now",
-   "2026-12-30T00:12:58Z"
+   "2026-12-30T00:43:18Z"
   ]
  ],
  "by": "AUTO",
@@ -1565,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T00:12:58Z",
+  "at": "2026-12-30T00:43:18Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
@@ -1578,81 +1570,6 @@
     "tools": [
      "Test script",
      "Game code"
-    ]
-   },
-   {
-    "job": "Bag, home, kitchen, fridge, cupboard, lessons, repairs, money, month, game menu, room and tenant in the new look",
-    "who": "Claude 2, worker W1",
-    "state": "building",
-    "since": "2026-12-29T23:18:46Z",
-    "alive": "2026-12-29T23:45:24Z",
-    "delivered": "2026-12-29T23:18:36Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Pictures"
-    ]
-   },
-   {
-    "job": "Tenants seen coming and going, sizes, old saves",
-    "who": "Claude 2, worker W10",
-    "state": "building",
-    "since": "2026-12-29T23:44:53Z",
-    "alive": "2026-12-29T23:45:20Z",
-    "delivered": "2026-12-29T23:17:58Z",
-    "until": null,
-    "tools": [
-     "Landlord"
-    ]
-   },
-   {
-    "job": "Fair rent by quality, leaving, mood",
-    "who": "Claude 2, worker W2",
-    "state": "building",
-    "since": "2026-12-29T23:44:49Z",
-    "alive": "2026-12-29T23:45:16Z",
-    "delivered": "2026-12-29T23:21:26Z",
-    "until": null,
-    "tools": [
-     "Landlord"
-    ]
-   },
-   {
-    "job": "Settings, main menu, reset question and credits in the new look, with the clean logo where it stands today",
-    "who": "Claude 2, worker W4",
-    "state": "building",
-    "since": "2026-12-29T23:18:42Z",
-    "alive": "2026-12-29T23:45:28Z",
-    "delivered": "2026-12-29T23:18:05Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Pictures"
-    ]
-   },
-   {
-    "job": "All 148 people, every mood, cut again by the same script; no tint of the ground left, list of those it can't do, real MB, picture of five from the real game",
-    "who": "Claude 2, worker W5",
-    "state": "building",
-    "since": "2026-12-29T23:24:55Z",
-    "alive": "2026-12-29T23:49:00Z",
-    "delivered": "2026-12-29T23:49:00Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "200 people a ward go to work, school, food, park, station and home on the flat plan; who can't arrive or goes far round marks a fault",
-    "who": "Claude 2, worker W6",
-    "state": "building",
-    "since": "2026-12-29T23:44:58Z",
-    "alive": "2026-12-29T23:44:58Z",
-    "delivered": "2026-12-29T23:21:38Z",
-    "until": null,
-    "tools": [
-     "Test script"
     ]
    },
    {
@@ -1669,15 +1586,40 @@
     ]
    },
    {
-    "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
-    "who": "Claude 2, worker W9",
-    "state": "building",
-    "since": "2026-12-29T23:24:47Z",
-    "alive": "2026-12-29T23:45:08Z",
-    "delivered": "2026-12-29T23:45:08Z",
+    "job": "Bag, home, kitchen, fridge, cupboard, lessons, repairs, money, month, game menu, room and tenant in the new look",
+    "who": "Claude 2, worker W1",
+    "state": "silent",
+    "since": "2026-12-29T23:18:46Z",
+    "alive": "2026-12-29T23:45:24Z",
+    "delivered": "2026-12-29T23:18:36Z",
     "until": null,
     "tools": [
-     "City engine"
+     "Test script",
+     "Pictures"
+    ]
+   },
+   {
+    "job": "Tenants seen coming and going, sizes, old saves",
+    "who": "Claude 2, worker W10",
+    "state": "silent",
+    "since": "2026-12-29T23:44:53Z",
+    "alive": "2026-12-29T23:45:20Z",
+    "delivered": "2026-12-29T23:17:58Z",
+    "until": null,
+    "tools": [
+     "Landlord"
+    ]
+   },
+   {
+    "job": "Fair rent by quality, leaving, mood",
+    "who": "Claude 2, worker W2",
+    "state": "silent",
+    "since": "2026-12-29T23:44:49Z",
+    "alive": "2026-12-29T23:45:16Z",
+    "delivered": "2026-12-29T23:21:26Z",
+    "until": null,
+    "tools": [
+     "Landlord"
     ]
    },
    {
@@ -1690,6 +1632,56 @@
     "until": null,
     "tools": [
      "Game code"
+    ]
+   },
+   {
+    "job": "Settings, main menu, reset question and credits in the new look, with the clean logo where it stands today",
+    "who": "Claude 2, worker W4",
+    "state": "silent",
+    "since": "2026-12-29T23:18:42Z",
+    "alive": "2026-12-29T23:45:28Z",
+    "delivered": "2026-12-29T23:18:05Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Pictures"
+    ]
+   },
+   {
+    "job": "All 148 people, every mood, cut again by the same script; no tint of the ground left, list of those it can't do, real MB, picture of five from the real game",
+    "who": "Claude 2, worker W5",
+    "state": "silent",
+    "since": "2026-12-29T23:24:55Z",
+    "alive": "2026-12-29T23:49:00Z",
+    "delivered": "2026-12-29T23:49:00Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "200 people a ward go to work, school, food, park, station and home on the flat plan; who can't arrive or goes far round marks a fault",
+    "who": "Claude 2, worker W6",
+    "state": "silent",
+    "since": "2026-12-29T23:44:58Z",
+    "alive": "2026-12-29T23:44:58Z",
+    "delivered": "2026-12-29T23:21:38Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "Edges of parks and of places: hedge, gate, sign and path; a building of a shrine, temple, park or school looks like what it is, on its own ground",
+    "who": "Claude 2, worker W9",
+    "state": "silent",
+    "since": "2026-12-29T23:24:47Z",
+    "alive": "2026-12-29T23:45:08Z",
+    "delivered": "2026-12-29T23:45:08Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    }
   ],
@@ -2035,7 +2027,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T00:12:58Z",
+  "at": "2026-12-30T00:43:18Z",
   "to_check": 3,
   "accounts": [
    {
@@ -3152,7 +3144,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T00:12:59Z",
+  "at": "2026-12-30T00:43:18Z",
   "newest": "2026-12-30T00:11:31Z",
   "rows": [
    {
