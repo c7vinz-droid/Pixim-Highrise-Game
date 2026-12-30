@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:31:46Z",
+ "updated": "2026-12-30T02:49:58Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T02:31:43Z",
+   "last_seen": "2026-12-30T02:49:55Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-30T02:31:27Z",
+   "last_seen": "2026-12-30T02:48:56Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T13:38:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "Every task says which tool it was made with"
-  },
   {
    "time": "2026-12-27T13:49:00Z",
    "from": "owner",
@@ -1288,6 +1280,14 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Chat 1: missions"
+  },
+  {
+   "time": "2026-12-30T02:49:53Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-2",
+   "kind": "back",
+   "issue": 6,
+   "text": "Silent for more than an hour: Gemini, Art 2: 3D workshop"
   }
  ],
  "phases": [
@@ -1493,19 +1493,19 @@
   ],
   [
    "Gemini",
-   "2026-12-30T02:31:27Z"
+   "2026-12-30T02:48:56Z"
   ],
   [
    "Log",
-   "2026-12-30T00:53:35Z"
+   "2026-12-30T02:49:53Z"
   ],
   [
    "Working now",
-   "2026-12-30T02:31:45Z"
+   "2026-12-30T02:49:58Z"
   ]
  ],
  "by": "AUTO",
- "mark": "25b0d43ffc09",
+ "mark": "708d4dbdb133",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T02:31:45Z",
+  "at": "2026-12-30T02:49:58Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
@@ -2027,7 +2027,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T02:31:45Z",
+  "at": "2026-12-30T02:49:58Z",
   "to_check": 3,
   "accounts": [
    {
@@ -3144,9 +3144,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T02:31:46Z",
+  "at": "2026-12-30T02:49:58Z",
   "newest": "2026-12-30T01:06:51Z",
   "rows": [
+   {
+    "at": "2026-12-29T16:35:34Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Daily routines",
+    "answers": []
+   },
    {
     "at": "2026-12-29T17:46:29Z",
     "who": "Claude 2 · R",
@@ -3171,19 +3184,6 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Wheels and shoes stand on the road one sees",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T18:06:44Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Gemini · art chat 1"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": null,
     "answers": []
    },
    {
