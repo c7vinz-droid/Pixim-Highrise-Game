@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:10:50Z",
+ "updated": "2026-12-30T09:13:56Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T09:10:48Z",
+   "last_seen": "2026-12-30T09:13:53Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-30T08:57:06Z",
+   "last_seen": "2026-12-30T09:11:26Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -1493,7 +1493,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T09:09:08Z"
+   "2026-12-30T09:11:26Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T09:10:50Z"
+   "2026-12-30T09:13:56Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a5477686bb50",
+ "mark": "354180653668",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,14 +1557,14 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T09:10:50Z",
+  "at": "2026-12-30T09:13:56Z",
   "rows": [
    {
     "job": "No more stops of the picture while walking: every kind of thing is made ready behind the loading screen, also for the first sunset and night",
     "who": "Claude 1, worker W2",
     "state": "building",
     "since": "2026-12-30T09:07:55Z",
-    "alive": "2026-12-30T09:09:32Z",
+    "alive": "2026-12-30T09:11:37Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1954,7 +1954,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T09:10:50Z",
+  "at": "2026-12-30T09:13:56Z",
   "to_check": 0,
   "accounts": [
    {
@@ -2039,7 +2039,7 @@
     "state": "working",
     "job": "No more stops of the picture while walking: every kind of thing is made ready behind the loading screen, also for the first sunset and night",
     "more": 0,
-    "sign": "2026-12-30T09:09:32Z",
+    "sign": "2026-12-30T09:11:37Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2093,6 +2093,24 @@
     ],
     "tokens": null,
     "why": "not readable",
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-W5",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W5",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2026-12-30T09:13:09Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3174,7 +3192,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T09:10:50Z",
+  "at": "2026-12-30T09:13:56Z",
   "newest": "2026-12-30T09:09:32Z",
   "rows": [
    {
@@ -3915,7 +3933,7 @@
       "who": "Claude 1 · W2",
       "at": "2026-12-30T09:05:06Z",
       "read": null,
-      "sign": "2026-12-30T09:09:32Z"
+      "sign": "2026-12-30T09:11:37Z"
      }
     ]
    },
@@ -3956,7 +3974,7 @@
       "who": "Claude 1 · W2",
       "at": "2026-12-30T09:05:06Z",
       "read": null,
-      "sign": "2026-12-30T09:09:32Z"
+      "sign": "2026-12-30T09:11:37Z"
      }
     ]
    },
@@ -4010,7 +4028,7 @@
       "who": "Claude 1 · W2",
       "at": "2026-12-30T09:05:06Z",
       "read": null,
-      "sign": "2026-12-30T09:09:32Z"
+      "sign": "2026-12-30T09:11:37Z"
      }
     ]
    },
@@ -4051,7 +4069,7 @@
       "who": "Claude 1 · W2",
       "at": "2026-12-30T09:05:06Z",
       "read": null,
-      "sign": "2026-12-30T09:09:32Z"
+      "sign": "2026-12-30T09:11:37Z"
      }
     ]
    },
