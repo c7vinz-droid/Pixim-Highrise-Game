@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:30:29Z",
+ "updated": "2026-12-30T23:33:33Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T23:30:26Z",
+   "last_seen": "2026-12-30T23:33:31Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T23:30:28Z"
+   "2026-12-30T23:33:33Z"
   ]
  ],
  "by": "AUTO",
- "mark": "80bb24ff3926",
+ "mark": "b0258a7120d2",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T23:30:28Z",
+  "at": "2026-12-30T23:33:33Z",
   "rows": [
    {
     "job": "Every bridge in all wards: wide enough for cars and people, raised sidewalks, placed by one rule; railings, posts, lamps and girder are the Blender parts of BRIDGE-1P",
@@ -1596,12 +1596,24 @@
     "who": "Claude 1, worker W10",
     "state": "checking",
     "since": "2026-12-30T23:30:13Z",
-    "alive": "2026-12-30T23:30:13Z",
+    "alive": "2026-12-30T23:30:29Z",
     "delivered": null,
     "until": null,
     "tools": [
      "Blender",
      "Test script"
+    ]
+   },
+   {
+    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
+    "who": "Claude 1, worker W11",
+    "state": "building",
+    "since": "2026-12-30T23:32:51Z",
+    "alive": "2026-12-30T23:32:51Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "People engine"
     ]
    },
    {
@@ -1644,9 +1656,31 @@
      "City engine",
      "Test script"
     ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W9",
+    "state": "checking",
+    "since": "2026-12-30T23:31:20Z",
+    "alive": "2026-12-30T23:31:37Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Game code"
+    ]
    }
   ],
   "built": [
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W6",
+    "state": "checking",
+    "tools": [
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
    {
     "job": "Every bridge in all wards: wide enough for cars and people, raised sidewalks, placed by one rule; railings, posts, lamps and girder are the Blender parts of BRIDGE-1P",
     "who": "Claude 1, worker W4",
@@ -1689,16 +1723,6 @@
     ],
     "tokens": 2003917,
     "why": null
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W6",
-    "state": "check",
-    "tools": [
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
    },
    {
     "job": "Train bridge: steel truss where the railway passes over a wide road, girder over the small ones, one part, two tracks wide, color by ward, trains drive through",
@@ -1991,8 +2015,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T23:30:28Z",
-  "to_check": 7,
+  "at": "2026-12-30T23:33:33Z",
+  "to_check": 6,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2079,7 +2103,7 @@
     "state": "checking",
     "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
     "more": 0,
-    "sign": "2026-12-30T23:30:13Z",
+    "sign": "2026-12-30T23:30:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2091,6 +2115,26 @@
     ],
     "tokens": null,
     "why": "not readable",
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-W11",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W11",
+    "state": "working",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
+    "more": 0,
+    "sign": "2026-12-30T23:32:51Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-30T23:32:51Z",
+    "engine": "Behavior engine",
+    "tools": [
+     "People engine"
+    ],
+    "tokens": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2212,6 +2256,26 @@
     "tools": [
      "Game code",
      "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable",
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-W9",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W9",
+    "state": "checking",
+    "job": "A part of the game",
+    "more": 0,
+    "sign": "2026-12-30T23:31:37Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-30T23:31:20Z",
+    "engine": null,
+    "tools": [
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3289,9 +3353,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T23:30:28Z",
-  "newest": "2026-12-30T23:29:05Z",
+  "at": "2026-12-30T23:33:33Z",
+  "newest": "2026-12-30T23:32:51Z",
   "rows": [
+   {
+    "at": "2026-12-30T09:16:38Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · W3"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
+   },
    {
     "at": "2026-12-30T09:19:02Z",
     "who": "Claude 1 · W1",
@@ -3522,32 +3599,6 @@
     "kind": "news",
     "text": "Set to check",
     "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T15:37:05Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Capsule machine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T15:42:17Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "The drawn pictures on all 43 cards instead of street faces",
     "answers": []
    },
    {
@@ -4217,6 +4268,19 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Scene engine of the stories",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T23:32:51Z",
+    "who": "Claude 1 · W11",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
     "answers": []
    }
   ]
