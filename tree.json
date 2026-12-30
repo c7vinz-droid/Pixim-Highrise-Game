@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:02:42Z",
+ "updated": "2026-12-30T17:05:48Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T17:02:39Z",
+   "last_seen": "2026-12-30T17:05:45Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T16:47:42Z",
+   "last_seen": "2026-12-30T17:04:25Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T17:01:53Z"
+   "2026-12-30T17:04:25Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T17:02:42Z"
+   "2026-12-30T17:05:48Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e4b5a4646575",
+ "mark": "023e361dbe7c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,15 +1576,15 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T17:02:42Z",
+  "at": "2026-12-30T17:05:48Z",
   "rows": [
    {
-    "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
+    "job": "A part of the game",
     "who": "Claude 1, worker W1",
     "state": "building",
-    "since": "2026-12-30T16:13:24Z",
-    "alive": "2026-12-30T17:01:31Z",
-    "delivered": "2026-12-30T16:13:05Z",
+    "since": "2026-12-30T17:04:51Z",
+    "alive": "2026-12-30T17:04:51Z",
+    "delivered": "2026-12-30T17:04:31Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1610,7 +1610,7 @@
     "state": "building",
     "since": "2026-12-30T16:28:59Z",
     "alive": "2026-12-30T16:46:08Z",
-    "delivered": "2026-12-30T16:31:01Z",
+    "delivered": "2026-12-30T16:45:57Z",
     "until": null,
     "tools": [
      "People engine"
@@ -1673,6 +1673,17 @@
     ],
     "tokens": 2003917,
     "why": null
+   },
+   {
+    "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
+    "who": "Claude 1, worker W1",
+    "state": "check",
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
    },
    {
     "job": "List of a ward: add and take plants and decoration, every entry is asked first",
@@ -1751,16 +1762,6 @@
     "state": "passed",
     "tools": [
      "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "One list of faults for the whole game, green yellow red",
-    "who": "Claude 3, worker W3",
-    "state": "passed",
-    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -1982,8 +1983,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T17:02:42Z",
-  "to_check": 1,
+  "at": "2026-12-30T17:05:48Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2047,13 +2048,13 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
     "state": "working",
-    "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T17:01:31Z",
+    "sign": "2026-12-30T17:04:51Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T16:13:24Z",
+    "since": "2026-12-30T17:04:51Z",
     "engine": null,
     "tools": [
      "Test script",
@@ -3255,8 +3256,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T17:02:42Z",
-  "newest": "2026-12-30T16:58:35Z",
+  "at": "2026-12-30T17:05:48Z",
+  "newest": "2026-12-30T17:04:25Z",
   "rows": [
    {
     "at": "2026-12-29T08:24:36Z",
@@ -3615,19 +3616,6 @@
       "sign": "2026-12-30T13:53:24Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-30T13:23:40Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "The drawn pictures on all 43 cards instead of street faces",
-    "answers": []
    },
    {
     "at": "2026-12-30T13:24:22Z",
@@ -3991,7 +3979,7 @@
       "who": "Claude 1 · W1",
       "at": "2026-12-30T16:13:24Z",
       "read": null,
-      "sign": "2026-12-30T17:01:31Z"
+      "sign": "2026-12-30T17:04:51Z"
      }
     ]
    },
@@ -4204,6 +4192,19 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Painted room zones usable by the player",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T17:04:25Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
     "answers": []
    }
   ]
