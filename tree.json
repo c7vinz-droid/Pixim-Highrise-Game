@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:25:50Z",
+ "updated": "2026-12-30T12:29:01Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T12:25:47Z",
+   "last_seen": "2026-12-30T12:28:58Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-30T12:17:05Z",
+   "last_seen": "2026-12-30T12:26:36Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-30T12:13:50Z",
+   "last_seen": "2026-12-30T12:28:14Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T12:21:47Z",
+   "last_seen": "2026-12-30T12:26:48Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1377,9 +1377,9 @@
    "id": "GD70",
    "name": "Phone: missions and walking",
    "passed": 4,
-   "sent_back": 1,
+   "sent_back": 2,
    "waiting": 0,
-   "in_work": 8,
+   "in_work": 7,
    "not_started": 0,
    "replaced": 0,
    "total": 13
@@ -1387,11 +1387,11 @@
   {
    "id": "GD71",
    "name": "Phone: camera and picture",
-   "passed": 9,
+   "passed": 10,
    "sent_back": 1,
    "waiting": 0,
    "in_work": 2,
-   "not_started": 5,
+   "not_started": 4,
    "replaced": 0,
    "total": 17
   },
@@ -1409,11 +1409,11 @@
   {
    "id": "GD73",
    "name": "Phone: play screen, phone, cheats",
-   "passed": 6,
+   "passed": 9,
    "sent_back": 0,
    "waiting": 0,
    "in_work": 0,
-   "not_started": 3,
+   "not_started": 0,
    "replaced": 0,
    "total": 9
   },
@@ -1442,45 +1442,56 @@
   {
    "id": "GD76",
    "name": "Phone: things and shopping app",
-   "passed": 0,
+   "passed": 1,
    "sent_back": 0,
-   "waiting": 0,
+   "waiting": 1,
    "in_work": 0,
-   "not_started": 6,
+   "not_started": 4,
    "replaced": 0,
    "total": 6
   },
   {
    "id": "GD6",
    "name": "Full version wishes until 26 December",
-   "passed": 3,
+   "passed": 5,
    "sent_back": 0,
-   "waiting": 0,
+   "waiting": 1,
    "in_work": 1,
-   "not_started": 13,
+   "not_started": 10,
    "replaced": 1,
    "total": 18
   },
   {
    "id": "GD8",
    "name": "Wishes of 27 December, all in the full version",
-   "passed": 0,
-   "sent_back": 1,
-   "waiting": 0,
+   "passed": 3,
+   "sent_back": 5,
+   "waiting": 10,
    "in_work": 5,
-   "not_started": 46,
+   "not_started": 29,
    "replaced": 0,
    "total": 52
+  },
+  {
+   "id": "GD9",
+   "name": "Wishes of 28 to 30 December",
+   "passed": 7,
+   "sent_back": 4,
+   "waiting": 16,
+   "in_work": 4,
+   "not_started": 27,
+   "replaced": 0,
+   "total": 58
   }
  ],
  "counts": {
-  "passed": 117,
-  "sent_back": 4,
-  "waiting": 0,
-  "in_work": 33,
-  "not_started": 90,
+  "passed": 134,
+  "sent_back": 13,
+  "waiting": 28,
+  "in_work": 36,
+  "not_started": 91,
   "replaced": 7,
-  "total": 251
+  "total": 309
  },
  "alpha_list": {
   "done": 67,
@@ -1497,11 +1508,11 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-30T11:57:52Z",
+ "counted": "2026-12-30T12:28:54Z",
  "ages": [
   [
    "Game parts",
-   "2026-12-28T08:02:06Z"
+   "2026-12-30T12:26:39Z"
   ],
   [
    "Builders",
@@ -1509,7 +1520,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T12:21:47Z"
+   "2026-12-30T12:28:14Z"
   ],
   [
    "Log",
@@ -1517,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T12:25:50Z"
+   "2026-12-30T12:29:00Z"
   ]
  ],
  "by": "AUTO",
- "mark": "7baa567f450a",
+ "mark": "e940352a5b08",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1573,7 +1584,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T12:25:50Z",
+  "at": "2026-12-30T12:29:00Z",
   "rows": [
    {
     "job": "S and A cards get better numbers by one ladder, every rank beats the one below; number and line both count; days of the plan measured",
@@ -1971,7 +1982,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T12:25:50Z",
+  "at": "2026-12-30T12:29:00Z",
   "to_check": 5,
   "accounts": [
    {
@@ -1999,7 +2010,7 @@
     "state": "working",
     "job": "Gave out 2 new jobs",
     "more": 0,
-    "sign": "2026-12-30T12:21:47Z",
+    "sign": "2026-12-30T12:27:07Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3213,9 +3224,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T12:25:50Z",
+  "at": "2026-12-30T12:29:01Z",
   "newest": "2026-12-30T12:24:44Z",
   "rows": [
+   {
+    "at": "2026-12-30T09:16:36Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · W1"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Entered, passed by CHAT 3",
+    "job": null,
+    "answers": []
+   },
    {
     "at": "2026-12-30T09:16:38Z",
     "who": "Head",
@@ -3245,7 +3269,7 @@
       "who": "Head",
       "at": "2026-12-30T09:58:07Z",
       "read": "2026-12-30T09:29:24Z",
-      "sign": "2026-12-30T12:21:47Z"
+      "sign": "2026-12-30T12:27:07Z"
      }
     ]
    },
@@ -3265,7 +3289,7 @@
       "who": "Head",
       "at": "2026-12-30T09:58:07Z",
       "read": "2026-12-30T09:29:26Z",
-      "sign": "2026-12-30T12:21:47Z"
+      "sign": "2026-12-30T12:27:07Z"
      }
     ]
    },
@@ -3285,7 +3309,7 @@
       "who": "Head",
       "at": "2026-12-30T09:58:07Z",
       "read": "2026-12-30T09:29:29Z",
-      "sign": "2026-12-30T12:21:47Z"
+      "sign": "2026-12-30T12:27:07Z"
      }
     ]
    },
@@ -3325,19 +3349,6 @@
     "all": false,
     "kind": "news",
     "text": "Done, see the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T09:52:05Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Ready FOR CHECK",
     "job": null,
     "answers": []
    },
@@ -3418,7 +3429,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:58:17Z",
-      "sign": "2026-12-30T12:21:47Z"
+      "sign": "2026-12-30T12:27:07Z"
      }
     ]
    },
@@ -3464,7 +3475,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:40Z",
-      "sign": "2026-12-30T12:21:47Z"
+      "sign": "2026-12-30T12:27:07Z"
      }
     ]
    },
@@ -3497,7 +3508,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:42Z",
-      "sign": "2026-12-30T12:21:47Z"
+      "sign": "2026-12-30T12:27:07Z"
      }
     ]
    },
@@ -3543,7 +3554,7 @@
       "who": "Head",
       "at": "2026-12-30T10:58:09Z",
       "read": "2026-12-30T10:59:20Z",
-      "sign": "2026-12-30T12:21:47Z"
+      "sign": "2026-12-30T12:27:07Z"
      }
     ]
    },
@@ -4014,7 +4025,7 @@
       "who": "Head",
       "at": "2026-12-30T12:21:47Z",
       "read": null,
-      "sign": "2026-12-30T12:21:47Z"
+      "sign": "2026-12-30T12:27:07Z"
      }
     ]
    },
@@ -4034,7 +4045,7 @@
       "who": "Head",
       "at": "2026-12-30T12:21:47Z",
       "read": null,
-      "sign": "2026-12-30T12:21:47Z"
+      "sign": "2026-12-30T12:27:07Z"
      }
     ]
    },
@@ -4067,7 +4078,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-30T12:27:07Z"
      }
     ]
    },
