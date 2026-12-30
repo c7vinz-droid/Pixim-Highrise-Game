@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:56:54Z",
+ "updated": "2026-12-30T13:00:06Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T12:56:52Z",
+   "last_seen": "2026-12-30T13:00:02Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1478,20 +1478,20 @@
    "passed": 7,
    "sent_back": 4,
    "waiting": 16,
-   "in_work": 4,
+   "in_work": 5,
    "not_started": 27,
    "replaced": 0,
-   "total": 58
+   "total": 59
   }
  ],
  "counts": {
   "passed": 134,
   "sent_back": 13,
   "waiting": 28,
-  "in_work": 36,
+  "in_work": 37,
   "not_started": 91,
   "replaced": 7,
-  "total": 309
+  "total": 310
  },
  "alpha_list": {
   "done": 67,
@@ -1508,7 +1508,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-30T12:28:54Z",
+ "counted": "2026-12-30T12:59:58Z",
  "ages": [
   [
    "Game parts",
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T12:56:54Z"
+   "2026-12-30T13:00:05Z"
   ]
  ],
  "by": "AUTO",
- "mark": "88ba07e21f2d",
+ "mark": "679e638ef6b7",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,7 +1584,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T12:56:54Z",
+  "at": "2026-12-30T13:00:05Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1626,19 +1626,6 @@
     ]
    },
    {
-    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
-    "who": "Claude 1, worker W4",
-    "state": "building",
-    "since": "2026-12-30T12:12:32Z",
-    "alive": "2026-12-30T12:14:03Z",
-    "delivered": "2026-12-30T12:14:03Z",
-    "until": null,
-    "tools": [
-     "Blender",
-     "Test script"
-    ]
-   },
-   {
     "job": "A part of the game",
     "who": "Claude 1, worker W6",
     "state": "building",
@@ -1647,6 +1634,19 @@
     "delivered": "2026-12-30T12:49:03Z",
     "until": null,
     "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
+    "who": "Claude 1, worker W4",
+    "state": "silent",
+    "since": "2026-12-30T12:12:32Z",
+    "alive": "2026-12-30T12:14:03Z",
+    "delivered": "2026-12-30T12:14:03Z",
+    "until": null,
+    "tools": [
+     "Blender",
      "Test script"
     ]
    }
@@ -1994,7 +1994,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T12:56:54Z",
+  "at": "2026-12-30T13:00:05Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2022,7 +2022,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-30T12:52:02Z",
+    "sign": "2026-12-30T12:59:24Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3238,29 +3238,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T12:56:54Z",
-  "newest": "2026-12-30T12:53:19Z",
+  "at": "2026-12-30T13:00:06Z",
+  "newest": "2026-12-30T12:59:15Z",
   "rows": [
-   {
-    "at": "2026-12-29T12:52:35Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Claude 2 · lead"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Floors, lots, borders, ramps are right. One yes or no from you",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 2 · lead",
-      "at": "2026-12-30T12:12:22Z",
-      "read": "2026-12-29T13:30:45Z",
-      "sign": "2026-12-30T12:16:40Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-29T13:26:41Z",
     "who": "Claude 3 · lead 2",
@@ -3310,7 +3290,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:16:36Z",
-      "sign": "2026-12-30T12:52:02Z"
+      "sign": "2026-12-30T12:59:24Z"
      }
     ]
    },
@@ -3330,7 +3310,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:16:38Z",
-      "sign": "2026-12-30T12:52:02Z"
+      "sign": "2026-12-30T12:59:24Z"
      }
     ]
    },
@@ -3376,7 +3356,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:29:24Z",
-      "sign": "2026-12-30T12:52:02Z"
+      "sign": "2026-12-30T12:59:24Z"
      }
     ]
    },
@@ -3396,7 +3376,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:29:26Z",
-      "sign": "2026-12-30T12:52:02Z"
+      "sign": "2026-12-30T12:59:24Z"
      }
     ]
    },
@@ -3416,7 +3396,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:29:29Z",
-      "sign": "2026-12-30T12:52:02Z"
+      "sign": "2026-12-30T12:59:24Z"
      }
     ]
    },
@@ -3475,7 +3455,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:58:17Z",
-      "sign": "2026-12-30T12:52:02Z"
+      "sign": "2026-12-30T12:59:24Z"
      }
     ]
    },
@@ -3495,7 +3475,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:40Z",
-      "sign": "2026-12-30T12:52:02Z"
+      "sign": "2026-12-30T12:59:24Z"
      }
     ]
    },
@@ -3515,7 +3495,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:42Z",
-      "sign": "2026-12-30T12:52:02Z"
+      "sign": "2026-12-30T12:59:24Z"
      }
     ]
    },
@@ -3561,7 +3541,7 @@
       "who": "Head",
       "at": "2026-12-30T10:58:09Z",
       "read": "2026-12-30T10:59:20Z",
-      "sign": "2026-12-30T12:52:02Z"
+      "sign": "2026-12-30T12:59:24Z"
      }
     ]
    },
@@ -4032,7 +4012,7 @@
       "who": "Head",
       "at": "2026-12-30T12:21:47Z",
       "read": null,
-      "sign": "2026-12-30T12:52:02Z"
+      "sign": "2026-12-30T12:59:24Z"
      }
     ]
    },
@@ -4052,7 +4032,7 @@
       "who": "Head",
       "at": "2026-12-30T12:21:47Z",
       "read": null,
-      "sign": "2026-12-30T12:52:02Z"
+      "sign": "2026-12-30T12:59:24Z"
      }
     ]
    },
@@ -4085,7 +4065,7 @@
       "who": "Head",
       "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T12:30:13Z",
-      "sign": "2026-12-30T12:52:02Z"
+      "sign": "2026-12-30T12:59:24Z"
      }
     ]
    },
@@ -4137,6 +4117,17 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Painted room zones usable by the player",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T12:59:15Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
     "answers": []
    }
   ]
