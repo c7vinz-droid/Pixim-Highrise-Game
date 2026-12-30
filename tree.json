@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:39:44Z",
+ "updated": "2026-12-30T17:42:50Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T17:39:41Z",
+   "last_seen": "2026-12-30T17:42:47Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T17:36:20Z",
+   "last_seen": "2026-12-30T17:41:04Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T17:36:20Z"
+   "2026-12-30T17:41:04Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T17:39:44Z"
+   "2026-12-30T17:42:50Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d920d5947cae",
+ "mark": "f6c3dd1113bc",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T17:39:44Z",
+  "at": "2026-12-30T17:42:50Z",
   "rows": [
    {
     "job": "Shops fit the room and its windows",
@@ -1592,24 +1592,26 @@
     ]
    },
    {
-    "job": "A part of the game",
+    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
     "who": "Claude 1, worker W2",
     "state": "checking",
-    "since": "2026-12-30T17:33:02Z",
-    "alive": "2026-12-30T17:33:02Z",
-    "delivered": "2026-12-30T17:32:52Z",
+    "since": "2026-12-30T17:41:11Z",
+    "alive": "2026-12-30T17:41:11Z",
+    "delivered": "2026-12-30T17:41:06Z",
     "until": null,
     "tools": [
+     "Test script",
      "Game code"
     ]
    }
   ],
   "built": [
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W6",
+    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
+    "who": "Claude 1, worker W1",
     "state": "checking",
     "tools": [
+     "Test script",
      "Game code"
     ],
     "tokens": null,
@@ -1628,17 +1630,6 @@
    {
     "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
     "who": "Claude 1, worker W2",
-    "state": "check",
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
-    "who": "Claude 1, worker W1",
     "state": "check",
     "tools": [
      "Test script",
@@ -1724,6 +1715,16 @@
     "state": "passed",
     "tools": [
      "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "One list of faults for the whole game, green yellow red",
+    "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -1945,8 +1946,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T17:39:44Z",
-  "to_check": 3,
+  "at": "2026-12-30T17:42:50Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2031,15 +2032,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "checking",
-    "job": "A part of the game",
+    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
     "more": 0,
-    "sign": "2026-12-30T17:33:02Z",
+    "sign": "2026-12-30T17:41:11Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T17:33:02Z",
+    "since": "2026-12-30T17:41:11Z",
     "engine": null,
     "tools": [
+     "Test script",
      "Game code"
     ],
     "tokens": null,
@@ -2108,7 +2110,7 @@
     "who": "Claude 1, worker W6",
     "state": "waits",
     "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
-    "more": 1,
+    "more": 0,
     "sign": "2026-12-30T16:46:08Z",
     "until": null,
     "helpers": [],
@@ -3220,9 +3222,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T17:39:44Z",
+  "at": "2026-12-30T17:42:50Z",
   "newest": "2026-12-30T17:36:20Z",
   "rows": [
+   {
+    "at": "2026-12-28T21:43:16Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Done that way now for 6D, 6I, 5B, 6A",
+    "job": null,
+    "answers": []
+   },
    {
     "at": "2026-12-28T21:55:59Z",
     "who": "Head",
@@ -3712,19 +3727,6 @@
     "kind": "news",
     "text": "Set to check",
     "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T13:57:21Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Tenants seen coming and going, sizes, old saves",
     "answers": []
    },
    {
