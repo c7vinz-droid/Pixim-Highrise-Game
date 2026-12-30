@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:54:49Z",
+ "updated": "2026-12-30T11:57:58Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T11:54:46Z",
+   "last_seen": "2026-12-30T11:57:56Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T11:53:57Z",
+   "last_seen": "2026-12-30T11:57:35Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1489,7 +1489,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-30T11:26:48Z",
+ "counted": "2026-12-30T11:57:52Z",
  "ages": [
   [
    "Game parts",
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T11:53:57Z"
+   "2026-12-30T11:57:35Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T11:54:49Z"
+   "2026-12-30T11:57:58Z"
   ]
  ],
  "by": "AUTO",
- "mark": "923268b69819",
+ "mark": "45bbe42b5c53",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T11:54:49Z",
+  "at": "2026-12-30T11:57:58Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees, car wheels too: bikes, player, people, parked and driving cars, with a check against the drawn ground",
@@ -1988,7 +1988,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T11:54:49Z",
+  "at": "2026-12-30T11:57:58Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2016,7 +2016,7 @@
     "state": "working",
     "job": "Gave out 7 new jobs",
     "more": 0,
-    "sign": "2026-12-30T11:52:32Z",
+    "sign": "2026-12-30T11:57:35Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3232,8 +3232,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T11:54:49Z",
-  "newest": "2026-12-30T11:53:57Z",
+  "at": "2026-12-30T11:57:58Z",
+  "newest": "2026-12-30T11:57:35Z",
   "rows": [
    {
     "at": "2026-12-30T09:04:25Z",
@@ -3251,22 +3251,9 @@
       "who": "Head",
       "at": "2026-12-30T09:16:34Z",
       "read": "2026-12-30T09:16:36Z",
-      "sign": "2026-12-30T11:52:32Z"
+      "sign": "2026-12-30T11:57:35Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-30T09:05:12Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Check of ADDRESS",
-    "job": null,
-    "answers": []
    },
    {
     "at": "2026-12-30T09:08:57Z",
@@ -3284,7 +3271,7 @@
       "who": "Head",
       "at": "2026-12-30T09:16:34Z",
       "read": "2026-12-30T09:16:38Z",
-      "sign": "2026-12-30T11:52:32Z"
+      "sign": "2026-12-30T11:57:35Z"
      }
     ]
    },
@@ -3396,7 +3383,7 @@
       "who": "Head",
       "at": "2026-12-30T09:47:57Z",
       "read": "2026-12-30T09:29:24Z",
-      "sign": "2026-12-30T11:52:32Z"
+      "sign": "2026-12-30T11:57:35Z"
      }
     ]
    },
@@ -3416,7 +3403,7 @@
       "who": "Head",
       "at": "2026-12-30T09:47:57Z",
       "read": "2026-12-30T09:29:26Z",
-      "sign": "2026-12-30T11:52:32Z"
+      "sign": "2026-12-30T11:57:35Z"
      }
     ]
    },
@@ -3436,7 +3423,7 @@
       "who": "Head",
       "at": "2026-12-30T09:47:57Z",
       "read": "2026-12-30T09:29:29Z",
-      "sign": "2026-12-30T11:52:32Z"
+      "sign": "2026-12-30T11:57:35Z"
      }
     ]
    },
@@ -3645,7 +3632,7 @@
       "who": "Head",
       "at": "2026-12-30T10:27:44Z",
       "read": "2026-12-30T10:58:17Z",
-      "sign": "2026-12-30T11:52:32Z"
+      "sign": "2026-12-30T11:57:35Z"
      }
     ]
    },
@@ -3717,7 +3704,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:40Z",
-      "sign": "2026-12-30T11:52:32Z"
+      "sign": "2026-12-30T11:57:35Z"
      }
     ]
    },
@@ -3750,7 +3737,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:42Z",
-      "sign": "2026-12-30T11:52:32Z"
+      "sign": "2026-12-30T11:57:35Z"
      }
     ]
    },
@@ -3796,7 +3783,7 @@
       "who": "Head",
       "at": "2026-12-30T10:58:09Z",
       "read": "2026-12-30T10:59:20Z",
-      "sign": "2026-12-30T11:52:32Z"
+      "sign": "2026-12-30T11:57:35Z"
      }
     ]
    },
@@ -4112,6 +4099,17 @@
     "kind": "done",
     "text": "PLAN + ready",
     "job": "Living water",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T11:57:35Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "CARD-ART has twelve pictures now",
+    "job": null,
     "answers": []
    }
   ]
