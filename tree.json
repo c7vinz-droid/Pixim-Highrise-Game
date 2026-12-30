@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:09:53Z",
+ "updated": "2026-12-30T00:12:59Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T00:09:51Z",
+   "last_seen": "2026-12-30T00:12:56Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T00:09:53Z"
+   "2026-12-30T00:12:58Z"
   ]
  ],
  "by": "AUTO",
- "mark": "319fe3e9d778",
+ "mark": "5b28afeef79f",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T00:09:53Z",
+  "at": "2026-12-30T00:12:58Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
@@ -1615,18 +1615,6 @@
     "until": null,
     "tools": [
      "Landlord"
-    ]
-   },
-   {
-    "job": "Cool phone: a switch for 40 or 30 pictures a second",
-    "who": "Claude 2, worker W3",
-    "state": "building",
-    "since": "2026-12-29T23:24:59Z",
-    "alive": "2026-12-29T23:24:59Z",
-    "delivered": "2026-12-29T23:21:30Z",
-    "until": null,
-    "tools": [
-     "Game code"
     ]
    },
    {
@@ -1690,6 +1678,18 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "Cool phone: a switch for 40 or 30 pictures a second",
+    "who": "Claude 2, worker W3",
+    "state": "silent",
+    "since": "2026-12-29T23:24:59Z",
+    "alive": "2026-12-29T23:24:59Z",
+    "delivered": "2026-12-29T23:21:30Z",
+    "until": null,
+    "tools": [
+     "Game code"
     ]
    }
   ],
@@ -2035,7 +2035,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T00:09:53Z",
+  "at": "2026-12-30T00:12:58Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2246,7 +2246,7 @@
     "state": "waits",
     "job": "Every lot has a full address, number, street and ward, shown in the property details and on the map",
     "more": 3,
-    "sign": "2026-12-29T23:58:01Z",
+    "sign": "2026-12-30T00:11:31Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3152,22 +3152,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T00:09:53Z",
-  "newest": "2026-12-29T23:58:01Z",
+  "at": "2026-12-30T00:12:59Z",
+  "newest": "2026-12-30T00:11:31Z",
   "rows": [
-   {
-    "at": "2026-12-29T17:54:27Z",
-    "who": "Claude 2 · R",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Ready FOR CHECK",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-29T17:54:27Z",
     "who": "Claude 2 · R",
@@ -3973,7 +3960,7 @@
       "who": "Claude 2 · R",
       "at": "2026-12-29T23:58:01Z",
       "read": null,
-      "sign": "2026-12-29T23:58:01Z"
+      "sign": "2026-12-30T00:11:31Z"
      }
     ]
    },
@@ -3994,7 +3981,7 @@
       "who": "Claude 2 · R",
       "at": "2026-12-29T23:58:01Z",
       "read": null,
-      "sign": "2026-12-29T23:58:01Z"
+      "sign": "2026-12-30T00:11:31Z"
      },
      {
       "who": "Claude 2 · lead",
@@ -4018,6 +4005,33 @@
     "answers": [
      {
       "who": "Claude 2 · lead",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-30T00:11:31Z",
+    "who": "Claude 2 · R",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 2 · lead",
+     "Claude 3 · W7"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Ready FOR CHECK",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 2 · lead",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
+     {
+      "who": "Claude 3 · W7",
       "at": null,
       "read": null,
       "sign": null
