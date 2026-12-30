@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:43:18Z",
+ "updated": "2026-12-30T00:53:41Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T00:43:15Z",
+   "last_seen": "2026-12-30T00:53:36Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T13:37:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "One list of faults for the whole game, in red, yellow and green"
-  },
   {
    "time": "2026-12-27T13:38:00Z",
    "from": "owner",
@@ -1288,6 +1280,14 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Chat 2: moves and rooms"
+  },
+  {
+   "time": "2026-12-30T00:53:35Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-CODE",
+   "kind": "back",
+   "issue": 6,
+   "text": "Silent for more than an hour: Gemini, Chat 1: missions"
   }
  ],
  "phases": [
@@ -1497,15 +1497,15 @@
   ],
   [
    "Log",
-   "2026-12-30T00:43:11Z"
+   "2026-12-30T00:53:35Z"
   ],
   [
    "Working now",
-   "2026-12-30T00:43:18Z"
+   "2026-12-30T00:53:40Z"
   ]
  ],
  "by": "AUTO",
- "mark": "5b28afeef79f",
+ "mark": "1a19924fea8c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T00:43:18Z",
+  "at": "2026-12-30T00:53:40Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
@@ -1566,6 +1566,19 @@
     "since": "2026-12-29T23:55:15Z",
     "alive": "2026-12-29T23:55:15Z",
     "delivered": null,
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "All 148 people, every mood, cut again by the same script; no tint of the ground left, list of those it can't do, real MB, picture of five from the real game",
+    "who": "Claude 2, worker W5",
+    "state": "building",
+    "since": "2026-12-29T23:24:55Z",
+    "alive": "2026-12-30T00:08:59Z",
+    "delivered": "2026-12-30T00:08:59Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1590,8 +1603,8 @@
     "who": "Claude 2, worker W1",
     "state": "silent",
     "since": "2026-12-29T23:18:46Z",
-    "alive": "2026-12-29T23:45:24Z",
-    "delivered": "2026-12-29T23:18:36Z",
+    "alive": "2026-12-29T23:56:54Z",
+    "delivered": "2026-12-29T23:56:54Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1603,8 +1616,8 @@
     "who": "Claude 2, worker W10",
     "state": "silent",
     "since": "2026-12-29T23:44:53Z",
-    "alive": "2026-12-29T23:45:20Z",
-    "delivered": "2026-12-29T23:17:58Z",
+    "alive": "2026-12-30T00:04:44Z",
+    "delivered": "2026-12-30T00:04:44Z",
     "until": null,
     "tools": [
      "Landlord"
@@ -1615,8 +1628,8 @@
     "who": "Claude 2, worker W2",
     "state": "silent",
     "since": "2026-12-29T23:44:49Z",
-    "alive": "2026-12-29T23:45:16Z",
-    "delivered": "2026-12-29T23:21:26Z",
+    "alive": "2026-12-30T00:07:10Z",
+    "delivered": "2026-12-30T00:07:10Z",
     "until": null,
     "tools": [
      "Landlord"
@@ -1639,25 +1652,12 @@
     "who": "Claude 2, worker W4",
     "state": "silent",
     "since": "2026-12-29T23:18:42Z",
-    "alive": "2026-12-29T23:45:28Z",
-    "delivered": "2026-12-29T23:18:05Z",
+    "alive": "2026-12-29T23:58:14Z",
+    "delivered": "2026-12-29T23:58:14Z",
     "until": null,
     "tools": [
      "Test script",
      "Pictures"
-    ]
-   },
-   {
-    "job": "All 148 people, every mood, cut again by the same script; no tint of the ground left, list of those it can't do, real MB, picture of five from the real game",
-    "who": "Claude 2, worker W5",
-    "state": "silent",
-    "since": "2026-12-29T23:24:55Z",
-    "alive": "2026-12-29T23:49:00Z",
-    "delivered": "2026-12-29T23:49:00Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
     ]
    },
    {
@@ -1831,7 +1831,7 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-29T23:52:23Z",
+   "read": "2026-12-30T00:52:27Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
@@ -1840,7 +1840,7 @@
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 4,
+    "used": 5,
     "full": "2026-12-30T01:50:00Z"
    }
   },
@@ -2027,7 +2027,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T00:43:18Z",
+  "at": "2026-12-30T00:53:40Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2259,7 +2259,7 @@
     "state": "working",
     "job": "Bag, home, kitchen, fridge, cupboard, lessons, repairs, money, month, game menu, room and tenant in the new look",
     "more": 0,
-    "sign": "2026-12-29T23:45:24Z",
+    "sign": "2026-12-29T23:56:54Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2280,7 +2280,7 @@
     "state": "working",
     "job": "Tenants seen coming and going, sizes, old saves",
     "more": 0,
-    "sign": "2026-12-29T23:45:20Z",
+    "sign": "2026-12-30T00:04:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2300,7 +2300,7 @@
     "state": "working",
     "job": "Fair rent by quality, leaving, mood",
     "more": 0,
-    "sign": "2026-12-29T23:45:16Z",
+    "sign": "2026-12-30T00:07:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2340,7 +2340,7 @@
     "state": "working",
     "job": "Settings, main menu, reset question and credits in the new look, with the clean logo where it stands today",
     "more": 0,
-    "sign": "2026-12-29T23:45:28Z",
+    "sign": "2026-12-29T23:58:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2361,7 +2361,7 @@
     "state": "working",
     "job": "All 148 people, every mood, cut again by the same script; no tint of the ground left, list of those it can't do, real MB, picture of five from the real game",
     "more": 0,
-    "sign": "2026-12-29T23:49:00Z",
+    "sign": "2026-12-30T00:08:59Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2503,7 +2503,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-29T23:52:33Z",
+    "sign": "2026-12-30T00:52:37Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -3144,7 +3144,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T00:43:18Z",
+  "at": "2026-12-30T00:53:40Z",
   "newest": "2026-12-30T00:11:31Z",
   "rows": [
    {
