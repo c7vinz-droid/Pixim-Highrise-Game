@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:35:13Z",
+ "updated": "2026-12-30T12:38:20Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T12:35:10Z",
+   "last_seen": "2026-12-30T12:38:17Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-30T12:26:36Z",
+   "last_seen": "2026-12-30T12:35:56Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-30T12:34:06Z",
+   "last_seen": "2026-12-30T12:35:38Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1520,7 +1520,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T12:34:06Z"
+   "2026-12-30T12:35:56Z"
   ],
   [
    "Log",
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T12:35:13Z"
+   "2026-12-30T12:38:20Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d9ba81cb5dce",
+ "mark": "c4687549e276",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,10 +1584,10 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T12:35:13Z",
+  "at": "2026-12-30T12:38:20Z",
   "rows": [
    {
-    "job": "S and A cards get better numbers by one ladder, every rank beats the one below; number and line both count; days of the plan measured",
+    "job": "A part of the game",
     "who": "Claude 1, worker W1",
     "state": "building",
     "since": "2026-12-30T12:24:44Z",
@@ -1982,7 +1982,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T12:35:13Z",
+  "at": "2026-12-30T12:38:20Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2010,7 +2010,7 @@
     "state": "working",
     "job": "Gave out 2 new jobs",
     "more": 0,
-    "sign": "2026-12-30T12:33:56Z",
+    "sign": "2026-12-30T12:38:09Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2047,7 +2047,7 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
     "state": "working",
-    "job": "S and A cards get better numbers by one ladder, every rank beats the one below; number and line both count; days of the plan measured",
+    "job": "A part of the game",
     "more": 0,
     "sign": "2026-12-30T12:24:44Z",
     "until": null,
@@ -3224,9 +3224,69 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T12:35:13Z",
-  "newest": "2026-12-30T12:24:44Z",
+  "at": "2026-12-30T12:38:20Z",
+  "newest": "2026-12-30T12:22:41Z",
   "rows": [
+   {
+    "at": "2026-12-29T11:58:41Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 2 · lead",
+      "at": "2026-12-30T12:12:22Z",
+      "read": "2026-12-29T12:03:59Z",
+      "sign": "2026-12-30T12:16:40Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-29T12:52:35Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Floors, lots, borders, ramps are right. One yes or no from you",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 2 · lead",
+      "at": "2026-12-30T12:12:22Z",
+      "read": "2026-12-29T13:30:45Z",
+      "sign": "2026-12-30T12:16:40Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-29T13:26:41Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 2 · lead",
+      "at": "2026-12-30T12:12:22Z",
+      "read": "2026-12-29T13:30:47Z",
+      "sign": "2026-12-30T12:16:40Z"
+     }
+    ]
+   },
    {
     "at": "2026-12-30T08:31:33Z",
     "who": "Head",
@@ -3254,9 +3314,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T10:06:52Z",
+      "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:16:36Z",
-      "sign": "2026-12-30T12:33:56Z"
+      "sign": "2026-12-30T12:38:09Z"
      }
     ]
    },
@@ -3274,9 +3334,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T10:06:52Z",
+      "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:16:38Z",
-      "sign": "2026-12-30T12:33:56Z"
+      "sign": "2026-12-30T12:38:09Z"
      }
     ]
    },
@@ -3320,9 +3380,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T10:06:52Z",
+      "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:29:24Z",
-      "sign": "2026-12-30T12:33:56Z"
+      "sign": "2026-12-30T12:38:09Z"
      }
     ]
    },
@@ -3340,9 +3400,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T10:06:52Z",
+      "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:29:26Z",
-      "sign": "2026-12-30T12:33:56Z"
+      "sign": "2026-12-30T12:38:09Z"
      }
     ]
    },
@@ -3360,9 +3420,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T10:06:52Z",
+      "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T09:29:29Z",
-      "sign": "2026-12-30T12:33:56Z"
+      "sign": "2026-12-30T12:38:09Z"
      }
     ]
    },
@@ -3406,30 +3466,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-30T10:06:38Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Ready FOR CHECK",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T10:06:52Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "Head's round, 30 Dec 10:10Z",
-    "job": null,
-    "answers": []
-   },
-   {
     "at": "2026-12-30T10:06:52Z",
     "who": "Claude 1 · W2",
     "ai": "Claude 1",
@@ -3445,7 +3481,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:58:17Z",
-      "sign": "2026-12-30T12:33:56Z"
+      "sign": "2026-12-30T12:38:09Z"
      }
     ]
    },
@@ -3491,7 +3527,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:40Z",
-      "sign": "2026-12-30T12:33:56Z"
+      "sign": "2026-12-30T12:38:09Z"
      }
     ]
    },
@@ -3524,7 +3560,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:42Z",
-      "sign": "2026-12-30T12:33:56Z"
+      "sign": "2026-12-30T12:38:09Z"
      }
     ]
    },
@@ -3570,7 +3606,7 @@
       "who": "Head",
       "at": "2026-12-30T10:58:09Z",
       "read": "2026-12-30T10:59:20Z",
-      "sign": "2026-12-30T12:33:56Z"
+      "sign": "2026-12-30T12:38:09Z"
      }
     ]
    },
@@ -4041,7 +4077,7 @@
       "who": "Head",
       "at": "2026-12-30T12:21:47Z",
       "read": null,
-      "sign": "2026-12-30T12:33:56Z"
+      "sign": "2026-12-30T12:38:09Z"
      }
     ]
    },
@@ -4061,7 +4097,7 @@
       "who": "Head",
       "at": "2026-12-30T12:21:47Z",
       "read": null,
-      "sign": "2026-12-30T12:33:56Z"
+      "sign": "2026-12-30T12:38:09Z"
      }
     ]
    },
@@ -4094,22 +4130,9 @@
       "who": "Head",
       "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T12:30:13Z",
-      "sign": "2026-12-30T12:33:56Z"
+      "sign": "2026-12-30T12:38:09Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-30T12:24:44Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "S and A cards get better numbers by one ladder, every rank beats the…",
-    "answers": []
    }
   ]
  }
