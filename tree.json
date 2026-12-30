@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:53:28Z",
+ "updated": "2026-12-30T16:59:35Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T16:53:25Z",
+   "last_seen": "2026-12-30T16:59:32Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-30T16:52:05Z",
+   "last_seen": "2026-12-30T16:57:41Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T16:52:05Z"
+   "2026-12-30T16:57:41Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T16:53:28Z"
+   "2026-12-30T16:59:35Z"
   ]
  ],
  "by": "AUTO",
- "mark": "8c6139a2523c",
+ "mark": "78aea90aa162",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,15 +1576,15 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T16:53:28Z",
+  "at": "2026-12-30T16:59:35Z",
   "rows": [
    {
-    "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
-    "who": "Claude 1, worker W1",
+    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
+    "who": "Claude 1, worker W2",
     "state": "building",
-    "since": "2026-12-30T16:13:24Z",
-    "alive": "2026-12-30T16:13:24Z",
-    "delivered": "2026-12-30T16:13:05Z",
+    "since": "2026-12-30T16:58:35Z",
+    "alive": "2026-12-30T16:58:56Z",
+    "delivered": "2026-12-30T15:31:40Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1626,6 +1626,19 @@
     "tools": [
      "Landlord",
      "Test script"
+    ]
+   },
+   {
+    "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
+    "who": "Claude 1, worker W1",
+    "state": "silent",
+    "since": "2026-12-30T16:13:24Z",
+    "alive": "2026-12-30T16:13:24Z",
+    "delivered": "2026-12-30T16:13:05Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
     ]
    }
   ],
@@ -1969,7 +1982,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T16:53:28Z",
+  "at": "2026-12-30T16:59:35Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2054,15 +2067,15 @@
     "id": "CLAUDE-A1-W2",
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
-    "state": "finished",
-    "job": "The drawn pictures on all 43 cards instead of street faces: the 33 and the twelve new ones",
+    "state": "working",
+    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
     "more": 0,
-    "sign": "2026-12-30T15:31:48Z",
+    "sign": "2026-12-30T16:58:56Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
+    "since": "2026-12-30T16:58:35Z",
+    "engine": "Interior engine",
     "tools": [
      "Test script",
      "Game code"
@@ -3242,9 +3255,29 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T16:53:28Z",
-  "newest": "2026-12-30T16:37:54Z",
+  "at": "2026-12-30T16:59:35Z",
+  "newest": "2026-12-30T16:58:35Z",
   "rows": [
+   {
+    "at": "2026-12-29T08:24:36Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 3 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-29T10:41:17Z"
+     }
+    ]
+   },
    {
     "at": "2026-12-29T11:58:41Z",
     "who": "Claude 3 · lead 2",
@@ -3734,46 +3767,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-30T14:28:25Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
-    "at": "2026-12-30T14:29:54Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
     "at": "2026-12-30T14:34:42Z",
     "who": "Claude 1 · W2",
     "ai": "Claude 1",
@@ -4199,6 +4192,19 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-30T16:58:35Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Painted room zones usable by the player",
+    "answers": []
    }
   ]
  }
