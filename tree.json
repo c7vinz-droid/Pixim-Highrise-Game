@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:05:48Z",
+ "updated": "2026-12-30T17:08:57Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T17:05:45Z",
+   "last_seen": "2026-12-30T17:08:54Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-30T16:37:52Z",
+ "counted": "2026-12-30T17:08:51Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T17:05:48Z"
+   "2026-12-30T17:08:57Z"
   ]
  ],
  "by": "AUTO",
- "mark": "023e361dbe7c",
+ "mark": "f6b271260600",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T17:05:48Z",
+  "at": "2026-12-30T17:08:57Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1627,33 +1627,9 @@
     "tools": [
      "Game code"
     ]
-   },
-   {
-    "job": "Tenants seen coming and going, sizes, old saves",
-    "who": "Claude 2, worker W7",
-    "state": "checking",
-    "since": "2026-12-30T15:54:20Z",
-    "alive": "2026-12-30T15:54:20Z",
-    "delivered": "2026-12-30T15:44:17Z",
-    "until": null,
-    "tools": [
-     "Landlord",
-     "Test script"
-    ]
    }
   ],
   "built": [
-   {
-    "job": "Tenants seen coming and going, sizes, old saves",
-    "who": "Claude 1, worker W1, Claude 2, worker W10",
-    "state": "checking",
-    "tools": [
-     "Landlord",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W6",
@@ -1762,6 +1738,16 @@
     "state": "passed",
     "tools": [
      "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "One list of faults for the whole game, green yellow red",
+    "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -1983,7 +1969,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T17:05:48Z",
+  "at": "2026-12-30T17:08:57Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2389,17 +2375,18 @@
     "id": "CLAUDE-D1-W10",
     "account": "Claude 2",
     "who": "Claude 2, worker W10",
-    "state": "waits",
-    "job": "Tenants seen coming and going, sizes, old saves",
+    "state": "finished",
+    "job": "Animals: swarms where one thinks, cats and dogs think for themselves",
     "more": 0,
     "sign": "2026-12-30T04:13:58Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": null,
+    "engine": "Behavior engine",
     "tools": [
-     "Landlord",
+     "People engine",
+     "Game code",
      "Test script"
     ],
     "tokens": null,
@@ -2510,17 +2497,17 @@
     "id": "CLAUDE-D1-W7",
     "account": "Claude 2",
     "who": "Claude 2, worker W7",
-    "state": "checking",
-    "job": "Tenants seen coming and going, sizes, old saves",
+    "state": "finished",
+    "job": "Pictures as in the running game: cars, people, traffic lights and lamps on; five things chosen by the script at random and enlarged in every hand-in",
     "more": 0,
-    "sign": "2026-12-30T15:54:20Z",
+    "sign": "2026-12-30T17:07:22Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T15:54:20Z",
-    "engine": null,
+    "since": null,
+    "engine": "City engine",
     "tools": [
-     "Landlord",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -3256,8 +3243,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T17:05:48Z",
-  "newest": "2026-12-30T17:04:25Z",
+  "at": "2026-12-30T17:08:57Z",
+  "newest": "2026-12-30T17:07:22Z",
   "rows": [
    {
     "at": "2026-12-29T08:24:36Z",
@@ -3616,19 +3603,6 @@
       "sign": "2026-12-30T13:53:24Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-30T13:24:22Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "The parts of the bridge made in Blender by script",
-    "answers": []
    },
    {
     "at": "2026-12-30T13:29:17Z",
@@ -4205,6 +4179,19 @@
     "kind": "news",
     "text": "A short note",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T17:07:22Z",
+    "who": "Claude 2 · W7",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Tenants seen coming and going, sizes, old saves",
     "answers": []
    }
   ]
