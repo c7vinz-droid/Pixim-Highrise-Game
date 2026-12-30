@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:00:56Z",
+ "updated": "2026-12-30T04:04:01Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T04:00:53Z",
+   "last_seen": "2026-12-30T04:03:59Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-30T03:48:32Z",
+   "last_seen": "2026-12-30T04:02:29Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1493,7 +1493,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T04:00:36Z"
+   "2026-12-30T04:02:29Z"
   ],
   [
    "Log",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T04:00:56Z"
+   "2026-12-30T04:04:01Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d1964e435dec",
+ "mark": "a420696fe027",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T04:00:56Z",
+  "at": "2026-12-30T04:04:01Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
@@ -2027,7 +2027,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T04:00:56Z",
+  "at": "2026-12-30T04:04:01Z",
   "to_check": 3,
   "accounts": [
    {
@@ -3144,9 +3144,29 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T04:00:56Z",
+  "at": "2026-12-30T04:04:01Z",
   "newest": "2026-12-30T01:06:51Z",
   "rows": [
+   {
+    "at": "2026-12-29T11:58:41Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 2 · lead",
+      "at": "2026-12-29T16:38:19Z",
+      "read": "2026-12-29T12:03:59Z",
+      "sign": "2026-12-29T23:47:51Z"
+     }
+    ]
+   },
    {
     "at": "2026-12-29T12:52:35Z",
     "who": "Claude 3 · lead 2",
@@ -3744,19 +3764,6 @@
     "kind": "pass",
     "text": "Checked and passed",
     "job": "The shared pieces of the new menus",
-    "answers": []
-   },
-   {
-    "at": "2026-12-29T23:44:35Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Second senior developer",
-    "job": null,
     "answers": []
    },
    {
