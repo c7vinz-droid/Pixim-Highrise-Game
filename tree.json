@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:42:34Z",
+ "updated": "2026-12-30T15:45:40Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T15:42:31Z",
+   "last_seen": "2026-12-30T15:45:37Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T15:42:34Z"
+   "2026-12-30T15:45:40Z"
   ]
  ],
  "by": "AUTO",
- "mark": "7debb0295c2f",
+ "mark": "5d34de3c86ac",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T15:42:34Z",
+  "at": "2026-12-30T15:45:40Z",
   "rows": [
    {
     "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
@@ -1642,19 +1642,6 @@
      "City engine",
      "Test script"
     ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 2, worker W7",
-    "state": "checking",
-    "since": "2026-12-30T14:48:35Z",
-    "alive": "2026-12-30T14:48:35Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ]
    }
   ],
   "built": [
@@ -1682,17 +1669,6 @@
    },
    {
     "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
-    "who": "Claude 1, worker W1",
-    "state": "checking",
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W1",
     "state": "checking",
     "tools": [
@@ -1781,6 +1757,14 @@
    {
     "job": "Bushes stand still at the foot",
     "who": "Claude 3, lead",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "Limit test 3: second check, then the packed file",
+    "who": "Claude 1, speed builder",
     "state": "passed",
     "tools": null,
     "tokens": null,
@@ -2002,7 +1986,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T15:42:34Z",
+  "at": "2026-12-30T15:45:40Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2535,18 +2519,18 @@
     "id": "CLAUDE-D1-W7",
     "account": "Claude 2",
     "who": "Claude 2, worker W7",
-    "state": "checking",
-    "job": "A part of the game",
+    "state": "finished",
+    "job": "Pictures as in the running game: cars, people, traffic lights and lamps on; five things chosen by the script at random and enlarged in every hand-in",
     "more": 0,
-    "sign": "2026-12-30T14:48:35Z",
+    "sign": "2026-12-30T15:44:17Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T14:48:35Z",
-    "engine": null,
+    "since": null,
+    "engine": "City engine",
     "tools": [
-     "Test script",
-     "Game code"
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3285,9 +3269,36 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T15:42:34Z",
+  "at": "2026-12-30T15:45:40Z",
   "newest": "2026-12-30T15:42:17Z",
   "rows": [
+   {
+    "at": "2026-12-28T21:55:59Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 3 · lead",
+     "Claude 3 · lead 2"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-29T10:41:17Z"
+     },
+     {
+      "who": "Claude 3 · lead 2",
+      "at": "2026-12-30T14:28:25Z",
+      "read": "2026-12-28T22:53:02Z",
+      "sign": "2026-12-30T14:52:43Z"
+     }
+    ]
+   },
    {
     "at": "2026-12-28T22:53:02Z",
     "who": "Claude 3 · lead 2",
@@ -3718,19 +3729,6 @@
       "sign": "2026-12-30T13:53:24Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-30T12:44:41Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "The drawn pictures on all 43 cards instead of street faces",
-    "answers": []
    },
    {
     "at": "2026-12-30T12:44:56Z",
