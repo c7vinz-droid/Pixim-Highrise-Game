@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:41:05Z",
+ "updated": "2026-12-30T16:44:11Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T16:41:01Z",
+   "last_seen": "2026-12-30T16:44:08Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T21:45:27Z",
-   "from": "SENIOR-DEV-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 6,
-   "text": "Joined into the game: parts of the city engine"
-  },
   {
    "time": "2026-12-27T22:02:48Z",
    "from": "CLAUDE-C1",
@@ -1296,6 +1288,14 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Chat 2: moves and rooms"
+  },
+  {
+   "time": "2026-12-30T16:44:06Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-2",
+   "kind": "back",
+   "issue": 6,
+   "text": "Silent for more than an hour: Gemini, Art 2: 3D workshop"
   }
  ],
  "phases": [
@@ -1516,15 +1516,15 @@
   ],
   [
    "Log",
-   "2026-12-30T15:33:08Z"
+   "2026-12-30T16:44:06Z"
   ],
   [
    "Working now",
-   "2026-12-30T16:41:04Z"
+   "2026-12-30T16:44:11Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6674843f35de",
+ "mark": "e554d800547f",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T16:41:04Z",
+  "at": "2026-12-30T16:44:11Z",
   "rows": [
    {
     "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
@@ -1969,7 +1969,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T16:41:04Z",
+  "at": "2026-12-30T16:44:11Z",
   "to_check": 1,
   "accounts": [
    {
@@ -3242,7 +3242,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T16:41:05Z",
+  "at": "2026-12-30T16:44:11Z",
   "newest": "2026-12-30T16:37:54Z",
   "rows": [
    {
