@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:23:10Z",
+ "updated": "2026-12-30T22:26:15Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T22:23:07Z",
+   "last_seen": "2026-12-30T22:26:12Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T22:23:10Z"
+   "2026-12-30T22:26:15Z"
   ]
  ],
  "by": "AUTO",
- "mark": "3ceae35d67c1",
+ "mark": "53187c3b03e0",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,7 +1584,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T22:23:10Z",
+  "at": "2026-12-30T22:26:15Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1602,17 +1602,14 @@
     ]
    },
    {
-    "job": "Shops fit the room and its windows",
+    "job": "A part of the game",
     "who": "Claude 1, worker W2",
     "state": "checking",
-    "since": "2026-12-30T21:00:20Z",
-    "alive": "2026-12-30T21:00:20Z",
-    "delivered": "2026-12-30T21:00:11Z",
+    "since": "2026-12-30T22:23:29Z",
+    "alive": "2026-12-30T22:23:29Z",
+    "delivered": "2026-12-30T22:23:23Z",
     "until": null,
-    "tools": [
-     "Test script",
-     "Landlord"
-    ]
+    "tools": null
    },
    {
     "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
@@ -1630,10 +1627,10 @@
    {
     "job": "Every bridge in all wards: wide enough for cars and people, raised sidewalks, placed by one rule; railings, posts, lamps and girder are the Blender parts of BRIDGE-1P",
     "who": "Claude 1, worker W4",
-    "state": "silent",
+    "state": "building",
     "since": "2026-12-30T21:35:06Z",
-    "alive": "2026-12-30T21:35:06Z",
-    "delivered": "2026-12-30T21:35:03Z",
+    "alive": "2026-12-30T22:17:48Z",
+    "delivered": "2026-12-30T22:17:48Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1642,17 +1639,6 @@
    }
   ],
   "built": [
-   {
-    "job": "Shops fit the room and its windows",
-    "who": "Claude 1, worker W1",
-    "state": "checking",
-    "tools": [
-     "Test script",
-     "Landlord"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W2",
@@ -1665,6 +1651,14 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
+    "who": "Head",
+    "state": "checking",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    },
    {
     "job": "Tenants seen coming and going, sizes, old saves",
@@ -1754,12 +1748,15 @@
     "why": "not readable"
    },
    {
-    "job": "A part of the game",
-    "who": "Head",
-    "state": "check",
-    "tools": null,
+    "job": "Shops fit the room and its windows",
+    "who": "Claude 1, worker W1",
+    "state": "passed",
+    "tools": [
+     "Test script",
+     "Landlord"
+    ],
     "tokens": null,
-    "why": "not counted"
+    "why": "not readable"
    },
    {
     "job": "List of a ward: add and take plants and decoration, every entry is asked first",
@@ -1988,8 +1985,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T22:23:10Z",
-  "to_check": 9,
+  "at": "2026-12-30T22:26:15Z",
+  "to_check": 8,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2076,20 +2073,17 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "checking",
-    "job": "Shops fit the room and its windows",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T21:00:20Z",
+    "sign": "2026-12-30T22:23:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T21:00:20Z",
+    "since": "2026-12-30T22:23:29Z",
     "engine": null,
-    "tools": [
-     "Test script",
-     "Landlord"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2120,7 +2114,7 @@
     "state": "working",
     "job": "Every bridge in all wards: wide enough for cars and people, raised sidewalks, placed by one rule; railings, posts, lamps and girder are the Blender parts of BRIDGE-1P",
     "more": 0,
-    "sign": "2026-12-30T21:35:06Z",
+    "sign": "2026-12-30T22:17:48Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3265,22 +3259,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T22:23:10Z",
-  "newest": "2026-12-30T22:03:31Z",
+  "at": "2026-12-30T22:26:15Z",
+  "newest": "2026-12-30T22:23:21Z",
   "rows": [
-   {
-    "at": "2026-12-30T08:31:33Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 3 · lead 2"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-30T09:04:25Z",
     "who": "Claude 1 · W1",
@@ -3754,7 +3735,7 @@
       "who": "Claude 1 · W4",
       "at": "2026-12-30T21:33:02Z",
       "read": null,
-      "sign": "2026-12-30T21:35:06Z"
+      "sign": "2026-12-30T22:17:48Z"
      }
     ]
    },
@@ -4207,6 +4188,19 @@
     "kind": "news",
     "text": "A short note",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T22:23:21Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W1"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Shops fit the room and its windows",
     "answers": []
    }
   ]
