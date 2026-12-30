@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:08:22Z",
+ "updated": "2026-12-30T11:11:28Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T11:08:20Z",
+   "last_seen": "2026-12-30T11:11:25Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T11:08:06Z",
+   "last_seen": "2026-12-30T11:11:01Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T11:08:06Z"
+   "2026-12-30T11:11:01Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T11:08:22Z"
+   "2026-12-30T11:11:28Z"
   ]
  ],
  "by": "AUTO",
- "mark": "1b1ed06fb0f1",
+ "mark": "310bc401a83a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T11:08:22Z",
+  "at": "2026-12-30T11:11:28Z",
   "rows": [
    {
     "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
@@ -1579,6 +1579,19 @@
      "Blender",
      "Game code",
      "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "building",
+    "since": "2026-12-30T11:08:21Z",
+    "alive": "2026-12-30T11:08:21Z",
+    "delivered": "2026-12-30T11:08:19Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1974,7 +1987,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T11:08:22Z",
+  "at": "2026-12-30T11:11:28Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2000,9 +2013,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Checked and passed: A part of the game",
+    "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-30T10:59:57Z",
+    "sign": "2026-12-30T11:11:05Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2060,21 +2073,21 @@
     "id": "CLAUDE-A1-W2",
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
-    "state": "finished",
+    "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T11:08:19Z",
+    "sign": "2026-12-30T11:08:21Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "Interior engine",
+    "since": "2026-12-30T11:08:21Z",
+    "engine": null,
     "tools": [
      "Test script",
      "Game code"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3219,8 +3232,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T11:08:22Z",
-  "newest": "2026-12-30T11:08:19Z",
+  "at": "2026-12-30T11:11:28Z",
+  "newest": "2026-12-30T11:11:01Z",
   "rows": [
    {
     "at": "2026-12-29T03:52:45Z",
@@ -3326,6 +3339,7 @@
      "Claude 1 · W5",
      "Claude 1 · W3",
      "Claude 1 · W4",
+     "Claude 1 · W2",
      "Claude 1 · W1"
     ],
     "all": true,
@@ -3368,6 +3382,12 @@
       "at": "2026-12-30T09:37:15Z",
       "read": null,
       "sign": "2026-12-30T10:47:48Z"
+     },
+     {
+      "who": "Claude 1 · W2",
+      "at": "2026-12-30T09:09:32Z",
+      "read": null,
+      "sign": "2026-12-30T11:08:21Z"
      },
      {
       "who": "Claude 1 · W1",
@@ -3388,6 +3408,7 @@
      "Claude 1 · W5",
      "Claude 1 · W3",
      "Claude 1 · W4",
+     "Claude 1 · W2",
      "Claude 1 · W1"
     ],
     "all": true,
@@ -3430,6 +3451,12 @@
       "at": "2026-12-30T09:37:15Z",
       "read": null,
       "sign": "2026-12-30T10:47:48Z"
+     },
+     {
+      "who": "Claude 1 · W2",
+      "at": "2026-12-30T09:09:32Z",
+      "read": null,
+      "sign": "2026-12-30T11:08:21Z"
      },
      {
       "who": "Claude 1 · W1",
@@ -3463,6 +3490,7 @@
      "Claude 1 · W5",
      "Claude 1 · W3",
      "Claude 1 · W4",
+     "Claude 1 · W2",
      "Claude 1 · W1"
     ],
     "all": true,
@@ -3505,6 +3533,12 @@
       "at": "2026-12-30T09:37:15Z",
       "read": null,
       "sign": "2026-12-30T10:47:48Z"
+     },
+     {
+      "who": "Claude 1 · W2",
+      "at": "2026-12-30T09:09:32Z",
+      "read": null,
+      "sign": "2026-12-30T11:08:21Z"
      },
      {
       "who": "Claude 1 · W1",
@@ -3525,6 +3559,7 @@
      "Claude 1 · W5",
      "Claude 1 · W3",
      "Claude 1 · W4",
+     "Claude 1 · W2",
      "Claude 1 · W1"
     ],
     "all": true,
@@ -3567,6 +3602,12 @@
       "at": "2026-12-30T09:37:15Z",
       "read": null,
       "sign": "2026-12-30T10:47:48Z"
+     },
+     {
+      "who": "Claude 1 · W2",
+      "at": "2026-12-30T09:09:32Z",
+      "read": null,
+      "sign": "2026-12-30T11:08:21Z"
      },
      {
       "who": "Claude 1 · W1",
@@ -3590,9 +3631,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T09:16:16Z",
+      "at": "2026-12-30T09:16:34Z",
       "read": "2026-12-30T09:16:36Z",
-      "sign": "2026-12-30T10:59:57Z"
+      "sign": "2026-12-30T11:11:05Z"
      }
     ]
    },
@@ -3623,9 +3664,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T09:16:16Z",
+      "at": "2026-12-30T09:16:34Z",
       "read": "2026-12-30T09:16:38Z",
-      "sign": "2026-12-30T10:59:57Z"
+      "sign": "2026-12-30T11:11:05Z"
      }
     ]
    },
@@ -3750,7 +3791,7 @@
       "who": "Head",
       "at": "2026-12-30T09:29:21Z",
       "read": "2026-12-30T09:29:24Z",
-      "sign": "2026-12-30T10:59:57Z"
+      "sign": "2026-12-30T11:11:05Z"
      }
     ]
    },
@@ -3770,7 +3811,7 @@
       "who": "Head",
       "at": "2026-12-30T09:29:21Z",
       "read": "2026-12-30T09:29:26Z",
-      "sign": "2026-12-30T10:59:57Z"
+      "sign": "2026-12-30T11:11:05Z"
      }
     ]
    },
@@ -3790,7 +3831,7 @@
       "who": "Head",
       "at": "2026-12-30T09:29:21Z",
       "read": "2026-12-30T09:29:29Z",
-      "sign": "2026-12-30T10:59:57Z"
+      "sign": "2026-12-30T11:11:05Z"
      }
     ]
    },
@@ -4075,7 +4116,7 @@
       "who": "Head",
       "at": "2026-12-30T10:27:44Z",
       "read": "2026-12-30T10:58:17Z",
-      "sign": "2026-12-30T10:59:57Z"
+      "sign": "2026-12-30T11:11:05Z"
      }
     ]
    },
@@ -4147,7 +4188,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:40Z",
-      "sign": "2026-12-30T10:59:57Z"
+      "sign": "2026-12-30T11:11:05Z"
      }
     ]
    },
@@ -4180,7 +4221,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:42Z",
-      "sign": "2026-12-30T10:59:57Z"
+      "sign": "2026-12-30T11:11:05Z"
      }
     ]
    },
@@ -4211,17 +4252,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-30T10:51:28Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "Loading picture of Hoshino-ku painted over a rea for ART or ART 2: the loading picture of Hoshino-ku",
-    "job": "Loading picture of Hoshino-ku painted over a real picture from the…",
-    "answers": []
-   },
-   {
     "at": "2026-12-30T10:51:45Z",
     "who": "Claude 1 · W1",
     "ai": "Claude 1",
@@ -4237,7 +4267,7 @@
       "who": "Head",
       "at": "2026-12-30T10:58:09Z",
       "read": "2026-12-30T10:59:20Z",
-      "sign": "2026-12-30T10:59:57Z"
+      "sign": "2026-12-30T11:11:05Z"
      }
     ]
    },
@@ -4289,6 +4319,17 @@
     "kind": "pass",
     "text": "Checked and passed",
     "job": "Mission engine, rest",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T11:11:01Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "Bridge first, and in Blender",
+    "job": null,
     "answers": []
    }
   ]
