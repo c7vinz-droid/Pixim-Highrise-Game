@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:49:58Z",
+ "updated": "2026-12-30T02:53:06Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T02:49:55Z",
+   "last_seen": "2026-12-30T02:53:03Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1481,7 +1481,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-30T02:22:24Z",
+ "counted": "2026-12-30T02:53:01Z",
  "ages": [
   [
    "Game parts",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T02:49:58Z"
+   "2026-12-30T02:53:06Z"
   ]
  ],
  "by": "AUTO",
- "mark": "708d4dbdb133",
+ "mark": "71df2e134248",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T02:49:58Z",
+  "at": "2026-12-30T02:53:06Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
@@ -1831,7 +1831,7 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-30T01:52:34Z",
+   "read": "2026-12-30T02:52:34Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
@@ -1840,7 +1840,7 @@
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 0,
+    "used": 1,
     "full": "2026-12-30T06:50:00Z"
    }
   },
@@ -2027,7 +2027,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T02:49:58Z",
+  "at": "2026-12-30T02:53:06Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2503,7 +2503,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-30T01:52:43Z",
+    "sign": "2026-12-30T02:52:43Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -3144,7 +3144,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T02:49:58Z",
+  "at": "2026-12-30T02:53:06Z",
   "newest": "2026-12-30T01:06:51Z",
   "rows": [
    {
