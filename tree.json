@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:35:22Z",
+ "updated": "2026-12-30T22:44:33Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T22:35:19Z",
+   "last_seen": "2026-12-30T22:44:28Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-30T22:10:45Z",
+ "counted": "2026-12-30T22:44:26Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T22:35:22Z"
+   "2026-12-30T22:44:32Z"
   ]
  ],
  "by": "AUTO",
- "mark": "0054ed2ecc78",
+ "mark": "44eae1c4cf0b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,19 +1576,17 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T22:35:22Z",
+  "at": "2026-12-30T22:44:32Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W1",
     "state": "checking",
-    "since": "2026-12-30T22:03:45Z",
-    "alive": "2026-12-30T22:03:45Z",
-    "delivered": "2026-12-30T22:03:33Z",
+    "since": "2026-12-30T22:43:38Z",
+    "alive": "2026-12-30T22:43:38Z",
+    "delivered": "2026-12-30T22:43:26Z",
     "until": null,
     "tools": [
-     "City engine",
-     "Blender",
      "Game code",
      "Test script"
     ]
@@ -1636,8 +1634,6 @@
     "who": "Claude 1, worker W2",
     "state": "checking",
     "tools": [
-     "City engine",
-     "Blender",
      "Game code",
      "Test script"
     ],
@@ -1729,17 +1725,6 @@
     "why": "not readable"
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W2",
-    "state": "check",
-    "tools": [
-     "Game code",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Shops fit the room and its windows",
     "who": "Claude 1, worker W1",
     "state": "passed",
@@ -1760,6 +1745,14 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Bushes stand still at the foot",
+    "who": "Claude 3, lead",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
@@ -1977,8 +1970,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T22:35:22Z",
-  "to_check": 8,
+  "at": "2026-12-30T22:44:32Z",
+  "to_check": 7,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2044,15 +2037,13 @@
     "state": "checking",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T22:03:45Z",
+    "sign": "2026-12-30T22:43:38Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T22:03:45Z",
-    "engine": "City engine",
+    "since": "2026-12-30T22:43:38Z",
+    "engine": null,
     "tools": [
-     "City engine",
-     "Blender",
      "Game code",
      "Test script"
     ],
@@ -3251,49 +3242,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T22:35:22Z",
+  "at": "2026-12-30T22:44:33Z",
   "newest": "2026-12-30T22:23:21Z",
   "rows": [
-   {
-    "at": "2026-12-30T09:04:25Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": null,
-      "read": "2026-12-30T09:16:36Z",
-      "sign": "2026-12-30T21:26:50Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-30T09:08:57Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": null,
-      "read": "2026-12-30T09:16:38Z",
-      "sign": "2026-12-30T21:26:50Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-30T09:16:36Z",
     "who": "Head",
@@ -3553,6 +3504,19 @@
     "answers": []
    },
    {
+    "at": "2026-12-30T15:31:37Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "The 33 finished portraits of story people go into the game, and a…",
+    "answers": []
+   },
+   {
     "at": "2026-12-30T15:31:40Z",
     "who": "Claude 1 · W2",
     "ai": "Claude 1",
@@ -3579,16 +3543,29 @@
     "answers": []
    },
    {
-    "at": "2026-12-30T15:36:22Z",
+    "at": "2026-12-30T15:36:36Z",
     "who": "Claude 1 · W1",
     "ai": "Claude 1",
     "to": [
      "Head"
     ],
     "all": false,
-    "kind": "wip",
-    "text": "Not finished yet, goes on",
-    "job": null,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "The 33 finished portraits of story people go into the game, and a…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T15:37:05Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Capsule machine",
     "answers": []
    },
    {
@@ -3653,7 +3630,7 @@
       "who": "Claude 1 · W1",
       "at": "2026-12-30T16:13:24Z",
       "read": null,
-      "sign": "2026-12-30T22:03:45Z"
+      "sign": "2026-12-30T22:43:38Z"
      }
     ]
    },
