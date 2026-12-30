@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:45:40Z",
+ "updated": "2026-12-30T15:51:47Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T15:45:37Z",
+   "last_seen": "2026-12-30T15:51:44Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T15:45:40Z"
+   "2026-12-30T15:51:47Z"
   ]
  ],
  "by": "AUTO",
- "mark": "5d34de3c86ac",
+ "mark": "4e4957978a29",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,14 +1576,14 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T15:45:40Z",
+  "at": "2026-12-30T15:51:47Z",
   "rows": [
    {
     "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
     "who": "Claude 1, worker W1",
     "state": "building",
     "since": "2026-12-30T15:37:05Z",
-    "alive": "2026-12-30T15:37:05Z",
+    "alive": "2026-12-30T15:51:07Z",
     "delivered": "2026-12-30T15:37:02Z",
     "until": null,
     "tools": [
@@ -1986,7 +1986,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T15:45:40Z",
+  "at": "2026-12-30T15:51:47Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2053,7 +2053,7 @@
     "state": "working",
     "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
     "more": 0,
-    "sign": "2026-12-30T15:37:05Z",
+    "sign": "2026-12-30T15:51:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3269,7 +3269,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T15:45:40Z",
+  "at": "2026-12-30T15:51:47Z",
   "newest": "2026-12-30T15:42:17Z",
   "rows": [
    {
