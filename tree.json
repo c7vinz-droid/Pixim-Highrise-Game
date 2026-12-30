@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:12:26Z",
+ "updated": "2026-12-30T15:33:16Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T13:12:23Z",
+   "last_seen": "2026-12-30T15:33:13Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -123,7 +123,7 @@
    "account": "Claude 3",
    "name": "Claude 3, lead",
    "state": "working",
-   "last_seen": "2026-12-30T12:19:16Z",
+   "last_seen": "2026-12-30T14:35:01Z",
    "job": "Checked: parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-30T13:05:20Z",
+   "last_seen": "2026-12-30T15:21:20Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-30T13:06:56Z",
+   "last_seen": "2026-12-30T13:59:08Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T13:04:17Z",
+   "last_seen": "2026-12-30T15:31:32Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -184,7 +184,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 2",
    "state": "working",
-   "last_seen": "2026-12-30T13:07:41Z",
+   "last_seen": "2026-12-30T15:22:20Z",
    "job": "Rests until Monday 21:15, week used up. Then: Cherry tree with ragged petal edges goes on",
    "branch": "",
    "helpers": null,
@@ -193,22 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T21:06:22Z",
-   "from": "CLAUDE-C1",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 6,
-   "text": "Built, waits for a check: parts of the behavior engine"
-  },
-  {
-   "time": "2026-12-27T21:18:38Z",
-   "from": "SENIOR-DEV-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 6,
-   "text": "Joined into the game: parts of the mission engine, parts of the people engine, parts of the behavior engine, parts of the city engine"
-  },
   {
    "time": "2026-12-27T21:19:56Z",
    "from": "CLAUDE-C1",
@@ -1304,6 +1288,22 @@
    "kind": "done",
    "issue": 7,
    "text": "Built, waits for a check: parts of the city engine"
+  },
+  {
+   "time": "2026-12-30T13:54:30Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: parts of the city engine"
+  },
+  {
+   "time": "2026-12-30T15:33:08Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-CODE-2",
+   "kind": "back",
+   "issue": 6,
+   "text": "Silent for more than an hour: Gemini, Chat 2: moves and rooms"
   }
  ],
  "phases": [
@@ -1508,7 +1508,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-30T12:59:58Z",
+ "counted": "2026-12-30T15:33:10Z",
  "ages": [
   [
    "Game parts",
@@ -1516,23 +1516,23 @@
   ],
   [
    "Builders",
-   "2026-12-30T12:19:16Z"
+   "2026-12-30T14:35:01Z"
   ],
   [
    "Gemini",
-   "2026-12-30T13:07:41Z"
+   "2026-12-30T15:31:32Z"
   ],
   [
    "Log",
-   "2026-12-30T12:34:06Z"
+   "2026-12-30T15:33:08Z"
   ],
   [
    "Working now",
-   "2026-12-30T13:12:26Z"
+   "2026-12-30T15:33:16Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d2425d024559",
+ "mark": "5481a92987f8",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,15 +1584,15 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T13:12:26Z",
+  "at": "2026-12-30T15:33:16Z",
   "rows": [
    {
     "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
     "who": "Claude 1, worker W1",
     "state": "building",
-    "since": "2026-12-30T13:04:26Z",
-    "alive": "2026-12-30T13:05:29Z",
-    "delivered": "2026-12-30T13:04:21Z",
+    "since": "2026-12-30T15:31:37Z",
+    "alive": "2026-12-30T15:31:37Z",
+    "delivered": "2026-12-30T15:31:33Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1600,25 +1600,12 @@
     ]
    },
    {
-    "job": "Shops fit the room and its windows",
+    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
     "who": "Claude 1, worker W2",
-    "state": "checking",
-    "since": "2026-12-30T12:54:18Z",
-    "alive": "2026-12-30T12:54:18Z",
-    "delivered": "2026-12-30T12:54:14Z",
-    "until": null,
-    "tools": [
-     "Landlord",
-     "Test script"
-    ]
-   },
-   {
-    "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
-    "who": "Claude 1, worker W3",
     "state": "building",
-    "since": "2026-12-30T09:29:33Z",
-    "alive": "2026-12-30T12:54:00Z",
-    "delivered": "2026-12-30T12:54:00Z",
+    "since": "2026-12-30T15:31:48Z",
+    "alive": "2026-12-30T15:31:48Z",
+    "delivered": "2026-12-30T15:31:40Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1629,20 +1616,92 @@
     "job": "A part of the game",
     "who": "Claude 1, worker W6",
     "state": "building",
-    "since": "2026-12-30T12:49:06Z",
-    "alive": "2026-12-30T12:49:31Z",
-    "delivered": "2026-12-30T12:49:03Z",
+    "since": "2026-12-30T15:18:00Z",
+    "alive": "2026-12-30T15:18:00Z",
+    "delivered": "2026-12-30T15:17:55Z",
     "until": null,
     "tools": [
+     "Game code"
+    ]
+   },
+   {
+    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
+    "who": "Claude 2, lead",
+    "state": "checking",
+    "since": "2026-12-30T14:50:13Z",
+    "alive": "2026-12-30T14:50:18Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Blender",
      "Test script"
+    ]
+   },
+   {
+    "job": "Living water: river, stream, pond, sea and fountain move by their kind and mirror sky, bank and lamps; rain makes rings, wind makes it rougher",
+    "who": "Claude 2, worker W1",
+    "state": "checking",
+    "since": "2026-12-30T14:48:32Z",
+    "alive": "2026-12-30T14:48:32Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 2, worker W7",
+    "state": "checking",
+    "since": "2026-12-30T14:48:35Z",
+    "alive": "2026-12-30T14:48:35Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
     ]
    }
   ],
   "built": [
    {
-    "job": "Shops fit the room and its windows",
+    "job": "Living water: river, stream, pond, sea and fountain move by their kind and mirror sky, bank and lamps; rain makes rings, wind makes it rougher",
+    "who": "Claude 1, worker W5",
+    "state": "checking",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
+    "who": "Claude 1, worker W2, Claude 1, worker W4",
+    "state": "checking",
+    "tools": [
+     "Blender",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 1, worker W1",
     "state": "checking",
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Shops fit the room and its windows",
+    "who": "Claude 1, worker W1",
+    "state": "check",
     "tools": [
      "Landlord",
      "Test script"
@@ -1662,23 +1721,12 @@
     "why": "not readable"
    },
    {
-    "job": "Living water: river, stream, pond, sea and fountain move by their kind and mirror sky, bank and lamps; rain makes rings, wind makes it rougher",
-    "who": "Claude 1, worker W5",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "who": "Claude 1, worker M, Claude 1, worker W4",
     "state": "check",
     "tools": [
      "City engine",
      "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
-    "who": "Claude 1, worker W2",
-    "state": "check",
-    "tools": [
-     "Test script",
-     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1706,7 +1754,7 @@
     "why": "not readable"
    },
    {
-    "job": "The drawn pictures on the cards instead of street faces: 33 are finished, the ten new ones follow",
+    "job": "The drawn pictures on all 43 cards instead of street faces: the 33 and the twelve new ones",
     "who": "Claude 1, worker W2",
     "state": "check",
     "tools": [
@@ -1742,28 +1790,6 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
-   },
-   {
-    "job": "City engine, core: ends that fit, every road reached, green yellow red",
-    "who": "Claude 3, worker C",
-    "state": "passed",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
-    "who": "Claude 3, worker C, Claude 3, worker W1",
-    "state": "passed",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
    }
   ]
  },
@@ -1779,22 +1805,22 @@
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 0,
+    "used": null,
     "full": "2026-12-30T13:40:00Z"
    }
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-30T12:52:41Z",
+   "read": "2026-12-30T14:52:30Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 92,
+    "used": 93,
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 3,
+    "used": 8,
     "full": "2026-12-30T16:50:00Z"
    }
   },
@@ -1809,17 +1835,17 @@
   },
   {
    "ai": "Claude 2",
-   "read": "2026-12-30T04:18:53Z",
+   "read": "2026-12-30T14:47:28Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 41,
+    "used": 55,
     "full": "2027-01-05T03:00:00Z"
    },
    "five": {
-    "used": null,
-    "full": "2026-12-30T09:10:00Z"
+    "used": 5,
+    "full": "2026-12-30T19:10:00Z"
    }
   }
  ],
@@ -1981,7 +2007,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T13:12:26Z",
+  "at": "2026-12-30T15:33:16Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2009,7 +2035,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-30T13:09:33Z",
+    "sign": "2026-12-30T13:53:24Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2024,17 +2050,17 @@
     "id": "CLAUDE-A1-M",
     "account": "Claude 1",
     "who": "Claude 1, worker M",
-    "state": "finished",
-    "job": "Mission engine, core 1: every step of the main story read as a piece by rule, a step without its thing is refused",
+    "state": "waits",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
     "more": 0,
     "sign": "2026-12-27T23:17:47Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "Mission engine",
+    "engine": "City engine",
     "tools": [
-     "Mission engine",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2048,11 +2074,11 @@
     "state": "working",
     "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
     "more": 0,
-    "sign": "2026-12-30T13:05:29Z",
+    "sign": "2026-12-30T15:31:37Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T13:04:26Z",
+    "since": "2026-12-30T15:31:37Z",
     "engine": null,
     "tools": [
      "Test script",
@@ -2066,18 +2092,18 @@
     "id": "CLAUDE-A1-W2",
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
-    "state": "checking",
-    "job": "Shops fit the room and its windows",
+    "state": "working",
+    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
     "more": 0,
-    "sign": "2026-12-30T12:54:18Z",
+    "sign": "2026-12-30T15:31:48Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T12:54:18Z",
-    "engine": null,
+    "since": "2026-12-30T15:31:48Z",
+    "engine": "Interior engine",
     "tools": [
-     "Landlord",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2087,37 +2113,35 @@
     "id": "CLAUDE-A1-W3",
     "account": "Claude 1",
     "who": "Claude 1, worker W3",
-    "state": "working",
-    "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-30T12:54:00Z",
+    "sign": "2026-12-30T13:28:11Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T09:29:33Z",
+    "since": null,
     "engine": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not counted",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
     "id": "CLAUDE-A1-W4",
     "account": "Claude 1",
     "who": "Claude 1, worker W4",
-    "state": "finished",
-    "job": "Mission engine, rest: the 36 side tasks and Chuo-Sky's missions as pieces; buy, build, wait, choose",
-    "more": 0,
-    "sign": "2026-12-30T12:14:03Z",
+    "state": "waits",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "more": 1,
+    "sign": "2026-12-30T15:03:28Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "Mission engine",
+    "engine": "City engine",
     "tools": [
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2152,17 +2176,56 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T12:49:31Z",
+    "sign": "2026-12-30T15:18:00Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T12:49:06Z",
+    "since": "2026-12-30T15:18:00Z",
     "engine": null,
     "tools": [
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable",
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-W7",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W7",
+    "state": "finished",
+    "job": "A part of the game",
+    "more": 0,
+    "sign": "2026-12-30T14:25:51Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": [
+     "Game code",
      "Test script"
     ],
     "tokens": null,
     "why": "not readable",
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-W99",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W99",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2026-12-30T13:51:24Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2298,7 +2361,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-30T12:16:40Z",
+    "sign": "2026-12-30T13:14:49Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2334,18 +2397,17 @@
     "id": "CLAUDE-D1-W1",
     "account": "Claude 2",
     "who": "Claude 2, worker W1",
-    "state": "finished",
-    "job": "Filter Commerce with Shop, Food, Hotel in Build and Furnish",
+    "state": "checking",
+    "job": "Living water: river, stream, pond, sea and fountain move by their kind and mirror sky, bank and lamps; rain makes rings, wind makes it rougher",
     "more": 0,
-    "sign": "2026-12-30T04:34:58Z",
+    "sign": "2026-12-30T14:48:32Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "Build mode",
+    "since": "2026-12-30T14:48:32Z",
+    "engine": "City engine",
     "tools": [
-     "Build mode",
-     "Game code",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2477,18 +2539,18 @@
     "id": "CLAUDE-D1-W7",
     "account": "Claude 2",
     "who": "Claude 2, worker W7",
-    "state": "finished",
-    "job": "Pictures as in the running game: cars, people, traffic lights and lamps on; five things chosen by the script at random and enlarged in every hand-in",
+    "state": "checking",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-29T23:45:02Z",
+    "sign": "2026-12-30T14:48:35Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "City engine",
+    "since": "2026-12-30T14:48:35Z",
+    "engine": null,
     "tools": [
-     "City engine",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2541,18 +2603,21 @@
     "id": "CLAUDE-D2",
     "account": "Claude 2",
     "who": "Claude 2, lead",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
     "more": 0,
-    "sign": "2026-12-30T04:12:24Z",
+    "sign": "2026-12-30T14:50:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-30T14:50:13Z",
+    "engine": "City engine",
+    "tools": [
+     "Blender",
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2580,7 +2645,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-30T12:52:52Z",
+    "sign": "2026-12-30T14:52:43Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -3224,9 +3289,129 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T13:12:26Z",
-  "newest": "2026-12-30T13:09:33Z",
+  "at": "2026-12-30T15:33:16Z",
+  "newest": "2026-12-30T15:31:48Z",
   "rows": [
+   {
+    "at": "2026-12-29T03:07:37Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 3 · lead",
+     "Claude 3 · lead 2"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Claude 2 · lead is temporary director and head since 03:07Z",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-29T10:41:17Z"
+     },
+     {
+      "who": "Claude 3 · lead 2",
+      "at": "2026-12-30T14:28:25Z",
+      "read": "2026-12-29T03:52:45Z",
+      "sign": "2026-12-30T14:52:43Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-29T03:52:45Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T08:24:36Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 3 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-29T10:41:17Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-29T11:58:41Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 2 · lead",
+      "at": "2026-12-30T13:14:49Z",
+      "read": "2026-12-29T12:03:59Z",
+      "sign": "2026-12-30T13:14:49Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-29T12:52:35Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Floors, lots, borders, ramps are right. One yes or no from you",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 2 · lead",
+      "at": "2026-12-30T13:14:49Z",
+      "read": "2026-12-29T13:30:45Z",
+      "sign": "2026-12-30T13:14:49Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-29T13:26:41Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 2 · lead",
+      "at": "2026-12-30T13:14:49Z",
+      "read": "2026-12-29T13:30:47Z",
+      "sign": "2026-12-30T13:14:49Z"
+     }
+    ]
+   },
    {
     "at": "2026-12-30T08:31:33Z",
     "who": "Head",
@@ -3254,9 +3439,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T10:51:00Z",
+      "at": "2026-12-30T12:16:22Z",
       "read": "2026-12-30T09:16:36Z",
-      "sign": "2026-12-30T13:09:33Z"
+      "sign": "2026-12-30T13:53:24Z"
      }
     ]
    },
@@ -3274,9 +3459,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T10:51:00Z",
+      "at": "2026-12-30T12:16:22Z",
       "read": "2026-12-30T09:16:38Z",
-      "sign": "2026-12-30T13:09:33Z"
+      "sign": "2026-12-30T13:53:24Z"
      }
     ]
    },
@@ -3320,9 +3505,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T10:51:00Z",
+      "at": "2026-12-30T12:16:22Z",
       "read": "2026-12-30T09:29:24Z",
-      "sign": "2026-12-30T13:09:33Z"
+      "sign": "2026-12-30T13:53:24Z"
      }
     ]
    },
@@ -3340,9 +3525,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T10:51:00Z",
+      "at": "2026-12-30T12:16:22Z",
       "read": "2026-12-30T09:29:26Z",
-      "sign": "2026-12-30T13:09:33Z"
+      "sign": "2026-12-30T13:53:24Z"
      }
     ]
    },
@@ -3360,9 +3545,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T10:51:00Z",
+      "at": "2026-12-30T12:16:22Z",
       "read": "2026-12-30T09:29:29Z",
-      "sign": "2026-12-30T13:09:33Z"
+      "sign": "2026-12-30T13:53:24Z"
      }
     ]
    },
@@ -3419,9 +3604,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T10:51:00Z",
+      "at": "2026-12-30T12:16:22Z",
       "read": "2026-12-30T10:58:17Z",
-      "sign": "2026-12-30T13:09:33Z"
+      "sign": "2026-12-30T13:53:24Z"
      }
     ]
    },
@@ -3439,9 +3624,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T10:51:00Z",
+      "at": "2026-12-30T12:16:22Z",
       "read": "2026-12-30T10:49:40Z",
-      "sign": "2026-12-30T13:09:33Z"
+      "sign": "2026-12-30T13:53:24Z"
      }
     ]
    },
@@ -3459,24 +3644,11 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T10:51:00Z",
+      "at": "2026-12-30T12:16:22Z",
       "read": "2026-12-30T10:49:42Z",
-      "sign": "2026-12-30T13:09:33Z"
+      "sign": "2026-12-30T13:53:24Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-30T10:51:02Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "New play screen",
-    "answers": []
    },
    {
     "at": "2026-12-30T10:51:45Z",
@@ -3492,14 +3664,14 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T10:59:00Z",
+      "at": "2026-12-30T12:16:22Z",
       "read": "2026-12-30T10:59:20Z",
-      "sign": "2026-12-30T13:09:33Z"
+      "sign": "2026-12-30T13:53:24Z"
      }
     ]
    },
    {
-    "at": "2026-12-30T10:59:03Z",
+    "at": "2026-12-30T12:21:47Z",
     "who": "Head",
     "ai": "Head",
     "to": [],
@@ -3508,466 +3680,6 @@
     "text": "2 new jobs are on the board",
     "job": null,
     "answers": []
-   },
-   {
-    "at": "2026-12-30T11:00:40Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Air conditioner, the pair",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:08:19Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Mission engine, rest",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:11:01Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "Bridge first, and in Blender",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:13:26Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "The parts of the bridge made in Blender by script",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:25:40Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Air conditioner, the pair",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:33:41Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 3 · lead",
-     "Claude 3 · lead 2",
-     "Claude 1 · W6",
-     "Claude 1 · W3",
-     "Claude 1 · W1"
-    ],
-    "all": true,
-    "kind": "order",
-    "text": "Blender: yes for all six workers of Head",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · lead",
-      "at": null,
-      "read": null,
-      "sign": null
-     },
-     {
-      "who": "Claude 3 · lead 2",
-      "at": "2026-12-30T12:19:15Z",
-      "read": null,
-      "sign": "2026-12-30T12:52:52Z"
-     },
-     {
-      "who": "Claude 1 · W6",
-      "at": "2026-12-30T12:45:07Z",
-      "read": null,
-      "sign": "2026-12-30T12:49:31Z"
-     },
-     {
-      "who": "Claude 1 · W3",
-      "at": null,
-      "read": null,
-      "sign": "2026-12-30T12:54:00Z"
-     },
-     {
-      "who": "Claude 1 · W1",
-      "at": "2026-12-30T11:45:06Z",
-      "read": null,
-      "sign": "2026-12-30T13:05:29Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-30T11:39:21Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "The parts of the bridge made in Blender by script",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:40:37Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "Rule for every face, and four new jobs",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:46:03Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:46:17Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "The drawn pictures on the cards instead of street faces",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:46:45Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "Scene engine of the stories",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:48:40Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Every bridge in all wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:48:57Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Every bridge in all wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:49:00Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:50:33Z",
-    "who": "Claude 1 · W5",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:50:49Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "The parts of the bridge made in Blender by script",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:51:33Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "Card pictures: both shoulders, always",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:52:26Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "First look at the picture: good start, five things",
-    "job": "Every bridge in all wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:52:36Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Every bridge in all wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:53:57Z",
-    "who": "Claude 1 · W5",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "PLAN + ready",
-    "job": "Living water",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:57:35Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "CARD-ART has twelve pictures now",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:58:15Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T11:58:19Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Every bridge in all wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T12:10:10Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T12:12:22Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "New order LOVE-LOOK: 14 romanceable women drawn finer",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T12:12:23Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "New order LOVE-LOOK: 14 romanceable women drawn finer",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T12:12:32Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "The parts of the bridge made in Blender by script",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T12:13:00Z",
-    "who": "Claude 1 · W5",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T12:16:39Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "SATSUKI, first job for CHAT 4: body to the front, pink hair",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T12:16:40Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "SATSUKI, first job for CHAT 4: body to the front, pink hair",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T12:17:25Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T12:19:15Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-30T12:21:47Z",
-      "read": null,
-      "sign": "2026-12-30T13:09:33Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-30T12:19:16Z",
-    "who": "Claude 3 · lead 2",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-30T12:21:47Z",
-      "read": null,
-      "sign": "2026-12-30T13:09:33Z"
-     }
-    ]
    },
    {
     "at": "2026-12-30T12:21:52Z",
@@ -3998,7 +3710,7 @@
       "who": "Head",
       "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T12:30:13Z",
-      "sign": "2026-12-30T13:09:33Z"
+      "sign": "2026-12-30T13:53:24Z"
      }
     ]
    },
@@ -4023,7 +3735,7 @@
     "all": false,
     "kind": "done",
     "text": "Finished, waits for a check",
-    "job": "The drawn pictures on the cards instead of street faces",
+    "job": "The drawn pictures on all 43 cards instead of street faces",
     "answers": []
    },
    {
@@ -4075,7 +3787,161 @@
     "answers": []
    },
    {
-    "at": "2026-12-30T13:04:17Z",
+    "at": "2026-12-30T13:04:26Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "The 33 finished portraits of story people go into the game, and a…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T13:09:33Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T13:14:49Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "I cut the rest now by the script, CHAT 4 keeps the drawing",
+    "job": "All 148 people, every mood, cut again by the same script",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T13:23:35Z",
+    "who": "Claude 1 · W7",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Writes about this job",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T13:23:40Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "The drawn pictures on all 43 cards instead of street faces",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T13:24:22Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "The parts of the bridge made in Blender by script",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T13:29:17Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Painted room zones usable by the player",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T13:38:58Z",
+    "who": "Claude 1 · W7",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Ready FOR CHECK",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T13:45:08Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "The parts of the bridge made in Blender by script",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T13:45:11Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Every bridge in all wards",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T13:45:22Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Every bridge in all wards",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T13:45:25Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T13:46:32Z",
     "who": "Claude 1 · W1",
     "ai": "Claude 1",
     "to": [
@@ -4088,14 +3954,252 @@
     "answers": []
    },
    {
-    "at": "2026-12-30T13:09:33Z",
+    "at": "2026-12-30T13:46:49Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "This job is pushed but the board won't take 'built'",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": "2026-12-30T13:47:31Z",
+      "sign": "2026-12-30T13:53:24Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-30T13:47:31Z",
     "who": "Head",
     "ai": "Head",
-    "to": [],
-    "all": true,
+    "to": [
+     "Claude 1 · W1"
+    ],
+    "all": false,
     "kind": "news",
-    "text": "1 new job is on the board",
+    "text": "Set to check",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T13:54:25Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T13:57:21Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Tenants seen coming and going, sizes, old saves",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T14:28:25Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-30T14:29:54Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-30T14:34:42Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "The drawn pictures on all 43 cards instead of street faces",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T14:35:01Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Ward unlock rule: the story's wards are the exception",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-30T14:43:41Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Writes about this job",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T14:50:18Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Checks again",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T14:50:54Z",
+    "who": "Claude 2 · S",
+    "ai": "Claude 2",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "CHECK BEGUN",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T15:02:01Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Train bridge",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T15:03:08Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Train bridge",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T15:17:10Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Every bridge in all wards",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T15:30:42Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Writes about this job",
+    "job": "Tenants seen coming and going, sizes, old saves",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T15:31:40Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "The drawn pictures on all 43 cards instead of street faces",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T15:31:48Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Painted room zones usable by the player",
     "answers": []
    }
   ]
