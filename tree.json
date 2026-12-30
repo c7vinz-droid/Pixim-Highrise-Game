@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:32:07Z",
+ "updated": "2026-12-30T12:35:13Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T12:32:04Z",
+   "last_seen": "2026-12-30T12:35:10Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-30T12:29:51Z",
+   "last_seen": "2026-12-30T12:34:06Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T21:02:27Z",
-   "from": "SENIOR-DEV-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 6,
-   "text": "Joined into the game: parts of the city engine, parts of the landlord round"
-  },
   {
    "time": "2026-12-27T21:06:22Z",
    "from": "CLAUDE-C1",
@@ -1304,6 +1296,14 @@
    "kind": "done",
    "issue": 7,
    "text": "Built, waits for a check: parts of the city engine"
+  },
+  {
+   "time": "2026-12-30T12:34:06Z",
+   "from": "GOOGLE-CODE-2",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: parts of the city engine"
   }
  ],
  "phases": [
@@ -1520,19 +1520,19 @@
   ],
   [
    "Gemini",
-   "2026-12-30T12:29:53Z"
+   "2026-12-30T12:34:06Z"
   ],
   [
    "Log",
-   "2026-12-30T12:29:27Z"
+   "2026-12-30T12:34:06Z"
   ],
   [
    "Working now",
-   "2026-12-30T12:32:07Z"
+   "2026-12-30T12:35:13Z"
   ]
  ],
  "by": "AUTO",
- "mark": "27265c70f3ba",
+ "mark": "d9ba81cb5dce",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,7 +1584,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T12:32:07Z",
+  "at": "2026-12-30T12:35:13Z",
   "rows": [
    {
     "job": "S and A cards get better numbers by one ladder, every rank beats the one below; number and line both count; days of the plan measured",
@@ -1982,7 +1982,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T12:32:07Z",
+  "at": "2026-12-30T12:35:13Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2010,7 +2010,7 @@
     "state": "working",
     "job": "Gave out 2 new jobs",
     "more": 0,
-    "sign": "2026-12-30T12:30:15Z",
+    "sign": "2026-12-30T12:33:56Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3224,9 +3224,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T12:32:07Z",
+  "at": "2026-12-30T12:35:13Z",
   "newest": "2026-12-30T12:24:44Z",
   "rows": [
+   {
+    "at": "2026-12-30T08:31:33Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 3 · lead 2"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
+   },
    {
     "at": "2026-12-30T09:04:25Z",
     "who": "Claude 1 · W1",
@@ -3243,7 +3256,7 @@
       "who": "Head",
       "at": "2026-12-30T10:06:52Z",
       "read": "2026-12-30T09:16:36Z",
-      "sign": "2026-12-30T12:30:15Z"
+      "sign": "2026-12-30T12:33:56Z"
      }
     ]
    },
@@ -3263,7 +3276,7 @@
       "who": "Head",
       "at": "2026-12-30T10:06:52Z",
       "read": "2026-12-30T09:16:38Z",
-      "sign": "2026-12-30T12:30:15Z"
+      "sign": "2026-12-30T12:33:56Z"
      }
     ]
    },
@@ -3309,7 +3322,7 @@
       "who": "Head",
       "at": "2026-12-30T10:06:52Z",
       "read": "2026-12-30T09:29:24Z",
-      "sign": "2026-12-30T12:30:15Z"
+      "sign": "2026-12-30T12:33:56Z"
      }
     ]
    },
@@ -3329,7 +3342,7 @@
       "who": "Head",
       "at": "2026-12-30T10:06:52Z",
       "read": "2026-12-30T09:29:26Z",
-      "sign": "2026-12-30T12:30:15Z"
+      "sign": "2026-12-30T12:33:56Z"
      }
     ]
    },
@@ -3349,7 +3362,7 @@
       "who": "Head",
       "at": "2026-12-30T10:06:52Z",
       "read": "2026-12-30T09:29:29Z",
-      "sign": "2026-12-30T12:30:15Z"
+      "sign": "2026-12-30T12:33:56Z"
      }
     ]
    },
@@ -3393,19 +3406,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-30T10:02:42Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "Scene engine of the stories",
-    "answers": []
-   },
-   {
     "at": "2026-12-30T10:06:38Z",
     "who": "Claude 1 · W2",
     "ai": "Claude 1",
@@ -3445,7 +3445,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:58:17Z",
-      "sign": "2026-12-30T12:30:15Z"
+      "sign": "2026-12-30T12:33:56Z"
      }
     ]
    },
@@ -3491,7 +3491,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:40Z",
-      "sign": "2026-12-30T12:30:15Z"
+      "sign": "2026-12-30T12:33:56Z"
      }
     ]
    },
@@ -3524,7 +3524,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:42Z",
-      "sign": "2026-12-30T12:30:15Z"
+      "sign": "2026-12-30T12:33:56Z"
      }
     ]
    },
@@ -3570,7 +3570,7 @@
       "who": "Head",
       "at": "2026-12-30T10:58:09Z",
       "read": "2026-12-30T10:59:20Z",
-      "sign": "2026-12-30T12:30:15Z"
+      "sign": "2026-12-30T12:33:56Z"
      }
     ]
    },
@@ -4041,7 +4041,7 @@
       "who": "Head",
       "at": "2026-12-30T12:21:47Z",
       "read": null,
-      "sign": "2026-12-30T12:30:15Z"
+      "sign": "2026-12-30T12:33:56Z"
      }
     ]
    },
@@ -4061,7 +4061,7 @@
       "who": "Head",
       "at": "2026-12-30T12:21:47Z",
       "read": null,
-      "sign": "2026-12-30T12:30:15Z"
+      "sign": "2026-12-30T12:33:56Z"
      }
     ]
    },
@@ -4094,7 +4094,7 @@
       "who": "Head",
       "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T12:30:13Z",
-      "sign": "2026-12-30T12:30:15Z"
+      "sign": "2026-12-30T12:33:56Z"
      }
     ]
    },
