@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:26:20Z",
+ "updated": "2026-12-30T09:29:26Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T09:26:17Z",
+   "last_seen": "2026-12-30T09:29:23Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T09:26:19Z"
+   "2026-12-30T09:29:26Z"
   ]
  ],
  "by": "AUTO",
- "mark": "03d030db2b85",
+ "mark": "2688a0992e4c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T09:26:19Z",
+  "at": "2026-12-30T09:29:26Z",
   "rows": [
    {
     "job": "Tenants seen coming and going, sizes, old saves",
@@ -1615,7 +1615,7 @@
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2026-12-30T09:20:47Z",
-    "alive": "2026-12-30T09:22:07Z",
+    "alive": "2026-12-30T09:27:53Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1965,7 +1965,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T09:26:19Z",
+  "at": "2026-12-30T09:29:26Z",
   "to_check": 0,
   "accounts": [
    {
@@ -1991,9 +1991,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Checked and passed: 3 jobs",
+    "job": "Gave out 4 new jobs",
     "more": 0,
-    "sign": "2026-12-30T09:16:38Z",
+    "sign": "2026-12-30T09:29:21Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2073,7 +2073,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-30T09:26:13Z",
+    "sign": "2026-12-30T09:28:19Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2133,7 +2133,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T09:22:07Z",
+    "sign": "2026-12-30T09:27:53Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3205,22 +3205,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T09:26:20Z",
-  "newest": "2026-12-30T09:23:54Z",
+  "at": "2026-12-30T09:29:26Z",
+  "newest": "2026-12-30T09:29:21Z",
   "rows": [
-   {
-    "at": "2026-12-29T23:35:22Z",
-    "who": "Claude 2 · R",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Wheels and shoes stand on the road one sees, car wheels too",
-    "answers": []
-   },
    {
     "at": "2026-12-29T23:35:26Z",
     "who": "Claude 2 · R",
@@ -3517,7 +3504,7 @@
       "who": "Head",
       "at": "2026-12-30T08:31:08Z",
       "read": null,
-      "sign": "2026-12-30T09:16:38Z"
+      "sign": "2026-12-30T09:29:21Z"
      }
     ]
    },
@@ -3661,7 +3648,7 @@
       "who": "Head",
       "at": "2026-12-30T08:31:08Z",
       "read": null,
-      "sign": "2026-12-30T09:16:38Z"
+      "sign": "2026-12-30T09:29:21Z"
      }
     ]
    },
@@ -3681,7 +3668,7 @@
       "who": "Head",
       "at": "2026-12-30T08:31:08Z",
       "read": null,
-      "sign": "2026-12-30T09:16:38Z"
+      "sign": "2026-12-30T09:29:21Z"
      }
     ]
    },
@@ -3743,7 +3730,7 @@
       "who": "Claude 1 · W6",
       "at": "2026-12-30T09:04:58Z",
       "read": null,
-      "sign": "2026-12-30T09:22:07Z"
+      "sign": "2026-12-30T09:27:53Z"
      }
     ]
    },
@@ -3805,7 +3792,7 @@
       "who": "Claude 1 · W6",
       "at": "2026-12-30T09:04:58Z",
       "read": null,
-      "sign": "2026-12-30T09:22:07Z"
+      "sign": "2026-12-30T09:27:53Z"
      }
     ]
    },
@@ -3880,7 +3867,7 @@
       "who": "Claude 1 · W6",
       "at": "2026-12-30T09:04:58Z",
       "read": null,
-      "sign": "2026-12-30T09:22:07Z"
+      "sign": "2026-12-30T09:27:53Z"
      }
     ]
    },
@@ -3942,7 +3929,7 @@
       "who": "Claude 1 · W6",
       "at": "2026-12-30T09:04:58Z",
       "read": null,
-      "sign": "2026-12-30T09:22:07Z"
+      "sign": "2026-12-30T09:27:53Z"
      }
     ]
    },
@@ -3962,7 +3949,7 @@
       "who": "Head",
       "at": "2026-12-30T09:15:59Z",
       "read": "2026-12-30T09:16:36Z",
-      "sign": "2026-12-30T09:16:38Z"
+      "sign": "2026-12-30T09:29:21Z"
      }
     ]
    },
@@ -4008,7 +3995,7 @@
       "who": "Head",
       "at": "2026-12-30T09:15:59Z",
       "read": "2026-12-30T09:16:38Z",
-      "sign": "2026-12-30T09:16:38Z"
+      "sign": "2026-12-30T09:29:21Z"
      }
     ]
    },
@@ -4144,9 +4131,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-30T09:29:21Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-30T09:29:21Z"
      }
     ]
    },
@@ -4164,9 +4151,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-30T09:29:21Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-30T09:29:21Z"
      }
     ]
    },
@@ -4184,9 +4171,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-30T09:29:21Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-30T09:29:21Z"
      }
     ]
    },
@@ -4252,6 +4239,17 @@
     "all": false,
     "kind": "news",
     "text": "CLOSET-BUTTON plan",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T09:29:21Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "4 new jobs are on the board",
     "job": null,
     "answers": []
    }
