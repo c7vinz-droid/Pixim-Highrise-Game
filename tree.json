@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:39:44Z",
+ "updated": "2026-12-30T23:51:55Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T23:39:41Z",
+   "last_seen": "2026-12-30T23:51:52Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-30T23:18:06Z",
+ "counted": "2026-12-30T23:51:50Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T23:39:44Z"
+   "2026-12-30T23:51:55Z"
   ]
  ],
  "by": "AUTO",
- "mark": "aee1c1fd7dc3",
+ "mark": "a3d8ecbae01f",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,19 +1576,19 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T23:39:44Z",
+  "at": "2026-12-30T23:51:55Z",
   "rows": [
    {
-    "job": "Every bridge in all wards: wide enough for cars and people, raised sidewalks, placed by one rule; railings, posts, lamps and girder are the Blender parts of BRIDGE-1P",
+    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
     "who": "Claude 1, worker W1",
     "state": "checking",
-    "since": "2026-12-30T23:20:37Z",
-    "alive": "2026-12-30T23:20:37Z",
-    "delivered": "2026-12-30T23:20:20Z",
+    "since": "2026-12-30T23:50:19Z",
+    "alive": "2026-12-30T23:50:19Z",
+    "delivered": "2026-12-30T23:50:14Z",
     "until": null,
     "tools": [
-     "City engine",
-     "Test script"
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1653,21 +1653,6 @@
     "tools": [
      "Game code"
     ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W2",
-    "state": "silent",
-    "since": "2026-12-30T22:52:14Z",
-    "alive": "2026-12-30T22:52:14Z",
-    "delivered": "2026-12-30T22:52:09Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Blender",
-     "Game code",
-     "Test script"
-    ]
    }
   ],
   "built": [
@@ -1682,12 +1667,12 @@
     "why": "not readable"
    },
    {
-    "job": "Every bridge in all wards: wide enough for cars and people, raised sidewalks, placed by one rule; railings, posts, lamps and girder are the Blender parts of BRIDGE-1P",
-    "who": "Claude 1, worker W4",
+    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
+    "who": "Claude 1, worker W2",
     "state": "checking",
     "tools": [
-     "City engine",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1732,17 +1717,6 @@
      "City engine",
      "Blender",
      "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
-    "who": "Claude 1, worker W2",
-    "state": "check",
-    "tools": [
-     "Test script",
-     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1798,6 +1772,14 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
+   },
+   {
+    "job": "Limit test 3: second check, then the packed file",
+    "who": "Claude 1, speed builder",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
@@ -1813,7 +1795,7 @@
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 0,
+    "used": null,
     "full": "2026-12-30T23:40:00Z"
    }
   },
@@ -2015,8 +1997,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T23:39:44Z",
-  "to_check": 6,
+  "at": "2026-12-30T23:51:55Z",
+  "to_check": 5,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2080,17 +2062,17 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
     "state": "checking",
-    "job": "Every bridge in all wards: wide enough for cars and people, raised sidewalks, placed by one rule; railings, posts, lamps and girder are the Blender parts of BRIDGE-1P",
+    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
     "more": 0,
-    "sign": "2026-12-30T23:20:37Z",
+    "sign": "2026-12-30T23:50:19Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T23:20:37Z",
-    "engine": "City engine",
+    "since": "2026-12-30T23:50:19Z",
+    "engine": "Interior engine",
     "tools": [
-     "City engine",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2141,19 +2123,17 @@
     "id": "CLAUDE-A1-W2",
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
-    "state": "working",
-    "job": "A part of the game",
-    "more": 0,
+    "state": "waits",
+    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
+    "more": 1,
     "sign": "2026-12-30T22:52:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T22:52:14Z",
+    "since": null,
     "engine": "City engine",
     "tools": [
-     "City engine",
      "Blender",
-     "Game code",
      "Test script"
     ],
     "tokens": null,
@@ -3353,9 +3333,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T23:39:44Z",
-  "newest": "2026-12-30T23:33:50Z",
+  "at": "2026-12-30T23:51:55Z",
+  "newest": "2026-12-30T23:50:14Z",
   "rows": [
+   {
+    "at": "2026-12-30T09:16:36Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · W1"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Entered, passed by CHAT 3",
+    "job": null,
+    "answers": []
+   },
    {
     "at": "2026-12-30T09:16:38Z",
     "who": "Head",
@@ -3602,32 +3595,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-30T15:53:08Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "The 33 finished portraits of story people go into the game, and a…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T15:54:00Z",
-    "who": "Claude 2 · W1",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Living water",
-    "answers": []
-   },
-   {
     "at": "2026-12-30T16:12:15Z",
     "who": "Claude 2 · lead",
     "ai": "Claude 2",
@@ -3650,7 +3617,7 @@
       "who": "Claude 1 · W1",
       "at": "2026-12-30T16:13:24Z",
       "read": null,
-      "sign": "2026-12-30T23:20:37Z"
+      "sign": "2026-12-30T23:50:19Z"
      }
     ]
    },
@@ -4281,6 +4248,19 @@
     "kind": "news",
     "text": "Writes about this job",
     "job": "People walk and talk in groups, one mood gives face, bubble and small…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T23:50:14Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Every bridge in all wards",
     "answers": []
    }
   ]
