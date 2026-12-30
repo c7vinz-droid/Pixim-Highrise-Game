@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:07:15Z",
+ "updated": "2026-12-30T12:10:22Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T12:07:13Z",
+   "last_seen": "2026-12-30T12:10:19Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-30T11:35:48Z",
+   "last_seen": "2026-12-30T12:07:47Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T12:02:30Z",
+   "last_seen": "2026-12-30T12:10:10Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T12:02:30Z"
+   "2026-12-30T12:10:10Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T12:07:15Z"
+   "2026-12-30T12:10:21Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6342a3272cea",
+ "mark": "a167332403ce",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,7 +1565,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T12:07:15Z",
+  "at": "2026-12-30T12:10:21Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees, car wheels too: bikes, player, people, parked and driving cars, with a check against the drawn ground",
@@ -1975,7 +1975,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T12:07:15Z",
+  "at": "2026-12-30T12:10:21Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2003,7 +2003,7 @@
     "state": "working",
     "job": "Gave out 7 new jobs",
     "more": 0,
-    "sign": "2026-12-30T11:57:35Z",
+    "sign": "2026-12-30T12:10:12Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2293,7 +2293,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-30T09:14:17Z",
+    "sign": "2026-12-30T04:51:30Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3219,8 +3219,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T12:07:15Z",
-  "newest": "2026-12-30T11:58:19Z",
+  "at": "2026-12-30T12:10:22Z",
+  "newest": "2026-12-30T12:10:10Z",
   "rows": [
    {
     "at": "2026-12-30T09:08:57Z",
@@ -3238,22 +3238,9 @@
       "who": "Head",
       "at": "2026-12-30T09:16:34Z",
       "read": "2026-12-30T09:16:38Z",
-      "sign": "2026-12-30T11:57:35Z"
+      "sign": "2026-12-30T12:10:12Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-30T09:14:17Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "All 148 people, every mood, cut again by the same script",
-    "answers": []
    },
    {
     "at": "2026-12-30T09:16:34Z",
@@ -3337,7 +3324,7 @@
       "who": "Head",
       "at": "2026-12-30T09:47:57Z",
       "read": "2026-12-30T09:29:24Z",
-      "sign": "2026-12-30T11:57:35Z"
+      "sign": "2026-12-30T12:10:12Z"
      }
     ]
    },
@@ -3357,7 +3344,7 @@
       "who": "Head",
       "at": "2026-12-30T09:47:57Z",
       "read": "2026-12-30T09:29:26Z",
-      "sign": "2026-12-30T11:57:35Z"
+      "sign": "2026-12-30T12:10:12Z"
      }
     ]
    },
@@ -3377,7 +3364,7 @@
       "who": "Head",
       "at": "2026-12-30T09:47:57Z",
       "read": "2026-12-30T09:29:29Z",
-      "sign": "2026-12-30T11:57:35Z"
+      "sign": "2026-12-30T12:10:12Z"
      }
     ]
    },
@@ -3586,7 +3573,7 @@
       "who": "Head",
       "at": "2026-12-30T10:27:44Z",
       "read": "2026-12-30T10:58:17Z",
-      "sign": "2026-12-30T11:57:35Z"
+      "sign": "2026-12-30T12:10:12Z"
      }
     ]
    },
@@ -3658,7 +3645,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:40Z",
-      "sign": "2026-12-30T11:57:35Z"
+      "sign": "2026-12-30T12:10:12Z"
      }
     ]
    },
@@ -3691,7 +3678,7 @@
       "who": "Head",
       "at": "2026-12-30T10:49:16Z",
       "read": "2026-12-30T10:49:42Z",
-      "sign": "2026-12-30T11:57:35Z"
+      "sign": "2026-12-30T12:10:12Z"
      }
     ]
    },
@@ -3737,7 +3724,7 @@
       "who": "Head",
       "at": "2026-12-30T10:58:09Z",
       "read": "2026-12-30T10:59:20Z",
-      "sign": "2026-12-30T11:57:35Z"
+      "sign": "2026-12-30T12:10:12Z"
      }
     ]
    },
@@ -4083,6 +4070,17 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Every bridge in all wards",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T12:10:10Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
     "answers": []
    }
   ]
