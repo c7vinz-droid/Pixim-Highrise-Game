@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:15:12Z",
+ "updated": "2026-12-30T20:18:18Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T20:15:09Z",
+   "last_seen": "2026-12-30T20:18:15Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T20:15:12Z"
+   "2026-12-30T20:18:18Z"
   ]
  ],
  "by": "AUTO",
- "mark": "24150a69d70f",
+ "mark": "c0ca458cf37a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T20:15:12Z",
+  "at": "2026-12-30T20:18:18Z",
   "rows": [
    {
     "job": "Tenants seen coming and going, sizes, old saves",
@@ -1949,7 +1949,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T20:15:12Z",
+  "at": "2026-12-30T20:18:18Z",
   "to_check": 4,
   "accounts": [
    {
@@ -3225,7 +3225,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T20:15:12Z",
+  "at": "2026-12-30T20:18:18Z",
   "newest": "2026-12-30T20:13:09Z",
   "rows": [
    {
