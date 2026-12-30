@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:51:55Z",
+ "updated": "2026-12-30T23:55:00Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T23:51:52Z",
+   "last_seen": "2026-12-30T23:54:58Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T23:33:50Z",
+   "last_seen": "2026-12-30T23:52:54Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T22:07:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "For bad road faults, houses and roads may be moved or taken away"
-  },
   {
    "time": "2026-12-27T22:13:00Z",
    "from": "owner",
@@ -1296,6 +1288,14 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Art 2: 3D workshop"
+  },
+  {
+   "time": "2026-12-30T23:52:54Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: parts of the city engine"
   }
  ],
  "phases": [
@@ -1512,19 +1512,19 @@
   ],
   [
    "Gemini",
-   "2026-12-30T23:33:50Z"
+   "2026-12-30T23:52:54Z"
   ],
   [
    "Log",
-   "2026-12-30T22:53:36Z"
+   "2026-12-30T23:52:54Z"
   ],
   [
    "Working now",
-   "2026-12-30T23:51:55Z"
+   "2026-12-30T23:55:00Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a3d8ecbae01f",
+ "mark": "2e9893969d57",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,19 +1576,20 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T23:51:55Z",
+  "at": "2026-12-30T23:55:00Z",
   "rows": [
    {
-    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
+    "job": "Train bridge: steel truss where the railway passes over a wide road, girder over the small ones, one part, two tracks wide, color by ward, trains drive through",
     "who": "Claude 1, worker W1",
     "state": "checking",
-    "since": "2026-12-30T23:50:19Z",
-    "alive": "2026-12-30T23:50:19Z",
-    "delivered": "2026-12-30T23:50:14Z",
+    "since": "2026-12-30T23:52:45Z",
+    "alive": "2026-12-30T23:52:45Z",
+    "delivered": "2026-12-30T23:52:42Z",
     "until": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "City engine",
+     "Blender",
+     "Test script"
     ]
    },
    {
@@ -1630,19 +1631,6 @@
     ]
    },
    {
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
-    "who": "Claude 1, worker W4",
-    "state": "building",
-    "since": "2026-12-30T23:20:47Z",
-    "alive": "2026-12-30T23:20:47Z",
-    "delivered": "2026-12-30T23:20:31Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "A part of the game",
     "who": "Claude 1, worker W9",
     "state": "checking",
@@ -1667,12 +1655,13 @@
     "why": "not readable"
    },
    {
-    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
-    "who": "Claude 1, worker W2",
+    "job": "Train bridge: steel truss where the railway passes over a wide road, girder over the small ones, one part, two tracks wide, color by ward, trains drive through",
+    "who": "Claude 1, worker W4",
     "state": "checking",
     "tools": [
-     "Test script",
-     "Game code"
+     "City engine",
+     "Blender",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1700,6 +1689,17 @@
     "why": "not readable"
    },
    {
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "who": "Claude 1, worker M, Claude 1, worker W4",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
     "who": "Claude 1, worker W6, Claude 3, computer 2, worker 8",
     "state": "check",
@@ -1708,18 +1708,6 @@
     ],
     "tokens": 2003917,
     "why": null
-   },
-   {
-    "job": "Train bridge: steel truss where the railway passes over a wide road, girder over the small ones, one part, two tracks wide, color by ward, trains drive through",
-    "who": "Claude 1, worker W4",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Blender",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
    },
    {
     "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
@@ -1801,7 +1789,7 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-30T22:52:43Z",
+   "read": "2026-12-30T23:52:31Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
@@ -1810,7 +1798,7 @@
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 0,
+    "used": 1,
     "full": "2026-12-31T02:50:00Z"
    }
   },
@@ -1997,7 +1985,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T23:51:55Z",
+  "at": "2026-12-30T23:55:00Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2040,17 +2028,17 @@
     "id": "CLAUDE-A1-M",
     "account": "Claude 1",
     "who": "Claude 1, worker M",
-    "state": "finished",
-    "job": "Mission engine, core 1: every step of the main story read as a piece by rule, a step without its thing is refused",
+    "state": "waits",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
     "more": 0,
     "sign": "2026-12-27T23:17:47Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "Mission engine",
+    "engine": "City engine",
     "tools": [
-     "Mission engine",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2062,17 +2050,18 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
     "state": "checking",
-    "job": "Painted room zones usable by the player: paint tool in Build, Auto decorate button calls the zones, pictures of ten rooms; floor cushions round a kotatsu",
+    "job": "Train bridge: steel truss where the railway passes over a wide road, girder over the small ones, one part, two tracks wide, color by ward, trains drive through",
     "more": 0,
-    "sign": "2026-12-30T23:50:19Z",
+    "sign": "2026-12-30T23:52:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T23:50:19Z",
-    "engine": "Interior engine",
+    "since": "2026-12-30T23:52:45Z",
+    "engine": "City engine",
     "tools": [
-     "Test script",
-     "Game code"
+     "City engine",
+     "Blender",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2125,7 +2114,7 @@
     "who": "Claude 1, worker W2",
     "state": "waits",
     "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
-    "more": 1,
+    "more": 0,
     "sign": "2026-12-30T22:52:14Z",
     "until": null,
     "helpers": [],
@@ -2165,14 +2154,14 @@
     "id": "CLAUDE-A1-W4",
     "account": "Claude 1",
     "who": "Claude 1, worker W4",
-    "state": "working",
+    "state": "waits",
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
-    "more": 0,
-    "sign": "2026-12-30T23:20:47Z",
+    "more": 2,
+    "sign": "2026-12-30T23:52:52Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T23:20:47Z",
+    "since": null,
     "engine": "City engine",
     "tools": [
      "City engine",
@@ -2690,7 +2679,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-30T22:52:52Z",
+    "sign": "2026-12-30T23:52:38Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -3333,35 +3322,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T23:51:55Z",
-  "newest": "2026-12-30T23:50:14Z",
+  "at": "2026-12-30T23:55:00Z",
+  "newest": "2026-12-30T23:52:52Z",
   "rows": [
-   {
-    "at": "2026-12-30T09:16:36Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · W1"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Entered, passed by CHAT 3",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T09:16:38Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · W3"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-30T09:19:02Z",
     "who": "Claude 1 · W1",
@@ -3617,7 +3580,7 @@
       "who": "Claude 1 · W1",
       "at": "2026-12-30T16:13:24Z",
       "read": null,
-      "sign": "2026-12-30T23:50:19Z"
+      "sign": "2026-12-30T23:52:45Z"
      }
     ]
    },
@@ -3691,7 +3654,7 @@
       "who": "Claude 1 · W4",
       "at": "2026-12-30T21:33:02Z",
       "read": null,
-      "sign": "2026-12-30T23:20:47Z"
+      "sign": "2026-12-30T23:52:52Z"
      }
     ]
    },
@@ -4261,6 +4224,32 @@
     "kind": "pass",
     "text": "Checked and passed",
     "job": "Every bridge in all wards",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T23:52:42Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Painted room zones usable by the player",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T23:52:52Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
     "answers": []
    }
   ]
