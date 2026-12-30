@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:21:18Z",
+ "updated": "2026-12-30T17:33:30Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T17:21:15Z",
+   "last_seen": "2026-12-30T17:33:26Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-30T17:19:35Z",
+   "last_seen": "2026-12-30T17:32:10Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T17:20:04Z",
+   "last_seen": "2026-12-30T17:32:50Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T17:20:04Z"
+   "2026-12-30T17:32:50Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T17:21:18Z"
+   "2026-12-30T17:33:29Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a987a6219d37",
+ "mark": "c9601e7f2143",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T17:21:18Z",
+  "at": "2026-12-30T17:33:29Z",
   "rows": [
    {
     "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
@@ -1595,33 +1595,9 @@
     "job": "A part of the game",
     "who": "Claude 1, worker W2",
     "state": "checking",
-    "since": "2026-12-30T17:20:10Z",
-    "alive": "2026-12-30T17:20:10Z",
-    "delivered": "2026-12-30T17:20:06Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
-    "who": "Claude 1, worker W6",
-    "state": "building",
-    "since": "2026-12-30T16:28:59Z",
-    "alive": "2026-12-30T16:46:08Z",
-    "delivered": "2026-12-30T16:45:57Z",
-    "until": null,
-    "tools": [
-     "People engine"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 2, worker W1",
-    "state": "checking",
-    "since": "2026-12-30T15:54:16Z",
-    "alive": "2026-12-30T15:54:16Z",
-    "delivered": "2026-12-30T15:54:00Z",
+    "since": "2026-12-30T17:33:02Z",
+    "alive": "2026-12-30T17:33:02Z",
+    "delivered": "2026-12-30T17:32:52Z",
     "until": null,
     "tools": [
      "Game code"
@@ -1635,16 +1611,6 @@
     "state": "checking",
     "tools": [
      "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W1",
-    "state": "checking",
-    "tools": [
-     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1747,6 +1713,16 @@
     "state": "passed",
     "tools": [
      "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "One list of faults for the whole game, green yellow red",
+    "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -1968,7 +1944,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T17:21:18Z",
+  "at": "2026-12-30T17:33:29Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2056,14 +2032,14 @@
     "state": "checking",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T17:20:10Z",
+    "sign": "2026-12-30T17:33:02Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T17:20:10Z",
+    "since": "2026-12-30T17:33:02Z",
     "engine": null,
     "tools": [
-     "Test script"
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2129,20 +2105,20 @@
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "working",
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
-    "more": 0,
+    "state": "waits",
+    "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
+    "more": 1,
     "sign": "2026-12-30T16:46:08Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T16:28:59Z",
-    "engine": "Behavior engine",
+    "since": null,
+    "engine": null,
     "tools": [
-     "People engine"
+     "Test script"
     ],
-    "tokens": null,
-    "why": "not counted",
+    "tokens": 2003917,
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2353,17 +2329,19 @@
     "id": "CLAUDE-D1-W1",
     "account": "Claude 2",
     "who": "Claude 2, worker W1",
-    "state": "checking",
-    "job": "A part of the game",
+    "state": "finished",
+    "job": "Filter Commerce with Shop, Food, Hotel in Build and Furnish",
     "more": 0,
     "sign": "2026-12-30T15:54:16Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T15:54:16Z",
-    "engine": null,
+    "since": null,
+    "engine": "Build mode",
     "tools": [
-     "Game code"
+     "Build mode",
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3241,9 +3219,102 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T17:21:18Z",
+  "at": "2026-12-30T17:33:30Z",
   "newest": "2026-12-30T17:20:06Z",
   "rows": [
+   {
+    "at": "2026-12-28T22:53:02Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T01:16:20Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": "2026-12-30T08:31:33Z",
+      "sign": "2026-12-30T13:53:24Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-29T03:07:37Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 3 · lead",
+     "Claude 3 · lead 2"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Claude 2 · lead is temporary director and head since 03:07Z",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-29T10:41:17Z"
+     },
+     {
+      "who": "Claude 3 · lead 2",
+      "at": null,
+      "read": "2026-12-29T03:52:45Z",
+      "sign": "2026-12-30T16:52:36Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-29T03:52:45Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Claude 2 · lead"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-29T08:24:36Z",
+    "who": "Claude 2 · lead",
+    "ai": "Claude 2",
+    "to": [
+     "Claude 3 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · lead",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-29T10:41:17Z"
+     }
+    ]
+   },
    {
     "at": "2026-12-29T11:58:41Z",
     "who": "Claude 3 · lead 2",
@@ -3583,58 +3654,6 @@
     ]
    },
    {
-    "at": "2026-12-30T13:45:08Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "The parts of the bridge made in Blender by script",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T13:45:11Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Every bridge in all wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T13:45:22Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Every bridge in all wards",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T13:45:25Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
-    "answers": []
-   },
-   {
     "at": "2026-12-30T13:46:49Z",
     "who": "Claude 1 · W1",
     "ai": "Claude 1",
@@ -3717,19 +3736,6 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Tenants seen coming and going, sizes, old saves",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T14:50:18Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Checks again",
-    "job": null,
     "answers": []
    },
    {
