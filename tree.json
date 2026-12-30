@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:37:23Z",
+ "updated": "2026-12-30T10:40:28Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T10:37:20Z",
+   "last_seen": "2026-12-30T10:40:25Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T10:31:10Z",
+   "last_seen": "2026-12-30T10:39:10Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1501,7 +1501,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T10:31:10Z"
+   "2026-12-30T10:39:10Z"
   ],
   [
    "Log",
@@ -1509,11 +1509,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T10:37:23Z"
+   "2026-12-30T10:40:28Z"
   ]
  ],
  "by": "AUTO",
- "mark": "677c12e46213",
+ "mark": "54d6c55b459c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1565,19 +1565,18 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T10:37:23Z",
+  "at": "2026-12-30T10:40:28Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W1",
     "state": "checking",
-    "since": "2026-12-30T10:34:56Z",
-    "alive": "2026-12-30T10:34:56Z",
-    "delivered": "2026-12-30T10:34:32Z",
+    "since": "2026-12-30T10:39:34Z",
+    "alive": "2026-12-30T10:39:34Z",
+    "delivered": "2026-12-30T10:39:14Z",
     "until": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ]
    },
    {
@@ -1617,19 +1616,6 @@
      "City engine",
      "Test script"
     ]
-   },
-   {
-    "job": "Auto decorate reads the painted color zones of a room: sleep, sit, eat, cook, wash, and furnishes each zone by its size and the free path",
-    "who": "Claude 1, worker W6",
-    "state": "checking",
-    "since": "2026-12-30T10:35:14Z",
-    "alive": "2026-12-30T10:35:14Z",
-    "delivered": "2026-12-30T10:35:02Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ]
    }
   ],
   "built": [
@@ -1645,22 +1631,10 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W2",
+    "who": "Claude 1, worker W6",
     "state": "checking",
     "tools": [
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Auto decorate reads the painted color zones of a room: sleep, sit, eat, cook, wash, and furnishes each zone by its size and the free path",
-    "who": "Claude 1, worker W2",
-    "state": "checking",
-    "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1682,16 +1656,6 @@
     "state": "check",
     "tools": [
      "Landlord",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W6",
-    "state": "check",
-    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -1749,6 +1713,28 @@
    {
     "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
     "who": "Head, Claude 3, worker C",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: checks on the written plan, in seconds",
+    "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: a ward is loaded from a list of things",
+    "who": "Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -1973,8 +1959,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T10:37:23Z",
-  "to_check": 3,
+  "at": "2026-12-30T10:40:28Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2040,15 +2026,14 @@
     "state": "checking",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T10:34:56Z",
+    "sign": "2026-12-30T10:39:34Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T10:34:56Z",
-    "engine": "Interior engine",
+    "since": "2026-12-30T10:39:34Z",
+    "engine": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2138,18 +2123,17 @@
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "checking",
-    "job": "Auto decorate reads the painted color zones of a room: sleep, sit, eat, cook, wash, and furnishes each zone by its size and the free path",
+    "state": "waits",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-30T10:35:14Z",
+    "sign": "2026-12-30T10:39:49Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T10:35:14Z",
-    "engine": "Interior engine",
+    "since": null,
+    "engine": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3214,8 +3198,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T10:37:23Z",
-  "newest": "2026-12-30T10:34:55Z",
+  "at": "2026-12-30T10:40:28Z",
+  "newest": "2026-12-30T10:39:24Z",
   "rows": [
    {
     "at": "2026-12-29T03:07:37Z",
@@ -3291,7 +3275,7 @@
     "answers": [
      {
       "who": "Claude 2 · lead",
-      "at": "2026-12-30T04:57:27Z",
+      "at": "2026-12-30T04:57:28Z",
       "read": "2026-12-29T12:03:59Z",
       "sign": "2026-12-30T09:14:17Z"
      }
@@ -3311,7 +3295,7 @@
     "answers": [
      {
       "who": "Claude 2 · lead",
-      "at": "2026-12-30T04:57:27Z",
+      "at": "2026-12-30T04:57:28Z",
       "read": "2026-12-29T13:30:45Z",
       "sign": "2026-12-30T09:14:17Z"
      }
@@ -3331,24 +3315,11 @@
     "answers": [
      {
       "who": "Claude 2 · lead",
-      "at": "2026-12-30T04:57:27Z",
+      "at": "2026-12-30T04:57:28Z",
       "read": "2026-12-29T13:30:47Z",
       "sign": "2026-12-30T09:14:17Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-30T04:57:27Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "STOP: new design only for the phone apps",
-    "job": null,
-    "answers": []
    },
    {
     "at": "2026-12-30T04:57:28Z",
@@ -3458,13 +3429,13 @@
      },
      {
       "who": "Claude 1 · W3",
-      "at": "2026-12-30T09:04:46Z",
+      "at": "2026-12-30T09:05:12Z",
       "read": null,
       "sign": "2026-12-30T10:23:47Z"
      },
      {
       "who": "Claude 1 · W4",
-      "at": "2026-12-30T09:04:20Z",
+      "at": "2026-12-30T09:04:49Z",
       "read": null,
       "sign": "2026-12-30T10:29:17Z"
      }
@@ -3499,13 +3470,13 @@
      },
      {
       "who": "Claude 1 · W3",
-      "at": "2026-12-30T09:04:46Z",
+      "at": "2026-12-30T09:05:12Z",
       "read": null,
       "sign": "2026-12-30T10:23:47Z"
      },
      {
       "who": "Claude 1 · W4",
-      "at": "2026-12-30T09:04:20Z",
+      "at": "2026-12-30T09:04:49Z",
       "read": null,
       "sign": "2026-12-30T10:29:17Z"
      }
@@ -3553,13 +3524,13 @@
      },
      {
       "who": "Claude 1 · W3",
-      "at": "2026-12-30T09:04:46Z",
+      "at": "2026-12-30T09:05:12Z",
       "read": null,
       "sign": "2026-12-30T10:23:47Z"
      },
      {
       "who": "Claude 1 · W4",
-      "at": "2026-12-30T09:04:20Z",
+      "at": "2026-12-30T09:04:49Z",
       "read": null,
       "sign": "2026-12-30T10:29:17Z"
      }
@@ -3594,13 +3565,13 @@
      },
      {
       "who": "Claude 1 · W3",
-      "at": "2026-12-30T09:04:46Z",
+      "at": "2026-12-30T09:05:12Z",
       "read": null,
       "sign": "2026-12-30T10:23:47Z"
      },
      {
       "who": "Claude 1 · W4",
-      "at": "2026-12-30T09:04:20Z",
+      "at": "2026-12-30T09:04:49Z",
       "read": null,
       "sign": "2026-12-30T10:29:17Z"
      }
@@ -3740,7 +3711,7 @@
       "who": "Claude 1 · W1",
       "at": "2026-12-30T09:23:20Z",
       "read": null,
-      "sign": "2026-12-30T10:34:56Z"
+      "sign": "2026-12-30T10:39:34Z"
      }
     ]
    },
@@ -3760,7 +3731,7 @@
       "who": "Claude 1 · W1",
       "at": "2026-12-30T09:23:20Z",
       "read": null,
-      "sign": "2026-12-30T10:34:56Z"
+      "sign": "2026-12-30T10:39:34Z"
      }
     ]
    },
@@ -4219,6 +4190,26 @@
     "text": "Ready FOR CHECK",
     "job": null,
     "answers": []
+   },
+   {
+    "at": "2026-12-30T10:39:24Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "New play screen refused to me: part SCREEN is not among the 15 in work",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
