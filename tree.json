@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:20:49Z",
+ "updated": "2026-12-30T03:30:01Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T03:20:46Z",
+   "last_seen": "2026-12-30T03:29:58Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1481,7 +1481,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-30T02:53:01Z",
+ "counted": "2026-12-30T03:29:54Z",
  "ages": [
   [
    "Game parts",
@@ -1501,11 +1501,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T03:20:49Z"
+   "2026-12-30T03:30:01Z"
   ]
  ],
  "by": "AUTO",
- "mark": "b63e3b6b1b61",
+ "mark": "8e882b6f7925",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,7 +1557,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T03:20:49Z",
+  "at": "2026-12-30T03:30:01Z",
   "rows": [
    {
     "job": "Wheels and shoes stand on the road one sees: the lost fix of 26 December, with a check against the drawn ground",
@@ -2027,7 +2027,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T03:20:49Z",
+  "at": "2026-12-30T03:30:01Z",
   "to_check": 3,
   "accounts": [
    {
@@ -3144,7 +3144,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T03:20:49Z",
+  "at": "2026-12-30T03:30:01Z",
   "newest": "2026-12-30T01:06:51Z",
   "rows": [
    {
