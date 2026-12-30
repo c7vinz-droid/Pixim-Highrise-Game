@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:48:38Z",
+ "updated": "2026-12-30T20:54:45Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T20:48:35Z",
+   "last_seen": "2026-12-30T20:54:42Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T20:48:38Z"
+   "2026-12-30T20:54:45Z"
   ]
  ],
  "by": "AUTO",
- "mark": "c0ca458cf37a",
+ "mark": "a2351ef8382b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T20:48:38Z",
+  "at": "2026-12-30T20:54:45Z",
   "rows": [
    {
     "job": "Tenants seen coming and going, sizes, old saves",
@@ -1753,12 +1753,12 @@
   },
   {
    "ai": "Claude 3",
-   "read": "2026-12-30T19:52:30Z",
+   "read": "2026-12-30T20:52:23Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 93,
+    "used": 94,
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
@@ -1949,7 +1949,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T20:48:38Z",
+  "at": "2026-12-30T20:54:45Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2582,7 +2582,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-30T19:52:41Z",
+    "sign": "2026-12-30T20:52:34Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -3225,7 +3225,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T20:48:38Z",
+  "at": "2026-12-30T20:54:45Z",
   "newest": "2026-12-30T20:13:09Z",
   "rows": [
    {
@@ -3271,7 +3271,7 @@
       "who": "Claude 3 · lead 2",
       "at": null,
       "read": "2026-12-29T03:52:45Z",
-      "sign": "2026-12-30T19:52:41Z"
+      "sign": "2026-12-30T20:52:34Z"
      }
     ]
    },
