@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:36:22Z",
+ "updated": "2026-12-30T15:39:28Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-30T15:36:19Z",
+   "last_seen": "2026-12-30T15:39:25Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-30T15:31:32Z",
+   "last_seen": "2026-12-30T15:37:01Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-30T15:34:16Z"
+   "2026-12-30T15:37:01Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-30T15:36:22Z"
+   "2026-12-30T15:39:28Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ced3c6a486a6",
+ "mark": "af4e1db914e5",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,19 +1576,19 @@
   }
  ],
  "now": {
-  "at": "2026-12-30T15:36:22Z",
+  "at": "2026-12-30T15:39:28Z",
   "rows": [
    {
-    "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
+    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
     "who": "Claude 1, worker W1",
     "state": "building",
-    "since": "2026-12-30T15:31:37Z",
-    "alive": "2026-12-30T15:31:37Z",
-    "delivered": "2026-12-30T15:31:33Z",
+    "since": "2026-12-30T15:37:05Z",
+    "alive": "2026-12-30T15:37:05Z",
+    "delivered": "2026-12-30T15:37:02Z",
     "until": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Game code",
+     "Test script"
     ]
    },
    {
@@ -1605,15 +1605,16 @@
     ]
    },
    {
-    "job": "A part of the game",
+    "job": "The drawn pictures on all 43 cards instead of street faces: the 33 and the twelve new ones",
     "who": "Claude 1, worker W6",
-    "state": "building",
-    "since": "2026-12-30T15:34:08Z",
-    "alive": "2026-12-30T15:36:17Z",
-    "delivered": "2026-12-30T15:36:17Z",
+    "state": "checking",
+    "since": "2026-12-30T15:36:30Z",
+    "alive": "2026-12-30T15:36:30Z",
+    "delivered": "2026-12-30T15:36:23Z",
     "until": null,
     "tools": [
-     "Test script"
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1675,6 +1676,17 @@
     "tools": [
      "Blender",
      "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "The drawn pictures on all 43 cards instead of street faces: the 33 and the twelve new ones",
+    "who": "Claude 1, worker W2",
+    "state": "checking",
+    "tools": [
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1756,8 +1768,8 @@
     "why": "not readable"
    },
    {
-    "job": "The drawn pictures on all 43 cards instead of street faces: the 33 and the twelve new ones",
-    "who": "Claude 1, worker W2",
+    "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
+    "who": "Claude 1, worker W1",
     "state": "check",
     "tools": [
      "Test script",
@@ -1776,14 +1788,6 @@
     ],
     "tokens": null,
     "why": "not readable"
-   },
-   {
-    "job": "Bushes stand still at the foot",
-    "who": "Claude 3, lead",
-    "state": "passed",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
    }
   ]
  },
@@ -2001,7 +2005,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-30T15:36:22Z",
+  "at": "2026-12-30T15:39:28Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2066,17 +2070,17 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
     "state": "working",
-    "job": "The 33 finished portraits of story people go into the game, and a check that is red while a face is missing",
+    "job": "Capsule machine: S 0.5, A 2.5, B 37, C 60 %, hidden soft S by turn 200, a turn 1 coin, a coin Z3,000, five to buy each real day and unused ones carry over without a cap, no free coins anywhere",
     "more": 0,
-    "sign": "2026-12-30T15:31:37Z",
+    "sign": "2026-12-30T15:37:05Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T15:31:37Z",
+    "since": "2026-12-30T15:37:05Z",
     "engine": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
     "why": "not counted",
@@ -2167,17 +2171,18 @@
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "working",
-    "job": "A part of the game",
+    "state": "checking",
+    "job": "The drawn pictures on all 43 cards instead of street faces: the 33 and the twelve new ones",
     "more": 0,
-    "sign": "2026-12-30T15:36:17Z",
+    "sign": "2026-12-30T15:36:30Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T15:34:08Z",
+    "since": "2026-12-30T15:36:30Z",
     "engine": null,
     "tools": [
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3283,9 +3288,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-30T15:36:22Z",
-  "newest": "2026-12-30T15:31:48Z",
+  "at": "2026-12-30T15:39:28Z",
+  "newest": "2026-12-30T15:36:22Z",
   "rows": [
+   {
+    "at": "2026-12-28T22:53:02Z",
+    "who": "Claude 3 · lead 2",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
+   },
    {
     "at": "2026-12-29T01:16:20Z",
     "who": "Claude 3 · lead 2",
@@ -3300,7 +3318,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:21:47Z",
+      "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T08:31:33Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3453,7 +3471,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:21:47Z",
+      "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T09:16:36Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3473,7 +3491,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:21:47Z",
+      "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T09:16:38Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3519,7 +3537,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:21:47Z",
+      "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T09:29:24Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3539,7 +3557,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:21:47Z",
+      "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T09:29:26Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3559,7 +3577,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:21:47Z",
+      "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T09:29:29Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3618,7 +3636,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:21:47Z",
+      "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T10:58:17Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3638,7 +3656,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:21:47Z",
+      "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T10:49:40Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3658,7 +3676,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:21:47Z",
+      "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T10:49:42Z",
       "sign": "2026-12-30T13:53:24Z"
      }
@@ -3678,35 +3696,11 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-30T12:21:47Z",
+      "at": "2026-12-30T12:30:11Z",
       "read": "2026-12-30T10:59:20Z",
       "sign": "2026-12-30T13:53:24Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-30T12:21:47Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "2 new jobs are on the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T12:21:52Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Wheels and shoes stand on the road one sees, car wheels too",
-    "answers": []
    },
    {
     "at": "2026-12-30T12:22:41Z",
@@ -4201,6 +4195,19 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Painted room zones usable by the player",
+    "answers": []
+   },
+   {
+    "at": "2026-12-30T15:36:22Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "wip",
+    "text": "Not finished yet, goes on",
+    "job": null,
     "answers": []
    }
   ]
