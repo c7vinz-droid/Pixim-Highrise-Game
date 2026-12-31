@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:37:14Z",
+ "updated": "2026-12-31T11:40:23Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T11:37:07Z",
+   "last_seen": "2026-12-31T11:40:17Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T11:37:14Z"
+   "2026-12-31T11:40:23Z"
   ]
  ],
  "by": "AUTO",
- "mark": "c77e3283a164",
+ "mark": "753040c4db90",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,7 +1584,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T11:37:14Z",
+  "at": "2026-12-31T11:40:23Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1600,17 +1600,15 @@
     ]
    },
    {
-    "job": "A part of the game",
+    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "since": "2026-12-31T11:05:26Z",
-    "alive": "2026-12-31T11:05:26Z",
-    "delivered": null,
+    "since": "2026-12-31T11:39:53Z",
+    "alive": "2026-12-31T11:39:53Z",
+    "delivered": "2026-12-31T11:39:51Z",
     "until": null,
     "tools": [
-     "City engine",
      "Blender",
-     "Game code",
      "Test script"
     ]
    },
@@ -1626,18 +1624,6 @@
      "Landlord",
      "Test script",
      "Game code"
-    ]
-   },
-   {
-    "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
-    "who": "Claude 1, worker W11",
-    "state": "building",
-    "since": "2026-12-31T01:43:08Z",
-    "alive": "2026-12-31T10:54:10Z",
-    "delivered": "2026-12-31T10:54:10Z",
-    "until": null,
-    "tools": [
-     "City engine"
     ]
    },
    {
@@ -1756,6 +1742,18 @@
      "City engine",
      "Test script"
     ]
+   },
+   {
+    "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
+    "who": "Claude 1, worker W11",
+    "state": "silent",
+    "since": "2026-12-31T01:43:08Z",
+    "alive": "2026-12-31T10:54:10Z",
+    "delivered": "2026-12-31T10:54:10Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
    }
   ],
   "built": [
@@ -1772,12 +1770,12 @@
     "why": "not readable"
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W2",
+    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
+    "who": "Claude 1, worker W2, Claude 1, worker W4",
     "state": "checking",
     "tools": [
-     "Test script",
-     "Game code"
+     "Blender",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1787,10 +1785,8 @@
     "who": "Claude 1, worker W2",
     "state": "checking",
     "tools": [
-     "City engine",
-     "Blender",
-     "Game code",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1852,17 +1848,6 @@
     "why": "not readable"
    },
    {
-    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
-    "who": "Claude 1, worker W2, Claude 1, worker W4",
-    "state": "check",
-    "tools": [
-     "Blender",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "The three checks that are red in the joined game, each by its cause: the stove counts as the tenant's while nobody lives there, a vehicle over a person in the street, the way home in two story scenes ends at another time",
     "who": "Claude 1, worker W3",
     "state": "check",
@@ -1894,6 +1879,14 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Asahi-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W2",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
@@ -2111,8 +2104,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T11:37:14Z",
-  "to_check": 18,
+  "at": "2026-12-31T11:40:23Z",
+  "to_check": 17,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2194,18 +2187,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "job": "A part of the game",
+    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
     "more": 0,
-    "sign": "2026-12-31T11:05:26Z",
+    "sign": "2026-12-31T11:39:53Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T11:05:26Z",
+    "since": "2026-12-31T11:39:53Z",
     "engine": "City engine",
     "tools": [
-     "City engine",
      "Blender",
-     "Game code",
      "Test script"
     ],
     "tokens": null,
@@ -3578,9 +3569,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T11:37:14Z",
+  "at": "2026-12-31T11:40:23Z",
   "newest": "2026-12-31T11:34:41Z",
   "rows": [
+   {
+    "at": "2026-12-31T08:02:45Z",
+    "who": "Claude 1 · W5",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
    {
     "at": "2026-12-31T08:02:46Z",
     "who": "Claude 1 · W5",
@@ -3757,17 +3761,6 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Tsukimi-cho built whole in 3D with the building engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T09:33:45Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "4 new jobs are on the board",
-    "job": null,
     "answers": []
    },
    {
