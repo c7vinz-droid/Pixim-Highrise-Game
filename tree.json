@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:19:24Z",
+ "updated": "2026-12-31T09:22:32Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T09:19:17Z",
+   "last_seen": "2026-12-31T09:22:26Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T09:19:24Z"
+   "2026-12-31T09:22:31Z"
   ]
  ],
  "by": "AUTO",
- "mark": "3c99441109f1",
+ "mark": "6a2f835c1b1b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T09:19:24Z",
+  "at": "2026-12-31T09:22:31Z",
   "rows": [
    {
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
@@ -1588,20 +1588,6 @@
     "until": null,
     "tools": [
      "City engine"
-    ]
-   },
-   {
-    "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, taken means moved or refused; the count over all 16 built wards reads zero",
-    "who": "Claude 1, worker W5",
-    "state": "building",
-    "since": "2026-12-31T08:25:47Z",
-    "alive": "2026-12-31T08:35:08Z",
-    "delivered": "2026-12-31T08:03:35Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine",
-     "Test script"
     ]
    },
    {
@@ -1633,8 +1619,21 @@
     "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "building",
-    "since": "2026-12-31T09:19:19Z",
-    "alive": "2026-12-31T09:19:19Z",
+    "since": "2026-12-31T09:20:09Z",
+    "alive": "2026-12-31T09:22:28Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
+    ]
+   },
+   {
+    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Gemini, art chat 1",
+    "state": "building",
+    "since": "2026-12-31T09:22:28Z",
+    "alive": "2026-12-31T09:22:28Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1646,8 +1645,8 @@
     "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "building",
-    "since": "2026-12-31T09:19:19Z",
-    "alive": "2026-12-31T09:19:19Z",
+    "since": "2026-12-31T09:20:09Z",
+    "alive": "2026-12-31T09:22:28Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1659,8 +1658,8 @@
     "job": "Minami-Kawa built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "building",
-    "since": "2026-12-31T09:19:19Z",
-    "alive": "2026-12-31T09:19:19Z",
+    "since": "2026-12-31T09:20:09Z",
+    "alive": "2026-12-31T09:22:28Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1672,8 +1671,8 @@
     "job": "Minato-Bay built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "building",
-    "since": "2026-12-31T09:19:19Z",
-    "alive": "2026-12-31T09:19:19Z",
+    "since": "2026-12-31T09:20:09Z",
+    "alive": "2026-12-31T09:22:28Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1685,8 +1684,8 @@
     "job": "One drawing of each ward's landmark, 16, before anybody builds them",
     "who": "Gemini, art chat 1",
     "state": "building",
-    "since": "2026-12-31T09:19:19Z",
-    "alive": "2026-12-31T09:19:19Z",
+    "since": "2026-12-31T09:20:09Z",
+    "alive": "2026-12-31T09:22:28Z",
     "delivered": null,
     "until": null,
     "tools": null
@@ -1729,6 +1728,20 @@
     "tools": [
      "Test script",
      "Landlord"
+    ]
+   },
+   {
+    "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, taken means moved or refused; the count over all 16 built wards reads zero",
+    "who": "Claude 1, worker W5",
+    "state": "silent",
+    "since": "2026-12-31T08:25:47Z",
+    "alive": "2026-12-31T08:35:08Z",
+    "delivered": "2026-12-31T08:03:35Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine",
+     "Test script"
     ]
    },
    {
@@ -1886,16 +1899,16 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2026-12-31T08:08:57Z",
+   "read": "2026-12-31T09:19:02Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 4,
+    "used": 6,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 21,
+    "used": 38,
     "full": "2026-12-31T09:40:00Z"
    }
   },
@@ -2097,7 +2110,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T09:19:24Z",
+  "at": "2026-12-31T09:22:31Z",
   "to_check": 22,
   "accounts": [
    {
@@ -2218,6 +2231,24 @@
     ],
     "tokens": null,
     "why": "not counted",
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-W14",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W14",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2026-12-31T09:21:11Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3351,12 +3382,12 @@
     "who": "Gemini, art chat 1",
     "state": "working",
     "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "more": 4,
-    "sign": "2026-12-31T09:19:19Z",
+    "more": 5,
+    "sign": "2026-12-31T09:22:28Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T09:19:19Z",
+    "since": "2026-12-31T09:20:09Z",
     "engine": "City engine",
     "tools": [
      "City engine",
@@ -3441,9 +3472,48 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T09:19:24Z",
+  "at": "2026-12-31T09:22:32Z",
   "newest": "2026-12-31T09:16:42Z",
   "rows": [
+   {
+    "at": "2026-12-31T02:17:37Z",
+    "who": "Claude 1 · W10",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "wip",
+    "text": "Eight wards have a market block first look: Kiri-ga-oka",
+    "job": "Eight wards have a market block",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T02:17:37Z",
+    "who": "Claude 1 · W10",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "wip",
+    "text": "Eight wards have a market block first look: Kiri-ga-oka",
+    "job": "Eight wards have a market block",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T02:35:26Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Ready FOR CHECK",
+    "job": "Chuo-Sky built whole in 3D with the building engine",
+    "answers": []
+   },
    {
     "at": "2026-12-31T02:35:27Z",
     "who": "Claude 1 · W1",
@@ -3659,19 +3729,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-31T04:47:56Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "The railway and its six stations stand in 3D in every ward it runs…",
-    "answers": []
-   },
-   {
     "at": "2026-12-31T04:49:29Z",
     "who": "Claude 1 · W5",
     "ai": "Claude 1",
@@ -3685,19 +3742,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-31T04:57:44Z",
-    "who": "Claude 1 · W9",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Highway exits keep their distance to the deck in all wards, railway…",
-    "answers": []
-   },
-   {
     "at": "2026-12-31T04:58:17Z",
     "who": "Claude 1 · W8",
     "ai": "Claude 1",
@@ -3708,19 +3752,6 @@
     "kind": "news",
     "text": "One job study",
     "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T05:02:56Z",
-    "who": "Claude 1 · W9",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "A ward can only be opened when it lies next to one that is open",
     "answers": []
    },
    {
