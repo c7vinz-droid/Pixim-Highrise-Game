@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:45:42Z",
+ "updated": "2026-12-31T21:48:49Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T21:45:36Z",
+   "last_seen": "2026-12-31T21:48:44Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T21:45:41Z"
+   "2026-12-31T21:48:49Z"
   ]
  ],
  "by": "AUTO",
- "mark": "3b625ceb5012",
+ "mark": "f00223f0653b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T21:45:41Z",
+  "at": "2026-12-31T21:48:49Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1593,20 +1593,6 @@
     "tools": [
      "Game code",
      "Test script"
-    ]
-   },
-   {
-    "job": "Tenants seen coming and going, sizes, old saves. Its money test is red: economy_check, 16 of 15,900 lines, from day 317 on; the game without it is green. Find the one reason, the test stays as it is",
-    "who": "Claude 1, worker CHECK1",
-    "state": "checking",
-    "since": "2026-12-31T20:47:41Z",
-    "alive": "2026-12-31T20:47:41Z",
-    "delivered": "2026-12-31T17:59:38Z",
-    "until": null,
-    "tools": [
-     "Landlord",
-     "Test script",
-     "Game code"
     ]
    },
    {
@@ -1800,18 +1786,6 @@
   ],
   "built": [
    {
-    "job": "Tenants seen coming and going, sizes, old saves. Its money test is red: economy_check, 16 of 15,900 lines, from day 317 on; the game without it is green. Find the one reason, the test stays as it is",
-    "who": "Claude 1, worker W1, Claude 1, worker W2, Claude 2, worker W10",
-    "state": "checking",
-    "tools": [
-     "Landlord",
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "checking",
@@ -1824,6 +1798,18 @@
     "who": "Claude 1, worker W1",
     "state": "checking",
     "tools": [
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Tenants seen coming and going, sizes, old saves. Its money test is red: economy_check, 16 of 15,900 lines, from day 317 on; the game without it is green. Find the one reason, the test stays as it is",
+    "who": "Claude 1, worker W1, Claude 1, worker W2, Claude 2, worker W10",
+    "state": "check",
+    "tools": [
+     "Landlord",
      "Test script",
      "Game code"
     ],
@@ -2142,8 +2128,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T21:45:41Z",
-  "to_check": 13,
+  "at": "2026-12-31T21:48:49Z",
+  "to_check": 14,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2168,9 +2154,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 1 new job",
+    "job": "Gave out 2 new jobs",
     "more": 0,
-    "sign": "2026-12-31T21:45:24Z",
+    "sign": "2026-12-31T21:46:38Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2203,22 +2189,18 @@
     "id": "CLAUDE-A1-CHECK1",
     "account": "Claude 1",
     "who": "Claude 1, worker CHECK1",
-    "state": "checking",
-    "job": "Tenants seen coming and going, sizes, old saves. Its money test is red: economy_check, 16 of 15,900 lines, from day 317 on; the game without it is green. Find the one reason, the test stays as it is",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-31T20:47:41Z",
+    "sign": "2026-12-31T21:48:08Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T20:47:41Z",
+    "since": null,
     "engine": null,
-    "tools": [
-     "Landlord",
-     "Test script",
-     "Game code"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3682,33 +3664,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T21:45:42Z",
-  "newest": "2026-12-31T21:44:45Z",
+  "at": "2026-12-31T21:48:49Z",
+  "newest": "2026-12-31T21:48:08Z",
   "rows": [
-   {
-    "at": "2026-12-31T19:27:40Z",
-    "who": "Claude 1 · W13",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "No car road ends at a footpath, steps, house or wall inside a ward,…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T19:27:50Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-31T19:27:53Z",
     "who": "Claude 1 · CHK2",
@@ -3738,7 +3696,7 @@
       "who": "Head",
       "at": "2026-12-31T19:40:08Z",
       "read": "2026-12-31T19:38:56Z",
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -3808,7 +3766,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": "2026-12-31T21:13:08Z",
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -3894,7 +3852,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": "2026-12-31T20:02:42Z",
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -3953,7 +3911,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": null,
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -3973,7 +3931,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T20:14:55Z",
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4013,7 +3971,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4033,7 +3991,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4053,7 +4011,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T20:20:01Z",
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4073,7 +4031,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T21:23:16Z",
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4113,7 +4071,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T21:05:16Z",
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4177,7 +4135,7 @@
       "who": "Head",
       "at": "2026-12-31T20:51:29Z",
       "read": "2026-12-31T21:05:25Z",
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4324,7 +4282,7 @@
       "who": "Head",
       "at": "2026-12-31T21:22:46Z",
       "read": "2026-12-31T21:23:13Z",
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4390,7 +4348,7 @@
       "who": "Head",
       "at": "2026-12-31T21:22:46Z",
       "read": null,
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4410,7 +4368,7 @@
       "who": "Head",
       "at": "2026-12-31T21:36:35Z",
       "read": "2026-12-31T21:35:06Z",
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4437,7 +4395,7 @@
       "who": "Head",
       "at": "2026-12-31T21:36:35Z",
       "read": null,
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4484,7 +4442,7 @@
       "who": "Head",
       "at": "2026-12-31T21:37:41Z",
       "read": null,
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4502,9 +4460,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T21:37:50Z",
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4556,9 +4514,9 @@
      },
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4661,9 +4619,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4682,9 +4640,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T21:44:53Z",
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": "2026-12-31T21:46:38Z"
      }
     ]
    },
@@ -4702,9 +4660,40 @@
     "answers": [
      {
       "who": "Head",
+      "at": "2026-12-31T21:46:38Z",
+      "read": null,
+      "sign": "2026-12-31T21:46:38Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T21:46:38Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "2 new jobs are on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T21:48:08Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Tenants seen coming and going holds, 15 wait on it",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2026-12-31T21:45:24Z"
+      "sign": null
      }
     ]
    }
