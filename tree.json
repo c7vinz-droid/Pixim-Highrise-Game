@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:25:36Z",
+ "updated": "2026-12-31T07:31:47Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T07:25:29Z",
+   "last_seen": "2026-12-31T07:31:40Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T07:25:36Z"
+   "2026-12-31T07:31:47Z"
   ]
  ],
  "by": "AUTO",
- "mark": "997145507216",
+ "mark": "8848253c2d0a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,7 +1584,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T07:25:36Z",
+  "at": "2026-12-31T07:31:47Z",
   "rows": [
    {
     "job": "Fair rent by quality, leaving, mood",
@@ -1847,16 +1847,16 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2026-12-31T06:22:48Z",
+   "read": "2026-12-31T07:29:55Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 0,
+    "used": 2,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 0,
+    "used": 11,
     "full": "2026-12-31T09:40:00Z"
    }
   },
@@ -2058,7 +2058,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T07:25:36Z",
+  "at": "2026-12-31T07:31:47Z",
   "to_check": 14,
   "accounts": [
    {
@@ -2208,7 +2208,7 @@
     "state": "waits",
     "job": "The three checks that are red in the joined game, each by its cause: the stove counts as the tenant's while nobody lives there, a vehicle over a person in the street, the way home in two story scenes ends at another time",
     "more": 1,
-    "sign": "2026-12-31T06:39:41Z",
+    "sign": "2026-12-31T07:31:39Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3395,7 +3395,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T07:25:36Z",
+  "at": "2026-12-31T07:31:47Z",
   "newest": "2026-12-31T06:55:40Z",
   "rows": [
    {
