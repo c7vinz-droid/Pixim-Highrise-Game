@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:26:30Z",
+ "updated": "2026-12-31T14:29:39Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T14:26:23Z",
+   "last_seen": "2026-12-31T14:29:33Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -193,6 +193,14 @@
   }
  ],
  "log": [
+  {
+   "time": "2026-12-27T22:50:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Zoning joins the city engine: the road decides what may be built beside it"
+  },
   {
    "time": "2026-12-27T23:45:00Z",
    "from": "owner",
@@ -1512,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T14:26:30Z"
+   "2026-12-31T14:29:39Z"
   ]
  ],
  "by": "AUTO",
- "mark": "4d68e4531cba",
+ "mark": "0d882c43e58d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1568,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T14:26:30Z",
+  "at": "2026-12-31T14:29:39Z",
   "rows": [
    {
     "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
@@ -1607,6 +1615,18 @@
     "tools": [
      "City engine",
      "Test script"
+    ]
+   },
+   {
+    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W7",
+    "state": "building",
+    "since": "2026-12-31T14:27:36Z",
+    "alive": "2026-12-31T14:27:42Z",
+    "delivered": "2026-12-31T14:27:32Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    },
    {
@@ -1653,7 +1673,7 @@
     "who": "Head",
     "state": "building",
     "since": "2026-12-31T14:03:22Z",
-    "alive": "2026-12-31T14:23:49Z",
+    "alive": "2026-12-31T14:27:38Z",
     "delivered": "2026-12-31T13:12:48Z",
     "until": null,
     "tools": [
@@ -1714,19 +1734,6 @@
     ]
    },
    {
-    "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W7",
-    "state": "silent",
-    "since": "2026-12-31T13:10:08Z",
-    "alive": "2026-12-31T13:10:14Z",
-    "delivered": "2026-12-31T13:10:05Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "Lakes and the sea are drawn in every ward that has them",
     "who": "Claude 1, worker W8",
     "state": "silent",
@@ -1764,6 +1771,17 @@
    {
     "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16",
     "who": "Claude 1, worker W4, Claude 1, worker W6",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W1, Claude 1, worker W7",
     "state": "check",
     "tools": [
      "City engine",
@@ -1844,14 +1862,6 @@
    {
     "job": "Bushes stand still at the foot",
     "who": "Claude 3, lead",
-    "state": "passed",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "job": "Limit test 3: second check, then the packed file",
-    "who": "Claude 1, speed builder",
     "state": "passed",
     "tools": null,
     "tokens": null,
@@ -2073,8 +2083,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T14:26:30Z",
-  "to_check": 6,
+  "at": "2026-12-31T14:29:39Z",
+  "to_check": 7,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2101,7 +2111,7 @@
     "state": "working",
     "job": "Into the game: the table of mission movements, the three mended checks, no stops of the picture while walking (MIS-2, REDS-3, FREEZE-3). No change of the look",
     "more": 0,
-    "sign": "2026-12-31T14:23:49Z",
+    "sign": "2026-12-31T14:27:38Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2232,19 +2242,18 @@
     "id": "CLAUDE-A1-W1",
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
-    "state": "finished",
-    "job": "Tenants seen coming and going, sizes, old saves",
+    "state": "waits",
+    "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
     "sign": "2026-12-31T10:40:11Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": null,
+    "engine": "City engine",
     "tools": [
-     "Landlord",
-     "Test script",
-     "Game code"
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2441,17 +2450,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W7",
     "state": "working",
-    "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T13:10:14Z",
+    "sign": "2026-12-31T14:27:42Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T13:10:08Z",
+    "since": "2026-12-31T14:27:36Z",
     "engine": "City engine",
     "tools": [
-     "City engine",
-     "Test script"
+     "City engine"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3568,48 +3576,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T14:26:30Z",
-  "newest": "2026-12-31T14:25:20Z",
+  "at": "2026-12-31T14:29:39Z",
+  "newest": "2026-12-31T14:27:38Z",
   "rows": [
-   {
-    "at": "2026-12-31T11:41:08Z",
-    "who": "Claude 1 · CHK2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "The parts of the bridge made in Blender by script",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T11:43:00Z",
-    "who": "Gemini · art chat 1",
-    "ai": "Gemini",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Nagisa-Misaki built whole in 3D with the building engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T11:44:49Z",
-    "who": "Claude 1 · W9",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Flower garden with a round glass house in Takamine-dai on the park…",
-    "answers": []
-   },
    {
     "at": "2026-12-31T11:47:07Z",
     "who": "Claude 1 · W6",
@@ -3728,7 +3697,7 @@
       "who": "Head",
       "at": "2026-12-31T12:36:28Z",
       "read": "2026-12-31T12:32:03Z",
-      "sign": "2026-12-31T14:23:49Z"
+      "sign": "2026-12-31T14:27:38Z"
      }
     ]
    },
@@ -3999,7 +3968,7 @@
       "who": "Head",
       "at": "2026-12-31T13:45:02Z",
       "read": "2026-12-31T14:03:18Z",
-      "sign": "2026-12-31T14:23:49Z"
+      "sign": "2026-12-31T14:27:38Z"
      }
     ]
    },
@@ -4193,7 +4162,7 @@
       "who": "Head",
       "at": "2026-12-31T13:55:19Z",
       "read": "2026-12-31T14:03:20Z",
-      "sign": "2026-12-31T14:23:49Z"
+      "sign": "2026-12-31T14:27:38Z"
      }
     ]
    },
@@ -4394,6 +4363,52 @@
     "text": "Checked and passed",
     "job": "The ground of shrines, temples and other big places is laid out and…",
     "answers": []
+   },
+   {
+    "at": "2026-12-31T14:27:32Z",
+    "who": "Claude 1 · W7",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Chuo-Sky built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:27:36Z",
+    "who": "Claude 1 · W7",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Shiokaze-ku built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:27:38Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · SUP"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
