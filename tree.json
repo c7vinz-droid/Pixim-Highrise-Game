@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:16:28Z",
+ "updated": "2026-12-31T00:19:33Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T00:16:25Z",
+   "last_seen": "2026-12-31T00:19:30Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T00:16:28Z"
+   "2026-12-31T00:19:33Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f301bcd94f44",
+ "mark": "9d919d15e601",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T00:16:28Z",
+  "at": "2026-12-31T00:19:33Z",
   "rows": [
    {
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
@@ -1615,6 +1615,32 @@
     "tools": [
      "Test script",
      "Game code"
+    ]
+   },
+   {
+    "job": "Highway exits keep their distance to the deck in all wards, railway and highway apart in Sakura-dai, middle ramp in Asahi-dai",
+    "who": "Claude 1, worker W6",
+    "state": "building",
+    "since": "2026-12-31T00:16:44Z",
+    "alive": "2026-12-31T00:16:44Z",
+    "delivered": "2026-12-31T00:16:42Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
+    ]
+   },
+   {
+    "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
+    "who": "Claude 1, worker W7",
+    "state": "building",
+    "since": "2026-12-31T00:16:33Z",
+    "alive": "2026-12-31T00:16:39Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
     ]
    },
    {
@@ -1731,14 +1757,6 @@
     "why": "not readable"
    },
    {
-    "job": "A part of the game",
-    "who": "Head",
-    "state": "check",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
     "job": "Shops fit the room and its windows",
     "who": "Claude 1, worker W1",
     "state": "passed",
@@ -1759,6 +1777,14 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Bushes stand still at the foot",
+    "who": "Claude 3, lead",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
@@ -1976,8 +2002,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T00:16:28Z",
-  "to_check": 8,
+  "at": "2026-12-31T00:19:33Z",
+  "to_check": 7,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2178,41 +2204,42 @@
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "waits",
-    "job": "A part of the game",
-    "more": 1,
-    "sign": "2026-12-30T22:09:29Z",
+    "state": "working",
+    "job": "Highway exits keep their distance to the deck in all wards, railway and highway apart in Sakura-dai, middle ramp in Asahi-dai",
+    "more": 0,
+    "sign": "2026-12-31T00:16:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
+    "since": "2026-12-31T00:16:44Z",
+    "engine": "City engine",
     "tools": [
-     "Game code"
+     "City engine",
+     "Building engine"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
     "id": "CLAUDE-A1-W7",
     "account": "Claude 1",
     "who": "Claude 1, worker W7",
-    "state": "finished",
-    "job": "A part of the game",
+    "state": "working",
+    "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
     "more": 0,
-    "sign": "2026-12-30T14:25:51Z",
+    "sign": "2026-12-31T00:16:39Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
+    "since": "2026-12-31T00:16:33Z",
+    "engine": "City engine",
     "tools": [
-     "Game code",
-     "Test script"
+     "City engine",
+     "Building engine"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3307,8 +3334,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T00:16:28Z",
-  "newest": "2026-12-31T00:15:21Z",
+  "at": "2026-12-31T00:19:33Z",
+  "newest": "2026-12-31T00:16:44Z",
   "rows": [
    {
     "at": "2026-12-30T09:29:24Z",
@@ -3483,19 +3510,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-30T16:25:09Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Every flat cut-out picture of the game looked at by script",
-    "answers": []
-   },
-   {
     "at": "2026-12-30T16:25:11Z",
     "who": "Claude 2 · lead",
     "ai": "Claude 2",
@@ -3519,19 +3533,6 @@
     "kind": "done",
     "text": "Ready FOR CHECK",
     "job": "All 148 people, every mood, cut again by the same script",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T16:28:54Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Every flat cut-out picture of the game looked at by script",
     "answers": []
    },
    {
@@ -4159,6 +4160,32 @@
     "kind": "news",
     "text": "1 new job is on the board",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T00:16:33Z",
+    "who": "Claude 1 · W7",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "The ground of shrines, temples and other big places is laid out and…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T00:16:44Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Highway exits keep their distance to the deck in all wards, railway…",
     "answers": []
    }
   ]
