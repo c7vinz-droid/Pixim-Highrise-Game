@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:49:15Z",
+ "updated": "2026-12-31T17:52:22Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T17:49:10Z",
+   "last_seen": "2026-12-31T17:52:17Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T17:48:19Z",
+   "last_seen": "2026-12-31T17:49:40Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T17:48:19Z"
+   "2026-12-31T17:49:40Z"
   ],
   [
    "Log",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T17:49:15Z"
+   "2026-12-31T17:52:22Z"
   ]
  ],
  "by": "AUTO",
- "mark": "5f79cf2b186e",
+ "mark": "fe3f1e4e6fcb",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T17:49:15Z",
+  "at": "2026-12-31T17:52:22Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1611,8 +1611,8 @@
     "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
     "who": "Claude 1, worker SUP",
     "state": "checking",
-    "since": "2026-12-31T17:37:06Z",
-    "alive": "2026-12-31T17:37:06Z",
+    "since": "2026-12-31T17:50:38Z",
+    "alive": "2026-12-31T17:50:41Z",
     "delivered": "2026-12-31T17:37:00Z",
     "until": null,
     "tools": [
@@ -1623,16 +1623,15 @@
     ]
    },
    {
-    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
+    "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
     "who": "Claude 1, worker W1",
     "state": "building",
-    "since": "2026-12-31T17:41:27Z",
-    "alive": "2026-12-31T17:47:48Z",
-    "delivered": "2026-12-31T17:47:41Z",
+    "since": "2026-12-31T17:50:30Z",
+    "alive": "2026-12-31T17:50:30Z",
+    "delivered": "2026-12-31T17:40:20Z",
     "until": null,
     "tools": [
-     "Landlord engine",
-     "Test script"
+     "City engine"
     ]
    },
    {
@@ -2118,7 +2117,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T17:49:15Z",
+  "at": "2026-12-31T17:52:22Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2242,11 +2241,11 @@
     "state": "checking",
     "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
     "more": 0,
-    "sign": "2026-12-31T17:37:06Z",
+    "sign": "2026-12-31T17:50:41Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T17:37:06Z",
+    "since": "2026-12-31T17:50:38Z",
     "engine": "Building engine",
     "tools": [
      "Blender",
@@ -2281,17 +2280,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
     "state": "working",
-    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
+    "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
     "more": 0,
-    "sign": "2026-12-31T17:47:48Z",
+    "sign": "2026-12-31T17:50:30Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T17:41:27Z",
-    "engine": "Building engine",
+    "since": "2026-12-31T17:50:30Z",
+    "engine": "City engine",
     "tools": [
-     "Landlord engine",
-     "Test script"
+     "City engine"
     ],
     "tokens": null,
     "why": "not counted",
@@ -3632,33 +3630,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T17:49:15Z",
-  "newest": "2026-12-31T17:48:51Z",
+  "at": "2026-12-31T17:52:22Z",
+  "newest": "2026-12-31T17:50:30Z",
   "rows": [
-   {
-    "at": "2026-12-31T16:20:41Z",
-    "who": "Gemini · art chat 1",
-    "ai": "Gemini",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Akane-machi built whole in 3D with the building engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T16:28:32Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "Exactly one fuel station in each of the 16 wards",
-    "answers": []
-   },
    {
     "at": "2026-12-31T16:28:44Z",
     "who": "Head",
@@ -3675,7 +3649,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": "2026-12-31T17:37:06Z"
+      "sign": "2026-12-31T17:50:41Z"
      }
     ]
    },
@@ -3791,7 +3765,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": "2026-12-31T17:37:06Z"
+      "sign": "2026-12-31T17:50:41Z"
      }
     ]
    },
@@ -3960,7 +3934,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": "2026-12-31T17:37:06Z"
+      "sign": "2026-12-31T17:50:41Z"
      }
     ]
    },
@@ -3991,7 +3965,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
       "read": "2026-12-31T17:46:51Z",
-      "sign": "2026-12-31T17:37:06Z"
+      "sign": "2026-12-31T17:50:41Z"
      }
     ]
    },
@@ -4074,7 +4048,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": "2026-12-31T17:37:06Z"
+      "sign": "2026-12-31T17:50:41Z"
      }
     ]
    },
@@ -4230,7 +4204,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:37:00Z",
       "read": null,
-      "sign": "2026-12-31T17:37:06Z"
+      "sign": "2026-12-31T17:50:41Z"
      }
     ]
    },
@@ -4381,7 +4355,7 @@
       "who": "Claude 1 · SUP",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T17:50:41Z"
      }
     ]
    },
@@ -4553,6 +4527,39 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Drawings of landmarks 8 (Sora-machi), 11 (Chuo-Sky) and 16…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T17:49:21Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "NEAR-VIEW, looked at: city roofs are flat cells by design",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T17:50:30Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Nothing stands inside another thing, second half",
     "answers": []
    }
   ]
