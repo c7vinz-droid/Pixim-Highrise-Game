@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:52:36Z",
+ "updated": "2026-12-31T12:55:49Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T12:52:30Z",
+   "last_seen": "2026-12-31T12:55:43Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T12:43:54Z",
+   "last_seen": "2026-12-31T12:55:33Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-31T12:24:09Z",
+ "counted": "2026-12-31T12:55:39Z",
  "ages": [
   [
    "Game parts",
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T12:43:54Z"
+   "2026-12-31T12:55:33Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T12:52:36Z"
+   "2026-12-31T12:55:49Z"
   ]
  ],
  "by": "AUTO",
- "mark": "702e8771133f",
+ "mark": "32682c69a57a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T12:52:36Z",
+  "at": "2026-12-31T12:55:49Z",
   "rows": [
    {
     "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -2102,7 +2102,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T12:52:36Z",
+  "at": "2026-12-31T12:55:49Z",
   "to_check": 16,
   "accounts": [
    {
@@ -2130,7 +2130,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T12:47:36Z",
+    "sign": "2026-12-31T12:52:56Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3582,7 +3582,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T12:43:54Z",
+    "sign": "2026-12-31T12:55:33Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3596,22 +3596,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T12:52:36Z",
-  "newest": "2026-12-31T12:47:36Z",
+  "at": "2026-12-31T12:55:49Z",
+  "newest": "2026-12-31T12:52:56Z",
   "rows": [
-   {
-    "at": "2026-12-31T09:16:41Z",
-    "who": "Claude 1 · W7",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Tsukimi-cho built whole in 3D with the building engine",
-    "answers": []
-   },
    {
     "at": "2026-12-31T09:16:42Z",
     "who": "Claude 1 · W7",
@@ -3903,7 +3890,7 @@
       "who": "Head",
       "at": "2026-12-31T11:26:14Z",
       "read": "2026-12-31T11:32:38Z",
-      "sign": "2026-12-31T12:47:36Z"
+      "sign": "2026-12-31T12:52:56Z"
      }
     ]
    },
@@ -4195,7 +4182,7 @@
       "who": "Head",
       "at": "2026-12-31T12:31:47Z",
       "read": "2026-12-31T12:32:03Z",
-      "sign": "2026-12-31T12:47:36Z"
+      "sign": "2026-12-31T12:52:56Z"
      }
     ]
    },
@@ -4374,6 +4361,26 @@
     "all": false,
     "kind": "order",
     "text": "WAKE THEM, work lies there: Claude 1 · W14",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T12:52:56Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · SUP"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "A short message",
     "job": null,
     "answers": [
      {
