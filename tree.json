@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:48:26Z",
+ "updated": "2026-12-31T02:51:32Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T02:48:23Z",
+   "last_seen": "2026-12-31T02:51:29Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-31T02:47:09Z",
+   "last_seen": "2026-12-31T02:50:42Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T02:47:09Z"
+   "2026-12-31T02:50:42Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T02:48:26Z"
+   "2026-12-31T02:51:31Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a2d56c3d5928",
+ "mark": "37fb6c2a297d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,21 +1576,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T02:48:26Z",
+  "at": "2026-12-31T02:51:31Z",
   "rows": [
-   {
-    "job": "New city plan, levels: train and highway stand at the same height in Sakura-dai, one of them moves; the ramp down the middle comes back in Asahi-dai",
-    "who": "Claude 1, worker W1",
-    "state": "checking",
-    "since": "2026-12-31T02:47:36Z",
-    "alive": "2026-12-31T02:47:36Z",
-    "delivered": "2026-12-31T02:35:38Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
    {
     "job": "Eight wards have a market block: all small lanes inside walking only, shops below, glass roof along the main lane, no layout change",
     "who": "Claude 1, worker W10",
@@ -1617,15 +1604,15 @@
     ]
    },
    {
-    "job": "A part of the game",
+    "job": "New city plan, levels: train and highway stand at the same height in Sakura-dai, one of them moves; the ramp down the middle comes back in Asahi-dai",
     "who": "Claude 1, worker W2",
-    "state": "building",
-    "since": "2026-12-30T23:58:54Z",
-    "alive": "2026-12-31T02:19:12Z",
-    "delivered": "2026-12-31T02:19:12Z",
+    "state": "checking",
+    "since": "2026-12-31T02:50:59Z",
+    "alive": "2026-12-31T02:50:59Z",
+    "delivered": "2026-12-31T02:50:56Z",
     "until": null,
     "tools": [
-     "Game code",
+     "City engine",
      "Test script"
     ]
    },
@@ -1651,19 +1638,6 @@
     "delivered": "2026-12-31T02:00:25Z",
     "until": null,
     "tools": null
-   },
-   {
-    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
-    "who": "Claude 1, worker W3",
-    "state": "silent",
-    "since": "2026-12-31T01:43:08Z",
-    "alive": "2026-12-31T01:48:49Z",
-    "delivered": "2026-12-31T01:48:49Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
-    ]
    }
   ],
   "built": [
@@ -1767,6 +1741,17 @@
     "who": "Claude 1, worker W2",
     "state": "check",
     "tools": [
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "check",
+    "tools": [
      "City engine",
      "Blender",
      "Game code",
@@ -1785,14 +1770,6 @@
     ],
     "tokens": null,
     "why": "not readable"
-   },
-   {
-    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "An agent",
-    "state": "check",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
    }
   ]
  },
@@ -1823,7 +1800,7 @@
     "full": "2027-01-03T10:00:00Z"
    },
    "five": {
-    "used": 4,
+    "used": null,
     "full": "2026-12-31T02:50:00Z"
    }
   },
@@ -2010,8 +1987,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T02:48:26Z",
-  "to_check": 13,
+  "at": "2026-12-31T02:51:31Z",
+  "to_check": 14,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2074,14 +2051,14 @@
     "id": "CLAUDE-A1-W1",
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
-    "state": "checking",
-    "job": "New city plan, levels: train and highway stand at the same height in Sakura-dai, one of them moves; the ramp down the middle comes back in Asahi-dai",
-    "more": 0,
-    "sign": "2026-12-31T02:47:36Z",
+    "state": "waits",
+    "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "more": 3,
+    "sign": "2026-12-31T02:48:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T02:47:36Z",
+    "since": null,
     "engine": "City engine",
     "tools": [
      "City engine",
@@ -2136,17 +2113,17 @@
     "id": "CLAUDE-A1-W2",
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
-    "state": "working",
-    "job": "A part of the game",
+    "state": "checking",
+    "job": "New city plan, levels: train and highway stand at the same height in Sakura-dai, one of them moves; the ramp down the middle comes back in Asahi-dai",
     "more": 0,
-    "sign": "2026-12-31T02:19:12Z",
+    "sign": "2026-12-31T02:50:59Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T23:58:54Z",
-    "engine": null,
+    "since": "2026-12-31T02:50:59Z",
+    "engine": "City engine",
     "tools": [
-     "Game code",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2157,21 +2134,21 @@
     "id": "CLAUDE-A1-W3",
     "account": "Claude 1",
     "who": "Claude 1, worker W3",
-    "state": "working",
-    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
-    "more": 0,
-    "sign": "2026-12-31T01:48:49Z",
+    "state": "waits",
+    "job": "The three checks that are red in the joined game, each by its cause: the stove counts as the tenant's while nobody lives there, a vehicle over a person in the street, the way home in two story scenes ends at another time",
+    "more": 1,
+    "sign": "2026-12-31T02:51:23Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T01:43:08Z",
-    "engine": "City engine",
+    "since": null,
+    "engine": null,
     "tools": [
-     "City engine",
-     "Building engine"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3342,35 +3319,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T02:48:26Z",
-  "newest": "2026-12-31T02:47:32Z",
+  "at": "2026-12-31T02:51:32Z",
+  "newest": "2026-12-31T02:51:23Z",
   "rows": [
-   {
-    "at": "2026-12-30T23:29:05Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Scene engine of the stories",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T23:33:50Z",
-    "who": "Claude 1 · W11",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
-    "answers": []
-   },
    {
     "at": "2026-12-30T23:50:14Z",
     "who": "Claude 1 · W1",
@@ -4140,6 +4091,39 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T02:48:45Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Director moved me to one job, after the striped road",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T02:51:23Z",
+    "who": "Claude 1 · W3",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
     "answers": []
    }
   ]
