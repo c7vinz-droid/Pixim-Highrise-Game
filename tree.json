@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:20:49Z",
+ "updated": "2026-12-31T21:23:27Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T21:20:44Z",
+   "last_seen": "2026-12-31T21:23:21Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T21:20:49Z"
+   "2026-12-31T21:23:27Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ac645aa69453",
+ "mark": "dd3a69f2b14b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,20 +1580,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T21:20:49Z",
+  "at": "2026-12-31T21:23:27Z",
   "rows": [
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, lead",
-    "state": "building",
-    "since": "2026-12-31T17:46:43Z",
-    "alive": "2026-12-31T20:37:41Z",
-    "delivered": "2026-12-31T20:37:25Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
    {
     "job": "Tenants seen coming and going, sizes, old saves. Its money test is red: economy_check, 16 of 15,900 lines, from day 317 on; the game without it is green. Find the one reason, the test stays as it is",
     "who": "Claude 1, worker CHECK1",
@@ -1745,6 +1733,18 @@
     ]
    },
    {
+    "job": "A part of the game",
+    "who": "Claude 1, lead",
+    "state": "silent",
+    "since": "2026-12-31T17:46:43Z",
+    "alive": "2026-12-31T20:37:41Z",
+    "delivered": "2026-12-31T20:37:25Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
     "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
     "who": "Claude 1, worker W10",
     "state": "silent",
@@ -1842,18 +1842,6 @@
     "why": "not readable"
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W5",
-    "state": "check",
-    "tools": [
-     "Game code",
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
     "who": "Claude 1, worker W9",
     "state": "check",
@@ -1908,6 +1896,14 @@
      "Test script",
      "Game code"
     ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
+    "who": "Gemini, art chat 1",
+    "state": "check",
+    "tools": null,
     "tokens": null,
     "why": "not readable"
    }
@@ -2127,8 +2123,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T21:20:49Z",
-  "to_check": 12,
+  "at": "2026-12-31T21:23:27Z",
+  "to_check": 11,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2153,9 +2149,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Sent back: Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
+    "job": "Checked and passed: A part of the game",
     "more": 0,
-    "sign": "2026-12-31T21:17:42Z",
+    "sign": "2026-12-31T21:23:16Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3660,7 +3656,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T21:20:49Z",
+  "at": "2026-12-31T21:23:27Z",
   "newest": "2026-12-31T21:18:20Z",
   "rows": [
    {
@@ -3699,7 +3695,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:40:18Z",
-      "sign": "2026-12-31T21:17:42Z"
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -3732,7 +3728,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:39:06Z",
-      "sign": "2026-12-31T21:17:42Z"
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -3792,7 +3788,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:22:36Z",
-      "sign": "2026-12-31T21:17:42Z"
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -3963,7 +3959,7 @@
       "who": "Head",
       "at": "2026-12-31T19:40:08Z",
       "read": "2026-12-31T19:38:56Z",
-      "sign": "2026-12-31T21:17:42Z"
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -4033,7 +4029,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": "2026-12-31T21:13:08Z",
-      "sign": "2026-12-31T21:17:42Z"
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -4119,7 +4115,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": "2026-12-31T20:02:42Z",
-      "sign": "2026-12-31T21:17:42Z"
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -4178,7 +4174,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": null,
-      "sign": "2026-12-31T21:17:42Z"
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -4198,7 +4194,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T20:14:55Z",
-      "sign": "2026-12-31T21:17:42Z"
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -4238,7 +4234,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T21:17:42Z"
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -4258,7 +4254,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T21:17:42Z"
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -4278,7 +4274,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T20:20:01Z",
-      "sign": "2026-12-31T21:17:42Z"
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -4297,8 +4293,8 @@
      {
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
-      "read": null,
-      "sign": "2026-12-31T21:17:42Z"
+      "read": "2026-12-31T21:23:16Z",
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -4338,7 +4334,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T21:05:16Z",
-      "sign": "2026-12-31T21:17:42Z"
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -4402,7 +4398,7 @@
       "who": "Head",
       "at": "2026-12-31T20:51:29Z",
       "read": "2026-12-31T21:05:25Z",
-      "sign": "2026-12-31T21:17:42Z"
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -4547,9 +4543,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
-      "read": null,
-      "sign": "2026-12-31T21:17:42Z"
+      "at": "2026-12-31T21:22:46Z",
+      "read": "2026-12-31T21:23:13Z",
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    },
@@ -4613,9 +4609,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T21:22:46Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T21:23:16Z"
      }
     ]
    }
