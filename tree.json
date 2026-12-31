@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:12:07Z",
+ "updated": "2026-12-31T11:15:17Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T11:12:00Z",
+   "last_seen": "2026-12-31T11:15:10Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T11:12:07Z"
+   "2026-12-31T11:15:17Z"
   ]
  ],
  "by": "AUTO",
- "mark": "22f8dc6227dd",
+ "mark": "da3ef374d4b4",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T11:12:07Z",
+  "at": "2026-12-31T11:15:17Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1647,6 +1647,19 @@
     ]
    },
    {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W14",
+    "state": "checking",
+    "since": "2026-12-31T11:15:07Z",
+    "alive": "2026-12-31T11:15:07Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
     "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
     "who": "Claude 1, worker W2",
     "state": "checking",
@@ -1672,6 +1685,18 @@
      "City engine",
      "Building engine",
      "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W6",
+    "state": "building",
+    "since": "2026-12-31T11:14:34Z",
+    "alive": "2026-12-31T11:14:34Z",
+    "delivered": "2026-12-31T11:14:21Z",
+    "until": null,
+    "tools": [
+     "Game code"
     ]
    },
    {
@@ -1790,6 +1815,17 @@
     "why": "not readable"
    },
    {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W7",
+    "state": "checking",
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "Fair rent by quality, leaving, mood",
     "who": "Claude 1, worker W2, Claude 2, worker W2",
     "state": "check",
@@ -1859,17 +1895,6 @@
    },
    {
     "job": "Tsukimi-cho built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W7",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Sora-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Claude 1, worker W7",
     "state": "check",
     "tools": [
@@ -2095,7 +2120,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T11:12:07Z",
+  "at": "2026-12-31T11:15:17Z",
   "to_check": 18,
   "accounts": [
    {
@@ -2123,7 +2148,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T10:59:39Z",
+    "sign": "2026-12-31T11:12:34Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2325,18 +2350,21 @@
     "id": "CLAUDE-A1-W14",
     "account": "Claude 1",
     "who": "Claude 1, worker W14",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T10:52:53Z",
+    "sign": "2026-12-31T11:15:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-31T11:15:07Z",
+    "engine": "Interior engine",
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2430,17 +2458,17 @@
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "waits",
-    "job": "Trains run through every ward with a railway, stop at the stations, crossings close before",
+    "state": "working",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T10:50:09Z",
+    "sign": "2026-12-31T11:14:34Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "City engine",
+    "since": "2026-12-31T11:14:34Z",
+    "engine": null,
     "tools": [
-     "City engine"
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3562,55 +3590,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T11:12:07Z",
-  "newest": "2026-12-31T11:11:29Z",
+  "at": "2026-12-31T11:15:17Z",
+  "newest": "2026-12-31T11:14:21Z",
   "rows": [
-   {
-    "at": "2026-12-31T05:43:29Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "wip",
-    "text": "Ready FOR CHECK",
-    "job": "The big crossing as approved",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T06:39:18Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "wip",
-    "text": "Not finished yet, goes on",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T06:55:40Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T07:51:07Z",
-      "read": null,
-      "sign": "2026-12-31T10:59:39Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T07:51:07Z",
     "who": "Head",
@@ -4327,6 +4309,43 @@
     "kind": "done",
     "text": "KAORI-SETS ready FOR CHECK",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:12:34Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "W7, plan CHUO-FRONT, first part",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:13:21Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Drawing of the four taps that lease whole floors",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:14:21Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Drawing of the four taps that lease whole floors",
     "answers": []
    }
   ]
