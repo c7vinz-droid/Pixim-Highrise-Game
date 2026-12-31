@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:51:20Z",
+ "updated": "2026-12-31T23:57:00Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T23:51:14Z",
+   "last_seen": "2026-12-31T23:56:54Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T22:50:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "Zoning joins the city engine: the road decides what may be built beside it"
-  },
   {
    "time": "2026-12-27T23:45:00Z",
    "from": "owner",
@@ -1528,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T23:51:20Z"
+   "2026-12-31T23:57:00Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a83b8b893349",
+ "mark": "22472ae762b3",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,21 +1618,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T23:51:20Z",
+  "at": "2026-12-31T23:57:00Z",
   "rows": [
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, lead",
-    "state": "building",
-    "since": "2026-12-31T21:28:49Z",
-    "alive": "2026-12-31T23:06:56Z",
-    "delivered": "2026-12-31T17:58:10Z",
-    "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ]
-   },
    {
     "job": "A part of the game",
     "who": "Claude 1, worker CHECK1",
@@ -1719,6 +1698,19 @@
     ]
    },
    {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W3",
+    "state": "building",
+    "since": "2026-12-31T20:56:46Z",
+    "alive": "2026-12-31T23:55:51Z",
+    "delivered": "2026-12-31T21:13:04Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
     "job": "The big crossing as the approved drawing: three tall corner buildings, every board and screen from the designed layout, no two alike, the crane square, the gate",
     "who": "Claude 1, worker W4",
     "state": "building",
@@ -1776,7 +1768,7 @@
     "who": "Claude 1, worker W8",
     "state": "building",
     "since": "2026-12-31T23:42:36Z",
-    "alive": "2026-12-31T23:44:27Z",
+    "alive": "2026-12-31T23:56:48Z",
     "delivered": "2026-12-31T23:44:27Z",
     "until": null,
     "tools": [
@@ -1788,11 +1780,24 @@
     "who": "Claude 1, worker W8",
     "state": "building",
     "since": "2026-12-31T03:12:18Z",
-    "alive": "2026-12-31T23:44:27Z",
+    "alive": "2026-12-31T23:56:48Z",
     "delivered": "2026-12-31T23:27:59Z",
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, lead",
+    "state": "silent",
+    "since": "2026-12-31T21:28:49Z",
+    "alive": "2026-12-31T23:06:56Z",
+    "delivered": "2026-12-31T17:58:10Z",
+    "until": null,
+    "tools": [
+     "Game code",
+     "Test script"
     ]
    },
    {
@@ -1828,19 +1833,6 @@
     "delivered": "2026-12-31T11:23:37Z",
     "until": null,
     "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W3",
-    "state": "silent",
-    "since": "2026-12-31T20:56:46Z",
-    "alive": "2026-12-31T21:13:08Z",
-    "delivered": "2026-12-31T21:02:40Z",
-    "until": null,
-    "tools": [
-     "City engine",
      "Test script"
     ]
    },
@@ -2222,7 +2214,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T23:51:20Z",
+  "at": "2026-12-31T23:57:00Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2528,7 +2520,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T21:13:08Z",
+    "sign": "2026-12-31T23:55:51Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2633,7 +2625,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2026-12-31T23:44:27Z",
+    "sign": "2026-12-31T23:56:48Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3755,7 +3747,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T23:51:20Z",
+  "at": "2026-12-31T23:57:00Z",
   "newest": "2026-12-31T23:50:12Z",
   "rows": [
    {
