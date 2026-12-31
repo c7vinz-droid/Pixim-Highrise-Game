@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:05:46Z",
+ "updated": "2026-12-31T01:08:52Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T01:05:44Z",
+   "last_seen": "2026-12-31T01:08:49Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -32,7 +32,7 @@
    "account": "Claude 1",
    "name": "Claude 1, builder 2",
    "state": "working",
-   "last_seen": "2026-12-30T22:10:10Z",
+   "last_seen": "2026-12-31T00:12:02Z",
    "job": "Joined into the game: parts of the behavior engine",
    "branch": "",
    "helpers": null,
@@ -193,6 +193,14 @@
   }
  ],
  "log": [
+  {
+   "time": "2026-12-27T22:13:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "The status page may watch the job board by itself"
+  },
   {
    "time": "2026-12-27T22:14:00Z",
    "from": "owner",
@@ -1508,7 +1516,7 @@
   ],
   [
    "Builders",
-   "2026-12-30T22:10:10Z"
+   "2026-12-31T00:12:02Z"
   ],
   [
    "Gemini",
@@ -1520,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T01:05:46Z"
+   "2026-12-31T01:08:51Z"
   ]
  ],
  "by": "AUTO",
- "mark": "9a96e09fa4e0",
+ "mark": "11c4d4ecd65e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1584,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T01:05:46Z",
+  "at": "2026-12-31T01:08:51Z",
   "rows": [
    {
     "job": "Takamine-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1975,7 +1983,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T01:05:46Z",
+  "at": "2026-12-31T01:08:51Z",
   "to_check": 7,
   "accounts": [
    {
@@ -3308,7 +3316,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T01:05:46Z",
+  "at": "2026-12-31T01:08:52Z",
   "newest": "2026-12-31T01:00:37Z",
   "rows": [
    {
