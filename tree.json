@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:07:29Z",
+ "updated": "2026-12-31T22:10:36Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T22:07:23Z",
+   "last_seen": "2026-12-31T22:10:31Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T22:07:10Z",
+   "last_seen": "2026-12-31T22:10:06Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T22:07:10Z"
+   "2026-12-31T22:10:06Z"
   ],
   [
    "Log",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T22:07:28Z"
+   "2026-12-31T22:10:36Z"
   ]
  ],
  "by": "AUTO",
- "mark": "510e4d2572f4",
+ "mark": "a30fc55d9c15",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1610,7 +1610,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T22:07:28Z",
+  "at": "2026-12-31T22:10:36Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1629,13 +1629,28 @@
     "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
     "who": "Claude 1, worker CHECK1",
     "state": "checking",
-    "since": "2026-12-31T21:58:16Z",
-    "alive": "2026-12-31T22:00:15Z",
-    "delivered": "2026-12-31T22:00:04Z",
+    "since": "2026-12-31T22:07:59Z",
+    "alive": "2026-12-31T22:07:59Z",
+    "delivered": "2026-12-31T22:07:33Z",
     "until": null,
     "tools": [
      "People engine",
      "Test script"
+    ]
+   },
+   {
+    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
+    "who": "Claude 1, worker CHECK1",
+    "state": "checking",
+    "since": "2026-12-31T22:07:53Z",
+    "alive": "2026-12-31T22:07:59Z",
+    "delivered": "2026-12-31T22:07:33Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Blender",
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1693,11 +1708,23 @@
     "who": "Claude 1, worker W10",
     "state": "building",
     "since": "2026-12-31T21:53:04Z",
-    "alive": "2026-12-31T22:04:45Z",
+    "alive": "2026-12-31T22:08:09Z",
     "delivered": "2026-12-31T21:43:15Z",
     "until": null,
     "tools": [
      "Landlord"
+    ]
+   },
+   {
+    "job": "Doors still shut by cause on w_2_0 and w_1_2, largest first, then all 16",
+    "who": "Claude 1, worker W10",
+    "state": "building",
+    "since": "2026-12-31T22:08:09Z",
+    "alive": "2026-12-31T22:08:09Z",
+    "delivered": "2026-12-31T21:43:15Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    },
    {
@@ -1865,6 +1892,19 @@
     "why": "not readable"
    },
    {
+    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
+    "who": "Claude 1, worker W9",
+    "state": "checking",
+    "tools": [
+     "City engine",
+     "Blender",
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
     "who": "Claude 1, worker W1",
     "state": "checking",
@@ -1920,19 +1960,6 @@
     "tools": [
      "City engine",
      "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
-    "who": "Claude 1, worker W9",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Blender",
-     "Test script",
-     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2195,8 +2222,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T22:07:28Z",
-  "to_check": 10,
+  "at": "2026-12-31T22:10:36Z",
+  "to_check": 8,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2221,9 +2248,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Checked and passed: one job",
+    "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T21:57:46Z",
+    "sign": "2026-12-31T22:09:22Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2258,12 +2285,12 @@
     "who": "Claude 1, worker CHECK1",
     "state": "checking",
     "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
-    "more": 0,
-    "sign": "2026-12-31T22:00:15Z",
+    "more": 1,
+    "sign": "2026-12-31T22:07:59Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T21:58:16Z",
+    "since": "2026-12-31T22:07:59Z",
     "engine": "People engine",
     "tools": [
      "People engine",
@@ -2383,8 +2410,8 @@
     "who": "Claude 1, worker W10",
     "state": "working",
     "job": "Pace, rent one can see, statistics app",
-    "more": 0,
-    "sign": "2026-12-31T22:04:45Z",
+    "more": 1,
+    "sign": "2026-12-31T22:08:09Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3733,35 +3760,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T22:07:29Z",
-  "newest": "2026-12-31T22:04:45Z",
+  "at": "2026-12-31T22:10:36Z",
+  "newest": "2026-12-31T22:09:22Z",
   "rows": [
-   {
-    "at": "2026-12-31T20:10:31Z",
-    "who": "Gemini · art chat 1",
-    "ai": "Gemini",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Two small things left on the landmark drawings (page, last section)",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T20:10:32Z",
-    "who": "Gemini · art chat 1",
-    "ai": "Gemini",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Wakaba-ku built whole in 3D with the building engine",
-    "answers": []
-   },
    {
     "at": "2026-12-31T20:12:22Z",
     "who": "Claude 1 · W4",
@@ -3778,7 +3779,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": null,
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -3798,7 +3799,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T20:14:55Z",
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -3838,7 +3839,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -3858,7 +3859,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -3878,7 +3879,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T20:20:01Z",
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -3898,7 +3899,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T21:23:16Z",
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -3938,7 +3939,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T21:05:16Z",
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4002,7 +4003,7 @@
       "who": "Head",
       "at": "2026-12-31T20:51:29Z",
       "read": "2026-12-31T21:05:25Z",
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4149,7 +4150,7 @@
       "who": "Head",
       "at": "2026-12-31T21:22:46Z",
       "read": "2026-12-31T21:23:13Z",
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4215,7 +4216,7 @@
       "who": "Head",
       "at": "2026-12-31T21:22:46Z",
       "read": null,
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4235,7 +4236,7 @@
       "who": "Head",
       "at": "2026-12-31T21:36:35Z",
       "read": "2026-12-31T21:35:06Z",
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4262,7 +4263,7 @@
       "who": "Head",
       "at": "2026-12-31T21:36:35Z",
       "read": null,
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4309,7 +4310,7 @@
       "who": "Head",
       "at": "2026-12-31T21:37:41Z",
       "read": null,
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4329,7 +4330,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T21:37:50Z",
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4383,7 +4384,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4488,7 +4489,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4509,7 +4510,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T21:44:53Z",
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4529,7 +4530,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4549,7 +4550,7 @@
       "who": "Head",
       "at": "2026-12-31T21:50:57Z",
       "read": "2026-12-31T21:50:08Z",
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4582,7 +4583,7 @@
       "who": "Head",
       "at": "2026-12-31T21:50:57Z",
       "read": null,
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4626,7 +4627,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": "2026-12-31T22:00:08Z",
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4659,7 +4660,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": null,
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4680,7 +4681,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": null,
-      "sign": "2026-12-31T21:57:46Z"
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4764,9 +4765,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T22:09:22Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
    },
@@ -4784,11 +4785,35 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T22:09:22Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T22:09:22Z"
      }
     ]
+   },
+   {
+    "at": "2026-12-31T22:07:33Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Build mode asks the same book of used space",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T22:09:22Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
+    "answers": []
    }
   ]
  }
