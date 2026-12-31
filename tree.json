@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:07:31Z",
+ "updated": "2026-12-31T14:10:41Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T14:07:24Z",
+   "last_seen": "2026-12-31T14:10:34Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T14:07:30Z"
+   "2026-12-31T14:10:41Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f8b8662a4cc5",
+ "mark": "83357e5234c5",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1568,8 +1568,20 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T14:07:30Z",
+  "at": "2026-12-31T14:10:41Z",
   "rows": [
+   {
+    "job": "Answer every open question to the head on #7, #8 and the board's chat within the hour, decide by the bible, write the answer where it was asked",
+    "who": "Claude 1, lead",
+    "state": "building",
+    "since": "2026-12-31T14:08:40Z",
+    "alive": "2026-12-31T14:08:40Z",
+    "delivered": "2026-12-31T13:56:28Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
    {
     "job": "Sakura-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Claude 1, worker CHK2",
@@ -1579,6 +1591,18 @@
     "delivered": "2026-12-31T12:21:36Z",
     "until": null,
     "tools": null
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker VICE1",
+    "state": "building",
+    "since": "2026-12-31T14:09:17Z",
+    "alive": "2026-12-31T14:09:17Z",
+    "delivered": "2026-12-31T10:54:52Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
    },
    {
     "job": "A part of the game",
@@ -1717,16 +1741,6 @@
     "why": "not readable"
    },
    {
-    "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
-    "who": "Claude 1, worker W6, Claude 3, computer 2, worker 8",
-    "state": "check",
-    "tools": [
-     "Test script"
-    ],
-    "tokens": 2003917,
-    "why": null
-   },
-   {
     "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "check",
@@ -1814,22 +1828,30 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
+   },
+   {
+    "job": "Limit test 3: second check, then the packed file",
+    "who": "Claude 1, speed builder",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2026-12-31T13:40:06Z",
+   "read": "2026-12-31T14:03:43Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 18,
+    "used": 19,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 64,
+    "used": 71,
     "full": "2026-12-31T14:40:00Z"
    }
   },
@@ -2031,8 +2053,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T14:07:30Z",
-  "to_check": 7,
+  "at": "2026-12-31T14:10:41Z",
+  "to_check": 6,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2169,18 +2191,20 @@
     "id": "CLAUDE-A1-VICE1",
     "account": "Claude 1",
     "who": "Claude 1, worker VICE1",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T10:59:21Z",
+    "sign": "2026-12-31T14:09:17Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-31T14:09:17Z",
     "engine": null,
-    "tools": null,
+    "tools": [
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2456,18 +2480,20 @@
     "id": "CLAUDE-V2",
     "account": "Claude 1",
     "who": "Claude 1, lead",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "Answer every open question to the head on #7, #8 and the board's chat within the hour, decide by the bible, write the answer where it was asked",
     "more": 0,
-    "sign": "2026-12-31T13:56:28Z",
+    "sign": "2026-12-31T14:08:40Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-31T14:08:40Z",
     "engine": null,
-    "tools": null,
+    "tools": [
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3033,7 +3059,7 @@
     "id": "CLAUDE-C1-B-8",
     "account": "Claude 3",
     "who": "Claude 3, computer 2, worker 8",
-    "state": "waits",
+    "state": "finished",
     "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
     "more": 0,
     "sign": "2026-12-28T22:58:15Z",
@@ -3433,7 +3459,7 @@
     "state": "waits",
     "job": "Nagisa-Misaki built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 2,
-    "sign": "2026-12-31T13:58:46Z",
+    "sign": "2026-12-31T14:08:23Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3519,35 +3545,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T14:07:30Z",
-  "newest": "2026-12-31T14:06:26Z",
+  "at": "2026-12-31T14:10:41Z",
+  "newest": "2026-12-31T14:08:40Z",
   "rows": [
-   {
-    "at": "2026-12-31T11:41:08Z",
-    "who": "Claude 1 · CHK2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "The parts of the bridge made in Blender by script",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T11:43:00Z",
-    "who": "Gemini · art chat 1",
-    "ai": "Gemini",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Nagisa-Misaki built whole in 3D with the building engine",
-    "answers": []
-   },
    {
     "at": "2026-12-31T11:44:49Z",
     "who": "Claude 1 · W9",
@@ -4345,6 +4345,32 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-31T14:08:23Z",
+    "who": "Gemini · art chat 1",
+    "ai": "Gemini",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Every flat cut-out picture of the game looked at by script",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:08:40Z",
+    "who": "Claude 1 · lead",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Answer every open question to the head on #7, #8 and the board's chat…",
+    "answers": []
    }
   ]
  }
