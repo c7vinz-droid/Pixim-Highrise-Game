@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:15:17Z",
+ "updated": "2026-12-31T11:18:25Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T11:15:10Z",
+   "last_seen": "2026-12-31T11:18:19Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T11:15:17Z"
+   "2026-12-31T11:18:24Z"
   ]
  ],
  "by": "AUTO",
- "mark": "da3ef374d4b4",
+ "mark": "6b955ea85556",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T11:15:17Z",
+  "at": "2026-12-31T11:18:24Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1650,9 +1650,9 @@
     "job": "A part of the game",
     "who": "Claude 1, worker W14",
     "state": "checking",
-    "since": "2026-12-31T11:15:07Z",
-    "alive": "2026-12-31T11:15:07Z",
-    "delivered": null,
+    "since": "2026-12-31T11:15:23Z",
+    "alive": "2026-12-31T11:15:23Z",
+    "delivered": "2026-12-31T11:15:19Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1718,7 +1718,7 @@
     "state": "building",
     "since": "2026-12-31T11:00:52Z",
     "alive": "2026-12-31T11:00:52Z",
-    "delivered": "2026-12-31T08:28:51Z",
+    "delivered": null,
     "until": null,
     "tools": [
      "City engine",
@@ -1826,18 +1826,6 @@
     "why": "not readable"
    },
    {
-    "job": "Fair rent by quality, leaving, mood",
-    "who": "Claude 1, worker W2, Claude 2, worker W2",
-    "state": "check",
-    "tools": [
-     "Landlord",
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Eight wards have a market block: all small lanes inside walking only, shops below, glass roof along the main lane, no layout change",
     "who": "Claude 1, worker W10",
     "state": "check",
@@ -1895,6 +1883,17 @@
    },
    {
     "job": "Tsukimi-cho built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W7",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Sora-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Claude 1, worker W7",
     "state": "check",
     "tools": [
@@ -2120,8 +2119,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T11:15:17Z",
-  "to_check": 18,
+  "at": "2026-12-31T11:18:24Z",
+  "to_check": 17,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2148,7 +2147,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T11:12:34Z",
+    "sign": "2026-12-31T11:17:55Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2353,11 +2352,11 @@
     "state": "checking",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T11:15:07Z",
+    "sign": "2026-12-31T11:15:23Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T11:15:07Z",
+    "since": "2026-12-31T11:15:23Z",
     "engine": "Interior engine",
     "tools": [
      "Test script",
@@ -2749,8 +2748,8 @@
     "id": "CLAUDE-D1-W2",
     "account": "Claude 2",
     "who": "Claude 2, worker W2",
-    "state": "waits",
-    "job": "Fair rent by quality, leaving, mood",
+    "state": "finished",
+    "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
     "more": 0,
     "sign": "2026-12-30T04:13:40Z",
     "until": null,
@@ -2759,9 +2758,8 @@
     "since": null,
     "engine": null,
     "tools": [
-     "Landlord",
-     "Test script",
-     "Game code"
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3590,9 +3588,29 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T11:15:17Z",
-  "newest": "2026-12-31T11:14:21Z",
+  "at": "2026-12-31T11:18:25Z",
+  "newest": "2026-12-31T11:15:19Z",
   "rows": [
+   {
+    "at": "2026-12-31T06:55:40Z",
+    "who": "Claude 3 · lead",
+    "ai": "Claude 3",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": "2026-12-31T07:51:07Z",
+      "read": null,
+      "sign": "2026-12-31T11:17:55Z"
+     }
+    ]
+   },
    {
     "at": "2026-12-31T07:51:07Z",
     "who": "Head",
@@ -3733,19 +3751,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-31T08:25:47Z",
-    "who": "Claude 1 · W5",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Nothing can stand in another thing",
-    "answers": []
-   },
-   {
     "at": "2026-12-31T08:26:46Z",
     "who": "Head",
     "ai": "Head",
@@ -3767,19 +3772,6 @@
     "kind": "news",
     "text": "A short note",
     "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T08:28:51Z",
-    "who": "Claude 1 · W9",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Parks like real Japanese city gardens",
     "answers": []
    },
    {
@@ -4048,12 +4040,12 @@
     "who": "Claude 1 · W8",
     "ai": "Claude 1",
     "to": [
-     "An agent",
+     "Claude 1 · lead",
      "Head"
     ],
     "all": false,
     "kind": "pass",
-    "text": "Checked and passed",
+    "text": "For Claude 1 · lead",
     "job": null,
     "answers": []
    },
@@ -4346,6 +4338,19 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Drawing of the four taps that lease whole floors",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:15:19Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Fair rent by quality, leaving, mood",
     "answers": []
    }
   ]
