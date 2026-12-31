@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:13:22Z",
+ "updated": "2026-12-31T00:16:28Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T00:13:19Z",
+   "last_seen": "2026-12-31T00:16:25Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-31T00:11:16Z",
+   "last_seen": "2026-12-31T00:15:24Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T00:11:16Z"
+   "2026-12-31T00:15:24Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T00:13:22Z"
+   "2026-12-31T00:16:28Z"
   ]
  ],
  "by": "AUTO",
- "mark": "3d8bf8d5d759",
+ "mark": "f301bcd94f44",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T00:13:22Z",
+  "at": "2026-12-31T00:16:28Z",
   "rows": [
    {
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
@@ -1589,18 +1589,6 @@
     "tools": [
      "City engine",
      "Test script"
-    ]
-   },
-   {
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
-    "who": "Claude 1, worker W11",
-    "state": "testing",
-    "since": "2026-12-30T23:32:51Z",
-    "alive": "2026-12-30T23:58:03Z",
-    "delivered": null,
-    "until": "2026-12-31T01:30:00Z",
-    "tools": [
-     "People engine"
     ]
    },
    {
@@ -1731,6 +1719,19 @@
    },
    {
     "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Blender",
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
     "who": "Head",
     "state": "check",
     "tools": null,
@@ -1758,14 +1759,6 @@
     ],
     "tokens": null,
     "why": "not readable"
-   },
-   {
-    "job": "Bushes stand still at the foot",
-    "who": "Claude 3, lead",
-    "state": "passed",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
    }
   ]
  },
@@ -1983,8 +1976,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T00:13:22Z",
-  "to_check": 7,
+  "at": "2026-12-31T00:16:28Z",
+  "to_check": 8,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2009,9 +2002,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 4 new jobs",
+    "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T00:12:44Z",
+    "sign": "2026-12-31T00:15:21Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2086,20 +2079,18 @@
     "id": "CLAUDE-A1-W11",
     "account": "Claude 1",
     "who": "Claude 1, worker W11",
-    "state": "testing",
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
+    "state": "none",
+    "job": null,
     "more": 0,
     "sign": "2026-12-30T23:58:03Z",
-    "until": "2026-12-31T01:30:00Z",
+    "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T23:32:51Z",
-    "engine": "Behavior engine",
-    "tools": [
-     "People engine"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not counted",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3316,8 +3307,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T00:13:22Z",
-  "newest": "2026-12-31T00:12:44Z",
+  "at": "2026-12-31T00:16:28Z",
+  "newest": "2026-12-31T00:15:21Z",
   "rows": [
    {
     "at": "2026-12-30T09:29:24Z",
@@ -3374,7 +3365,7 @@
       "who": "Head",
       "at": "2026-12-30T23:55:18Z",
       "read": "2026-12-30T10:58:17Z",
-      "sign": "2026-12-31T00:12:44Z"
+      "sign": "2026-12-31T00:15:21Z"
      }
     ]
    },
@@ -3394,7 +3385,7 @@
       "who": "Head",
       "at": "2026-12-30T23:55:18Z",
       "read": "2026-12-30T10:49:40Z",
-      "sign": "2026-12-31T00:12:44Z"
+      "sign": "2026-12-31T00:15:21Z"
      }
     ]
    },
@@ -3414,7 +3405,7 @@
       "who": "Head",
       "at": "2026-12-30T23:55:18Z",
       "read": "2026-12-30T10:49:42Z",
-      "sign": "2026-12-31T00:12:44Z"
+      "sign": "2026-12-31T00:15:21Z"
      }
     ]
    },
@@ -3434,7 +3425,7 @@
       "who": "Head",
       "at": "2026-12-30T23:55:18Z",
       "read": "2026-12-30T10:59:20Z",
-      "sign": "2026-12-31T00:12:44Z"
+      "sign": "2026-12-31T00:15:21Z"
      }
     ]
    },
@@ -3454,7 +3445,7 @@
       "who": "Head",
       "at": "2026-12-30T23:55:18Z",
       "read": "2026-12-30T12:30:13Z",
-      "sign": "2026-12-31T00:12:44Z"
+      "sign": "2026-12-31T00:15:21Z"
      }
     ]
    },
@@ -3474,7 +3465,7 @@
       "who": "Head",
       "at": "2026-12-30T23:55:18Z",
       "read": "2026-12-30T13:47:31Z",
-      "sign": "2026-12-31T00:12:44Z"
+      "sign": "2026-12-31T00:15:21Z"
      }
     ]
    },
@@ -3489,19 +3480,6 @@
     "kind": "news",
     "text": "Set to check",
     "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T16:12:49Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "Capsule machine",
     "answers": []
    },
    {
@@ -3585,7 +3563,7 @@
       "who": "Head",
       "at": "2026-12-30T23:55:18Z",
       "read": null,
-      "sign": "2026-12-31T00:12:44Z"
+      "sign": "2026-12-31T00:15:21Z"
      }
     ]
    },
@@ -3774,7 +3752,7 @@
       "who": "Head",
       "at": "2026-12-30T23:55:18Z",
       "read": "2026-12-30T21:26:47Z",
-      "sign": "2026-12-31T00:12:44Z"
+      "sign": "2026-12-31T00:15:21Z"
      }
     ]
    },
@@ -3795,7 +3773,7 @@
       "who": "Head",
       "at": "2026-12-30T23:55:18Z",
       "read": null,
-      "sign": "2026-12-31T00:12:44Z"
+      "sign": "2026-12-31T00:15:21Z"
      },
      {
       "who": "Claude 1 · W3",
@@ -3899,7 +3877,7 @@
       "who": "Head",
       "at": "2026-12-30T23:55:18Z",
       "read": null,
-      "sign": "2026-12-31T00:12:44Z"
+      "sign": "2026-12-31T00:15:21Z"
      }
     ]
    },
@@ -4169,6 +4147,17 @@
     "all": true,
     "kind": "news",
     "text": "4 new jobs are on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T00:15:21Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
     "job": null,
     "answers": []
    }
