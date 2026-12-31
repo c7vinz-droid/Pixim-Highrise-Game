@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:43:07Z",
+ "updated": "2026-12-31T17:45:45Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T17:43:02Z",
+   "last_seen": "2026-12-31T17:45:41Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T17:17:35Z",
+   "last_seen": "2026-12-31T17:44:51Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T17:17:35Z"
+   "2026-12-31T17:44:51Z"
   ],
   [
    "Log",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T17:43:07Z"
+   "2026-12-31T17:45:45Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ad67821d0fde",
+ "mark": "257126d75db4",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T17:43:07Z",
+  "at": "2026-12-31T17:45:45Z",
   "rows": [
    {
     "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1612,7 +1612,7 @@
     "who": "Claude 1, worker W1",
     "state": "building",
     "since": "2026-12-31T17:41:27Z",
-    "alive": "2026-12-31T17:41:41Z",
+    "alive": "2026-12-31T17:45:29Z",
     "delivered": "2026-12-31T17:40:20Z",
     "until": null,
     "tools": [
@@ -1706,19 +1706,6 @@
     "until": null,
     "tools": [
      "Test script"
-    ]
-   },
-   {
-    "job": "Minami-Kawa built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "building",
-    "since": "2026-12-31T17:00:14Z",
-    "alive": "2026-12-31T17:22:31Z",
-    "delivered": "2026-12-31T17:05:01Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
     ]
    },
    {
@@ -2119,7 +2106,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T17:43:07Z",
+  "at": "2026-12-31T17:45:45Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2281,7 +2268,7 @@
     "state": "working",
     "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
     "more": 0,
-    "sign": "2026-12-31T17:41:41Z",
+    "sign": "2026-12-31T17:45:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2323,6 +2310,24 @@
     "job": null,
     "more": 0,
     "sign": "2026-12-31T10:54:10Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null,
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-W12",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W12",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2026-12-31T17:44:01Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3521,21 +3526,18 @@
     "id": "GOOGLE",
     "account": "Gemini",
     "who": "Gemini, art chat 1",
-    "state": "working",
-    "job": "Minami-Kawa built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "state": "waits",
+    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
     "sign": "2026-12-31T17:22:31Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T17:00:14Z",
+    "since": null,
     "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Building engine"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3613,29 +3615,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T17:43:07Z",
-  "newest": "2026-12-31T17:41:41Z",
+  "at": "2026-12-31T17:45:45Z",
+  "newest": "2026-12-31T17:44:49Z",
   "rows": [
-   {
-    "at": "2026-12-31T16:14:05Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · CH1"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "Gemini's passes that need your yes, the rest",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": "2026-12-31T17:29:54Z",
-      "read": null,
-      "sign": "2026-12-31T17:37:06Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T16:14:25Z",
     "who": "Head",
@@ -4494,6 +4476,26 @@
     "all": false,
     "kind": "ask",
     "text": "Hearts after each part of every romance side sto handed in",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T17:44:49Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
     "job": null,
     "answers": [
      {
