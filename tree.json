@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:57:00Z",
+ "updated": "2026-12-31T10:03:10Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T09:56:54Z",
+   "last_seen": "2026-12-31T10:03:04Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-31T09:27:23Z",
+   "last_seen": "2026-12-31T10:02:13Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T09:50:09Z"
+   "2026-12-31T10:02:13Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T09:57:00Z"
+   "2026-12-31T10:03:10Z"
   ]
  ],
  "by": "AUTO",
- "mark": "11a47dc95af4",
+ "mark": "f9753fed432d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T09:57:00Z",
+  "at": "2026-12-31T10:03:10Z",
   "rows": [
    {
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
@@ -1652,19 +1652,6 @@
     "since": "2026-12-31T08:15:26Z",
     "alive": "2026-12-31T09:43:48Z",
     "delivered": "2026-12-31T09:43:45Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
-    ]
-   },
-   {
-    "job": "Sora-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W7",
-    "state": "building",
-    "since": "2026-12-31T09:17:04Z",
-    "alive": "2026-12-31T09:17:04Z",
-    "delivered": "2026-12-31T09:16:44Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1770,6 +1757,19 @@
      "Blender",
      "City engine",
      "Test script"
+    ]
+   },
+   {
+    "job": "Sora-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W7",
+    "state": "silent",
+    "since": "2026-12-31T09:17:04Z",
+    "alive": "2026-12-31T09:17:04Z",
+    "delivered": "2026-12-31T09:16:44Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
     ]
    }
   ],
@@ -2124,7 +2124,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T09:57:00Z",
+  "at": "2026-12-31T10:03:10Z",
   "to_check": 21,
   "accounts": [
    {
@@ -3442,7 +3442,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T09:27:23Z",
+    "sign": "2026-12-31T10:02:13Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3492,7 +3492,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T09:57:00Z",
+  "at": "2026-12-31T10:03:10Z",
   "newest": "2026-12-31T09:55:13Z",
   "rows": [
    {
