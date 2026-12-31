@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:10:55Z",
+ "updated": "2026-12-31T11:12:07Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T11:10:49Z",
+   "last_seen": "2026-12-31T11:12:00Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T11:10:55Z"
+   "2026-12-31T11:12:07Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f04aef64b0a2",
+ "mark": "22f8dc6227dd",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T11:10:55Z",
+  "at": "2026-12-31T11:12:07Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1678,13 +1678,13 @@
     "job": "A part of the game",
     "who": "Claude 1, worker W7",
     "state": "building",
-    "since": "2026-12-31T10:58:35Z",
-    "alive": "2026-12-31T10:58:35Z",
-    "delivered": "2026-12-31T10:58:24Z",
+    "since": "2026-12-31T11:11:34Z",
+    "alive": "2026-12-31T11:11:34Z",
+    "delivered": "2026-12-31T11:11:31Z",
     "until": null,
     "tools": [
-     "Interior engine",
-     "Test script"
+     "Building engine",
+     "City engine"
     ]
    },
    {
@@ -2095,8 +2095,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T11:10:55Z",
-  "to_check": 17,
+  "at": "2026-12-31T11:12:07Z",
+  "to_check": 18,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2127,6 +2127,24 @@
     "until": null,
     "helpers": [],
     "role": "head",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null,
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-CH1",
+    "account": "Claude 1",
+    "who": "Claude 1, worker CH1",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2026-12-31T11:11:51Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
     "since": null,
     "engine": null,
     "tools": null,
@@ -2435,15 +2453,15 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T10:58:35Z",
+    "sign": "2026-12-31T11:11:34Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T10:58:35Z",
-    "engine": "Interior engine",
+    "since": "2026-12-31T11:11:34Z",
+    "engine": "Building engine",
     "tools": [
-     "Interior engine",
-     "Test script"
+     "Building engine",
+     "City engine"
     ],
     "tokens": null,
     "why": "not counted",
@@ -3544,22 +3562,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T11:10:55Z",
-  "newest": "2026-12-31T11:05:13Z",
+  "at": "2026-12-31T11:12:07Z",
+  "newest": "2026-12-31T11:11:29Z",
   "rows": [
-   {
-    "at": "2026-12-31T05:43:28Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "wip",
-    "text": "Ready FOR CHECK",
-    "job": "The big crossing as approved",
-    "answers": []
-   },
    {
     "at": "2026-12-31T05:43:29Z",
     "who": "Claude 1 · W1",
@@ -4308,6 +4313,19 @@
     "all": false,
     "kind": "news",
     "text": "Check of LANDMARK-ART",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:11:29Z",
+    "who": "Claude 1 · W7",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "KAORI-SETS ready FOR CHECK",
     "job": null,
     "answers": []
    }
