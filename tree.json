@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:02:05Z",
+ "updated": "2026-12-31T21:05:13Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T21:02:00Z",
+   "last_seen": "2026-12-31T21:05:08Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T21:02:05Z"
+   "2026-12-31T21:05:12Z"
   ]
  ],
  "by": "AUTO",
- "mark": "2e2dfcc8daf7",
+ "mark": "78fab4e414ae",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T21:02:05Z",
+  "at": "2026-12-31T21:05:12Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1634,18 +1634,6 @@
     ]
    },
    {
-    "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
-    "who": "Claude 1, worker W10",
-    "state": "building",
-    "since": "2026-12-31T15:04:27Z",
-    "alive": "2026-12-31T20:19:38Z",
-    "delivered": "2026-12-31T20:18:55Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
-   {
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
     "who": "Claude 1, worker W11",
     "state": "building",
@@ -1688,7 +1676,7 @@
     "who": "Claude 1, worker W3",
     "state": "building",
     "since": "2026-12-31T20:56:46Z",
-    "alive": "2026-12-31T20:56:46Z",
+    "alive": "2026-12-31T21:03:07Z",
     "delivered": "2026-12-31T19:44:32Z",
     "until": null,
     "tools": [
@@ -1701,11 +1689,23 @@
     "who": "Claude 1, worker W5",
     "state": "building",
     "since": "2026-12-31T20:50:40Z",
-    "alive": "2026-12-31T20:50:40Z",
+    "alive": "2026-12-31T21:03:20Z",
     "delivered": "2026-12-31T20:50:37Z",
     "until": null,
     "tools": [
      "People engine"
+    ]
+   },
+   {
+    "job": "Lakes and the sea are drawn in every ward that has them",
+    "who": "Claude 1, worker W8",
+    "state": "building",
+    "since": "2026-12-31T03:12:18Z",
+    "alive": "2026-12-31T20:52:56Z",
+    "delivered": "2026-12-31T20:52:56Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    },
    {
@@ -1731,6 +1731,18 @@
     "until": null,
     "tools": [
      "Test script"
+    ]
+   },
+   {
+    "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
+    "who": "Claude 1, worker W10",
+    "state": "silent",
+    "since": "2026-12-31T15:04:27Z",
+    "alive": "2026-12-31T20:19:38Z",
+    "delivered": "2026-12-31T20:18:55Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    },
    {
@@ -1769,18 +1781,6 @@
     "tools": [
      "City engine",
      "Test script"
-    ]
-   },
-   {
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "who": "Claude 1, worker W8",
-    "state": "silent",
-    "since": "2026-12-31T03:12:18Z",
-    "alive": "2026-12-31T19:24:42Z",
-    "delivered": "2026-12-31T19:19:15Z",
-    "until": null,
-    "tools": [
-     "City engine"
     ]
    }
   ],
@@ -2126,7 +2126,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T21:02:05Z",
+  "at": "2026-12-31T21:05:13Z",
   "to_check": 13,
   "accounts": [
    {
@@ -2433,7 +2433,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T20:56:46Z",
+    "sign": "2026-12-31T21:03:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2475,7 +2475,7 @@
     "state": "working",
     "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "more": 0,
-    "sign": "2026-12-31T20:50:40Z",
+    "sign": "2026-12-31T21:03:20Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2536,7 +2536,7 @@
     "state": "working",
     "job": "Lakes and the sea are drawn in every ward that has them",
     "more": 0,
-    "sign": "2026-12-31T19:24:42Z",
+    "sign": "2026-12-31T20:52:56Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3658,7 +3658,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T21:02:05Z",
+  "at": "2026-12-31T21:05:13Z",
   "newest": "2026-12-31T20:59:51Z",
   "rows": [
    {
