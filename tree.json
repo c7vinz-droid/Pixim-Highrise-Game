@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:04:41Z",
+ "updated": "2026-12-31T23:07:37Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T23:04:35Z",
+   "last_seen": "2026-12-31T23:07:30Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1508,7 +1508,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-31T22:35:27Z",
+ "counted": "2026-12-31T23:07:28Z",
  "ages": [
   [
    "Game parts",
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T23:04:41Z"
+   "2026-12-31T23:07:36Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a1a7d4525bca",
+ "mark": "1a580e229517",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,44 +1626,18 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T23:04:41Z",
+  "at": "2026-12-31T23:07:36Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Claude 1, lead",
     "state": "building",
     "since": "2026-12-31T21:28:49Z",
-    "alive": "2026-12-31T23:03:17Z",
+    "alive": "2026-12-31T23:06:56Z",
     "delivered": "2026-12-31T17:58:10Z",
     "until": null,
     "tools": [
      "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
-    "who": "Claude 1, worker CHK2",
-    "state": "checking",
-    "since": "2026-12-31T22:00:57Z",
-    "alive": "2026-12-31T22:00:57Z",
-    "delivered": "2026-12-31T21:15:22Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
-    "who": "Claude 1, worker SUP",
-    "state": "checking",
-    "since": "2026-12-31T22:24:35Z",
-    "alive": "2026-12-31T22:24:54Z",
-    "delivered": "2026-12-31T22:22:53Z",
-    "until": null,
-    "tools": [
-     "People engine",
      "Test script"
     ]
    },
@@ -1696,24 +1670,11 @@
     "who": "Claude 1, worker W13",
     "state": "building",
     "since": "2026-12-31T19:27:40Z",
-    "alive": "2026-12-31T22:33:29Z",
+    "alive": "2026-12-31T23:05:26Z",
     "delivered": "2026-12-31T20:39:30Z",
     "until": null,
     "tools": [
      "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W2",
-    "state": "building",
-    "since": "2026-12-31T19:41:14Z",
-    "alive": "2026-12-31T22:21:18Z",
-    "delivered": "2026-12-31T21:55:44Z",
-    "until": null,
-    "tools": [
-     "Building engine",
      "Test script"
     ]
    },
@@ -1821,6 +1782,19 @@
    },
    {
     "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "silent",
+    "since": "2026-12-31T19:41:14Z",
+    "alive": "2026-12-31T22:21:18Z",
+    "delivered": "2026-12-31T21:55:44Z",
+    "until": null,
+    "tools": [
+     "Building engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 1, worker W3",
     "state": "silent",
     "since": "2026-12-31T20:56:46Z",
@@ -1872,28 +1846,6 @@
    }
   ],
   "built": [
-   {
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
-    "who": "Claude 1, worker W13, Claude 1, worker W14, Claude 1, worker W4, Claude 1, worker W5, Claude 1, worker W6, Claude 1, worker W7",
-    "state": "checking",
-    "tools": [
-     "People engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
-    "who": "Claude 1, worker W1",
-    "state": "checking",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
    {
     "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
@@ -1994,6 +1946,25 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
+   },
+   {
+    "job": "Limit test 3: second check, then the packed file",
+    "who": "Claude 1, speed builder",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "City engine, core: ends that fit, every road reached, green yellow red",
+    "who": "Claude 3, worker C",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    }
   ]
  },
@@ -2211,7 +2182,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T23:04:41Z",
+  "at": "2026-12-31T23:07:36Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2290,21 +2261,18 @@
     "id": "CLAUDE-A1-CHK2",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
-    "state": "checking",
-    "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-31T22:00:57Z",
+    "sign": "2026-12-31T23:05:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T22:00:57Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2332,21 +2300,18 @@
     "id": "CLAUDE-A1-SUP",
     "account": "Claude 1",
     "who": "Claude 1, worker SUP",
-    "state": "checking",
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-31T22:24:54Z",
+    "sign": "2026-12-31T23:05:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T22:24:35Z",
-    "engine": "Behavior engine",
-    "tools": [
-     "People engine",
-     "Test script"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2374,17 +2339,18 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
     "state": "waits",
-    "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
-    "more": 1,
+    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
+    "more": 0,
     "sign": "2026-12-31T23:01:06Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "City engine",
+    "engine": "Building engine",
     "tools": [
-     "City engine",
-     "Test script"
+     "Landlord",
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2458,7 +2424,7 @@
     "state": "working",
     "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
     "more": 0,
-    "sign": "2026-12-31T22:33:29Z",
+    "sign": "2026-12-31T23:05:26Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2665,7 +2631,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T23:03:17Z",
+    "sign": "2026-12-31T23:06:56Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3747,46 +3713,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T23:04:41Z",
-  "newest": "2026-12-31T23:04:21Z",
+  "at": "2026-12-31T23:07:36Z",
+  "newest": "2026-12-31T23:06:56Z",
   "rows": [
-   {
-    "at": "2026-12-31T20:50:37Z",
-    "who": "Claude 1 · W5",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Build mode asks the same book of used space",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T20:50:40Z",
-    "who": "Claude 1 · W5",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T20:51:29Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "From Claude 1 · W9",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-31T20:51:34Z",
     "who": "Claude 1 · W9",
@@ -3886,7 +3815,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": "2026-12-31T22:24:21Z",
-      "sign": "2026-12-31T22:24:54Z"
+      "sign": "2026-12-31T23:05:29Z"
      }
     ]
    },
@@ -4040,7 +3969,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": "2026-12-31T22:24:24Z",
-      "sign": "2026-12-31T22:24:54Z"
+      "sign": "2026-12-31T23:05:29Z"
      }
     ]
    },
@@ -4094,7 +4023,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": null,
-      "sign": "2026-12-31T22:24:54Z"
+      "sign": "2026-12-31T23:05:29Z"
      }
     ]
    },
@@ -4404,7 +4333,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": "2026-12-31T22:24:43Z",
-      "sign": "2026-12-31T22:24:54Z"
+      "sign": "2026-12-31T23:05:29Z"
      }
     ]
    },
@@ -4424,7 +4353,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": null,
-      "sign": "2026-12-31T22:24:54Z"
+      "sign": "2026-12-31T23:05:29Z"
      }
     ]
    },
@@ -4586,7 +4515,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:24:35Z",
       "read": null,
-      "sign": "2026-12-31T22:24:54Z"
+      "sign": "2026-12-31T23:05:29Z"
      }
     ]
    },
@@ -4637,9 +4566,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T23:05:29Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T23:05:29Z"
      }
     ]
    },
@@ -4690,9 +4619,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T23:05:29Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T23:05:29Z"
      }
     ]
    },
@@ -4752,6 +4681,52 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
+      "at": "2026-12-31T23:05:29Z",
+      "read": null,
+      "sign": "2026-12-31T23:05:29Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T23:05:29Z",
+    "who": "Claude 1 · SUP",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T23:05:45Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Nothing stands inside another thing, second half",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T23:06:56Z",
+    "who": "Claude 1 · lead",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
       "at": null,
       "read": null,
       "sign": null
