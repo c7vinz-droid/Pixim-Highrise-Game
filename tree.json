@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:39:59Z",
+ "updated": "2026-12-31T12:43:09Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T12:39:53Z",
+   "last_seen": "2026-12-31T12:43:02Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T12:38:27Z",
+   "last_seen": "2026-12-31T12:41:01Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T12:38:27Z"
+   "2026-12-31T12:41:01Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T12:39:59Z"
+   "2026-12-31T12:43:09Z"
   ]
  ],
  "by": "AUTO",
- "mark": "530cd8c75558",
+ "mark": "fd2e31bbafd4",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T12:39:59Z",
+  "at": "2026-12-31T12:43:09Z",
   "rows": [
    {
     "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1621,7 +1621,7 @@
     "who": "Claude 1, worker W13",
     "state": "building",
     "since": "2026-12-31T12:35:29Z",
-    "alive": "2026-12-31T12:35:29Z",
+    "alive": "2026-12-31T12:40:45Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -2100,7 +2100,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T12:39:59Z",
+  "at": "2026-12-31T12:43:09Z",
   "to_check": 17,
   "accounts": [
    {
@@ -2322,7 +2322,7 @@
     "state": "working",
     "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "more": 0,
-    "sign": "2026-12-31T12:35:29Z",
+    "sign": "2026-12-31T12:40:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3579,7 +3579,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T12:38:27Z",
+    "sign": "2026-12-31T12:41:01Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3593,7 +3593,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T12:39:59Z",
+  "at": "2026-12-31T12:43:09Z",
   "newest": "2026-12-31T12:37:39Z",
   "rows": [
    {
