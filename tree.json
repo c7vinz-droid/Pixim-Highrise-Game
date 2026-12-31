@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:42:23Z",
+ "updated": "2026-12-31T13:45:33Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T13:42:17Z",
+   "last_seen": "2026-12-31T13:45:26Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T13:40:08Z",
+   "last_seen": "2026-12-31T13:42:54Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1496,7 +1496,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T13:40:08Z"
+   "2026-12-31T13:42:54Z"
   ],
   [
    "Log",
@@ -1504,11 +1504,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T13:42:23Z"
+   "2026-12-31T13:45:33Z"
   ]
  ],
  "by": "AUTO",
- "mark": "18e91811ea8d",
+ "mark": "a6d94853d8f7",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1560,7 +1560,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T13:42:23Z",
+  "at": "2026-12-31T13:45:33Z",
   "rows": [
    {
     "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1594,7 +1594,7 @@
     "who": "Claude 1, worker W13",
     "state": "building",
     "since": "2026-12-31T13:41:28Z",
-    "alive": "2026-12-31T13:41:28Z",
+    "alive": "2026-12-31T13:42:35Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -2059,7 +2059,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T13:42:23Z",
+  "at": "2026-12-31T13:45:33Z",
   "to_check": 19,
   "accounts": [
    {
@@ -2087,7 +2087,7 @@
     "state": "working",
     "job": "Sent back: No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16",
     "more": 0,
-    "sign": "2026-12-31T13:30:12Z",
+    "sign": "2026-12-31T13:45:04Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2284,7 +2284,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T13:41:28Z",
+    "sign": "2026-12-31T13:42:35Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3555,33 +3555,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T13:42:23Z",
-  "newest": "2026-12-31T13:41:33Z",
+  "at": "2026-12-31T13:45:33Z",
+  "newest": "2026-12-31T13:45:04Z",
   "rows": [
-   {
-    "at": "2026-12-31T11:03:17Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [],
-    "all": false,
-    "kind": "pass",
-    "text": "Check of WARD-RAIL",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T11:03:37Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Drawing of the four taps that lease whole floors",
-    "answers": []
-   },
    {
     "at": "2026-12-31T11:04:41Z",
     "who": "Claude 1 · W2",
@@ -3687,7 +3663,7 @@
       "who": "Head",
       "at": "2026-12-31T11:26:14Z",
       "read": "2026-12-31T11:32:38Z",
-      "sign": "2026-12-31T13:30:12Z"
+      "sign": "2026-12-31T13:45:04Z"
      }
     ]
    },
@@ -3940,7 +3916,7 @@
       "who": "Head",
       "at": "2026-12-31T12:31:47Z",
       "read": "2026-12-31T12:32:03Z",
-      "sign": "2026-12-31T13:30:12Z"
+      "sign": "2026-12-31T13:45:04Z"
      }
     ]
    },
@@ -4324,9 +4300,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T13:45:02Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T13:45:04Z"
      }
     ]
    },
@@ -4368,6 +4344,39 @@
     "text": "Checked and passed",
     "job": "The player starts on the nearest free place from which most front…",
     "answers": []
+   },
+   {
+    "at": "2026-12-31T13:42:34Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "One job plan",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T13:45:04Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · SUP"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
