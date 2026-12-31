@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:14:13Z",
+ "updated": "2026-12-31T18:17:03Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T18:14:08Z",
+   "last_seen": "2026-12-31T18:16:59Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T18:14:13Z"
+   "2026-12-31T18:17:03Z"
   ]
  ],
  "by": "AUTO",
- "mark": "67a299dd206d",
+ "mark": "0ab7702567c9",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,14 +1580,14 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T18:14:13Z",
+  "at": "2026-12-31T18:17:03Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Claude 1, lead",
     "state": "building",
     "since": "2026-12-31T17:46:43Z",
-    "alive": "2026-12-31T18:04:33Z",
+    "alive": "2026-12-31T18:16:22Z",
     "delivered": "2026-12-31T17:58:10Z",
     "until": null,
     "tools": [
@@ -1659,6 +1659,19 @@
     ]
    },
    {
+    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
+    "who": "Claude 1, worker W12",
+    "state": "building",
+    "since": "2026-12-31T18:15:52Z",
+    "alive": "2026-12-31T18:15:52Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
     "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
     "who": "Claude 1, worker W13",
     "state": "building",
@@ -1710,11 +1723,11 @@
     ]
    },
    {
-    "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, touching is fine. Worker 5 owns the FENCE RULE for all wards: a fence stands on the lot line, set back from the road, with a gap at every door and drive; none is dropped to make a count green",
+    "job": "A part of the game",
     "who": "Claude 1, worker W5",
     "state": "building",
     "since": "2026-12-31T15:27:35Z",
-    "alive": "2026-12-31T18:13:53Z",
+    "alive": "2026-12-31T18:14:29Z",
     "delivered": "2026-12-31T18:13:30Z",
     "until": null,
     "tools": [
@@ -1919,16 +1932,16 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2026-12-31T17:29:29Z",
+   "read": "2026-12-31T18:04:39Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 30,
+    "used": 32,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 56,
+    "used": 67,
     "full": "2026-12-31T19:40:00Z"
    }
   },
@@ -2130,7 +2143,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T18:14:13Z",
+  "at": "2026-12-31T18:17:03Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2352,18 +2365,21 @@
     "id": "CLAUDE-A1-W12",
     "account": "Claude 1",
     "who": "Claude 1, worker W12",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
     "more": 0,
-    "sign": "2026-12-31T18:05:20Z",
+    "sign": "2026-12-31T18:15:52Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-31T18:15:52Z",
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2476,9 +2492,9 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W5",
     "state": "working",
-    "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, touching is fine. Worker 5 owns the FENCE RULE for all wards: a fence stands on the lot line, set back from the road, with a gap at every door and drive; none is dropped to make a count green",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T18:13:53Z",
+    "sign": "2026-12-31T18:14:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2583,7 +2599,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T18:04:33Z",
+    "sign": "2026-12-31T18:16:22Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3664,35 +3680,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T18:14:13Z",
-  "newest": "2026-12-31T18:13:12Z",
+  "at": "2026-12-31T18:17:03Z",
+  "newest": "2026-12-31T18:16:22Z",
   "rows": [
-   {
-    "at": "2026-12-31T16:38:21Z",
-    "who": "Gemini · art chat 1",
-    "ai": "Gemini",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Momiji-ga-oka built whole in 3D with the building engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T16:40:47Z",
-    "who": "Claude 1 · VICE1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Parks like real Japanese city gardens",
-    "answers": []
-   },
    {
     "at": "2026-12-31T16:47:33Z",
     "who": "Head",
@@ -4609,6 +4599,39 @@
     "text": "Violin recordings to approve",
     "job": null,
     "answers": []
+   },
+   {
+    "at": "2026-12-31T18:15:52Z",
+    "who": "Claude 1 · W12",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Into the trial city, one part after the other, those with a Claude…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T18:16:22Z",
+    "who": "Claude 1 · lead",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
