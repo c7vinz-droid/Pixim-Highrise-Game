@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:21:07Z",
+ "updated": "2026-12-31T12:24:20Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T12:21:01Z",
+   "last_seen": "2026-12-31T12:24:13Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T12:18:51Z",
+   "last_seen": "2026-12-31T12:24:00Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-31T11:52:45Z",
+ "counted": "2026-12-31T12:24:09Z",
  "ages": [
   [
    "Game parts",
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T12:18:51Z"
+   "2026-12-31T12:24:00Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T12:21:07Z"
+   "2026-12-31T12:24:19Z"
   ]
  ],
  "by": "AUTO",
- "mark": "07bea5c76422",
+ "mark": "dd7efbd9ab11",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T12:21:07Z",
+  "at": "2026-12-31T12:24:19Z",
   "rows": [
    {
     "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
@@ -1707,17 +1707,6 @@
     "why": "not readable"
    },
    {
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
-    "who": "Claude 1, worker M, Claude 1, worker W4",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
     "who": "Claude 1, worker W6, Claude 3, computer 2, worker 8",
     "state": "check",
@@ -1793,6 +1782,14 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
+   },
+   {
+    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Gemini, art chat 1",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not readable"
    }
   ]
  },
@@ -2010,8 +2007,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T12:21:07Z",
-  "to_check": 22,
+  "at": "2026-12-31T12:24:19Z",
+  "to_check": 21,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2095,7 +2092,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T12:14:57Z",
+    "sign": "2026-12-31T12:21:36Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2110,7 +2107,7 @@
     "id": "CLAUDE-A1-M",
     "account": "Claude 1",
     "who": "Claude 1, worker M",
-    "state": "waits",
+    "state": "finished",
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
     "more": 0,
     "sign": "2026-12-27T23:17:47Z",
@@ -2292,7 +2289,7 @@
     "id": "CLAUDE-A1-W4",
     "account": "Claude 1",
     "who": "Claude 1, worker W4",
-    "state": "waits",
+    "state": "finished",
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
     "more": 0,
     "sign": "2026-12-31T11:03:37Z",
@@ -2804,7 +2801,7 @@
     "state": "finished",
     "job": "Bushes stand still at the foot",
     "more": 0,
-    "sign": "2026-12-31T06:55:40Z",
+    "sign": "2026-12-29T10:41:17Z",
     "until": null,
     "helpers": [],
     "role": "supervisor",
@@ -3449,7 +3446,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T12:18:51Z",
+    "sign": "2026-12-31T12:24:00Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3463,8 +3460,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T12:21:07Z",
-  "newest": "2026-12-31T12:15:56Z",
+  "at": "2026-12-31T12:24:19Z",
+  "newest": "2026-12-31T12:21:36Z",
   "rows": [
    {
     "at": "2026-12-31T08:08:39Z",
@@ -3791,19 +3788,6 @@
     "kind": "news",
     "text": "W7, plan KAORI-SETS",
     "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T11:00:34Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Every step of a mission names its movement, sound and camera",
     "answers": []
    },
    {
@@ -4235,6 +4219,19 @@
     "kind": "done",
     "text": "KAORI-SETS second turn ready FOR CHECK",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:21:36Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
     "answers": []
    }
   ]
