@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:10:03Z",
+ "updated": "2026-12-31T03:13:09Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T03:10:00Z",
+   "last_seen": "2026-12-31T03:13:06Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T03:10:03Z"
+   "2026-12-31T03:13:09Z"
   ]
  ],
  "by": "AUTO",
- "mark": "4b1f3936fb23",
+ "mark": "dbb8ce07a19b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,8 +1576,35 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T03:10:03Z",
+  "at": "2026-12-31T03:13:09Z",
   "rows": [
+   {
+    "job": "The big crossing as approved: brand list, signs and moving screens in Blender by script, no two boards alike, placed by the city engine; crowd and light on wet ground",
+    "who": "Claude 1, worker W1",
+    "state": "building",
+    "since": "2026-12-31T03:12:18Z",
+    "alive": "2026-12-31T03:12:18Z",
+    "delivered": "2026-12-31T02:35:38Z",
+    "until": null,
+    "tools": [
+     "Blender",
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Eight wards have a market block: all small lanes inside walking only, shops below, glass roof along the main lane, no layout change",
+    "who": "Claude 1, worker W10",
+    "state": "building",
+    "since": "2026-12-31T03:12:18Z",
+    "alive": "2026-12-31T03:12:18Z",
+    "delivered": "2026-12-31T00:54:23Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
+    ]
+   },
    {
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
     "who": "Claude 1, worker W11",
@@ -1604,14 +1631,80 @@
     ]
    },
    {
-    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
+    "who": "Claude 1, worker W3",
+    "state": "building",
+    "since": "2026-12-31T03:12:18Z",
+    "alive": "2026-12-31T03:12:18Z",
+    "delivered": "2026-12-31T01:36:27Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
+    ]
+   },
+   {
+    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16",
     "who": "Claude 1, worker W4",
-    "state": "checking",
-    "since": "2026-12-31T03:09:43Z",
-    "alive": "2026-12-31T03:09:50Z",
+    "state": "building",
+    "since": "2026-12-31T03:10:19Z",
+    "alive": "2026-12-31T03:10:19Z",
     "delivered": "2026-12-31T03:05:33Z",
     "until": null,
-    "tools": null
+    "tools": [
+     "City engine",
+     "Building engine"
+    ]
+   },
+   {
+    "job": "Special places get their own building: hospital, inn, farm, aquarium, fish markets, ferry terminal, garden hotel, lighthouse, water tower",
+    "who": "Claude 1, worker W5",
+    "state": "building",
+    "since": "2026-12-31T03:12:18Z",
+    "alive": "2026-12-31T03:12:18Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Building engine"
+    ]
+   },
+   {
+    "job": "The railway and its six stations stand in 3D in every ward it runs through",
+    "who": "Claude 1, worker W6",
+    "state": "building",
+    "since": "2026-12-31T03:12:18Z",
+    "alive": "2026-12-31T03:12:18Z",
+    "delivered": "2026-12-31T00:16:42Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
+    ]
+   },
+   {
+    "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
+    "who": "Claude 1, worker W7",
+    "state": "building",
+    "since": "2026-12-31T03:12:18Z",
+    "alive": "2026-12-31T03:12:18Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
+    ]
+   },
+   {
+    "job": "Lakes and the sea are drawn in every ward that has them",
+    "who": "Claude 1, worker W8",
+    "state": "building",
+    "since": "2026-12-31T03:12:18Z",
+    "alive": "2026-12-31T03:12:18Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
    },
    {
     "job": "Highway exits keep their distance to the deck in all wards, railway and highway apart in Sakura-dai, middle ramp in Asahi-dai",
@@ -1643,14 +1736,6 @@
     ],
     "tokens": null,
     "why": "not readable"
-   },
-   {
-    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W6",
-    "state": "checking",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
    },
    {
     "job": "Tenants seen coming and going, sizes, old saves",
@@ -1746,6 +1831,19 @@
     "tools": [
      "Test script",
      "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Blender",
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1966,8 +2064,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T03:10:03Z",
-  "to_check": 13,
+  "at": "2026-12-31T03:13:09Z",
+  "to_check": 15,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2030,39 +2128,43 @@
     "id": "CLAUDE-A1-W1",
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
-    "state": "waits",
-    "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "more": 3,
-    "sign": "2026-12-31T03:01:50Z",
+    "state": "working",
+    "job": "The big crossing as approved: brand list, signs and moving screens in Blender by script, no two boards alike, placed by the city engine; crowd and light on wet ground",
+    "more": 0,
+    "sign": "2026-12-31T03:12:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-31T03:12:18Z",
     "engine": "City engine",
     "tools": [
+     "Blender",
      "City engine",
      "Test script"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
     "id": "CLAUDE-A1-W10",
     "account": "Claude 1",
     "who": "Claude 1, worker W10",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "Eight wards have a market block: all small lanes inside walking only, shops below, glass roof along the main lane, no layout change",
     "more": 0,
-    "sign": "2026-12-31T02:17:37Z",
+    "sign": "2026-12-31T03:12:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-31T03:12:18Z",
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Building engine"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2110,37 +2212,40 @@
     "id": "CLAUDE-A1-W3",
     "account": "Claude 1",
     "who": "Claude 1, worker W3",
-    "state": "waits",
-    "job": "The three checks that are red in the joined game, each by its cause: the stove counts as the tenant's while nobody lives there, a vehicle over a person in the street, the way home in two story scenes ends at another time",
-    "more": 1,
-    "sign": "2026-12-31T02:51:23Z",
+    "state": "working",
+    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
+    "more": 0,
+    "sign": "2026-12-31T03:12:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
+    "since": "2026-12-31T03:12:18Z",
+    "engine": "City engine",
     "tools": [
-     "Test script",
-     "Game code"
+     "City engine",
+     "Building engine"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
     "id": "CLAUDE-A1-W4",
     "account": "Claude 1",
     "who": "Claude 1, worker W4",
-    "state": "checking",
-    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "state": "working",
+    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16",
     "more": 0,
-    "sign": "2026-12-31T03:09:50Z",
+    "sign": "2026-12-31T03:10:19Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T03:09:43Z",
+    "since": "2026-12-31T03:10:19Z",
     "engine": "City engine",
-    "tools": null,
+    "tools": [
+     "City engine",
+     "Building engine"
+    ],
     "tokens": null,
     "why": "not counted",
     "runs": "model and effort not reported"
@@ -2149,34 +2254,39 @@
     "id": "CLAUDE-A1-W5",
     "account": "Claude 1",
     "who": "Claude 1, worker W5",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "Special places get their own building: hospital, inn, farm, aquarium, fish markets, ferry terminal, garden hotel, lighthouse, water tower",
     "more": 0,
-    "sign": "2026-12-31T01:47:36Z",
+    "sign": "2026-12-31T03:12:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-31T03:12:18Z",
+    "engine": "Building engine",
+    "tools": [
+     "Building engine"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "waits",
-    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "more": 2,
-    "sign": "2026-12-31T01:00:37Z",
+    "state": "working",
+    "job": "The railway and its six stations stand in 3D in every ward it runs through",
+    "more": 0,
+    "sign": "2026-12-31T03:12:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-31T03:12:18Z",
     "engine": "City engine",
-    "tools": null,
+    "tools": [
+     "City engine",
+     "Building engine"
+    ],
     "tokens": null,
     "why": "not counted",
     "runs": "model and effort not reported"
@@ -2185,21 +2295,41 @@
     "id": "CLAUDE-A1-W7",
     "account": "Claude 1",
     "who": "Claude 1, worker W7",
-    "state": "finished",
-    "job": "A part of the game",
+    "state": "working",
+    "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
     "more": 0,
-    "sign": "2026-12-31T00:16:39Z",
+    "sign": "2026-12-31T03:12:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
+    "since": "2026-12-31T03:12:18Z",
+    "engine": "City engine",
     "tools": [
-     "Game code",
-     "Test script"
+     "City engine",
+     "Building engine"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-W8",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W8",
+    "state": "working",
+    "job": "Lakes and the sea are drawn in every ward that has them",
+    "more": 0,
+    "sign": "2026-12-31T03:12:18Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-31T03:12:18Z",
+    "engine": "City engine",
+    "tools": [
+     "City engine"
+    ],
+    "tokens": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2218,24 +2348,6 @@
     "tools": null,
     "tokens": null,
     "why": "not counted",
-    "runs": "model and effort not reported"
-   },
-   {
-    "id": "CLAUDE-A1-W99",
-    "account": "Claude 1",
-    "who": "Claude 1, worker W99",
-    "state": "none",
-    "job": null,
-    "more": 0,
-    "sign": "2026-12-30T13:51:24Z",
-    "until": null,
-    "helpers": [],
-    "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
-    "tokens": null,
-    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3292,35 +3404,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T03:10:03Z",
-  "newest": "2026-12-31T03:09:22Z",
+  "at": "2026-12-31T03:13:09Z",
+  "newest": "2026-12-31T03:10:19Z",
   "rows": [
-   {
-    "at": "2026-12-30T23:55:24Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Train bridge",
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T23:58:26Z",
-    "who": "Claude 1 · W10",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "For the head Head",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-30T23:58:38Z",
     "who": "Claude 1 · W10",
@@ -4097,6 +4183,39 @@
     "kind": "news",
     "text": "1 new job is on the board",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T03:10:03Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Board gave Shiokaze-ku built whole in 3D with the building  to W4 but it's W6's and handed in",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T03:10:19Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "No car road ends at a footpath, steps, house or wall inside a ward,…",
     "answers": []
    }
   ]
