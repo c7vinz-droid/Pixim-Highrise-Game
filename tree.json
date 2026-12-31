@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:08:39Z",
+ "updated": "2026-12-31T12:14:49Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T12:08:33Z",
+   "last_seen": "2026-12-31T12:14:43Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T12:08:39Z"
+   "2026-12-31T12:14:48Z"
   ]
  ],
  "by": "AUTO",
- "mark": "517a0e6a68ec",
+ "mark": "03a9e71c22c0",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T12:08:39Z",
+  "at": "2026-12-31T12:14:48Z",
   "rows": [
    {
     "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
@@ -1589,31 +1589,6 @@
     "tools": [
      "Test script",
      "Game code"
-    ]
-   },
-   {
-    "job": "The three checks that are red in the joined game, each by its cause: the stove counts as the tenant's while nobody lives there, a vehicle over a person in the street, the way home in two story scenes ends at another time",
-    "who": "Claude 1, worker CHK2",
-    "state": "checking",
-    "since": "2026-12-31T11:47:41Z",
-    "alive": "2026-12-31T11:47:41Z",
-    "delivered": "2026-12-31T11:47:29Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
-    "who": "Claude 1, worker W14",
-    "state": "building",
-    "since": "2026-12-31T11:23:50Z",
-    "alive": "2026-12-31T11:23:50Z",
-    "delivered": "2026-12-31T11:23:37Z",
-    "until": null,
-    "tools": [
-     "People engine"
     ]
    },
    {
@@ -1657,18 +1632,6 @@
     ]
    },
    {
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "who": "Claude 1, worker W8",
-    "state": "building",
-    "since": "2026-12-31T03:12:18Z",
-    "alive": "2026-12-31T11:27:17Z",
-    "delivered": "2026-12-31T11:27:17Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
-   {
     "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
     "who": "Claude 1, worker W9",
     "state": "building",
@@ -1706,22 +1669,35 @@
     "tools": [
      "City engine"
     ]
+   },
+   {
+    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
+    "who": "Claude 1, worker W14",
+    "state": "silent",
+    "since": "2026-12-31T11:23:50Z",
+    "alive": "2026-12-31T11:23:50Z",
+    "delivered": "2026-12-31T11:23:37Z",
+    "until": null,
+    "tools": [
+     "People engine"
+    ]
+   },
+   {
+    "job": "Lakes and the sea are drawn in every ward that has them",
+    "who": "Claude 1, worker W8",
+    "state": "silent",
+    "since": "2026-12-31T03:12:18Z",
+    "alive": "2026-12-31T11:27:17Z",
+    "delivered": "2026-12-31T11:27:17Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
    }
   ],
   "built": [
    {
     "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
-    "who": "Claude 1, worker W3",
-    "state": "checking",
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "The three checks that are red in the joined game, each by its cause: the stove counts as the tenant's while nobody lives there, a vehicle over a person in the street, the way home in two story scenes ends at another time",
     "who": "Claude 1, worker W3",
     "state": "checking",
     "tools": [
@@ -1834,6 +1810,14 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Sakura-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W11",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
@@ -2051,7 +2035,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T12:08:39Z",
+  "at": "2026-12-31T12:14:48Z",
   "to_check": 21,
   "accounts": [
    {
@@ -2133,21 +2117,18 @@
     "id": "CLAUDE-A1-CHK2",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
-    "state": "checking",
-    "job": "The three checks that are red in the joined game, each by its cause: the stove counts as the tenant's while nobody lives there, a vehicle over a person in the street, the way home in two story scenes ends at another time",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-31T11:47:41Z",
+    "sign": "2026-12-31T12:14:38Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T11:47:41Z",
+    "since": null,
     "engine": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2319,7 +2300,7 @@
     "who": "Claude 1, worker W3",
     "state": "waits",
     "job": "The new metro entrances in the trial city, all 18: glass, tiled or planted roof by ward, a real stair one sees going down, name on one line, 3 m clear before it, light at night",
-    "more": 2,
+    "more": 1,
     "sign": "2026-12-31T11:32:57Z",
     "until": null,
     "helpers": [],
@@ -3509,22 +3490,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T12:08:39Z",
-  "newest": "2026-12-31T12:04:57Z",
+  "at": "2026-12-31T12:14:49Z",
+  "newest": "2026-12-31T12:14:38Z",
   "rows": [
-   {
-    "at": "2026-12-31T08:08:38Z",
-    "who": "Claude 1 · W8",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Ready FOR CHECK",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-31T08:08:39Z",
     "who": "Claude 1 · W8",
@@ -4283,6 +4251,19 @@
     "kind": "pass",
     "text": "Built together with today's city-all",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:14:38Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "The three checks that are red in the joined game, each by its cause",
     "answers": []
    }
   ]
