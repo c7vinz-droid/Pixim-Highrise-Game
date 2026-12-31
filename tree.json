@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:04:20Z",
+ "updated": "2026-12-31T22:07:29Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T22:04:15Z",
+   "last_seen": "2026-12-31T22:07:23Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T22:01:38Z",
+   "last_seen": "2026-12-31T22:07:10Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T22:01:38Z"
+   "2026-12-31T22:07:10Z"
   ],
   [
    "Log",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T22:04:20Z"
+   "2026-12-31T22:07:28Z"
   ]
  ],
  "by": "AUTO",
- "mark": "03eed6afd9b7",
+ "mark": "510e4d2572f4",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1610,7 +1610,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T22:04:20Z",
+  "at": "2026-12-31T22:07:28Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1669,7 +1669,7 @@
     "who": "Claude 1, worker VICE1",
     "state": "building",
     "since": "2026-12-31T21:36:52Z",
-    "alive": "2026-12-31T21:38:12Z",
+    "alive": "2026-12-31T22:05:09Z",
     "delivered": "2026-12-31T17:21:56Z",
     "until": null,
     "tools": [
@@ -1681,7 +1681,7 @@
     "who": "Claude 1, worker VICE1",
     "state": "building",
     "since": "2026-12-31T21:38:12Z",
-    "alive": "2026-12-31T21:38:12Z",
+    "alive": "2026-12-31T22:05:09Z",
     "delivered": "2026-12-31T17:21:56Z",
     "until": null,
     "tools": [
@@ -1693,7 +1693,7 @@
     "who": "Claude 1, worker W10",
     "state": "building",
     "since": "2026-12-31T21:53:04Z",
-    "alive": "2026-12-31T21:53:12Z",
+    "alive": "2026-12-31T22:04:45Z",
     "delivered": "2026-12-31T21:43:15Z",
     "until": null,
     "tools": [
@@ -1760,6 +1760,31 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "No car or bus ever drives over a person: his own car does it in 2 of 30 drives while turning, other vehicles in 0.3 % of all steps, mostly buses. Whoever turns looks along its whole way and waits",
+    "who": "Claude 1, worker W9",
+    "state": "building",
+    "since": "2026-12-31T22:07:11Z",
+    "alive": "2026-12-31T22:07:11Z",
+    "delivered": "2026-12-31T20:51:34Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W9",
+    "state": "building",
+    "since": "2026-12-31T22:07:11Z",
+    "alive": "2026-12-31T22:07:11Z",
+    "delivered": "2026-12-31T20:51:34Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -2170,7 +2195,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T22:04:20Z",
+  "at": "2026-12-31T22:07:28Z",
   "to_check": 10,
   "accounts": [
    {
@@ -2318,7 +2343,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2026-12-31T21:38:12Z",
+    "sign": "2026-12-31T22:05:09Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2359,7 +2384,7 @@
     "state": "working",
     "job": "Pace, rent one can see, statistics app",
     "more": 0,
-    "sign": "2026-12-31T21:53:12Z",
+    "sign": "2026-12-31T22:04:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2603,23 +2628,20 @@
     "id": "CLAUDE-A1-W9",
     "account": "Claude 1",
     "who": "Claude 1, worker W9",
-    "state": "waits",
-    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
-    "more": 0,
-    "sign": "2026-12-31T21:50:47Z",
+    "state": "working",
+    "job": "No car or bus ever drives over a person: his own car does it in 2 of 30 drives while turning, other vehicles in 0.3 % of all steps, mostly buses. Whoever turns looks along its whole way and waits",
+    "more": 1,
+    "sign": "2026-12-31T22:07:11Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "City engine",
+    "since": "2026-12-31T22:07:11Z",
+    "engine": null,
     "tools": [
-     "City engine",
-     "Blender",
-     "Test script",
-     "Game code"
+     "Test script"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3625,7 +3647,7 @@
     "state": "waits",
     "job": "Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
     "more": 2,
-    "sign": "2026-12-31T20:37:45Z",
+    "sign": "2026-12-31T22:04:51Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3711,22 +3733,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T22:04:20Z",
-  "newest": "2026-12-31T22:00:15Z",
+  "at": "2026-12-31T22:07:29Z",
+  "newest": "2026-12-31T22:04:45Z",
   "rows": [
-   {
-    "at": "2026-12-31T20:10:31Z",
-    "who": "Gemini · art chat 1",
-    "ai": "Gemini",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Momiji-ga-oka built whole in 3D with the building engine",
-    "answers": []
-   },
    {
     "at": "2026-12-31T20:10:31Z",
     "who": "Gemini · art chat 1",
@@ -4751,6 +4760,26 @@
     "all": false,
     "kind": "ask",
     "text": "UI-STD phone look: the supervisor has the screen look job, I have left it to them",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T22:04:45Z",
+    "who": "Claude 1 · W10",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "WARD-PASS-REST: I am on it now on the director's word, though the board shows it open",
     "job": null,
     "answers": [
      {
