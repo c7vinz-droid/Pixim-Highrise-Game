@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:31:48Z",
+ "updated": "2026-12-31T19:34:56Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T19:31:43Z",
+   "last_seen": "2026-12-31T19:34:51Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T19:31:48Z"
+   "2026-12-31T19:34:56Z"
   ]
  ],
  "by": "AUTO",
- "mark": "05296f8b4d90",
+ "mark": "edb618089b96",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1588,7 +1588,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T19:31:48Z",
+  "at": "2026-12-31T19:34:56Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1660,7 +1660,7 @@
     "state": "building",
     "since": "2026-12-31T17:50:30Z",
     "alive": "2026-12-31T19:31:15Z",
-    "delivered": "2026-12-31T18:13:30Z",
+    "delivered": "2026-12-31T19:31:01Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1731,15 +1731,15 @@
     ]
    },
    {
-    "job": "Special places get their own building: hospital, inn, farm, aquarium, fish markets, ferry terminal, garden hotel, lighthouse, water tower. No whale and no lantern tower here: those are LM-12 and LM-04",
+    "job": "Build mode asks the same book of used space: a thing that would stand in another is red, OK stays grey, it slips to the nearest free spot while the player moves it",
     "who": "Claude 1, worker W5",
     "state": "building",
-    "since": "2026-12-31T19:24:45Z",
-    "alive": "2026-12-31T19:25:26Z",
+    "since": "2026-12-31T19:34:25Z",
+    "alive": "2026-12-31T19:34:25Z",
     "delivered": "2026-12-31T19:24:38Z",
     "until": null,
     "tools": [
-     "Game code",
+     "Build mode",
      "Test script"
     ]
    },
@@ -2188,7 +2188,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T19:31:48Z",
+  "at": "2026-12-31T19:34:56Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2541,20 +2541,20 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W5",
     "state": "working",
-    "job": "Special places get their own building: hospital, inn, farm, aquarium, fish markets, ferry terminal, garden hotel, lighthouse, water tower. No whale and no lantern tower here: those are LM-12 and LM-04",
+    "job": "Build mode asks the same book of used space: a thing that would stand in another is red, OK stays grey, it slips to the nearest free spot while the player moves it",
     "more": 0,
-    "sign": "2026-12-31T19:25:26Z",
+    "sign": "2026-12-31T19:34:25Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T19:24:45Z",
-    "engine": "Building engine",
+    "since": "2026-12-31T19:34:25Z",
+    "engine": "Build mode",
     "tools": [
-     "Game code",
+     "Build mode",
      "Test script"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3730,8 +3730,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T19:31:48Z",
-  "newest": "2026-12-31T19:31:04Z",
+  "at": "2026-12-31T19:34:56Z",
+  "newest": "2026-12-31T19:33:25Z",
   "rows": [
    {
     "at": "2026-12-31T17:40:44Z",
@@ -4583,19 +4583,6 @@
     ]
    },
    {
-    "at": "2026-12-31T19:24:45Z",
-    "who": "Claude 1 · W5",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Special places get their own building",
-    "answers": []
-   },
-   {
     "at": "2026-12-31T19:25:05Z",
     "who": "Claude 1 · W13",
     "ai": "Claude 1",
@@ -4690,6 +4677,19 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-31T19:33:25Z",
+    "who": "Claude 1 · W5",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "check",
+    "text": "WARD-PLACES is stopped by 8 missing lines there, and CITY-MERGE needs that bake",
+    "job": null,
+    "answers": []
    }
   ]
  }
