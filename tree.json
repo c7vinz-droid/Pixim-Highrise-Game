@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:19:33Z",
+ "updated": "2026-12-31T00:22:41Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T00:19:30Z",
+   "last_seen": "2026-12-31T00:22:39Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-31T00:15:24Z",
+   "last_seen": "2026-12-31T00:20:09Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-30T23:51:50Z",
+ "counted": "2026-12-31T00:22:36Z",
  "ages": [
   [
    "Game parts",
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T00:15:24Z"
+   "2026-12-31T00:20:09Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T00:19:33Z"
+   "2026-12-31T00:22:41Z"
   ]
  ],
  "by": "AUTO",
- "mark": "9d919d15e601",
+ "mark": "6ab75690ba86",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T00:19:33Z",
+  "at": "2026-12-31T00:22:41Z",
   "rows": [
    {
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
@@ -1609,7 +1609,7 @@
     "who": "Claude 1, worker W3",
     "state": "building",
     "since": "2026-12-31T00:11:32Z",
-    "alive": "2026-12-31T00:11:32Z",
+    "alive": "2026-12-31T00:22:35Z",
     "delivered": "2026-12-31T00:11:13Z",
     "until": null,
     "tools": [
@@ -1757,6 +1757,14 @@
     "why": "not readable"
    },
    {
+    "job": "A part of the game",
+    "who": "Head",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
     "job": "Shops fit the room and its windows",
     "who": "Claude 1, worker W1",
     "state": "passed",
@@ -1777,14 +1785,6 @@
     ],
     "tokens": null,
     "why": "not readable"
-   },
-   {
-    "job": "Bushes stand still at the foot",
-    "who": "Claude 3, lead",
-    "state": "passed",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
    }
   ]
  },
@@ -2002,8 +2002,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T00:19:33Z",
-  "to_check": 7,
+  "at": "2026-12-31T00:22:41Z",
+  "to_check": 8,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2090,7 +2090,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-30T23:58:38Z",
+    "sign": "2026-12-31T00:21:55Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2147,7 +2147,7 @@
     "state": "working",
     "job": "The three checks that are red in the joined game, each by its cause: the stove counts as the tenant's while nobody lives there, a vehicle over a person in the street, the way home in two story scenes ends at another time",
     "more": 0,
-    "sign": "2026-12-31T00:11:32Z",
+    "sign": "2026-12-31T00:22:35Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3334,35 +3334,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T00:19:33Z",
-  "newest": "2026-12-31T00:16:44Z",
+  "at": "2026-12-31T00:22:41Z",
+  "newest": "2026-12-31T00:21:55Z",
   "rows": [
-   {
-    "at": "2026-12-30T09:29:24Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · W1"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Done, see the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T09:29:26Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · W6"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Done, see the board",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-30T09:29:29Z",
     "who": "Head",
@@ -3780,7 +3754,7 @@
       "who": "Claude 1 · W3",
       "at": "2026-12-30T23:29:05Z",
       "read": null,
-      "sign": "2026-12-31T00:11:32Z"
+      "sign": "2026-12-31T00:22:35Z"
      }
     ]
    },
@@ -4186,6 +4160,32 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Highway exits keep their distance to the deck in all wards, railway…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T00:20:09Z",
+    "who": "Claude 1 · W10",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Takamine-dai built whole in 3D with the building Takamine-dai, state",
+    "job": "Takamine-dai built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T00:21:55Z",
+    "who": "Claude 1 · W10",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Writes about this job",
+    "job": "Takamine-dai built whole in 3D with the building engine",
     "answers": []
    }
   ]
