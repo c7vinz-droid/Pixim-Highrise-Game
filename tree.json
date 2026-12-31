@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:53:13Z",
+ "updated": "2026-12-31T10:56:21Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T10:53:07Z",
+   "last_seen": "2026-12-31T10:56:16Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-31T10:02:13Z",
+   "last_seen": "2026-12-31T10:54:25Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T10:50:16Z"
+   "2026-12-31T10:54:25Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T10:53:13Z"
+   "2026-12-31T10:56:21Z"
   ]
  ],
  "by": "AUTO",
- "mark": "594e3200f6ea",
+ "mark": "52d4dd7ffdcc",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,33 +1576,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T10:53:13Z",
+  "at": "2026-12-31T10:56:21Z",
   "rows": [
-   {
-    "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
-    "who": "Claude 1, worker SUP",
-    "state": "checking",
-    "since": "2026-12-31T10:48:47Z",
-    "alive": "2026-12-31T10:48:47Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
-    "who": "Claude 1, worker VICE1",
-    "state": "checking",
-    "since": "2026-12-31T10:50:37Z",
-    "alive": "2026-12-31T10:50:37Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "Test script",
-     "Build mode"
-    ]
-   },
    {
     "job": "The big crossing as approved: brand list, signs and moving screens in Blender by script, no two boards alike, placed by the city engine; crowd and light on wet ground",
     "who": "Claude 1, worker W1",
@@ -1776,27 +1751,6 @@
     "why": "not readable"
    },
    {
-    "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
-    "who": "Claude 1, worker W6, Claude 3, computer 2, worker 8",
-    "state": "checking",
-    "tools": [
-     "Test script"
-    ],
-    "tokens": 2003917,
-    "why": null
-   },
-   {
-    "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
-    "who": "Claude 1, worker W1",
-    "state": "checking",
-    "tools": [
-     "Test script",
-     "Build mode"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "The railway and its six stations stand in 3D in every ward it runs through",
     "who": "Claude 1, worker W6",
     "state": "checking",
@@ -1892,6 +1846,30 @@
     "tools": [
      "Test script",
      "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Blender",
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Tsukimi-cho built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W7",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2112,7 +2090,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T10:53:13Z",
+  "at": "2026-12-31T10:56:21Z",
   "to_check": 22,
   "accounts": [
    {
@@ -2176,19 +2154,17 @@
     "id": "CLAUDE-A1-SUP",
     "account": "Claude 1",
     "who": "Claude 1, worker SUP",
-    "state": "checking",
-    "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-31T10:48:47Z",
+    "sign": "2026-12-31T10:55:43Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T10:48:47Z",
+    "since": null,
     "engine": null,
-    "tools": [
-     "Test script"
-    ],
-    "tokens": 2003917,
+    "tools": null,
+    "tokens": null,
     "why": null,
     "runs": "model and effort not reported"
    },
@@ -2196,21 +2172,18 @@
     "id": "CLAUDE-A1-VICE1",
     "account": "Claude 1",
     "who": "Claude 1, worker VICE1",
-    "state": "checking",
-    "job": "Air conditioner, the pair: indoor unit as a Build thing for a room wall, outdoor unit and pipe come by themselves, red with the reason where there is no place, one thing when moved, sold or undone, old saves",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-31T10:50:37Z",
+    "sign": "2026-12-31T10:54:52Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T10:50:37Z",
-    "engine": "Build mode",
-    "tools": [
-     "Test script",
-     "Build mode"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3031,8 +3004,8 @@
     "id": "CLAUDE-C1-B-8",
     "account": "Claude 3",
     "who": "Claude 3, computer 2, worker 8",
-    "state": "waits",
-    "job": "Every flat cut-out picture of the game looked at by script: hard masks, borders, ground colour left, smaller than shown; only a list and one picture with the ten worst",
+    "state": "finished",
+    "job": "Haruka cut again from her original drawing, all six moods, 512 px a mood, soft edge, no line; the script that paints the brown line goes",
     "more": 0,
     "sign": "2026-12-28T22:58:15Z",
     "until": null,
@@ -3041,9 +3014,10 @@
     "since": null,
     "engine": null,
     "tools": [
-     "Test script"
+     "Test script",
+     "Game code"
     ],
-    "tokens": 2003917,
+    "tokens": 4911828,
     "why": null,
     "runs": "model and effort not reported"
    },
@@ -3470,7 +3444,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T10:02:13Z",
+    "sign": "2026-12-31T10:54:25Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3520,8 +3494,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T10:53:13Z",
-  "newest": "2026-12-31T10:47:08Z",
+  "at": "2026-12-31T10:56:21Z",
+  "newest": "2026-12-31T10:55:43Z",
   "rows": [
    {
     "at": "2026-12-31T01:21:42Z",
@@ -3537,7 +3511,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-31T03:55:16Z",
+      "at": "2026-12-31T07:51:07Z",
       "read": "2026-12-31T07:06:17Z",
       "sign": "2026-12-31T10:40:14Z"
      }
@@ -3557,7 +3531,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-31T03:55:16Z",
+      "at": "2026-12-31T07:51:07Z",
       "read": "2026-12-31T07:03:48Z",
       "sign": "2026-12-31T10:40:14Z"
      }
@@ -3577,7 +3551,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-31T03:55:16Z",
+      "at": "2026-12-31T07:51:07Z",
       "read": "2026-12-31T06:05:36Z",
       "sign": "2026-12-31T10:40:14Z"
      }
@@ -3597,7 +3571,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-31T03:55:16Z",
+      "at": "2026-12-31T07:51:07Z",
       "read": "2026-12-31T03:09:35Z",
       "sign": "2026-12-31T10:40:14Z"
      }
@@ -3617,35 +3591,11 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-31T03:55:16Z",
+      "at": "2026-12-31T07:51:07Z",
       "read": "2026-12-31T04:45:12Z",
       "sign": "2026-12-31T10:40:14Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-31T03:54:00Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T03:55:16Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "W3, plan WARD-MRT",
-    "job": null,
-    "answers": []
    },
    {
     "at": "2026-12-31T04:32:51Z",
@@ -4322,6 +4272,32 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Playing the violin like an expert",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T10:54:52Z",
+    "who": "Claude 1 · VICE1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Air conditioner, the pair",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T10:55:43Z",
+    "who": "Claude 1 · SUP",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Every flat cut-out picture of the game looked at by script",
     "answers": []
    }
   ]
