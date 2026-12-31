@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:25:33Z",
+ "updated": "2026-12-31T03:28:39Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T03:25:29Z",
+   "last_seen": "2026-12-31T03:28:36Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-31T03:16:19Z",
+   "last_seen": "2026-12-31T03:28:03Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T03:16:19Z"
+   "2026-12-31T03:28:03Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T03:25:32Z"
+   "2026-12-31T03:28:39Z"
   ]
  ],
  "by": "AUTO",
- "mark": "17e5731cc176",
+ "mark": "f1355dd89557",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T03:25:32Z",
+  "at": "2026-12-31T03:28:39Z",
   "rows": [
    {
     "job": "The big crossing as approved: brand list, signs and moving screens in Blender by script, no two boards alike, placed by the city engine; crowd and light on wet ground",
@@ -1618,16 +1618,15 @@
     ]
    },
    {
-    "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "job": "The player starts on the nearest free place from which most front doors can be reached, found at the bake, in all 16 wards",
     "who": "Claude 1, worker W2",
-    "state": "checking",
-    "since": "2026-12-31T03:00:56Z",
-    "alive": "2026-12-31T03:00:56Z",
-    "delivered": "2026-12-31T03:00:51Z",
+    "state": "building",
+    "since": "2026-12-31T03:27:26Z",
+    "alive": "2026-12-31T03:28:02Z",
+    "delivered": "2026-12-31T03:27:16Z",
     "until": null,
     "tools": [
-     "City engine",
-     "Test script"
+     "City engine"
     ]
    },
    {
@@ -1700,17 +1699,6 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
-   },
-   {
-    "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W1",
-    "state": "checking",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
    },
    {
     "job": "Tenants seen coming and going, sizes, old saves",
@@ -1822,6 +1810,14 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Asahi-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W2",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
@@ -2039,8 +2035,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T03:25:32Z",
-  "to_check": 17,
+  "at": "2026-12-31T03:28:39Z",
+  "to_check": 15,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2065,9 +2061,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 1 new job",
+    "job": "Sent back: 2 jobs",
     "more": 0,
-    "sign": "2026-12-31T03:09:35Z",
+    "sign": "2026-12-31T03:28:24Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2166,21 +2162,20 @@
     "id": "CLAUDE-A1-W2",
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
-    "state": "checking",
-    "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "state": "working",
+    "job": "The player starts on the nearest free place from which most front doors can be reached, found at the bake, in all 16 wards",
     "more": 0,
-    "sign": "2026-12-31T03:00:56Z",
+    "sign": "2026-12-31T03:28:02Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T03:00:56Z",
+    "since": "2026-12-31T03:27:26Z",
     "engine": "City engine",
     "tools": [
-     "City engine",
-     "Test script"
+     "City engine"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2229,21 +2224,18 @@
     "id": "CLAUDE-A1-W5",
     "account": "Claude 1",
     "who": "Claude 1, worker W5",
-    "state": "waits",
-    "job": "Special places get their own building: hospital, inn, farm, aquarium, fish markets, ferry terminal, garden hotel, lighthouse, water tower",
+    "state": "none",
+    "job": null,
     "more": 0,
     "sign": "2026-12-31T03:16:23Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "Building engine",
-    "tools": [
-     "Game code",
-     "Test script"
-    ],
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2251,19 +2243,17 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
     "state": "waits",
-    "job": "The railway and its six stations stand in 3D in every ward it runs through",
-    "more": 3,
+    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "more": 2,
     "sign": "2026-12-31T03:23:43Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
     "engine": "City engine",
-    "tools": [
-     "City engine"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3379,70 +3369,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T03:25:32Z",
-  "newest": "2026-12-31T03:23:43Z",
+  "at": "2026-12-31T03:28:39Z",
+  "newest": "2026-12-31T03:28:24Z",
   "rows": [
-   {
-    "at": "2026-12-31T00:11:13Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Scene engine of the stories",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T00:11:32Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "The three checks that are red in the joined game, each by its cause",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T00:12:44Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "4 new jobs are on the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T00:15:21Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T00:16:33Z",
-    "who": "Claude 1 · W7",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "The ground of shrines, temples and other big places is laid out and…",
-    "answers": []
-   },
    {
     "at": "2026-12-31T00:16:44Z",
     "who": "Claude 1 · W6",
@@ -3511,7 +3440,7 @@
       "who": "Head",
       "at": "2026-12-31T00:49:21Z",
       "read": null,
-      "sign": "2026-12-31T03:09:35Z"
+      "sign": "2026-12-31T03:28:24Z"
      }
     ]
    },
@@ -3748,7 +3677,7 @@
       "who": "Head",
       "at": "2026-12-31T01:38:27Z",
       "read": null,
-      "sign": "2026-12-31T03:09:35Z"
+      "sign": "2026-12-31T03:28:24Z"
      }
     ]
    },
@@ -3768,7 +3697,7 @@
       "who": "Head",
       "at": "2026-12-31T01:38:27Z",
       "read": null,
-      "sign": "2026-12-31T03:09:35Z"
+      "sign": "2026-12-31T03:28:24Z"
      }
     ]
    },
@@ -3860,7 +3789,7 @@
       "who": "Head",
       "at": "2026-12-31T01:49:08Z",
       "read": null,
-      "sign": "2026-12-31T03:09:35Z"
+      "sign": "2026-12-31T03:28:24Z"
      }
     ]
    },
@@ -3982,7 +3911,7 @@
       "who": "Head",
       "at": "2026-12-31T03:09:22Z",
       "read": null,
-      "sign": "2026-12-31T03:09:35Z"
+      "sign": "2026-12-31T03:28:24Z"
      }
     ]
    },
@@ -4054,7 +3983,7 @@
       "who": "Head",
       "at": "2026-12-31T03:09:22Z",
       "read": "2026-12-31T03:09:35Z",
-      "sign": "2026-12-31T03:09:35Z"
+      "sign": "2026-12-31T03:28:24Z"
      }
     ]
    },
@@ -4135,9 +4064,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T03:27:55Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T03:28:24Z"
      }
     ]
    },
@@ -4190,6 +4119,65 @@
     "all": false,
     "kind": "done",
     "text": "Finished, waits for a check",
+    "job": "The railway and its six stations stand in 3D in every ward it runs…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T03:27:16Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Chuo-Sky built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T03:27:26Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "The player starts on the nearest free place from which most front…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T03:27:55Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T03:28:19Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Special places get their own building",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T03:28:24Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
     "job": "The railway and its six stations stand in 3D in every ward it runs…",
     "answers": []
    }
