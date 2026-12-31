@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:38:43Z",
+ "updated": "2026-12-31T22:41:50Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T22:38:37Z",
+   "last_seen": "2026-12-31T22:41:45Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T22:36:37Z",
+   "last_seen": "2026-12-31T22:40:18Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T22:36:37Z"
+   "2026-12-31T22:40:18Z"
   ],
   [
    "Log",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T22:38:42Z"
+   "2026-12-31T22:41:50Z"
   ]
  ],
  "by": "AUTO",
- "mark": "86ef42e57972",
+ "mark": "5713aec8a4b6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1610,7 +1610,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T22:38:42Z",
+  "at": "2026-12-31T22:41:50Z",
   "rows": [
    {
     "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
@@ -1684,18 +1684,6 @@
     "until": null,
     "tools": [
      "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W14",
-    "state": "building",
-    "since": "2026-12-31T21:52:30Z",
-    "alive": "2026-12-31T21:54:13Z",
-    "delivered": "2026-12-31T11:23:37Z",
-    "until": null,
-    "tools": [
      "Test script"
     ]
    },
@@ -1825,6 +1813,18 @@
     "until": null,
     "tools": [
      "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W14",
+    "state": "silent",
+    "since": "2026-12-31T21:52:30Z",
+    "alive": "2026-12-31T21:54:13Z",
+    "delivered": "2026-12-31T11:23:37Z",
+    "until": null,
+    "tools": [
      "Test script"
     ]
    },
@@ -2207,7 +2207,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T22:38:42Z",
+  "at": "2026-12-31T22:41:50Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2235,7 +2235,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T22:23:05Z",
+    "sign": "2026-12-31T22:41:17Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3743,7 +3743,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T22:38:42Z",
+  "at": "2026-12-31T22:41:50Z",
   "newest": "2026-12-31T22:37:43Z",
   "rows": [
    {
@@ -3762,7 +3762,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T21:05:16Z",
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -3826,7 +3826,7 @@
       "who": "Head",
       "at": "2026-12-31T20:51:29Z",
       "read": "2026-12-31T21:05:25Z",
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -3973,7 +3973,7 @@
       "who": "Head",
       "at": "2026-12-31T21:22:46Z",
       "read": "2026-12-31T21:23:13Z",
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4039,7 +4039,7 @@
       "who": "Head",
       "at": "2026-12-31T21:22:46Z",
       "read": null,
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4059,7 +4059,7 @@
       "who": "Head",
       "at": "2026-12-31T21:36:35Z",
       "read": "2026-12-31T21:35:06Z",
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4086,7 +4086,7 @@
       "who": "Head",
       "at": "2026-12-31T21:36:35Z",
       "read": null,
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4133,7 +4133,7 @@
       "who": "Head",
       "at": "2026-12-31T21:37:41Z",
       "read": null,
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4153,7 +4153,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T21:37:50Z",
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4207,7 +4207,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4312,7 +4312,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T22:33:29Z",
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4333,7 +4333,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T21:44:53Z",
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4353,7 +4353,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4373,7 +4373,7 @@
       "who": "Head",
       "at": "2026-12-31T21:50:57Z",
       "read": "2026-12-31T21:50:08Z",
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4406,7 +4406,7 @@
       "who": "Head",
       "at": "2026-12-31T21:50:57Z",
       "read": null,
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4450,7 +4450,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": "2026-12-31T22:00:08Z",
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4483,7 +4483,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": null,
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4504,7 +4504,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": null,
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4590,7 +4590,7 @@
       "who": "Head",
       "at": "2026-12-31T22:09:22Z",
       "read": null,
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4610,7 +4610,7 @@
       "who": "Head",
       "at": "2026-12-31T22:09:22Z",
       "read": null,
-      "sign": "2026-12-31T22:23:05Z"
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    },
@@ -4752,7 +4752,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T22:41:17Z"
      }
     ]
    }
