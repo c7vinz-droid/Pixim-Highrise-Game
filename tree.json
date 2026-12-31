@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:05:13Z",
+ "updated": "2026-12-31T21:08:21Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T21:05:08Z",
+   "last_seen": "2026-12-31T21:08:15Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T21:05:12Z"
+   "2026-12-31T21:08:20Z"
   ]
  ],
  "by": "AUTO",
- "mark": "78fab4e414ae",
+ "mark": "e3a999974cee",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T21:05:12Z",
+  "at": "2026-12-31T21:08:20Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1613,7 +1613,7 @@
     "who": "Claude 1, worker SUP",
     "state": "checking",
     "since": "2026-12-31T19:45:06Z",
-    "alive": "2026-12-31T19:45:06Z",
+    "alive": "2026-12-31T21:05:40Z",
     "delivered": "2026-12-31T19:44:54Z",
     "until": null,
     "tools": [
@@ -2126,7 +2126,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T21:05:13Z",
+  "at": "2026-12-31T21:08:20Z",
   "to_check": 13,
   "accounts": [
    {
@@ -2154,7 +2154,7 @@
     "state": "working",
     "job": "Sent back: Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
     "more": 0,
-    "sign": "2026-12-31T20:59:51Z",
+    "sign": "2026-12-31T21:05:35Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2251,7 +2251,7 @@
     "state": "checking",
     "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
     "more": 0,
-    "sign": "2026-12-31T19:45:06Z",
+    "sign": "2026-12-31T21:05:40Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3658,7 +3658,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T21:05:13Z",
+  "at": "2026-12-31T21:08:21Z",
   "newest": "2026-12-31T20:59:51Z",
   "rows": [
    {
@@ -3690,7 +3690,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:45:06Z"
+      "sign": "2026-12-31T21:05:40Z"
      }
     ]
    },
@@ -3721,7 +3721,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T20:59:51Z"
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -3741,7 +3741,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T20:59:51Z"
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -3761,7 +3761,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:44:54Z",
       "read": null,
-      "sign": "2026-12-31T19:45:06Z"
+      "sign": "2026-12-31T21:05:40Z"
      }
     ]
    },
@@ -3781,7 +3781,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:40:18Z",
-      "sign": "2026-12-31T20:59:51Z"
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -3814,7 +3814,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:39:06Z",
-      "sign": "2026-12-31T20:59:51Z"
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -3874,7 +3874,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:22:36Z",
-      "sign": "2026-12-31T20:59:51Z"
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -3905,7 +3905,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:44:54Z",
       "read": null,
-      "sign": "2026-12-31T19:45:06Z"
+      "sign": "2026-12-31T21:05:40Z"
      }
     ]
    },
@@ -3949,7 +3949,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:44:54Z",
       "read": null,
-      "sign": "2026-12-31T19:45:06Z"
+      "sign": "2026-12-31T21:05:40Z"
      }
     ]
    },
@@ -4045,7 +4045,7 @@
       "who": "Head",
       "at": "2026-12-31T19:40:08Z",
       "read": "2026-12-31T19:38:56Z",
-      "sign": "2026-12-31T20:59:51Z"
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -4115,7 +4115,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": null,
-      "sign": "2026-12-31T20:59:51Z"
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -4148,7 +4148,7 @@
       "who": "Claude 1 · SUP",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T21:05:40Z"
      }
     ]
    },
@@ -4168,7 +4168,7 @@
       "who": "Claude 1 · SUP",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T21:05:40Z"
      }
     ]
    },
@@ -4201,7 +4201,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": "2026-12-31T20:02:42Z",
-      "sign": "2026-12-31T20:59:51Z"
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -4260,7 +4260,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": null,
-      "sign": "2026-12-31T20:59:51Z"
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -4280,7 +4280,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T20:14:55Z",
-      "sign": "2026-12-31T20:59:51Z"
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -4300,7 +4300,7 @@
       "who": "Claude 1 · SUP",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T21:05:40Z"
      }
     ]
    },
@@ -4320,7 +4320,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T20:59:51Z"
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -4340,7 +4340,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T20:59:51Z"
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -4360,7 +4360,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T20:20:01Z",
-      "sign": "2026-12-31T20:59:51Z"
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -4380,7 +4380,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T20:59:51Z"
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -4400,7 +4400,7 @@
       "who": "Claude 1 · SUP",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T21:05:40Z"
      }
     ]
    },
@@ -4419,8 +4419,8 @@
      {
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
-      "read": null,
-      "sign": "2026-12-31T20:59:51Z"
+      "read": "2026-12-31T21:05:16Z",
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -4464,7 +4464,7 @@
       "who": "Claude 1 · SUP",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T21:05:40Z"
      }
     ]
    },
@@ -4483,8 +4483,8 @@
      {
       "who": "Head",
       "at": "2026-12-31T20:51:29Z",
-      "read": null,
-      "sign": "2026-12-31T20:59:51Z"
+      "read": "2026-12-31T21:05:25Z",
+      "sign": "2026-12-31T21:05:35Z"
      }
     ]
    },
@@ -4504,7 +4504,7 @@
       "who": "Claude 1 · SUP",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T21:05:40Z"
      }
     ]
    },
@@ -4524,7 +4524,7 @@
       "who": "Claude 1 · SUP",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T21:05:40Z"
      }
     ]
    },
