@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:31:15Z",
+ "updated": "2026-12-31T10:34:24Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T10:31:09Z",
+   "last_seen": "2026-12-31T10:34:17Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T10:31:15Z"
+   "2026-12-31T10:34:24Z"
   ]
  ],
  "by": "AUTO",
- "mark": "dac1338a2e50",
+ "mark": "dfa964be05a8",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T10:31:15Z",
+  "at": "2026-12-31T10:34:24Z",
   "rows": [
    {
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
@@ -2086,7 +2086,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T10:31:15Z",
+  "at": "2026-12-31T10:34:24Z",
   "to_check": 21,
   "accounts": [
    {
@@ -2112,9 +2112,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 7 new jobs",
+    "job": "Gave out 2 new jobs",
     "more": 0,
-    "sign": "2026-12-31T10:30:30Z",
+    "sign": "2026-12-31T10:33:02Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3453,29 +3453,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T10:31:15Z",
-  "newest": "2026-12-31T10:30:30Z",
+  "at": "2026-12-31T10:34:24Z",
+  "newest": "2026-12-31T10:33:02Z",
   "rows": [
-   {
-    "at": "2026-12-31T02:48:45Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T03:55:16Z",
-      "read": "2026-12-31T03:09:35Z",
-      "sign": "2026-12-31T10:30:30Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T03:10:03Z",
     "who": "Claude 1 · W4",
@@ -3492,7 +3472,7 @@
       "who": "Head",
       "at": "2026-12-31T03:55:16Z",
       "read": "2026-12-31T04:45:12Z",
-      "sign": "2026-12-31T10:30:30Z"
+      "sign": "2026-12-31T10:33:02Z"
      }
     ]
    },
@@ -3692,7 +3672,7 @@
       "who": "Head",
       "at": "2026-12-31T07:51:07Z",
       "read": null,
-      "sign": "2026-12-31T10:30:30Z"
+      "sign": "2026-12-31T10:33:02Z"
      }
     ]
    },
@@ -4233,6 +4213,17 @@
     "all": true,
     "kind": "news",
     "text": "7 new jobs are on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T10:33:02Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "2 new jobs are on the board",
     "job": null,
     "answers": []
    }
