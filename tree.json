@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:56:03Z",
+ "updated": "2026-12-31T11:59:12Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T11:55:57Z",
+   "last_seen": "2026-12-31T11:59:06Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T11:56:03Z"
+   "2026-12-31T11:59:12Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f620f3224f5a",
+ "mark": "decbf2da2209",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,7 +1584,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T11:56:03Z",
+  "at": "2026-12-31T11:59:12Z",
   "rows": [
    {
     "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
@@ -1622,20 +1622,6 @@
     "until": null,
     "tools": [
      "People engine"
-    ]
-   },
-   {
-    "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
-    "who": "Claude 1, worker W2",
-    "state": "checking",
-    "since": "2026-12-31T11:05:17Z",
-    "alive": "2026-12-31T11:05:17Z",
-    "delivered": "2026-12-31T11:05:15Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Game code",
-     "Test script"
     ]
    },
    {
@@ -1753,18 +1739,6 @@
     "why": "not readable"
    },
    {
-    "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
-    "who": "Claude 1, worker W7",
-    "state": "checking",
-    "tools": [
-     "City engine",
-     "Game code",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Tenants seen coming and going, sizes, old saves",
     "who": "Claude 1, worker W1, Claude 1, worker W2, Claude 2, worker W10",
     "state": "check",
@@ -1857,6 +1831,14 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Sakura-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W11",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
@@ -2074,8 +2056,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T11:56:03Z",
-  "to_check": 19,
+  "at": "2026-12-31T11:59:12Z",
+  "to_check": 20,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2102,7 +2084,7 @@
     "state": "working",
     "job": "Gave out 10 new jobs",
     "more": 0,
-    "sign": "2026-12-31T11:54:56Z",
+    "sign": "2026-12-31T11:58:53Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2318,19 +2300,19 @@
     "id": "CLAUDE-A1-W2",
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
-    "state": "checking",
-    "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
-    "more": 0,
+    "state": "waits",
+    "job": "Tenants seen coming and going, sizes, old saves",
+    "more": 2,
     "sign": "2026-12-31T11:05:17Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T11:05:17Z",
-    "engine": "City engine",
+    "since": null,
+    "engine": null,
     "tools": [
-     "City engine",
-     "Game code",
-     "Test script"
+     "Landlord",
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3531,9 +3513,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T11:56:03Z",
+  "at": "2026-12-31T11:59:12Z",
   "newest": "2026-12-31T11:54:56Z",
   "rows": [
+   {
+    "at": "2026-12-31T08:09:03Z",
+    "who": "Claude 1 · W3",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
    {
     "at": "2026-12-31T08:12:28Z",
     "who": "Claude 1 · W2",
@@ -3745,19 +3740,6 @@
     "kind": "news",
     "text": "Check of WARD-RING",
     "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T10:22:35Z",
-    "who": "Gemini · art chat 1",
-    "ai": "Gemini",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "One drawing of each ward's landmark, 16, before anybody builds them",
     "answers": []
    },
    {
@@ -4118,7 +4100,7 @@
       "who": "Head",
       "at": "2026-12-31T11:26:14Z",
       "read": "2026-12-31T11:32:38Z",
-      "sign": "2026-12-31T11:54:56Z"
+      "sign": "2026-12-31T11:58:53Z"
      }
     ]
    },
