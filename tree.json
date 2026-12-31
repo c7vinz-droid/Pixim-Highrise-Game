@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:29:39Z",
+ "updated": "2026-12-31T14:31:15Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T14:29:33Z",
+   "last_seen": "2026-12-31T14:31:08Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -32,7 +32,7 @@
    "account": "Claude 1",
    "name": "Claude 1, builder 2",
    "state": "working",
-   "last_seen": "2026-12-31T11:08:27Z",
+   "last_seen": "2026-12-31T14:04:27Z",
    "job": "Joined into the game: parts of the behavior engine",
    "branch": "",
    "helpers": null,
@@ -193,6 +193,14 @@
   }
  ],
  "log": [
+  {
+   "time": "2026-12-27T22:35:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "The interior engine starts now on Claude 3, a new agent with four helpers"
+  },
   {
    "time": "2026-12-27T22:50:00Z",
    "from": "owner",
@@ -1500,7 +1508,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-31T14:00:19Z",
+ "counted": "2026-12-31T14:31:03Z",
  "ages": [
   [
    "Game parts",
@@ -1508,7 +1516,7 @@
   ],
   [
    "Builders",
-   "2026-12-31T11:08:27Z"
+   "2026-12-31T14:04:27Z"
   ],
   [
    "Gemini",
@@ -1520,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T14:29:39Z"
+   "2026-12-31T14:31:15Z"
   ]
  ],
  "by": "AUTO",
- "mark": "0d882c43e58d",
+ "mark": "d9a2366f81e0",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,21 +1584,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T14:29:39Z",
+  "at": "2026-12-31T14:31:15Z",
   "rows": [
-   {
-    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
-    "who": "Claude 1, worker CHK2",
-    "state": "checking",
-    "since": "2026-12-31T14:21:11Z",
-    "alive": "2026-12-31T14:21:11Z",
-    "delivered": "2026-12-31T14:21:02Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W13",
@@ -1602,6 +1597,20 @@
     "tools": [
      "Building engine",
      "Test script"
+    ]
+   },
+   {
+    "job": "Fair rent by quality, leaving, mood",
+    "who": "Claude 1, worker W2",
+    "state": "building",
+    "since": "2026-12-31T14:29:59Z",
+    "alive": "2026-12-31T14:30:07Z",
+    "delivered": "2026-12-31T14:29:56Z",
+    "until": null,
+    "tools": [
+     "Landlord",
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1634,7 +1643,7 @@
     "who": "Claude 1, worker W9",
     "state": "building",
     "since": "2026-12-31T14:20:51Z",
-    "alive": "2026-12-31T14:20:51Z",
+    "alive": "2026-12-31T14:29:49Z",
     "delivered": "2026-12-31T14:20:47Z",
     "until": null,
     "tools": [
@@ -1662,31 +1671,6 @@
     "since": "2026-12-31T14:23:54Z",
     "alive": "2026-12-31T14:23:54Z",
     "delivered": "2026-12-31T14:08:23Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
-    ]
-   },
-   {
-    "job": "Into the game: the table of mission movements, the three mended checks, no stops of the picture while walking (MIS-2, REDS-3, FREEZE-3). No change of the look",
-    "who": "Head",
-    "state": "building",
-    "since": "2026-12-31T14:03:22Z",
-    "alive": "2026-12-31T14:27:38Z",
-    "delivered": "2026-12-31T13:12:48Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "Asahi-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W2",
-    "state": "silent",
-    "since": "2026-12-31T13:30:09Z",
-    "alive": "2026-12-31T13:30:20Z",
-    "delivered": "2026-12-31T13:30:06Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1748,17 +1732,6 @@
   ],
   "built": [
    {
-    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
-    "who": "Claude 1, worker W9",
-    "state": "checking",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "who": "Claude 1, worker W13, Claude 1, worker W14, Claude 1, worker W6, Claude 1, worker W7",
     "state": "check",
@@ -1786,6 +1759,18 @@
     "tools": [
      "City engine",
      "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Asahi-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W2",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2083,8 +2068,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T14:29:39Z",
-  "to_check": 7,
+  "at": "2026-12-31T14:31:15Z",
+  "to_check": 8,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2109,19 +2094,17 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Into the game: the table of mission movements, the three mended checks, no stops of the picture while walking (MIS-2, REDS-3, FREEZE-3). No change of the look",
+    "job": "Cancelled: one job",
     "more": 0,
-    "sign": "2026-12-31T14:27:38Z",
+    "sign": "2026-12-31T14:30:51Z",
     "until": null,
     "helpers": [],
     "role": "head",
-    "since": "2026-12-31T14:03:22Z",
+    "since": null,
     "engine": null,
-    "tools": [
-     "Test script"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not counted",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2164,21 +2147,18 @@
     "id": "CLAUDE-A1-CHK2",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
-    "state": "checking",
-    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-31T14:21:11Z",
+    "sign": "2026-12-31T14:31:01Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T14:21:11Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2344,20 +2324,21 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "working",
-    "job": "Asahi-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "job": "Fair rent by quality, leaving, mood",
     "more": 0,
-    "sign": "2026-12-31T13:30:20Z",
+    "sign": "2026-12-31T14:30:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T13:30:09Z",
-    "engine": "City engine",
+    "since": "2026-12-31T14:29:59Z",
+    "engine": null,
     "tools": [
-     "City engine",
-     "Building engine"
+     "Landlord",
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2492,7 +2473,7 @@
     "state": "working",
     "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
     "more": 0,
-    "sign": "2026-12-31T14:20:51Z",
+    "sign": "2026-12-31T14:29:49Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3576,35 +3557,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T14:29:39Z",
-  "newest": "2026-12-31T14:27:38Z",
+  "at": "2026-12-31T14:31:15Z",
+  "newest": "2026-12-31T14:31:01Z",
   "rows": [
-   {
-    "at": "2026-12-31T11:47:07Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Every flat cut-out picture of the game looked at by script",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T11:47:59Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Drawing of the four taps that lease whole floors",
-    "answers": []
-   },
    {
     "at": "2026-12-31T11:48:17Z",
     "who": "Claude 1 · W7",
@@ -3697,7 +3652,7 @@
       "who": "Head",
       "at": "2026-12-31T12:36:28Z",
       "read": "2026-12-31T12:32:03Z",
-      "sign": "2026-12-31T14:27:38Z"
+      "sign": "2026-12-31T14:30:51Z"
      }
     ]
    },
@@ -3907,19 +3862,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-31T13:28:40Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "No car road ends at a footpath, steps, house or wall inside a ward,…",
-    "answers": []
-   },
-   {
     "at": "2026-12-31T13:30:03Z",
     "who": "Claude 1 · W2",
     "ai": "Claude 1",
@@ -3968,7 +3910,7 @@
       "who": "Head",
       "at": "2026-12-31T13:45:02Z",
       "read": "2026-12-31T14:03:18Z",
-      "sign": "2026-12-31T14:27:38Z"
+      "sign": "2026-12-31T14:30:51Z"
      }
     ]
    },
@@ -4162,7 +4104,7 @@
       "who": "Head",
       "at": "2026-12-31T13:55:19Z",
       "read": "2026-12-31T14:03:20Z",
-      "sign": "2026-12-31T14:27:38Z"
+      "sign": "2026-12-31T14:30:51Z"
      }
     ]
    },
@@ -4409,6 +4351,43 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-31T14:29:50Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Asahi-dai built whole in 3D with the building en handed in again",
+    "job": "Asahi-dai built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:30:26Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "3 new jobs are on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:31:01Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Parks like real Japanese city gardens",
+    "answers": []
    }
   ]
  }
