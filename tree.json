@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:58:10Z",
+ "updated": "2026-12-31T14:00:30Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T13:58:03Z",
+   "last_seen": "2026-12-31T14:00:24Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1492,7 +1492,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-31T13:28:28Z",
+ "counted": "2026-12-31T14:00:19Z",
  "ages": [
   [
    "Game parts",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T13:58:10Z"
+   "2026-12-31T14:00:30Z"
   ]
  ],
  "by": "AUTO",
- "mark": "af6016591f96",
+ "mark": "61dbef61dc0c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1568,8 +1568,18 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T13:58:10Z",
+  "at": "2026-12-31T14:00:30Z",
   "rows": [
+   {
+    "job": "Sakura-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker CHK2",
+    "state": "checking",
+    "since": "2026-12-31T13:59:07Z",
+    "alive": "2026-12-31T13:59:07Z",
+    "delivered": "2026-12-31T12:21:36Z",
+    "until": null,
+    "tools": null
+   },
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W13",
@@ -1677,6 +1687,14 @@
   ],
   "built": [
    {
+    "job": "Sakura-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W11",
+    "state": "checking",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
     "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "who": "Claude 1, worker W13, Claude 1, worker W14, Claude 1, worker W6, Claude 1, worker W7",
     "state": "check",
@@ -1695,24 +1713,6 @@
     ],
     "tokens": 2003917,
     "why": null
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W6",
-    "state": "check",
-    "tools": [
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Sakura-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W11",
-    "state": "check",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
    },
    {
     "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1794,6 +1794,14 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Bushes stand still at the foot",
+    "who": "Claude 3, lead",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
@@ -2011,8 +2019,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T13:58:10Z",
-  "to_check": 9,
+  "at": "2026-12-31T14:00:30Z",
+  "to_check": 7,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2090,18 +2098,18 @@
     "id": "CLAUDE-A1-CHK2",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "Sakura-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T13:30:55Z",
+    "sign": "2026-12-31T13:59:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
+    "since": "2026-12-31T13:59:07Z",
+    "engine": "City engine",
     "tools": null,
     "tokens": null,
-    "why": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3411,7 +3419,7 @@
     "state": "waits",
     "job": "Nagisa-Misaki built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 2,
-    "sign": "2026-12-31T13:46:04Z",
+    "sign": "2026-12-31T13:58:46Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3497,7 +3505,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T13:58:10Z",
+  "at": "2026-12-31T14:00:30Z",
   "newest": "2026-12-31T13:56:28Z",
   "rows": [
    {
