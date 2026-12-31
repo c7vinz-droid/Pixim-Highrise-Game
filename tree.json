@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:03:50Z",
+ "updated": "2026-12-31T03:06:57Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T03:03:45Z",
+   "last_seen": "2026-12-31T03:06:53Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-31T03:00:49Z",
+   "last_seen": "2026-12-31T03:05:36Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T22:30:08Z",
-   "from": "CLAUDE-C1",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 6,
-   "text": "Checked: parts of the city engine"
-  },
   {
    "time": "2026-12-27T22:35:00Z",
    "from": "owner",
@@ -1296,6 +1288,14 @@
    "kind": "done",
    "issue": 7,
    "text": "Built, waits for a check: parts of the city engine"
+  },
+  {
+   "time": "2026-12-31T03:05:36Z",
+   "from": "GOOGLE",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: parts of the city engine"
   }
  ],
  "phases": [
@@ -1512,19 +1512,19 @@
   ],
   [
    "Gemini",
-   "2026-12-31T03:00:49Z"
+   "2026-12-31T03:05:36Z"
   ],
   [
    "Log",
-   "2026-12-31T02:47:09Z"
+   "2026-12-31T03:05:36Z"
   ],
   [
    "Working now",
-   "2026-12-31T03:03:49Z"
+   "2026-12-31T03:06:57Z"
   ]
  ],
  "by": "AUTO",
- "mark": "c7c0d0cddf08",
+ "mark": "2f28cbd2bba6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T03:03:49Z",
+  "at": "2026-12-31T03:06:57Z",
   "rows": [
    {
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
@@ -1604,19 +1604,6 @@
     ]
    },
    {
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
-    "who": "Claude 1, worker W4",
-    "state": "building",
-    "since": "2026-12-31T02:47:32Z",
-    "alive": "2026-12-31T02:47:32Z",
-    "delivered": "2026-12-31T02:47:20Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "Highway exits keep their distance to the deck in all wards, railway and highway apart in Sakura-dai, middle ramp in Asahi-dai",
     "who": "Claude 1, worker W9",
     "state": "checking",
@@ -1625,19 +1612,6 @@
     "delivered": "2026-12-31T02:00:25Z",
     "until": null,
     "tools": null
-   },
-   {
-    "job": "Eight wards have a market block: all small lanes inside walking only, shops below, glass roof along the main lane, no layout change",
-    "who": "Claude 1, worker W10",
-    "state": "silent",
-    "since": "2026-12-31T01:43:08Z",
-    "alive": "2026-12-31T02:17:37Z",
-    "delivered": "2026-12-31T02:17:33Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
-    ]
    }
   ],
   "built": [
@@ -1667,6 +1641,17 @@
     "tools": [
      "Test script",
      "Landlord"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "who": "Claude 1, worker M, Claude 1, worker W4",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1759,14 +1744,6 @@
     ],
     "tokens": null,
     "why": "not readable"
-   },
-   {
-    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "An agent",
-    "state": "check",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
    }
   ]
  },
@@ -1984,8 +1961,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T03:03:50Z",
-  "to_check": 13,
+  "at": "2026-12-31T03:06:57Z",
+  "to_check": 14,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2027,17 +2004,17 @@
     "id": "CLAUDE-A1-M",
     "account": "Claude 1",
     "who": "Claude 1, worker M",
-    "state": "finished",
-    "job": "Mission engine, core 1: every step of the main story read as a piece by rule, a step without its thing is refused",
+    "state": "waits",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
     "more": 0,
     "sign": "2026-12-27T23:17:47Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "Mission engine",
+    "engine": "City engine",
     "tools": [
-     "Mission engine",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2069,21 +2046,18 @@
     "id": "CLAUDE-A1-W10",
     "account": "Claude 1",
     "who": "Claude 1, worker W10",
-    "state": "working",
-    "job": "Eight wards have a market block: all small lanes inside walking only, shops below, glass roof along the main lane, no layout change",
+    "state": "none",
+    "job": null,
     "more": 0,
     "sign": "2026-12-31T02:17:37Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T01:43:08Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Building engine"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not counted",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2152,14 +2126,14 @@
     "id": "CLAUDE-A1-W4",
     "account": "Claude 1",
     "who": "Claude 1, worker W4",
-    "state": "working",
+    "state": "waits",
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
-    "more": 0,
-    "sign": "2026-12-31T02:47:32Z",
+    "more": 1,
+    "sign": "2026-12-31T03:05:33Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T02:47:32Z",
+    "since": null,
     "engine": "City engine",
     "tools": [
      "City engine",
@@ -3316,22 +3290,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T03:03:50Z",
-  "newest": "2026-12-31T03:01:50Z",
+  "at": "2026-12-31T03:06:57Z",
+  "newest": "2026-12-31T03:05:33Z",
   "rows": [
-   {
-    "at": "2026-12-30T23:52:52Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
-    "answers": []
-   },
    {
     "at": "2026-12-30T23:55:18Z",
     "who": "Head",
@@ -4121,6 +4082,19 @@
     "kind": "news",
     "text": "One job crossing corner",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T03:05:33Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
     "answers": []
    }
   ]
