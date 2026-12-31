@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:50:31Z",
+ "updated": "2026-12-31T19:53:38Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T19:50:26Z",
+   "last_seen": "2026-12-31T19:53:33Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T19:30:26Z",
+   "last_seen": "2026-12-31T19:52:48Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T19:30:26Z"
+   "2026-12-31T19:52:48Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T19:50:31Z"
+   "2026-12-31T19:53:38Z"
   ]
  ],
  "by": "AUTO",
- "mark": "df114b0e4925",
+ "mark": "77474d27318f",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1588,7 +1588,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T19:50:31Z",
+  "at": "2026-12-31T19:53:38Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -2178,7 +2178,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T19:50:31Z",
+  "at": "2026-12-31T19:53:38Z",
   "to_check": 7,
   "accounts": [
    {
@@ -3716,7 +3716,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T19:50:31Z",
+  "at": "2026-12-31T19:53:38Z",
   "newest": "2026-12-31T19:47:41Z",
   "rows": [
    {
