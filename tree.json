@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:27:53Z",
+ "updated": "2026-12-31T20:31:03Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T20:27:48Z",
+   "last_seen": "2026-12-31T20:30:58Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T20:25:01Z",
+   "last_seen": "2026-12-31T20:30:03Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1492,7 +1492,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-31T19:59:47Z",
+ "counted": "2026-12-31T20:30:55Z",
  "ages": [
   [
    "Game parts",
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T20:25:01Z"
+   "2026-12-31T20:30:03Z"
   ],
   [
    "Log",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T20:27:53Z"
+   "2026-12-31T20:31:03Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6cd81325342e",
+ "mark": "6b33f16be6dc",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T20:27:53Z",
+  "at": "2026-12-31T20:31:03Z",
   "rows": [
    {
     "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
@@ -1627,7 +1627,7 @@
     "who": "Claude 1, worker W1",
     "state": "building",
     "since": "2026-12-31T17:50:30Z",
-    "alive": "2026-12-31T20:03:14Z",
+    "alive": "2026-12-31T20:30:30Z",
     "delivered": "2026-12-31T20:02:07Z",
     "until": null,
     "tools": [
@@ -2141,7 +2141,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T20:27:53Z",
+  "at": "2026-12-31T20:31:03Z",
   "to_check": 11,
   "accounts": [
    {
@@ -2310,7 +2310,7 @@
     "state": "working",
     "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
     "more": 0,
-    "sign": "2026-12-31T20:03:14Z",
+    "sign": "2026-12-31T20:30:30Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3677,31 +3677,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T20:27:53Z",
-  "newest": "2026-12-31T20:19:38Z",
+  "at": "2026-12-31T20:31:03Z",
+  "newest": "2026-12-31T20:30:30Z",
   "rows": [
-   {
-    "at": "2026-12-31T18:08:34Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · CHECK1",
-     "Claude 1 · CHK2",
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": "2026-12-31T19:10:49Z",
-      "read": null,
-      "sign": "2026-12-31T19:45:06Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T18:13:12Z",
     "who": "Head",
@@ -4635,6 +4613,26 @@
       "at": null,
       "read": "2026-12-31T20:20:01Z",
       "sign": "2026-12-31T20:23:00Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T20:30:30Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "T215 correction: the fill page IS settled",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
      }
     ]
    }
