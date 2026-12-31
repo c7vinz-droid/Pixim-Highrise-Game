@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:14:35Z",
+ "updated": "2026-12-31T21:17:42Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T21:14:30Z",
+   "last_seen": "2026-12-31T21:17:37Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T21:14:35Z"
+   "2026-12-31T21:17:42Z"
   ]
  ],
  "by": "AUTO",
- "mark": "490c6b6d6e36",
+ "mark": "ab5bf971373d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T21:14:35Z",
+  "at": "2026-12-31T21:17:42Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1609,6 +1609,16 @@
     ]
    },
    {
+    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker CHK2",
+    "state": "checking",
+    "since": "2026-12-31T21:15:46Z",
+    "alive": "2026-12-31T21:15:46Z",
+    "delivered": "2026-12-31T21:15:22Z",
+    "until": null,
+    "tools": null
+   },
+   {
     "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
     "who": "Claude 1, worker SUP",
     "state": "checking",
@@ -1622,15 +1632,15 @@
     ]
    },
    {
-    "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
-    "who": "Claude 1, worker W1",
+    "job": "A part of the game",
+    "who": "Claude 1, worker VICE1",
     "state": "building",
-    "since": "2026-12-31T17:50:30Z",
-    "alive": "2026-12-31T20:30:30Z",
-    "delivered": "2026-12-31T20:30:27Z",
+    "since": "2026-12-31T17:59:08Z",
+    "alive": "2026-12-31T21:15:05Z",
+    "delivered": "2026-12-31T19:02:05Z",
     "until": null,
     "tools": [
-     "City engine"
+     "Test script"
     ]
    },
    {
@@ -1735,18 +1745,6 @@
     ]
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker VICE1",
-    "state": "silent",
-    "since": "2026-12-31T17:59:08Z",
-    "alive": "2026-12-31T19:02:05Z",
-    "delivered": "2026-12-31T19:02:05Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
-   {
     "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
     "who": "Claude 1, worker W10",
     "state": "silent",
@@ -1798,6 +1796,14 @@
     "why": "not readable"
    },
    {
+    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Gemini, art chat 1",
+    "state": "checking",
+    "tools": null,
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
     "who": "Claude 1, worker W1",
     "state": "checking",
@@ -1821,14 +1827,6 @@
    },
    {
     "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "check",
-    "tools": null,
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "check",
     "tools": null,
@@ -1903,12 +1901,15 @@
     "why": "not readable"
    },
    {
-    "job": "Three tests are red in today's game: street_life (a moving vehicle over a person, 9 times), behavior_ward (1 of 175), memory_rest (script error while leaving)",
-    "who": "Claude 1, lead",
+    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
+    "who": "Claude 1, worker W11, Claude 1, worker W2",
     "state": "check",
-    "tools": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
     "tokens": null,
-    "why": "not counted"
+    "why": "not readable"
    }
   ]
  },
@@ -2126,8 +2127,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T21:14:35Z",
-  "to_check": 13,
+  "at": "2026-12-31T21:17:42Z",
+  "to_check": 12,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2209,18 +2210,18 @@
     "id": "CLAUDE-A1-CHK2",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T20:40:37Z",
+    "sign": "2026-12-31T21:15:46Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
+    "since": "2026-12-31T21:15:46Z",
+    "engine": "City engine",
     "tools": null,
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2272,7 +2273,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T19:02:05Z",
+    "sign": "2026-12-31T21:15:05Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2289,20 +2290,21 @@
     "id": "CLAUDE-A1-W1",
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
-    "state": "working",
+    "state": "waits",
     "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
-    "more": 0,
-    "sign": "2026-12-31T20:30:30Z",
+    "more": 4,
+    "sign": "2026-12-31T21:17:33Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T17:50:30Z",
+    "since": null,
     "engine": "City engine",
     "tools": [
-     "City engine"
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3658,53 +3660,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T21:14:35Z",
-  "newest": "2026-12-31T20:59:51Z",
+  "at": "2026-12-31T21:17:42Z",
+  "newest": "2026-12-31T21:17:33Z",
   "rows": [
-   {
-    "at": "2026-12-31T19:03:14Z",
-    "who": "Claude 1 · W11",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "One look for every screen",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T19:04:10Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "Stop the second test run. Your hour of tests counts, the board has the commit as tested and your claim is back",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": "2026-12-31T19:10:49Z",
-      "read": null,
-      "sign": "2026-12-31T21:05:40Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T19:08:07Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-31T19:10:18Z",
     "who": "Claude 1 · lead",
@@ -4613,6 +4571,52 @@
     "kind": "news",
     "text": "The 3 cut streets in Chuo-Sky are not from the crossing streets",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T21:15:05Z",
+    "who": "Claude 1 · VICE1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T21:15:22Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Three tests are red in today's game",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T21:17:33Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Nothing stands inside another thing, second half",
     "answers": []
    }
   ]
