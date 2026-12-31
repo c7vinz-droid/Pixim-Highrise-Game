@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:53:38Z",
+ "updated": "2026-12-31T19:56:46Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T19:53:33Z",
+   "last_seen": "2026-12-31T19:56:40Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T19:53:38Z"
+   "2026-12-31T19:56:45Z"
   ]
  ],
  "by": "AUTO",
- "mark": "77474d27318f",
+ "mark": "6629819797bb",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1588,20 +1588,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T19:53:38Z",
+  "at": "2026-12-31T19:56:45Z",
   "rows": [
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, lead",
-    "state": "building",
-    "since": "2026-12-31T17:46:43Z",
-    "alive": "2026-12-31T19:10:53Z",
-    "delivered": "2026-12-31T19:09:52Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
    {
     "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
     "who": "Claude 1, worker CHECK1",
@@ -1766,6 +1754,18 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, lead",
+    "state": "silent",
+    "since": "2026-12-31T17:46:43Z",
+    "alive": "2026-12-31T19:10:53Z",
+    "delivered": "2026-12-31T19:09:52Z",
+    "until": null,
+    "tools": [
+     "Test script"
     ]
    },
    {
@@ -2178,7 +2178,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T19:53:38Z",
+  "at": "2026-12-31T19:56:45Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2206,7 +2206,7 @@
     "state": "working",
     "job": "Sent back: Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
     "more": 0,
-    "sign": "2026-12-31T19:40:32Z",
+    "sign": "2026-12-31T19:54:27Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3716,49 +3716,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T19:53:38Z",
-  "newest": "2026-12-31T19:47:41Z",
+  "at": "2026-12-31T19:56:46Z",
+  "newest": "2026-12-31T19:54:27Z",
   "rows": [
-   {
-    "at": "2026-12-31T17:45:56Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · CHK2"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Ran before the split, yours now, one run each",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T17:58:30Z",
-      "read": null,
-      "sign": "2026-12-31T19:40:32Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T17:46:00Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T17:58:30Z",
-      "read": "2026-12-31T17:59:30Z",
-      "sign": "2026-12-31T19:40:32Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T17:47:44Z",
     "who": "Claude 1 · W1",
@@ -3775,7 +3735,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T18:58:08Z",
-      "sign": "2026-12-31T19:40:32Z"
+      "sign": "2026-12-31T19:54:27Z"
      }
     ]
    },
@@ -3795,7 +3755,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:32Z",
-      "sign": "2026-12-31T19:40:32Z"
+      "sign": "2026-12-31T19:54:27Z"
      }
     ]
    },
@@ -3828,7 +3788,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:35Z",
-      "sign": "2026-12-31T19:40:32Z"
+      "sign": "2026-12-31T19:54:27Z"
      }
     ]
    },
@@ -3894,7 +3854,7 @@
       "who": "Head",
       "at": "2026-12-31T18:13:12Z",
       "read": "2026-12-31T18:07:03Z",
-      "sign": "2026-12-31T19:40:32Z"
+      "sign": "2026-12-31T19:54:27Z"
      }
     ]
    },
@@ -3993,7 +3953,7 @@
       "who": "Head",
       "at": "2026-12-31T18:23:29Z",
       "read": "2026-12-31T18:23:49Z",
-      "sign": "2026-12-31T19:40:32Z"
+      "sign": "2026-12-31T19:54:27Z"
      }
     ]
    },
@@ -4079,7 +4039,7 @@
       "who": "Head",
       "at": "2026-12-31T18:56:47Z",
       "read": null,
-      "sign": "2026-12-31T19:40:32Z"
+      "sign": "2026-12-31T19:54:27Z"
      }
     ]
    },
@@ -4182,7 +4142,7 @@
       "who": "Head",
       "at": "2026-12-31T19:02:31Z",
       "read": "2026-12-31T19:02:39Z",
-      "sign": "2026-12-31T19:40:32Z"
+      "sign": "2026-12-31T19:54:27Z"
      }
     ]
    },
@@ -4259,7 +4219,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T19:40:32Z"
+      "sign": "2026-12-31T19:54:27Z"
      }
     ]
    },
@@ -4279,7 +4239,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T19:40:32Z"
+      "sign": "2026-12-31T19:54:27Z"
      }
     ]
    },
@@ -4319,7 +4279,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:40:18Z",
-      "sign": "2026-12-31T19:40:32Z"
+      "sign": "2026-12-31T19:54:27Z"
      }
     ]
    },
@@ -4352,7 +4312,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:39:06Z",
-      "sign": "2026-12-31T19:40:32Z"
+      "sign": "2026-12-31T19:54:27Z"
      }
     ]
    },
@@ -4412,7 +4372,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:22:36Z",
-      "sign": "2026-12-31T19:40:32Z"
+      "sign": "2026-12-31T19:54:27Z"
      }
     ]
    },
@@ -4583,7 +4543,7 @@
       "who": "Head",
       "at": "2026-12-31T19:40:08Z",
       "read": "2026-12-31T19:38:56Z",
-      "sign": "2026-12-31T19:40:32Z"
+      "sign": "2026-12-31T19:54:27Z"
      }
     ]
    },
@@ -4653,7 +4613,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T19:54:27Z"
      }
     ]
    },
@@ -4669,6 +4629,46 @@
     "text": "To Claude 1 · W3",
     "job": "Pace, rent one can see, statistics app",
     "answers": []
+   },
+   {
+    "at": "2026-12-31T19:54:24Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · SUP"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "RED TESTS: 'old' means red in the joined game, with the same lines, nothing else",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T19:54:27Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · lead"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "RED TESTS: 'old' means red in the joined game, with the same lines, nothing else",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
