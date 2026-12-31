@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:31:57Z",
+ "updated": "2026-12-31T09:35:06Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T09:31:51Z",
+   "last_seen": "2026-12-31T09:35:00Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T09:31:57Z"
+   "2026-12-31T09:35:06Z"
   ]
  ],
  "by": "AUTO",
- "mark": "89d01f03b5e6",
+ "mark": "ba35aed3f83e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T09:31:57Z",
+  "at": "2026-12-31T09:35:06Z",
   "rows": [
    {
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
@@ -1633,7 +1633,7 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T09:20:09Z",
-    "alive": "2026-12-31T09:29:50Z",
+    "alive": "2026-12-31T09:33:54Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1646,8 +1646,8 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T09:29:44Z",
-    "alive": "2026-12-31T09:29:50Z",
-    "delivered": null,
+    "alive": "2026-12-31T09:33:54Z",
+    "delivered": "2026-12-31T09:33:54Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1659,7 +1659,7 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T09:20:09Z",
-    "alive": "2026-12-31T09:29:50Z",
+    "alive": "2026-12-31T09:33:54Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1672,7 +1672,7 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T09:20:09Z",
-    "alive": "2026-12-31T09:29:50Z",
+    "alive": "2026-12-31T09:33:54Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1685,7 +1685,7 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T09:20:09Z",
-    "alive": "2026-12-31T09:29:50Z",
+    "alive": "2026-12-31T09:33:54Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1698,7 +1698,7 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T09:20:09Z",
-    "alive": "2026-12-31T09:29:50Z",
+    "alive": "2026-12-31T09:33:54Z",
     "delivered": "2026-12-31T09:29:50Z",
     "until": null,
     "tools": null
@@ -2110,7 +2110,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T09:31:57Z",
+  "at": "2026-12-31T09:35:06Z",
   "to_check": 22,
   "accounts": [
    {
@@ -2136,9 +2136,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 2 new jobs",
+    "job": "Gave out 4 new jobs",
     "more": 0,
-    "sign": "2026-12-31T09:15:50Z",
+    "sign": "2026-12-31T09:33:45Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3383,7 +3383,7 @@
     "state": "working",
     "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 5,
-    "sign": "2026-12-31T09:29:50Z",
+    "sign": "2026-12-31T09:33:54Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3472,8 +3472,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T09:31:57Z",
-  "newest": "2026-12-31T09:16:42Z",
+  "at": "2026-12-31T09:35:06Z",
+  "newest": "2026-12-31T09:33:45Z",
   "rows": [
    {
     "at": "2026-12-31T02:17:37Z",
@@ -3543,7 +3543,7 @@
       "who": "Head",
       "at": "2026-12-31T03:55:16Z",
       "read": "2026-12-31T06:05:36Z",
-      "sign": "2026-12-31T09:15:50Z"
+      "sign": "2026-12-31T09:33:45Z"
      }
     ]
    },
@@ -3576,7 +3576,7 @@
       "who": "Head",
       "at": "2026-12-31T03:55:16Z",
       "read": "2026-12-31T03:09:35Z",
-      "sign": "2026-12-31T09:15:50Z"
+      "sign": "2026-12-31T09:33:45Z"
      }
     ]
    },
@@ -3622,7 +3622,7 @@
       "who": "Head",
       "at": "2026-12-31T03:55:16Z",
       "read": "2026-12-31T04:45:12Z",
-      "sign": "2026-12-31T09:15:50Z"
+      "sign": "2026-12-31T09:33:45Z"
      }
     ]
    },
@@ -3752,19 +3752,6 @@
     "kind": "news",
     "text": "One job study",
     "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T05:10:46Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "The player starts on the nearest free place from which most front…",
     "answers": []
    },
    {
@@ -3907,7 +3894,7 @@
       "who": "Head",
       "at": "2026-12-31T07:03:39Z",
       "read": null,
-      "sign": "2026-12-31T09:15:50Z"
+      "sign": "2026-12-31T09:33:45Z"
      }
     ]
    },
@@ -4263,6 +4250,17 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Tsukimi-cho built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T09:33:45Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "4 new jobs are on the board",
+    "job": null,
     "answers": []
    }
   ]
