@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:30:38Z",
+ "updated": "2026-12-31T12:33:48Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T12:30:31Z",
+   "last_seen": "2026-12-31T12:33:41Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T12:30:38Z"
+   "2026-12-31T12:33:48Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a57be69b4600",
+ "mark": "e14d6b518889",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,14 +1576,27 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T12:30:38Z",
+  "at": "2026-12-31T12:33:48Z",
   "rows": [
+   {
+    "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker CHECK1",
+    "state": "checking",
+    "since": "2026-12-31T12:30:53Z",
+    "alive": "2026-12-31T12:30:53Z",
+    "delivered": "2026-12-31T12:30:50Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
    {
     "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, taken means moved or refused; the count over all 16 built wards reads zero",
     "who": "Claude 1, worker W5",
     "state": "building",
     "since": "2026-12-31T08:25:47Z",
-    "alive": "2026-12-31T11:54:00Z",
+    "alive": "2026-12-31T12:33:02Z",
     "delivered": "2026-12-31T11:53:56Z",
     "until": null,
     "tools": [
@@ -1659,6 +1672,17 @@
   ],
   "built": [
    {
+    "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W9",
+    "state": "checking",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "Tenants seen coming and going, sizes, old saves",
     "who": "Claude 1, worker W1, Claude 1, worker W2, Claude 2, worker W10",
     "state": "check",
@@ -1725,25 +1749,6 @@
     "why": "not readable"
    },
    {
-    "job": "Kiri-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W8",
-    "state": "check",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W9",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Sakura-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Claude 1, worker W11",
     "state": "check",
@@ -1772,6 +1777,18 @@
     "who": "Gemini, art chat 1",
     "state": "check",
     "tools": null,
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
+    "who": "Claude 1, worker W7",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Game code",
+     "Test script"
+    ],
     "tokens": null,
     "why": "not readable"
    }
@@ -1991,8 +2008,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T12:30:38Z",
-  "to_check": 20,
+  "at": "2026-12-31T12:33:48Z",
+  "to_check": 18,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2017,9 +2034,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 1 new job",
+    "job": "Gave out 2 new jobs",
     "more": 0,
-    "sign": "2026-12-31T12:15:44Z",
+    "sign": "2026-12-31T12:32:38Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2052,18 +2069,21 @@
     "id": "CLAUDE-A1-CHECK1",
     "account": "Claude 1",
     "who": "Claude 1, worker CHECK1",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T12:29:56Z",
+    "sign": "2026-12-31T12:30:53Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-31T12:30:53Z",
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2294,7 +2314,7 @@
     "state": "working",
     "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, taken means moved or refused; the count over all 16 built wards reads zero",
     "more": 0,
-    "sign": "2026-12-31T11:54:00Z",
+    "sign": "2026-12-31T12:33:02Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3459,22 +3479,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T12:30:38Z",
-  "newest": "2026-12-31T12:29:56Z",
+  "at": "2026-12-31T12:33:48Z",
+  "newest": "2026-12-31T12:32:38Z",
   "rows": [
-   {
-    "at": "2026-12-31T08:08:39Z",
-    "who": "Claude 1 · W8",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Ready FOR CHECK",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-31T08:08:40Z",
     "who": "Claude 1 · W8",
@@ -3801,19 +3808,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-31T11:03:37Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Drawing of the four taps that lease whole floors",
-    "answers": []
-   },
-   {
     "at": "2026-12-31T11:04:41Z",
     "who": "Claude 1 · W2",
     "ai": "Claude 1",
@@ -3931,7 +3925,7 @@
       "who": "Head",
       "at": "2026-12-31T11:26:14Z",
       "read": "2026-12-31T11:32:38Z",
-      "sign": "2026-12-31T12:15:44Z"
+      "sign": "2026-12-31T12:32:38Z"
      }
     ]
    },
@@ -4221,9 +4215,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
-      "read": null,
-      "sign": null
+      "at": "2026-12-31T12:31:47Z",
+      "read": "2026-12-31T12:32:03Z",
+      "sign": "2026-12-31T12:32:38Z"
      }
     ]
    },
@@ -4238,6 +4232,30 @@
     "kind": "back",
     "text": "Checked, sent back for fixes",
     "job": "Scene engine of the stories",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:30:50Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Kiri-ga-oka built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:32:38Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "2 new jobs are on the board",
+    "job": null,
     "answers": []
    }
   ]
