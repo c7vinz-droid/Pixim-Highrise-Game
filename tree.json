@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:45:11Z",
+ "updated": "2026-12-31T23:51:20Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T23:45:04Z",
+   "last_seen": "2026-12-31T23:51:14Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T23:45:11Z"
+   "2026-12-31T23:51:20Z"
   ]
  ],
  "by": "AUTO",
- "mark": "fbaaacd2fa6e",
+ "mark": "a83b8b893349",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,7 +1626,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T23:45:11Z",
+  "at": "2026-12-31T23:51:20Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1652,6 +1652,18 @@
     "tools": [
      "Game code",
      "Test script"
+    ]
+   },
+   {
+    "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
+    "who": "Claude 1, worker W11",
+    "state": "building",
+    "since": "2026-12-31T19:04:08Z",
+    "alive": "2026-12-31T23:50:12Z",
+    "delivered": "2026-12-31T19:16:07Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    },
    {
@@ -1784,32 +1796,6 @@
     ]
    },
    {
-    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "building",
-    "since": "2026-12-31T23:45:05Z",
-    "alive": "2026-12-31T23:45:05Z",
-    "delivered": "2026-12-31T20:37:45Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
-    ]
-   },
-   {
-    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "building",
-    "since": "2026-12-31T23:45:05Z",
-    "alive": "2026-12-31T23:45:05Z",
-    "delivered": "2026-12-31T20:37:45Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
-    ]
-   },
-   {
     "job": "A part of the game",
     "who": "Claude 1, worker VICE1",
     "state": "silent",
@@ -1828,18 +1814,6 @@
     "since": "2026-12-31T22:08:09Z",
     "alive": "2026-12-31T22:25:02Z",
     "delivered": "2026-12-31T21:43:15Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
-   {
-    "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
-    "who": "Claude 1, worker W11",
-    "state": "silent",
-    "since": "2026-12-31T19:04:08Z",
-    "alive": "2026-12-31T21:43:50Z",
-    "delivered": "2026-12-31T19:16:07Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1918,6 +1892,22 @@
      "Game code",
      "Test script"
     ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Gemini, art chat 1",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Gemini, art chat 1",
+    "state": "check",
+    "tools": null,
     "tokens": null,
     "why": "not readable"
    },
@@ -2011,27 +2001,6 @@
     "state": "passed",
     "tools": [
      "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "City engine: a ward is loaded from a list of things",
-    "who": "Claude 3, worker C",
-    "state": "passed",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "One list of faults for the whole game, green yellow red",
-    "who": "Claude 3, worker W3",
-    "state": "passed",
-    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -2253,8 +2222,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T23:45:11Z",
-  "to_check": 0,
+  "at": "2026-12-31T23:51:20Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2281,7 +2250,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T23:44:34Z",
+    "sign": "2026-12-31T23:50:11Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2456,7 +2425,7 @@
     "state": "working",
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
     "more": 0,
-    "sign": "2026-12-31T21:43:50Z",
+    "sign": "2026-12-31T23:50:12Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3697,19 +3666,16 @@
     "id": "GOOGLE",
     "account": "Gemini",
     "who": "Gemini, art chat 1",
-    "state": "working",
+    "state": "waits",
     "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 1,
-    "sign": "2026-12-31T23:45:05Z",
+    "sign": "2026-12-31T23:48:31Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T23:45:05Z",
+    "since": null,
     "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Building engine"
-    ],
+    "tools": null,
     "tokens": null,
     "why": "not readable",
     "runs": "model and effort not reported"
@@ -3789,103 +3755,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T23:45:11Z",
-  "newest": "2026-12-31T23:42:09Z",
+  "at": "2026-12-31T23:51:20Z",
+  "newest": "2026-12-31T23:50:12Z",
   "rows": [
-   {
-    "at": "2026-12-31T21:36:37Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · W3"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T21:37:41Z",
-      "read": null,
-      "sign": "2026-12-31T23:44:34Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T21:37:03Z",
-    "who": "Claude 1 · VICE1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Director says coin shops next, split from the phone apps",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T21:46:38Z",
-      "read": "2026-12-31T21:37:50Z",
-      "sign": "2026-12-31T23:44:34Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T21:37:45Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": "2026-12-31T22:22:18Z",
-      "read": "2026-12-31T22:24:24Z",
-      "sign": "2026-12-31T23:35:45Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T21:38:57Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 3 · W11",
-     "Claude 3 · W12",
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · W11",
-      "at": null,
-      "read": null,
-      "sign": null
-     },
-     {
-      "who": "Claude 3 · W12",
-      "at": null,
-      "read": null,
-      "sign": null
-     },
-     {
-      "who": "Head",
-      "at": "2026-12-31T21:46:38Z",
-      "read": null,
-      "sign": "2026-12-31T23:44:34Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T21:38:58Z",
     "who": "Head",
@@ -3987,7 +3859,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T22:33:29Z",
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4008,7 +3880,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T21:44:53Z",
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4028,7 +3900,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4048,7 +3920,7 @@
       "who": "Head",
       "at": "2026-12-31T21:50:57Z",
       "read": "2026-12-31T21:50:08Z",
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4081,7 +3953,7 @@
       "who": "Head",
       "at": "2026-12-31T21:50:57Z",
       "read": null,
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4125,7 +3997,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": "2026-12-31T22:00:08Z",
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4158,7 +4030,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": null,
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4179,7 +4051,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": null,
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4265,7 +4137,7 @@
       "who": "Head",
       "at": "2026-12-31T22:09:22Z",
       "read": null,
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4285,7 +4157,7 @@
       "who": "Head",
       "at": "2026-12-31T22:09:22Z",
       "read": null,
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4427,7 +4299,7 @@
       "who": "Head",
       "at": "2026-12-31T22:51:30Z",
       "read": null,
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4480,7 +4352,7 @@
       "who": "Head",
       "at": "2026-12-31T22:59:55Z",
       "read": "2026-12-31T22:55:48Z",
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4531,7 +4403,7 @@
       "who": "Head",
       "at": "2026-12-31T23:36:07Z",
       "read": null,
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4608,7 +4480,7 @@
       "who": "Head",
       "at": "2026-12-31T23:36:07Z",
       "read": null,
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4683,7 +4555,7 @@
       "who": "Head",
       "at": "2026-12-31T23:36:07Z",
       "read": "2026-12-31T23:29:41Z",
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4760,7 +4632,7 @@
       "who": "Head",
       "at": "2026-12-31T23:42:36Z",
       "read": null,
-      "sign": "2026-12-31T23:44:34Z"
+      "sign": "2026-12-31T23:50:11Z"
      }
     ]
    },
@@ -4798,6 +4670,70 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-31T23:48:31Z",
+    "who": "Gemini · art chat 1",
+    "ai": "Gemini",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Momiji-ga-oka built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T23:48:31Z",
+    "who": "Gemini · art chat 1",
+    "ai": "Gemini",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Akane-machi built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T23:50:11Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · W3",
+     "Claude 1 · W5",
+     "Claude 1 · W9",
+     "Claude 1 · W10",
+     "Claude 1 · W14",
+     "Claude 1 · lead"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "Please push what you have now, unfinished is fine",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T23:50:12Z",
+    "who": "Claude 1 · W11",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "UI-STD ready FOR CHECK",
+    "job": null,
+    "answers": []
    }
   ]
  }
