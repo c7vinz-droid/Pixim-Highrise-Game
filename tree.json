@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:59:12Z",
+ "updated": "2026-12-31T12:02:21Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T11:59:06Z",
+   "last_seen": "2026-12-31T12:02:15Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T11:59:12Z"
+   "2026-12-31T12:02:21Z"
   ]
  ],
  "by": "AUTO",
- "mark": "decbf2da2209",
+ "mark": "d474ce25d707",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,7 +1584,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T11:59:12Z",
+  "at": "2026-12-31T12:02:21Z",
   "rows": [
    {
     "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
@@ -2056,8 +2056,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T11:59:12Z",
-  "to_check": 20,
+  "at": "2026-12-31T12:02:21Z",
+  "to_check": 19,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2082,9 +2082,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 10 new jobs",
+    "job": "Checked and passed: Drawing of the four taps that lease whole floors: mark the space, place escalator and door, checklist green or red, offers; for store, office and hotel; no game code",
     "more": 0,
-    "sign": "2026-12-31T11:58:53Z",
+    "sign": "2026-12-31T12:01:41Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3513,8 +3513,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T11:59:12Z",
-  "newest": "2026-12-31T11:54:56Z",
+  "at": "2026-12-31T12:02:21Z",
+  "newest": "2026-12-31T11:59:54Z",
   "rows": [
    {
     "at": "2026-12-31T08:09:03Z",
@@ -3739,17 +3739,6 @@
     "all": false,
     "kind": "news",
     "text": "Check of WARD-RING",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T10:23:12Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "2 new jobs are on the board",
     "job": null,
     "answers": []
    },
@@ -4100,7 +4089,7 @@
       "who": "Head",
       "at": "2026-12-31T11:26:14Z",
       "read": "2026-12-31T11:32:38Z",
-      "sign": "2026-12-31T11:58:53Z"
+      "sign": "2026-12-31T12:01:41Z"
      }
     ]
    },
@@ -4287,6 +4276,17 @@
     "kind": "news",
     "text": "10 new jobs are on the board",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:59:54Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Drawing of the four taps that lease whole floors",
     "answers": []
    }
   ]
