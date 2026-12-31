@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:53:25Z",
+ "updated": "2026-12-31T00:56:30Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T00:53:22Z",
+   "last_seen": "2026-12-31T00:56:28Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-31T00:38:39Z",
+   "last_seen": "2026-12-31T00:55:27Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T22:13:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "The status page may watch the job board by itself"
-  },
   {
    "time": "2026-12-27T22:14:00Z",
    "from": "owner",
@@ -1296,6 +1288,14 @@
    "kind": "done",
    "issue": 7,
    "text": "Built, waits for a check: parts of the city engine"
+  },
+  {
+   "time": "2026-12-31T00:56:27Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-2",
+   "kind": "back",
+   "issue": 6,
+   "text": "Silent for more than an hour: Gemini, Art 2: 3D workshop"
   }
  ],
  "phases": [
@@ -1512,19 +1512,19 @@
   ],
   [
    "Gemini",
-   "2026-12-31T00:50:22Z"
+   "2026-12-31T00:55:27Z"
   ],
   [
    "Log",
-   "2026-12-30T23:52:54Z"
+   "2026-12-31T00:56:27Z"
   ],
   [
    "Working now",
-   "2026-12-31T00:53:25Z"
+   "2026-12-31T00:56:30Z"
   ]
  ],
  "by": "AUTO",
- "mark": "04d63a9fd2be",
+ "mark": "f7bf685fe268",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T00:53:25Z",
+  "at": "2026-12-31T00:56:30Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1587,19 +1587,6 @@
     "delivered": "2026-12-31T00:39:12Z",
     "until": null,
     "tools": null
-   },
-   {
-    "job": "Takamine-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W10",
-    "state": "building",
-    "since": "2026-12-31T00:40:32Z",
-    "alive": "2026-12-31T00:40:32Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
-    ]
    },
    {
     "job": "The three checks that are red in the joined game, each by its cause: the stove counts as the tenant's while nobody lives there, a vehicle over a person in the street, the way home in two story scenes ends at another time",
@@ -1639,44 +1626,9 @@
      "City engine",
      "Building engine"
     ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W9",
-    "state": "checking",
-    "since": "2026-12-30T23:31:20Z",
-    "alive": "2026-12-30T23:31:37Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "Game code"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W2",
-    "state": "silent",
-    "since": "2026-12-30T23:58:54Z",
-    "alive": "2026-12-30T23:58:54Z",
-    "delivered": "2026-12-30T22:52:09Z",
-    "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ]
    }
   ],
   "built": [
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W6",
-    "state": "checking",
-    "tools": [
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
    {
     "job": "A part of the game",
     "who": "Head",
@@ -1758,6 +1710,17 @@
      "City engine",
      "Blender",
      "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Takamine-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W10",
+    "state": "check",
+    "tools": [
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2009,8 +1972,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T00:53:25Z",
-  "to_check": 7,
+  "at": "2026-12-31T00:56:30Z",
+  "to_check": 8,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2091,21 +2054,21 @@
     "id": "CLAUDE-A1-W10",
     "account": "Claude 1",
     "who": "Claude 1, worker W10",
-    "state": "working",
+    "state": "waits",
     "job": "Takamine-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T00:40:32Z",
+    "sign": "2026-12-31T00:54:27Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T00:40:32Z",
+    "since": null,
     "engine": "City engine",
     "tools": [
      "City engine",
-     "Building engine"
+     "Test script"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2130,17 +2093,17 @@
     "id": "CLAUDE-A1-W2",
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
-    "state": "working",
-    "job": "A part of the game",
-    "more": 0,
+    "state": "waits",
+    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
+    "more": 1,
     "sign": "2026-12-30T23:58:54Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T23:58:54Z",
-    "engine": null,
+    "since": null,
+    "engine": "City engine",
     "tools": [
-     "Game code",
+     "Blender",
      "Test script"
     ],
     "tokens": null,
@@ -2253,20 +2216,18 @@
     "id": "CLAUDE-A1-W9",
     "account": "Claude 1",
     "who": "Claude 1, worker W9",
-    "state": "checking",
-    "job": "A part of the game",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-30T23:31:37Z",
+    "sign": "2026-12-31T00:55:27Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-30T23:31:20Z",
+    "since": null,
     "engine": null,
-    "tools": [
-     "Game code"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3341,29 +3302,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T00:53:25Z",
-  "newest": "2026-12-31T00:49:21Z",
+  "at": "2026-12-31T00:56:30Z",
+  "newest": "2026-12-31T00:55:27Z",
   "rows": [
-   {
-    "at": "2026-12-30T10:39:24Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "New play screen refused to me: part SCREEN is not among the 15 in work",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-30T23:55:18Z",
-      "read": "2026-12-30T10:49:42Z",
-      "sign": "2026-12-31T00:49:21Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-30T10:51:45Z",
     "who": "Claude 1 · W1",
@@ -3471,19 +3412,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-30T17:10:39Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Painted room zones usable by the player",
-    "answers": []
-   },
-   {
     "at": "2026-12-30T17:16:41Z",
     "who": "Claude 1 · W1",
     "ai": "Claude 1",
@@ -3494,19 +3422,6 @@
     "kind": "news",
     "text": "Writes about this job",
     "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-30T17:20:06Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "The 33 finished portraits of story people go into the game, and a…",
     "answers": []
    },
    {
@@ -4184,6 +4099,45 @@
     "kind": "news",
     "text": "3 new jobs are on the board",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T00:54:26Z",
+    "who": "Claude 1 · W10",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Ready FOR CHECK",
+    "job": "Takamine-dai built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T00:54:27Z",
+    "who": "Claude 1 · W10",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Ready FOR CHECK",
+    "job": "Takamine-dai built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T00:55:27Z",
+    "who": "Claude 1 · W9",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Midori-no-sato built whole in 3D with the buildi plan",
+    "job": "Midori-no-sato built whole in 3D with the building engine",
     "answers": []
    }
   ]
