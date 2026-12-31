@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:46:18Z",
+ "updated": "2026-12-31T12:49:27Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T12:46:12Z",
+   "last_seen": "2026-12-31T12:49:21Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T12:46:18Z"
+   "2026-12-31T12:49:27Z"
   ]
  ],
  "by": "AUTO",
- "mark": "5fbc2c2ca114",
+ "mark": "bfc55d520351",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T12:46:18Z",
+  "at": "2026-12-31T12:49:27Z",
   "rows": [
    {
     "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1685,19 +1685,6 @@
     ]
    },
    {
-    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16",
-    "who": "Claude 1, worker W6",
-    "state": "building",
-    "since": "2026-12-31T12:02:50Z",
-    "alive": "2026-12-31T12:02:50Z",
-    "delivered": "2026-12-31T12:02:47Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
-    ]
-   },
-   {
     "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Claude 1, worker W7",
     "state": "building",
@@ -1759,6 +1746,19 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16",
+    "who": "Claude 1, worker W6",
+    "state": "silent",
+    "since": "2026-12-31T12:02:50Z",
+    "alive": "2026-12-31T12:02:50Z",
+    "delivered": "2026-12-31T12:02:47Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
     ]
    }
   ],
@@ -2102,7 +2102,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T12:46:18Z",
+  "at": "2026-12-31T12:49:27Z",
   "to_check": 16,
   "accounts": [
    {
@@ -2128,9 +2128,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 2 new jobs",
+    "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T12:36:28Z",
+    "sign": "2026-12-31T12:47:36Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3596,35 +3596,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T12:46:18Z",
-  "newest": "2026-12-31T12:45:49Z",
+  "at": "2026-12-31T12:49:27Z",
+  "newest": "2026-12-31T12:47:36Z",
   "rows": [
-   {
-    "at": "2026-12-31T08:53:54Z",
-    "who": "Claude 1 · W8",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Ready FOR CHECK",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T09:10:52Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-31T09:16:41Z",
     "who": "Claude 1 · W7",
@@ -3929,7 +3903,7 @@
       "who": "Head",
       "at": "2026-12-31T11:26:14Z",
       "read": "2026-12-31T11:32:38Z",
-      "sign": "2026-12-31T12:36:28Z"
+      "sign": "2026-12-31T12:47:36Z"
      }
     ]
    },
@@ -4221,7 +4195,7 @@
       "who": "Head",
       "at": "2026-12-31T12:31:47Z",
       "read": "2026-12-31T12:32:03Z",
-      "sign": "2026-12-31T12:36:28Z"
+      "sign": "2026-12-31T12:47:36Z"
      }
     ]
    },
@@ -4378,6 +4352,37 @@
     "text": "Checked and passed",
     "job": "Trains run through every ward with a railway, stop at the stations,…",
     "answers": []
+   },
+   {
+    "at": "2026-12-31T12:47:34Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:47:36Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · SUP"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "WAKE THEM, work lies there: Claude 1 · W14",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
