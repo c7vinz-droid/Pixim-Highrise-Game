@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:27:31Z",
+ "updated": "2026-12-31T17:30:38Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T17:27:27Z",
+   "last_seen": "2026-12-31T17:30:34Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T17:27:31Z"
+   "2026-12-31T17:30:38Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d5bcd6c1facc",
+ "mark": "c07a85237a79",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T17:27:31Z",
+  "at": "2026-12-31T17:30:38Z",
   "rows": [
    {
     "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1603,12 +1603,25 @@
     "tools": null
    },
    {
+    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
+    "who": "Claude 1, worker SUP",
+    "state": "checking",
+    "since": "2026-12-31T17:29:54Z",
+    "alive": "2026-12-31T17:29:54Z",
+    "delivered": "2026-12-31T10:55:43Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
     "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
     "who": "Claude 1, worker W1",
     "state": "building",
     "since": "2026-12-31T16:05:10Z",
-    "alive": "2026-12-31T17:06:54Z",
-    "delivered": "2026-12-31T17:06:50Z",
+    "alive": "2026-12-31T17:29:13Z",
+    "delivered": "2026-12-31T17:28:54Z",
     "until": null,
     "tools": [
      "Test script"
@@ -1627,16 +1640,17 @@
     ]
    },
    {
-    "job": "A part of the game",
+    "job": "Tenants seen coming and going, sizes, old saves. Its money test is red: economy_check, 16 of 15,900 lines, from day 317 on; the game without it is green. Find the one reason, the test stays as it is",
     "who": "Claude 1, worker W2",
     "state": "building",
-    "since": "2026-12-31T17:14:11Z",
-    "alive": "2026-12-31T17:27:23Z",
-    "delivered": "2026-12-31T17:27:05Z",
+    "since": "2026-12-31T17:27:32Z",
+    "alive": "2026-12-31T17:27:32Z",
+    "delivered": "2026-12-31T17:13:28Z",
     "until": null,
     "tools": [
-     "Building engine",
-     "Test script"
+     "Landlord",
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1659,19 +1673,6 @@
     "since": "2026-12-31T17:22:54Z",
     "alive": "2026-12-31T17:24:34Z",
     "delivered": "2026-12-31T16:57:56Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
-    "who": "Claude 1, worker W9",
-    "state": "building",
-    "since": "2026-12-31T16:16:40Z",
-    "alive": "2026-12-31T17:23:55Z",
-    "delivered": "2026-12-31T16:47:46Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1702,18 +1703,6 @@
     "tools": [
      "City engine",
      "Building engine"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Head",
-    "state": "building",
-    "since": "2026-12-31T17:25:59Z",
-    "alive": "2026-12-31T17:26:57Z",
-    "delivered": "2026-12-31T16:13:21Z",
-    "until": null,
-    "tools": [
-     "Test script"
     ]
    },
    {
@@ -1801,6 +1790,17 @@
     "why": "not counted"
    },
    {
+    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
+    "who": "Claude 1, worker W2",
+    "state": "checking",
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
     "who": "Claude 1, worker W6",
     "state": "check",
@@ -1809,17 +1809,6 @@
      "Build mode",
      "Game code",
      "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
-    "who": "Claude 1, worker W2",
-    "state": "check",
-    "tools": [
-     "Test script",
-     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1912,16 +1901,16 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2026-12-31T16:29:35Z",
+   "read": "2026-12-31T17:29:29Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 27,
+    "used": 30,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 37,
+    "used": 56,
     "full": "2026-12-31T19:40:00Z"
    }
   },
@@ -2123,8 +2112,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T17:27:31Z",
-  "to_check": 2,
+  "at": "2026-12-31T17:30:38Z",
+  "to_check": 1,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2149,19 +2138,17 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "A part of the game",
+    "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T17:26:57Z",
+    "sign": "2026-12-31T17:29:49Z",
     "until": null,
     "helpers": [],
     "role": "head",
-    "since": "2026-12-31T17:25:59Z",
+    "since": null,
     "engine": null,
-    "tools": [
-     "Test script"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not counted",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2189,7 +2176,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T17:13:11Z",
+    "sign": "2026-12-31T17:30:30Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2243,18 +2230,21 @@
     "id": "CLAUDE-A1-SUP",
     "account": "Claude 1",
     "who": "Claude 1, worker SUP",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
     "more": 0,
-    "sign": "2026-12-31T10:55:43Z",
+    "sign": "2026-12-31T17:29:54Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-31T17:29:54Z",
     "engine": null,
-    "tools": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2282,7 +2272,7 @@
     "state": "working",
     "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
     "more": 0,
-    "sign": "2026-12-31T17:06:54Z",
+    "sign": "2026-12-31T17:29:13Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2361,7 +2351,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T11:23:49Z",
+    "sign": "2026-12-31T17:30:21Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2377,20 +2367,21 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "working",
-    "job": "A part of the game",
+    "job": "Tenants seen coming and going, sizes, old saves. Its money test is red: economy_check, 16 of 15,900 lines, from day 317 on; the game without it is green. Find the one reason, the test stays as it is",
     "more": 0,
-    "sign": "2026-12-31T17:27:23Z",
+    "sign": "2026-12-31T17:27:32Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T17:14:11Z",
-    "engine": "Building engine",
+    "since": "2026-12-31T17:27:32Z",
+    "engine": null,
     "tools": [
-     "Building engine",
-     "Test script"
+     "Landlord",
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2524,14 +2515,14 @@
     "id": "CLAUDE-A1-W9",
     "account": "Claude 1",
     "who": "Claude 1, worker W9",
-    "state": "working",
-    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
+    "state": "finished",
+    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
     "more": 0,
     "sign": "2026-12-31T17:23:55Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T16:16:40Z",
+    "since": null,
     "engine": "City engine",
     "tools": [
      "City engine",
@@ -3612,35 +3603,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T17:27:31Z",
-  "newest": "2026-12-31T17:27:09Z",
+  "at": "2026-12-31T17:30:38Z",
+  "newest": "2026-12-31T17:30:30Z",
   "rows": [
-   {
-    "at": "2026-12-31T15:04:55Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Two files are missing, order given back",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T15:19:46Z",
-    "who": "Claude 1 · W9",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Flower garden with a round glass house in Takamine-dai on the park…",
-    "answers": []
-   },
    {
     "at": "2026-12-31T15:20:01Z",
     "who": "Head",
@@ -3655,9 +3620,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T17:29:54Z"
      }
     ]
    },
@@ -3710,9 +3675,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T17:29:54Z"
      }
     ]
    },
@@ -3745,7 +3710,7 @@
       "who": "Head",
       "at": "2026-12-31T16:04:44Z",
       "read": "2026-12-31T16:05:29Z",
-      "sign": "2026-12-31T17:26:57Z"
+      "sign": "2026-12-31T17:29:49Z"
      }
     ]
    },
@@ -3765,7 +3730,7 @@
       "who": "Head",
       "at": "2026-12-31T16:04:44Z",
       "read": "2026-12-31T16:04:57Z",
-      "sign": "2026-12-31T17:26:57Z"
+      "sign": "2026-12-31T17:29:49Z"
      }
     ]
    },
@@ -3835,9 +3800,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T17:29:54Z"
      }
     ]
    },
@@ -3855,24 +3820,11 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T17:29:54Z",
       "read": "2026-12-31T17:01:46Z",
-      "sign": null
+      "sign": "2026-12-31T17:29:54Z"
      }
     ]
-   },
-   {
-    "at": "2026-12-31T16:13:11Z",
-    "who": "Claude 1 · W7",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "30 % more big lots out of small ones, from Chuo-Sky outward",
-    "answers": []
    },
    {
     "at": "2026-12-31T16:14:02Z",
@@ -3888,9 +3840,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T17:29:54Z"
      }
     ]
    },
@@ -3908,9 +3860,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T17:29:54Z"
      }
     ]
    },
@@ -4039,9 +3991,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T17:29:54Z"
      }
     ]
    },
@@ -4061,7 +4013,7 @@
       "who": "Head",
       "at": "2026-12-31T16:32:13Z",
       "read": "2026-12-31T16:32:52Z",
-      "sign": "2026-12-31T17:26:57Z"
+      "sign": "2026-12-31T17:29:49Z"
      }
     ]
    },
@@ -4194,9 +4146,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T17:29:54Z"
      }
     ]
    },
@@ -4255,7 +4207,7 @@
       "who": "Head",
       "at": "2026-12-31T17:19:33Z",
       "read": "2026-12-31T17:24:13Z",
-      "sign": "2026-12-31T17:26:57Z"
+      "sign": "2026-12-31T17:29:49Z"
      }
     ]
    },
@@ -4288,7 +4240,7 @@
       "who": "Head",
       "at": "2026-12-31T17:19:33Z",
       "read": "2026-12-31T17:21:51Z",
-      "sign": "2026-12-31T17:26:57Z"
+      "sign": "2026-12-31T17:29:49Z"
      }
     ]
    },
@@ -4308,7 +4260,7 @@
       "who": "Head",
       "at": "2026-12-31T17:19:33Z",
       "read": "2026-12-31T17:19:44Z",
-      "sign": "2026-12-31T17:26:57Z"
+      "sign": "2026-12-31T17:29:49Z"
      }
     ]
    },
@@ -4363,9 +4315,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T17:29:54Z"
      }
     ]
    },
@@ -4394,9 +4346,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T17:29:54Z"
      }
     ]
    },
@@ -4477,9 +4429,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T17:29:54Z"
      }
     ]
    },
@@ -4495,6 +4447,57 @@
     "text": "A short note",
     "job": null,
     "answers": []
+   },
+   {
+    "at": "2026-12-31T17:28:54Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T17:29:09Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-31T17:29:49Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T17:30:30Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
