@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:02:01Z",
+ "updated": "2026-12-31T13:05:11Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T13:01:54Z",
+   "last_seen": "2026-12-31T13:05:04Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -193,22 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T23:45:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "Every big plan starts with the full list a real expert would write"
-  },
-  {
-   "time": "2026-12-28T00:01:37Z",
-   "from": "SENIOR-DEV-2",
-   "to": "CLAUDE-A1",
-   "kind": "done",
-   "issue": 6,
-   "text": "Joined into the game: parts of the behavior engine, parts of the city engine"
-  },
   {
    "time": "2026-12-28T00:11:57Z",
    "from": "CLAUDE-C1",
@@ -1520,11 +1504,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T13:02:01Z"
+   "2026-12-31T13:05:11Z"
   ]
  ],
  "by": "AUTO",
- "mark": "cbccf4132610",
+ "mark": "6bd664419c5d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1560,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T13:02:01Z",
+  "at": "2026-12-31T13:05:11Z",
   "rows": [
    {
     "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1635,7 +1619,7 @@
     "state": "building",
     "since": "2026-12-31T12:34:41Z",
     "alive": "2026-12-31T12:36:36Z",
-    "delivered": null,
+    "delivered": "2026-12-31T11:05:15Z",
     "until": null,
     "tools": [
      "Landlord",
@@ -2101,7 +2085,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T13:02:01Z",
+  "at": "2026-12-31T13:05:11Z",
   "to_check": 17,
   "accounts": [
    {
@@ -2127,9 +2111,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 1 new job",
+    "job": "Cancelled: one job",
     "more": 0,
-    "sign": "2026-12-31T12:52:56Z",
+    "sign": "2026-12-31T13:04:32Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3594,121 +3578,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T13:02:01Z",
+  "at": "2026-12-31T13:05:11Z",
   "newest": "2026-12-31T13:01:19Z",
   "rows": [
-   {
-    "at": "2026-12-31T09:43:24Z",
-    "who": "Claude 1 · W8",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Ready FOR CHECK",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T09:52:55Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Tenants seen coming and going ready for check",
-    "job": "Tenants seen coming and going, sizes, old saves",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T09:52:56Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Tenants seen coming and going ready for check",
-    "job": "Tenants seen coming and going, sizes, old saves",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T09:55:13Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "Parks like real Japanese city gardens",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T10:11:17Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "City-all, which holds WARD-LOOK)",
-    "job": "Sora-machi built whole in 3D with the building engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T10:18:35Z",
-    "who": "Claude 1 · W7",
-    "ai": "Claude 1",
-    "to": [],
-    "all": false,
-    "kind": "pass",
-    "text": "Built Sora-machi walks badly: 48 of 941 doors shut, 31 places no car gets through, 1 street not walkable through",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T10:21:14Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Check of WARD-RING",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T10:23:46Z",
-    "who": "Claude 1 · W8",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · lead",
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "For Claude 1 · lead",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T10:40:14Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "The big crossing as approved",
-    "answers": []
-   },
    {
     "at": "2026-12-31T10:44:05Z",
     "who": "Claude 1 · W6",
@@ -3720,6 +3592,58 @@
     "kind": "wip",
     "text": "Moving to LEASE-UI as ordered. WARD-ROADS is set aside, not finished, for whoever takes it",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T10:46:35Z",
+    "who": "Gemini · art chat 1",
+    "ai": "Gemini",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Wakaba-ku built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T10:47:08Z",
+    "who": "Claude 1 · W10",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Playing the violin like an expert",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T10:54:52Z",
+    "who": "Claude 1 · VICE1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Air conditioner, the pair",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T10:55:43Z",
+    "who": "Claude 1 · SUP",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Every flat cut-out picture of the game looked at by script",
     "answers": []
    },
    {
@@ -3760,6 +3684,45 @@
     "answers": []
    },
    {
+    "at": "2026-12-31T11:00:34Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Every step of a mission names its movement, sound and camera",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:01:14Z",
+    "who": "Gemini · art chat 1",
+    "ai": "Gemini",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Minato-Bay built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:03:09Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Playing the violin like an expert",
+    "answers": []
+   },
+   {
     "at": "2026-12-31T11:03:17Z",
     "who": "Claude 1 · W2",
     "ai": "Claude 1",
@@ -3768,6 +3731,19 @@
     "kind": "pass",
     "text": "Check of WARD-RAIL",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:03:37Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Drawing of the four taps that lease whole floors",
     "answers": []
    },
    {
@@ -3821,6 +3797,19 @@
     "answers": []
    },
    {
+    "at": "2026-12-31T11:14:21Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Drawing of the four taps that lease whole floors",
+    "answers": []
+   },
+   {
     "at": "2026-12-31T11:15:19Z",
     "who": "Claude 1 · W14",
     "ai": "Claude 1",
@@ -3862,7 +3851,7 @@
       "who": "Head",
       "at": "2026-12-31T11:26:14Z",
       "read": "2026-12-31T11:32:38Z",
-      "sign": "2026-12-31T12:52:56Z"
+      "sign": "2026-12-31T13:04:32Z"
      }
     ]
    },
@@ -4154,7 +4143,7 @@
       "who": "Head",
       "at": "2026-12-31T12:31:47Z",
       "read": "2026-12-31T12:32:03Z",
-      "sign": "2026-12-31T12:52:56Z"
+      "sign": "2026-12-31T13:04:32Z"
      }
     ]
    },
