@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:51:39Z",
+ "updated": "2026-12-31T14:54:50Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T14:51:33Z",
+   "last_seen": "2026-12-31T14:54:43Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T14:51:39Z"
+   "2026-12-31T14:54:50Z"
   ]
  ],
  "by": "AUTO",
- "mark": "1196d28f6553",
+ "mark": "f2ff0536d28a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,18 +1584,20 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T14:51:39Z",
+  "at": "2026-12-31T14:54:50Z",
   "rows": [
    {
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
+    "job": "Fair rent by quality, leaving, mood",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "since": "2026-12-31T14:42:34Z",
-    "alive": "2026-12-31T14:42:34Z",
-    "delivered": "2026-12-31T14:42:31Z",
+    "since": "2026-12-31T14:52:19Z",
+    "alive": "2026-12-31T14:52:19Z",
+    "delivered": "2026-12-31T14:52:12Z",
     "until": null,
     "tools": [
-     "People engine"
+     "Landlord",
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1756,32 +1758,14 @@
   ],
   "built": [
    {
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
-    "who": "Claude 1, worker W13, Claude 1, worker W14, Claude 1, worker W6, Claude 1, worker W7",
-    "state": "checking",
-    "tools": [
-     "People engine"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Fair rent by quality, leaving, mood",
     "who": "Claude 1, worker W2, Claude 2, worker W2",
-    "state": "check",
+    "state": "checking",
     "tools": [
      "Landlord",
      "Test script",
      "Game code"
     ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Nagisa-Misaki built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "check",
-    "tools": null,
     "tokens": null,
     "why": "not readable"
    },
@@ -1874,6 +1858,27 @@
     "state": "passed",
     "tools": [
      "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: a ward is loaded from a list of things",
+    "who": "Claude 3, worker C",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "One list of faults for the whole game, green yellow red",
+    "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -2095,8 +2100,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T14:51:39Z",
-  "to_check": 2,
+  "at": "2026-12-31T14:54:50Z",
+  "to_check": 0,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2177,16 +2182,18 @@
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
+    "job": "Fair rent by quality, leaving, mood",
     "more": 0,
-    "sign": "2026-12-31T14:42:34Z",
+    "sign": "2026-12-31T14:52:19Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T14:42:34Z",
-    "engine": "Behavior engine",
+    "since": "2026-12-31T14:52:19Z",
+    "engine": null,
     "tools": [
-     "People engine"
+     "Landlord",
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2335,20 +2342,18 @@
     "id": "CLAUDE-A1-W14",
     "account": "Claude 1",
     "who": "Claude 1, worker W14",
-    "state": "waits",
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
+    "state": "none",
+    "job": null,
     "more": 0,
     "sign": "2026-12-31T11:23:49Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "Behavior engine",
-    "tools": [
-     "People engine"
-    ],
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3590,35 +3595,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T14:51:39Z",
-  "newest": "2026-12-31T14:46:48Z",
+  "at": "2026-12-31T14:54:50Z",
+  "newest": "2026-12-31T14:52:12Z",
   "rows": [
-   {
-    "at": "2026-12-31T12:34:32Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Check of WARD-LOOK",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T12:36:09Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Plan for returned",
-    "job": "Fair rent by quality, leaving, mood",
-    "answers": []
-   },
    {
     "at": "2026-12-31T12:36:28Z",
     "who": "Head",
@@ -4411,6 +4390,32 @@
     "kind": "news",
     "text": "1 new job is on the board",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:52:05Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:52:12Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Nagisa-Misaki built whole in 3D with the building engine",
     "answers": []
    }
   ]
