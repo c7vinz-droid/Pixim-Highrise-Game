@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:31:45Z",
+ "updated": "2026-12-31T03:34:53Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T03:31:42Z",
+   "last_seen": "2026-12-31T03:34:50Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-31T03:28:03Z",
+   "last_seen": "2026-12-31T03:31:57Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-31T03:03:43Z",
+ "counted": "2026-12-31T03:34:48Z",
  "ages": [
   [
    "Game parts",
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T03:28:03Z"
+   "2026-12-31T03:31:57Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T03:31:45Z"
+   "2026-12-31T03:34:53Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e182ac1f5354",
+ "mark": "2e0b5b1353cc",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T03:31:45Z",
+  "at": "2026-12-31T03:34:53Z",
   "rows": [
    {
     "job": "The big crossing as approved: brand list, signs and moving screens in Blender by script, no two boards alike, placed by the city engine; crowd and light on wet ground",
@@ -1597,7 +1597,7 @@
     "who": "Claude 1, worker W10",
     "state": "building",
     "since": "2026-12-31T03:12:18Z",
-    "alive": "2026-12-31T03:12:18Z",
+    "alive": "2026-12-31T03:31:57Z",
     "delivered": "2026-12-31T00:54:23Z",
     "until": null,
     "tools": [
@@ -1627,19 +1627,6 @@
     "until": null,
     "tools": [
      "City engine"
-    ]
-   },
-   {
-    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
-    "who": "Claude 1, worker W3",
-    "state": "building",
-    "since": "2026-12-31T03:12:18Z",
-    "alive": "2026-12-31T03:31:19Z",
-    "delivered": "2026-12-31T01:36:27Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
     ]
    },
    {
@@ -2025,7 +2012,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T03:31:45Z",
+  "at": "2026-12-31T03:34:53Z",
   "to_check": 16,
   "accounts": [
    {
@@ -2114,7 +2101,7 @@
     "state": "working",
     "job": "Eight wards have a market block: all small lanes inside walking only, shops below, glass roof along the main lane, no layout change",
     "more": 0,
-    "sign": "2026-12-31T03:12:18Z",
+    "sign": "2026-12-31T03:31:57Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2172,21 +2159,21 @@
     "id": "CLAUDE-A1-W3",
     "account": "Claude 1",
     "who": "Claude 1, worker W3",
-    "state": "working",
-    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
-    "more": 0,
-    "sign": "2026-12-31T03:31:19Z",
+    "state": "waits",
+    "job": "The three checks that are red in the joined game, each by its cause: the stove counts as the tenant's while nobody lives there, a vehicle over a person in the street, the way home in two story scenes ends at another time",
+    "more": 1,
+    "sign": "2026-12-31T03:32:08Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T03:12:18Z",
-    "engine": "City engine",
+    "since": null,
+    "engine": null,
     "tools": [
-     "City engine",
-     "Building engine"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3362,48 +3349,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T03:31:45Z",
-  "newest": "2026-12-31T03:28:24Z",
+  "at": "2026-12-31T03:34:53Z",
+  "newest": "2026-12-31T03:31:57Z",
   "rows": [
-   {
-    "at": "2026-12-31T00:16:44Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Highway exits keep their distance to the deck in all wards, railway…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T00:20:09Z",
-    "who": "Claude 1 · W10",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Takamine-dai built whole in 3D with the building Takamine-dai, state",
-    "job": "Takamine-dai built whole in 3D with the building engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T00:21:55Z",
-    "who": "Claude 1 · W10",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "Takamine-dai built whole in 3D with the building engine",
-    "answers": []
-   },
    {
     "at": "2026-12-31T00:28:24Z",
     "who": "Claude 1 · W11",
@@ -4172,6 +4120,45 @@
     "kind": "back",
     "text": "Checked, sent back for fixes",
     "job": "The railway and its six stations stand in 3D in every ward it runs…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T03:31:55Z",
+    "who": "Claude 1 · W3",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "wip",
+    "text": "Not finished yet, goes on",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T03:31:57Z",
+    "who": "Claude 1 · W10",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "wip",
+    "text": "Not finished yet, goes on",
+    "job": "Eight wards have a market block",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T03:31:57Z",
+    "who": "Claude 1 · W10",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "wip",
+    "text": "Not finished yet, goes on",
+    "job": "Eight wards have a market block",
     "answers": []
    }
   ]
