@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:31:15Z",
+ "updated": "2026-12-31T14:32:49Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T14:31:08Z",
+   "last_seen": "2026-12-31T14:32:42Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T14:31:15Z"
+   "2026-12-31T14:32:49Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d9a2366f81e0",
+ "mark": "f77a76e7baaf",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,8 +1584,21 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T14:31:15Z",
+  "at": "2026-12-31T14:32:49Z",
   "rows": [
+   {
+    "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker CHK2",
+    "state": "checking",
+    "since": "2026-12-31T14:32:37Z",
+    "alive": "2026-12-31T14:32:37Z",
+    "delivered": "2026-12-31T14:32:34Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W13",
@@ -1639,6 +1652,18 @@
     ]
    },
    {
+    "job": "Lakes and the sea are drawn in every ward that has them",
+    "who": "Claude 1, worker W8",
+    "state": "building",
+    "since": "2026-12-31T03:12:18Z",
+    "alive": "2026-12-31T14:31:58Z",
+    "delivered": "2026-12-31T12:24:05Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
+   {
     "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
     "who": "Claude 1, worker W9",
     "state": "building",
@@ -1676,6 +1701,16 @@
      "City engine",
      "Building engine"
     ]
+   },
+   {
+    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Head",
+    "state": "checking",
+    "since": "2026-12-31T14:31:50Z",
+    "alive": "2026-12-31T14:32:26Z",
+    "delivered": "2026-12-31T13:12:48Z",
+    "until": null,
+    "tools": null
    },
    {
     "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
@@ -1716,21 +1751,28 @@
      "Building engine",
      "Test script"
     ]
-   },
-   {
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "who": "Claude 1, worker W8",
-    "state": "silent",
-    "since": "2026-12-31T03:12:18Z",
-    "alive": "2026-12-31T13:36:42Z",
-    "delivered": "2026-12-31T12:24:05Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
    }
   ],
   "built": [
+   {
+    "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W1, Claude 1, worker W7",
+    "state": "checking",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Gemini, art chat 1",
+    "state": "checking",
+    "tools": null,
+    "tokens": null,
+    "why": "not readable"
+   },
    {
     "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "who": "Claude 1, worker W13, Claude 1, worker W14, Claude 1, worker W6, Claude 1, worker W7",
@@ -1753,17 +1795,6 @@
     "why": "not readable"
    },
    {
-    "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W1, Claude 1, worker W7",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Asahi-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Claude 1, worker W2",
     "state": "check",
@@ -1772,22 +1803,6 @@
      "Test script",
      "Game code"
     ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "check",
-    "tools": null,
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Minato-Bay built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "check",
-    "tools": null,
     "tokens": null,
     "why": "not readable"
    },
@@ -1847,6 +1862,14 @@
    {
     "job": "Bushes stand still at the foot",
     "who": "Claude 3, lead",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "Limit test 3: second check, then the packed file",
+    "who": "Claude 1, speed builder",
     "state": "passed",
     "tools": null,
     "tokens": null,
@@ -2068,8 +2091,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T14:31:15Z",
-  "to_check": 8,
+  "at": "2026-12-31T14:32:49Z",
+  "to_check": 5,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2093,18 +2116,18 @@
     "id": "CLAUDE-A1",
     "account": "Claude 1",
     "who": "Head",
-    "state": "working",
-    "job": "Cancelled: one job",
+    "state": "checking",
+    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T14:30:51Z",
+    "sign": "2026-12-31T14:32:26Z",
     "until": null,
     "helpers": [],
     "role": "head",
-    "since": null,
-    "engine": null,
+    "since": "2026-12-31T14:31:50Z",
+    "engine": "City engine",
     "tools": null,
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2147,18 +2170,21 @@
     "id": "CLAUDE-A1-CHK2",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T14:31:01Z",
+    "sign": "2026-12-31T14:32:37Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-31T14:32:37Z",
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2453,7 +2479,7 @@
     "state": "working",
     "job": "Lakes and the sea are drawn in every ward that has them",
     "more": 0,
-    "sign": "2026-12-31T13:36:42Z",
+    "sign": "2026-12-31T14:31:58Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3557,22 +3583,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T14:31:15Z",
-  "newest": "2026-12-31T14:31:01Z",
+  "at": "2026-12-31T14:32:49Z",
+  "newest": "2026-12-31T14:32:34Z",
   "rows": [
-   {
-    "at": "2026-12-31T11:48:17Z",
-    "who": "Claude 1 · W7",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "CHUO-FRONT, first part, ready FOR CHECK",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-31T12:04:57Z",
     "who": "Head",
@@ -3652,7 +3665,7 @@
       "who": "Head",
       "at": "2026-12-31T12:36:28Z",
       "read": "2026-12-31T12:32:03Z",
-      "sign": "2026-12-31T14:30:51Z"
+      "sign": "2026-12-31T14:32:26Z"
      }
     ]
    },
@@ -3910,7 +3923,7 @@
       "who": "Head",
       "at": "2026-12-31T13:45:02Z",
       "read": "2026-12-31T14:03:18Z",
-      "sign": "2026-12-31T14:30:51Z"
+      "sign": "2026-12-31T14:32:26Z"
      }
     ]
    },
@@ -4104,7 +4117,7 @@
       "who": "Head",
       "at": "2026-12-31T13:55:19Z",
       "read": "2026-12-31T14:03:20Z",
-      "sign": "2026-12-31T14:30:51Z"
+      "sign": "2026-12-31T14:32:26Z"
      }
     ]
    },
@@ -4387,6 +4400,19 @@
     "kind": "back",
     "text": "Checked, sent back for fixes",
     "job": "Parks like real Japanese city gardens",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:32:34Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Minato-Bay built whole in 3D with the building engine",
     "answers": []
    }
   ]
