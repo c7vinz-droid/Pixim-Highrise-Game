@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:36:03Z",
+ "updated": "2026-12-31T02:39:09Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T02:35:58Z",
+   "last_seen": "2026-12-31T02:39:06Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T02:36:03Z"
+   "2026-12-31T02:39:09Z"
   ]
  ],
  "by": "AUTO",
- "mark": "7620dd1d6ac1",
+ "mark": "8b61df25b18d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T02:36:03Z",
+  "at": "2026-12-31T02:39:09Z",
   "rows": [
    {
     "job": "Eight wards have a market block: all small lanes inside walking only, shops below, glass roof along the main lane, no layout change",
@@ -1612,6 +1612,19 @@
     "delivered": "2026-12-31T02:00:25Z",
     "until": null,
     "tools": null
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "silent",
+    "since": "2026-12-30T23:58:54Z",
+    "alive": "2026-12-31T01:15:42Z",
+    "delivered": "2026-12-30T22:52:09Z",
+    "until": null,
+    "tools": [
+     "Game code",
+     "Test script"
+    ]
    },
    {
     "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
@@ -1968,7 +1981,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T02:36:03Z",
+  "at": "2026-12-31T02:39:09Z",
   "to_check": 13,
   "accounts": [
    {
@@ -2035,7 +2048,7 @@
     "state": "waits",
     "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 3,
-    "sign": "2026-12-31T02:35:41Z",
+    "sign": "2026-12-31T02:36:09Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2094,17 +2107,17 @@
     "id": "CLAUDE-A1-W2",
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
-    "state": "waits",
-    "job": "The parts of the bridge made in Blender by script: end post with plate, four railings, lamp, girder, deck edge, kerb; pixel textures and dark outline like the rest of the game",
-    "more": 1,
+    "state": "working",
+    "job": "A part of the game",
+    "more": 0,
     "sign": "2026-12-31T01:15:42Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "City engine",
+    "since": "2026-12-30T23:58:54Z",
+    "engine": null,
     "tools": [
-     "Blender",
+     "Game code",
      "Test script"
     ],
     "tokens": null,
@@ -3300,7 +3313,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T02:36:03Z",
+  "at": "2026-12-31T02:39:09Z",
   "newest": "2026-12-31T02:35:27Z",
   "rows": [
    {
