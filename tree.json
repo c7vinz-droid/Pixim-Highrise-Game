@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:20:09Z",
+ "updated": "2026-12-31T14:23:19Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T14:20:04Z",
+   "last_seen": "2026-12-31T14:23:13Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T14:20:09Z"
+   "2026-12-31T14:23:19Z"
   ]
  ],
  "by": "AUTO",
- "mark": "aef38e84fb3b",
+ "mark": "f2167db6377e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1568,7 +1568,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T14:20:09Z",
+  "at": "2026-12-31T14:23:19Z",
   "rows": [
    {
     "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
@@ -1585,14 +1585,17 @@
     ]
    },
    {
-    "job": "Sakura-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "since": "2026-12-31T13:59:07Z",
-    "alive": "2026-12-31T13:59:07Z",
-    "delivered": "2026-12-31T12:21:36Z",
+    "since": "2026-12-31T14:21:11Z",
+    "alive": "2026-12-31T14:21:11Z",
+    "delivered": "2026-12-31T14:21:02Z",
     "until": null,
-    "tools": null
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
    },
    {
     "job": "A part of the game",
@@ -1621,15 +1624,16 @@
     ]
    },
    {
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "who": "Claude 1, worker W8",
+    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
+    "who": "Claude 1, worker W9",
     "state": "building",
-    "since": "2026-12-31T03:12:18Z",
-    "alive": "2026-12-31T13:36:42Z",
-    "delivered": "2026-12-31T12:24:05Z",
+    "since": "2026-12-31T14:20:51Z",
+    "alive": "2026-12-31T14:20:51Z",
+    "delivered": "2026-12-31T14:20:47Z",
     "until": null,
     "tools": [
-     "City engine"
+     "City engine",
+     "Test script"
     ]
    },
    {
@@ -1709,17 +1713,21 @@
      "City engine",
      "Test script"
     ]
+   },
+   {
+    "job": "Lakes and the sea are drawn in every ward that has them",
+    "who": "Claude 1, worker W8",
+    "state": "silent",
+    "since": "2026-12-31T03:12:18Z",
+    "alive": "2026-12-31T13:36:42Z",
+    "delivered": "2026-12-31T12:24:05Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
    }
   ],
   "built": [
-   {
-    "job": "Sakura-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W11",
-    "state": "checking",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
-   },
    {
     "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
     "who": "Claude 1, worker W7",
@@ -1727,6 +1735,17 @@
     "tools": [
      "City engine",
      "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
+    "who": "Claude 1, worker W9",
+    "state": "checking",
+    "tools": [
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2046,7 +2065,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T14:20:09Z",
+  "at": "2026-12-31T14:23:19Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2128,17 +2147,20 @@
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "job": "Sakura-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
     "more": 0,
-    "sign": "2026-12-31T13:59:07Z",
+    "sign": "2026-12-31T14:21:11Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T13:59:07Z",
+    "since": "2026-12-31T14:21:11Z",
     "engine": "City engine",
-    "tools": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2245,18 +2267,18 @@
     "id": "CLAUDE-A1-W11",
     "account": "Claude 1",
     "who": "Claude 1, worker W11",
-    "state": "waits",
-    "job": "Sakura-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "state": "none",
+    "job": null,
     "more": 0,
     "sign": "2026-12-31T10:54:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "City engine",
+    "engine": null,
     "tools": null,
     "tokens": null,
-    "why": "not counted",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2451,16 +2473,17 @@
     "id": "CLAUDE-A1-W9",
     "account": "Claude 1",
     "who": "Claude 1, worker W9",
-    "state": "finished",
-    "job": "A ward can only be opened when it lies next to one that is open; the four story wards may skip",
+    "state": "working",
+    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
     "more": 0,
-    "sign": "2026-12-31T12:35:41Z",
+    "sign": "2026-12-31T14:20:51Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
+    "since": "2026-12-31T14:20:51Z",
+    "engine": "City engine",
     "tools": [
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -3538,53 +3561,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T14:20:09Z",
-  "newest": "2026-12-31T14:14:18Z",
+  "at": "2026-12-31T14:23:19Z",
+  "newest": "2026-12-31T14:21:02Z",
   "rows": [
-   {
-    "at": "2026-12-31T11:31:23Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Drawing of the four taps that lease whole floors",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T11:32:52Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · lead"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Asks for something",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · lead",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T11:34:41Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Drawing of the four taps that lease whole floors",
-    "answers": []
-   },
    {
     "at": "2026-12-31T11:41:08Z",
     "who": "Claude 1 · CHK2",
@@ -4370,6 +4349,45 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Water passes under every road bridge and one sees it",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:20:47Z",
+    "who": "Claude 1 · W9",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Parks like real Japanese city gardens",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:20:51Z",
+    "who": "Claude 1 · W9",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Flower garden with a round glass house in Takamine-dai on the park…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:21:02Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Sakura-dai built whole in 3D with the building engine",
     "answers": []
    }
   ]
