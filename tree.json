@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:41:49Z",
+ "updated": "2026-12-31T14:45:19Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T14:41:43Z",
+   "last_seen": "2026-12-31T14:45:13Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T14:41:49Z"
+   "2026-12-31T14:45:19Z"
   ]
  ],
  "by": "AUTO",
- "mark": "0ad34be81fed",
+ "mark": "bfae59da9b86",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,33 +1584,72 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T14:41:49Z",
+  "at": "2026-12-31T14:45:19Z",
   "rows": [
    {
-    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "since": "2026-12-31T14:33:08Z",
-    "alive": "2026-12-31T14:33:08Z",
-    "delivered": "2026-12-31T14:33:04Z",
+    "since": "2026-12-31T14:42:34Z",
+    "alive": "2026-12-31T14:42:34Z",
+    "delivered": "2026-12-31T14:42:31Z",
     "until": null,
     "tools": [
-     "City engine",
-     "Test script"
+     "People engine"
     ]
    },
    {
-    "job": "Fair rent by quality, leaving, mood",
+    "job": "Asahi-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Claude 1, worker W2",
     "state": "building",
-    "since": "2026-12-31T14:29:59Z",
-    "alive": "2026-12-31T14:30:07Z",
-    "delivered": "2026-12-31T14:29:56Z",
+    "since": "2026-12-31T14:44:57Z",
+    "alive": "2026-12-31T14:44:57Z",
+    "delivered": "2026-12-31T14:44:54Z",
     "until": null,
     "tools": [
-     "Landlord",
+     "City engine",
      "Test script",
      "Game code"
+    ]
+   },
+   {
+    "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
+    "who": "Claude 1, worker W3",
+    "state": "building",
+    "since": "2026-12-31T13:07:30Z",
+    "alive": "2026-12-31T14:31:33Z",
+    "delivered": "2026-12-31T14:31:33Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "Hoshino-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W4",
+    "state": "building",
+    "since": "2026-12-31T13:01:19Z",
+    "alive": "2026-12-31T14:34:50Z",
+    "delivered": "2026-12-31T14:34:50Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
+    ]
+   },
+   {
+    "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, taken means moved or refused; the count over all 16 built wards reads zero",
+    "who": "Claude 1, worker W5",
+    "state": "building",
+    "since": "2026-12-31T08:25:47Z",
+    "alive": "2026-12-31T14:32:35Z",
+    "delivered": "2026-12-31T14:32:35Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine",
+     "Test script"
     ]
    },
    {
@@ -1644,7 +1683,7 @@
     "state": "building",
     "since": "2026-12-31T03:12:18Z",
     "alive": "2026-12-31T14:31:58Z",
-    "delivered": "2026-12-31T12:24:05Z",
+    "delivered": "2026-12-31T14:31:52Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1713,64 +1752,13 @@
      "Building engine",
      "Test script"
     ]
-   },
-   {
-    "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
-    "who": "Claude 1, worker W3",
-    "state": "silent",
-    "since": "2026-12-31T13:07:30Z",
-    "alive": "2026-12-31T13:07:33Z",
-    "delivered": "2026-12-31T13:07:28Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "Hoshino-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W4",
-    "state": "silent",
-    "since": "2026-12-31T13:01:19Z",
-    "alive": "2026-12-31T13:01:19Z",
-    "delivered": "2026-12-31T13:01:07Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
-    ]
-   },
-   {
-    "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, taken means moved or refused; the count over all 16 built wards reads zero",
-    "who": "Claude 1, worker W5",
-    "state": "silent",
-    "since": "2026-12-31T08:25:47Z",
-    "alive": "2026-12-31T12:33:02Z",
-    "delivered": "2026-12-31T11:53:56Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine",
-     "Test script"
-    ]
    }
   ],
   "built": [
    {
-    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
-    "who": "Claude 1, worker W3",
-    "state": "checking",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "who": "Claude 1, worker W13, Claude 1, worker W14, Claude 1, worker W6, Claude 1, worker W7",
-    "state": "check",
+    "state": "checking",
     "tools": [
      "People engine"
     ],
@@ -1778,33 +1766,14 @@
     "why": "not readable"
    },
    {
-    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16",
-    "who": "Claude 1, worker W4, Claude 1, worker W6",
+    "job": "Fair rent by quality, leaving, mood",
+    "who": "Claude 1, worker W2, Claude 2, worker W2",
     "state": "check",
     "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Asahi-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W2",
-    "state": "check",
-    "tools": [
-     "City engine",
+     "Landlord",
      "Test script",
      "Game code"
     ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "check",
-    "tools": null,
     "tokens": null,
     "why": "not readable"
    },
@@ -1869,6 +1838,39 @@
    {
     "job": "City engine, core: ends that fit, every road reached, green yellow red",
     "who": "Claude 3, worker C",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
+    "who": "Claude 3, worker C, Claude 3, worker W1",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
+    "who": "Head, Claude 3, worker C",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: checks on the written plan, in seconds",
+    "who": "Claude 3, worker W3",
     "state": "passed",
     "tools": [
      "City engine",
@@ -2093,8 +2095,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T14:41:49Z",
-  "to_check": 5,
+  "at": "2026-12-31T14:45:19Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2159,7 +2161,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T14:34:12Z",
+    "sign": "2026-12-31T14:42:09Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2175,17 +2177,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "more": 0,
-    "sign": "2026-12-31T14:33:08Z",
+    "sign": "2026-12-31T14:42:34Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T14:33:08Z",
-    "engine": "City engine",
+    "since": "2026-12-31T14:42:34Z",
+    "engine": "Behavior engine",
     "tools": [
-     "City engine",
-     "Test script"
+     "People engine"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2355,16 +2356,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "working",
-    "job": "Fair rent by quality, leaving, mood",
+    "job": "Asahi-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T14:30:07Z",
+    "sign": "2026-12-31T14:44:57Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T14:29:59Z",
-    "engine": null,
+    "since": "2026-12-31T14:44:57Z",
+    "engine": "City engine",
     "tools": [
-     "Landlord",
+     "City engine",
      "Test script",
      "Game code"
     ],
@@ -2379,7 +2380,7 @@
     "state": "working",
     "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
     "more": 0,
-    "sign": "2026-12-31T13:07:33Z",
+    "sign": "2026-12-31T14:31:33Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2400,7 +2401,7 @@
     "state": "working",
     "job": "Hoshino-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T13:01:19Z",
+    "sign": "2026-12-31T14:34:50Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2421,7 +2422,7 @@
     "state": "working",
     "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, taken means moved or refused; the count over all 16 built wards reads zero",
     "more": 0,
-    "sign": "2026-12-31T12:33:02Z",
+    "sign": "2026-12-31T14:32:35Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2749,8 +2750,8 @@
     "id": "CLAUDE-D1-W2",
     "account": "Claude 2",
     "who": "Claude 2, worker W2",
-    "state": "finished",
-    "job": "Three save copies that are really opened again; an old save opens with the same person, part ids never change",
+    "state": "waits",
+    "job": "Fair rent by quality, leaving, mood",
     "more": 0,
     "sign": "2026-12-30T04:13:40Z",
     "until": null,
@@ -2759,8 +2760,9 @@
     "since": null,
     "engine": null,
     "tools": [
-     "Game code",
-     "Test script"
+     "Landlord",
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3588,81 +3590,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T14:41:49Z",
-  "newest": "2026-12-31T14:33:45Z",
+  "at": "2026-12-31T14:45:19Z",
+  "newest": "2026-12-31T14:44:51Z",
   "rows": [
-   {
-    "at": "2026-12-31T12:15:56Z",
-    "who": "Claude 1 · W7",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "KAORI-SETS second turn ready FOR CHECK",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T12:21:36Z",
-    "who": "Claude 1 · CHK2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T12:28:24Z",
-    "who": "Claude 1 · lead",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Asahi-dai built whole in 3D with the building engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T12:28:26Z",
-    "who": "Claude 1 · lead",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Vice head 2: Asahi-dai built whole in 3D with the building en sent back",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T12:36:28Z",
-      "read": "2026-12-31T12:32:03Z",
-      "sign": "2026-12-31T14:38:26Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T12:29:56Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Scene engine of the stories",
-    "answers": []
-   },
    {
     "at": "2026-12-31T12:30:50Z",
     "who": "Claude 1 · CHECK1",
@@ -4418,6 +4348,71 @@
     "kind": "news",
     "text": "1 new job is on the board",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:42:03Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Asahi-dai built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:42:09Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "No car road ends at a footpath, steps, house or wall inside a ward,…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:42:16Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "A road that leaves a ward goes on behind the border, in all 16 wards",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:42:31Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Wakaba-ku built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:44:51Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Fair rent by quality handed in again",
+    "job": "Fair rent by quality, leaving, mood",
     "answers": []
    }
   ]
