@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:23:27Z",
+ "updated": "2026-12-31T21:26:57Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T21:23:21Z",
+   "last_seen": "2026-12-31T21:26:52Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T21:23:27Z"
+   "2026-12-31T21:26:57Z"
   ]
  ],
  "by": "AUTO",
- "mark": "dd3a69f2b14b",
+ "mark": "da8832386eb4",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T21:23:27Z",
+  "at": "2026-12-31T21:26:57Z",
   "rows": [
    {
     "job": "Tenants seen coming and going, sizes, old saves. Its money test is red: economy_check, 16 of 15,900 lines, from day 317 on; the game without it is green. Find the one reason, the test stays as it is",
@@ -1601,7 +1601,7 @@
     "who": "Claude 1, worker CHK2",
     "state": "checking",
     "since": "2026-12-31T21:15:46Z",
-    "alive": "2026-12-31T21:15:46Z",
+    "alive": "2026-12-31T21:25:29Z",
     "delivered": "2026-12-31T21:15:22Z",
     "until": null,
     "tools": null
@@ -1624,7 +1624,7 @@
     "who": "Claude 1, worker VICE1",
     "state": "building",
     "since": "2026-12-31T17:59:08Z",
-    "alive": "2026-12-31T21:15:05Z",
+    "alive": "2026-12-31T21:24:36Z",
     "delivered": "2026-12-31T19:02:05Z",
     "until": null,
     "tools": [
@@ -1650,19 +1650,6 @@
     "since": "2026-12-31T18:15:52Z",
     "alive": "2026-12-31T21:14:05Z",
     "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
-    "who": "Claude 1, worker W13",
-    "state": "building",
-    "since": "2026-12-31T19:27:40Z",
-    "alive": "2026-12-31T20:39:30Z",
-    "delivered": "2026-12-31T20:39:30Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1754,6 +1741,19 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
+    "who": "Claude 1, worker W13",
+    "state": "silent",
+    "since": "2026-12-31T19:27:40Z",
+    "alive": "2026-12-31T20:39:30Z",
+    "delivered": "2026-12-31T20:39:30Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
     ]
    },
    {
@@ -2123,7 +2123,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T21:23:27Z",
+  "at": "2026-12-31T21:26:57Z",
   "to_check": 11,
   "accounts": [
    {
@@ -2151,7 +2151,7 @@
     "state": "working",
     "job": "Checked and passed: A part of the game",
     "more": 0,
-    "sign": "2026-12-31T21:23:16Z",
+    "sign": "2026-12-31T21:23:35Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2209,7 +2209,7 @@
     "state": "checking",
     "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T21:15:46Z",
+    "sign": "2026-12-31T21:25:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2269,7 +2269,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T21:15:05Z",
+    "sign": "2026-12-31T21:24:36Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3656,7 +3656,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T21:23:27Z",
+  "at": "2026-12-31T21:26:57Z",
   "newest": "2026-12-31T21:18:20Z",
   "rows": [
    {
@@ -3695,7 +3695,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:40:18Z",
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -3728,7 +3728,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:39:06Z",
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -3788,7 +3788,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:22:36Z",
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -3959,7 +3959,7 @@
       "who": "Head",
       "at": "2026-12-31T19:40:08Z",
       "read": "2026-12-31T19:38:56Z",
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -4029,7 +4029,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": "2026-12-31T21:13:08Z",
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -4115,7 +4115,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": "2026-12-31T20:02:42Z",
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -4174,7 +4174,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": null,
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -4194,7 +4194,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T20:14:55Z",
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -4234,7 +4234,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -4254,7 +4254,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -4274,7 +4274,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T20:20:01Z",
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -4294,7 +4294,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T21:23:16Z",
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -4334,7 +4334,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T21:05:16Z",
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -4398,7 +4398,7 @@
       "who": "Head",
       "at": "2026-12-31T20:51:29Z",
       "read": "2026-12-31T21:05:25Z",
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -4545,7 +4545,7 @@
       "who": "Head",
       "at": "2026-12-31T21:22:46Z",
       "read": "2026-12-31T21:23:13Z",
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    },
@@ -4611,7 +4611,7 @@
       "who": "Head",
       "at": "2026-12-31T21:22:46Z",
       "read": null,
-      "sign": "2026-12-31T21:23:16Z"
+      "sign": "2026-12-31T21:23:35Z"
      }
     ]
    }
