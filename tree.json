@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:26:02Z",
+ "updated": "2026-12-31T23:29:23Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T23:25:56Z",
+   "last_seen": "2026-12-31T23:29:16Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T23:26:02Z"
+   "2026-12-31T23:29:23Z"
   ]
  ],
  "by": "AUTO",
- "mark": "2874a4db7f59",
+ "mark": "85d6f8a31220",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,7 +1626,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T23:26:02Z",
+  "at": "2026-12-31T23:29:23Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1642,16 +1642,17 @@
     ]
    },
    {
-    "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
+    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
     "who": "Claude 1, worker SUP",
     "state": "checking",
-    "since": "2026-12-31T23:25:46Z",
-    "alive": "2026-12-31T23:25:46Z",
+    "since": "2026-12-31T23:26:18Z",
+    "alive": "2026-12-31T23:26:18Z",
     "delivered": "2026-12-31T23:05:29Z",
     "until": null,
     "tools": [
-     "City engine",
-     "Test script"
+     "Landlord",
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1671,8 +1672,8 @@
     "who": "Claude 1, worker W13",
     "state": "building",
     "since": "2026-12-31T19:27:40Z",
-    "alive": "2026-12-31T23:08:39Z",
-    "delivered": "2026-12-31T23:08:39Z",
+    "alive": "2026-12-31T23:28:53Z",
+    "delivered": "2026-12-31T23:28:53Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1684,8 +1685,8 @@
     "who": "Claude 1, worker W4",
     "state": "building",
     "since": "2026-12-31T22:22:49Z",
-    "alive": "2026-12-31T22:47:14Z",
-    "delivered": "2026-12-31T22:47:14Z",
+    "alive": "2026-12-31T23:26:19Z",
+    "delivered": "2026-12-31T23:26:19Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1698,8 +1699,8 @@
     "who": "Claude 1, worker W4",
     "state": "building",
     "since": "2026-12-31T22:22:49Z",
-    "alive": "2026-12-31T22:47:14Z",
-    "delivered": "2026-12-31T22:47:14Z",
+    "alive": "2026-12-31T23:26:19Z",
+    "delivered": "2026-12-31T23:26:19Z",
     "until": null,
     "tools": [
      "Blender",
@@ -1750,8 +1751,8 @@
     "who": "Claude 1, worker W8",
     "state": "building",
     "since": "2026-12-31T03:12:18Z",
-    "alive": "2026-12-31T23:11:48Z",
-    "delivered": "2026-12-31T23:11:48Z",
+    "alive": "2026-12-31T23:28:25Z",
+    "delivered": "2026-12-31T23:27:59Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1860,12 +1861,13 @@
   ],
   "built": [
    {
-    "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
-    "who": "Claude 1, worker W10",
+    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
+    "who": "Claude 1, worker W1, Claude 1, worker W2",
     "state": "checking",
     "tools": [
-     "City engine",
-     "Test script"
+     "Landlord",
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1887,24 +1889,23 @@
     "why": "not readable"
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W13",
+    "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
+    "who": "Claude 1, worker W10",
     "state": "check",
     "tools": [
-     "Game code",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
     "why": "not readable"
    },
    {
-    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
-    "who": "Claude 1, worker W1, Claude 1, worker W2",
+    "job": "A part of the game",
+    "who": "Claude 1, worker W13",
     "state": "check",
     "tools": [
-     "Landlord",
-     "Test script",
-     "Game code"
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2195,7 +2196,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T23:26:02Z",
+  "at": "2026-12-31T23:29:23Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2314,17 +2315,18 @@
     "account": "Claude 1",
     "who": "Claude 1, worker SUP",
     "state": "checking",
-    "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
+    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
     "more": 0,
-    "sign": "2026-12-31T23:25:46Z",
+    "sign": "2026-12-31T23:26:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T23:25:46Z",
-    "engine": "City engine",
+    "since": "2026-12-31T23:26:18Z",
+    "engine": "Building engine",
     "tools": [
-     "City engine",
-     "Test script"
+     "Landlord",
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2440,7 +2442,7 @@
     "state": "working",
     "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
     "more": 0,
-    "sign": "2026-12-31T23:08:39Z",
+    "sign": "2026-12-31T23:28:53Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2523,7 +2525,7 @@
     "state": "working",
     "job": "The big crossing as the approved drawing: three tall corner buildings, every board and screen from the designed layout, no two alike, the crane square, the gate",
     "more": 1,
-    "sign": "2026-12-31T22:47:14Z",
+    "sign": "2026-12-31T23:26:19Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2607,7 +2609,7 @@
     "state": "working",
     "job": "Lakes and the sea are drawn in every ward that has them",
     "more": 0,
-    "sign": "2026-12-31T23:11:48Z",
+    "sign": "2026-12-31T23:28:25Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3729,29 +3731,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T23:26:02Z",
-  "newest": "2026-12-31T23:24:44Z",
+  "at": "2026-12-31T23:29:23Z",
+  "newest": "2026-12-31T23:28:25Z",
   "rows": [
-   {
-    "at": "2026-12-31T21:15:05Z",
-    "who": "Claude 1 · VICE1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T21:22:46Z",
-      "read": "2026-12-31T21:23:13Z",
-      "sign": "2026-12-31T23:14:24Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T21:15:22Z",
     "who": "Claude 1 · CHK2",
@@ -3794,7 +3776,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": "2026-12-31T22:24:21Z",
-      "sign": "2026-12-31T23:25:46Z"
+      "sign": "2026-12-31T23:26:18Z"
      }
     ]
    },
@@ -3948,7 +3930,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": "2026-12-31T22:24:24Z",
-      "sign": "2026-12-31T23:25:46Z"
+      "sign": "2026-12-31T23:26:18Z"
      }
     ]
    },
@@ -4002,7 +3984,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": null,
-      "sign": "2026-12-31T23:25:46Z"
+      "sign": "2026-12-31T23:26:18Z"
      }
     ]
    },
@@ -4312,7 +4294,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": "2026-12-31T22:24:43Z",
-      "sign": "2026-12-31T23:25:46Z"
+      "sign": "2026-12-31T23:26:18Z"
      }
     ]
    },
@@ -4332,7 +4314,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": null,
-      "sign": "2026-12-31T23:25:46Z"
+      "sign": "2026-12-31T23:26:18Z"
      }
     ]
    },
@@ -4494,7 +4476,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:24:35Z",
       "read": null,
-      "sign": "2026-12-31T23:25:46Z"
+      "sign": "2026-12-31T23:26:18Z"
      }
     ]
    },
@@ -4547,7 +4529,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T23:05:29Z",
       "read": null,
-      "sign": "2026-12-31T23:25:46Z"
+      "sign": "2026-12-31T23:26:18Z"
      }
     ]
    },
@@ -4600,7 +4582,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T23:05:29Z",
       "read": null,
-      "sign": "2026-12-31T23:25:46Z"
+      "sign": "2026-12-31T23:26:18Z"
      }
     ]
    },
@@ -4662,7 +4644,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T23:05:29Z",
       "read": null,
-      "sign": "2026-12-31T23:25:46Z"
+      "sign": "2026-12-31T23:26:18Z"
      }
     ]
    },
@@ -4729,7 +4711,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T23:25:46Z",
       "read": null,
-      "sign": "2026-12-31T23:25:46Z"
+      "sign": "2026-12-31T23:26:18Z"
      }
     ]
    },
@@ -4749,7 +4731,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T23:25:46Z",
       "read": null,
-      "sign": "2026-12-31T23:25:46Z"
+      "sign": "2026-12-31T23:26:18Z"
      }
     ]
    },
@@ -4765,6 +4747,27 @@
     "text": "I take this job",
     "job": "Textures light on the phone and sharper close up",
     "answers": []
+   },
+   {
+    "at": "2026-12-31T23:28:25Z",
+    "who": "Claude 1 · W8",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W13",
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
