@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:10:36Z",
+ "updated": "2026-12-31T22:13:43Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T22:10:31Z",
+   "last_seen": "2026-12-31T22:13:38Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T22:10:06Z",
+   "last_seen": "2026-12-31T22:12:58Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T22:10:06Z"
+   "2026-12-31T22:12:58Z"
   ],
   [
    "Log",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T22:10:36Z"
+   "2026-12-31T22:13:43Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a30fc55d9c15",
+ "mark": "25725559e707",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1610,7 +1610,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T22:10:36Z",
+  "at": "2026-12-31T22:13:43Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1623,34 +1623,6 @@
     "tools": [
      "Game code",
      "Test script"
-    ]
-   },
-   {
-    "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
-    "who": "Claude 1, worker CHECK1",
-    "state": "checking",
-    "since": "2026-12-31T22:07:59Z",
-    "alive": "2026-12-31T22:07:59Z",
-    "delivered": "2026-12-31T22:07:33Z",
-    "until": null,
-    "tools": [
-     "People engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
-    "who": "Claude 1, worker CHECK1",
-    "state": "checking",
-    "since": "2026-12-31T22:07:53Z",
-    "alive": "2026-12-31T22:07:59Z",
-    "delivered": "2026-12-31T22:07:33Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Blender",
-     "Test script",
-     "Game code"
     ]
    },
    {
@@ -1881,30 +1853,6 @@
   ],
   "built": [
    {
-    "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
-    "who": "Claude 1, worker W13",
-    "state": "checking",
-    "tools": [
-     "People engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
-    "who": "Claude 1, worker W9",
-    "state": "checking",
-    "tools": [
-     "City engine",
-     "Blender",
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
     "who": "Claude 1, worker W1",
     "state": "checking",
@@ -2003,6 +1951,30 @@
     "who": "Gemini, art chat 1",
     "state": "check",
     "tools": null,
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Fair rent by quality, leaving, mood",
+    "who": "Claude 1, worker W2, Claude 2, worker W2",
+    "state": "passed",
+    "tools": [
+     "Landlord",
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Tenants seen coming and going, sizes, old saves. Its money test is red: economy_check, 16 of 15,900 lines, from day 317 on; the game without it is green. Find the one reason, the test stays as it is",
+    "who": "Claude 1, worker W1, Claude 1, worker W2, Claude 2, worker W10",
+    "state": "passed",
+    "tools": [
+     "Landlord",
+     "Test script",
+     "Game code"
+    ],
     "tokens": null,
     "why": "not readable"
    }
@@ -2222,7 +2194,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T22:10:36Z",
+  "at": "2026-12-31T22:13:43Z",
   "to_check": 8,
   "accounts": [
    {
@@ -2283,21 +2255,18 @@
     "id": "CLAUDE-A1-CHECK1",
     "account": "Claude 1",
     "who": "Claude 1, worker CHECK1",
-    "state": "checking",
-    "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
-    "more": 1,
-    "sign": "2026-12-31T22:07:59Z",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2026-12-31T22:11:59Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T22:07:59Z",
-    "engine": "People engine",
-    "tools": [
-     "People engine",
-     "Test script"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3760,49 +3729,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T22:10:36Z",
-  "newest": "2026-12-31T22:09:22Z",
+  "at": "2026-12-31T22:13:43Z",
+  "newest": "2026-12-31T22:11:59Z",
   "rows": [
-   {
-    "at": "2026-12-31T20:12:22Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Please do, I work on it on the coordinator's word)",
-    "job": "The big crossing as the approved drawing",
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T20:15:21Z",
-      "read": null,
-      "sign": "2026-12-31T22:09:22Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T20:14:34Z",
-    "who": "Claude 1 · W14",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T20:41:11Z",
-      "read": "2026-12-31T20:14:55Z",
-      "sign": "2026-12-31T22:09:22Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T20:15:27Z",
     "who": "Head",
@@ -4813,6 +4742,32 @@
     "kind": "news",
     "text": "1 new job is on the board",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T22:11:53Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Flower garden with a round glass house in Takamine-dai on the park…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T22:11:59Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Men and women have their own faces in the maker, the dice and the…",
     "answers": []
    }
   ]
