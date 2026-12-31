@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:50:42Z",
+ "updated": "2026-12-31T09:53:51Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T09:50:37Z",
+   "last_seen": "2026-12-31T09:53:45Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T09:50:42Z"
+   "2026-12-31T09:53:51Z"
   ]
  ],
  "by": "AUTO",
- "mark": "74f432cc0c81",
+ "mark": "8d9411521022",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T09:50:42Z",
+  "at": "2026-12-31T09:53:51Z",
   "rows": [
    {
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
@@ -1602,6 +1602,19 @@
      "Landlord",
      "Test script",
      "Game code"
+    ]
+   },
+   {
+    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
+    "who": "Claude 1, worker W2",
+    "state": "checking",
+    "since": "2026-12-31T09:53:10Z",
+    "alive": "2026-12-31T09:53:10Z",
+    "delivered": "2026-12-31T09:52:58Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
     ]
    },
    {
@@ -1758,19 +1771,6 @@
      "City engine",
      "Test script"
     ]
-   },
-   {
-    "job": "Tenants seen coming and going, sizes, old saves",
-    "who": "Claude 1, worker W2",
-    "state": "silent",
-    "since": "2026-12-31T08:12:59Z",
-    "alive": "2026-12-31T08:14:04Z",
-    "delivered": "2026-12-31T08:12:47Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Landlord"
-    ]
    }
   ],
   "built": [
@@ -1778,6 +1778,29 @@
     "job": "Fair rent by quality, leaving, mood",
     "who": "Claude 1, worker W2, Claude 2, worker W2",
     "state": "checking",
+    "tools": [
+     "Landlord",
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
+    "who": "Claude 1, worker W9",
+    "state": "checking",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Tenants seen coming and going, sizes, old saves",
+    "who": "Claude 1, worker W1, Claude 1, worker W2, Claude 2, worker W10",
+    "state": "check",
     "tools": [
      "Landlord",
      "Test script",
@@ -1881,30 +1904,6 @@
     "tools": [
      "Test script",
      "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W2",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Blender",
-     "Game code",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Tsukimi-cho built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W7",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2125,7 +2124,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T09:50:42Z",
+  "at": "2026-12-31T09:53:51Z",
   "to_check": 22,
   "accounts": [
    {
@@ -2275,18 +2274,18 @@
     "id": "CLAUDE-A1-W2",
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
-    "state": "working",
-    "job": "Tenants seen coming and going, sizes, old saves",
+    "state": "checking",
+    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
     "more": 0,
-    "sign": "2026-12-31T08:14:04Z",
+    "sign": "2026-12-31T09:53:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T08:12:59Z",
-    "engine": null,
+    "since": "2026-12-31T09:53:10Z",
+    "engine": "City engine",
     "tools": [
-     "Test script",
-     "Landlord"
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2631,19 +2630,19 @@
     "id": "CLAUDE-D1-W10",
     "account": "Claude 2",
     "who": "Claude 2, worker W10",
-    "state": "finished",
-    "job": "Animals: swarms where one thinks, cats and dogs think for themselves",
+    "state": "waits",
+    "job": "Tenants seen coming and going, sizes, old saves",
     "more": 0,
     "sign": "2026-12-30T04:13:58Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "Behavior engine",
+    "engine": null,
     "tools": [
-     "People engine",
-     "Game code",
-     "Test script"
+     "Landlord",
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3493,8 +3492,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T09:50:42Z",
-  "newest": "2026-12-31T09:43:45Z",
+  "at": "2026-12-31T09:53:51Z",
+  "newest": "2026-12-31T09:52:56Z",
   "rows": [
    {
     "at": "2026-12-31T01:21:42Z",
@@ -3777,19 +3776,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-31T05:38:32Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Fair rent by quality, leaving, mood",
-    "answers": []
-   },
-   {
     "at": "2026-12-31T05:43:28Z",
     "who": "Claude 1 · W1",
     "ai": "Claude 1",
@@ -3813,17 +3799,6 @@
     "kind": "wip",
     "text": "Ready FOR CHECK",
     "job": "The big crossing as approved",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T06:05:01Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
     "answers": []
    },
    {
@@ -4298,6 +4273,32 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Trains run through every ward with a railway, stop at the stations,…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T09:52:55Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Tenants seen coming and going ready for check",
+    "job": "Tenants seen coming and going, sizes, old saves",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T09:52:56Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Tenants seen coming and going ready for check",
+    "job": "Tenants seen coming and going, sizes, old saves",
     "answers": []
    }
   ]
