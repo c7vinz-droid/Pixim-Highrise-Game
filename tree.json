@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:13:05Z",
+ "updated": "2026-12-31T21:14:35Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T21:13:00Z",
+   "last_seen": "2026-12-31T21:14:30Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T21:13:05Z"
+   "2026-12-31T21:14:35Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6058555a4d26",
+ "mark": "490c6b6d6e36",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T21:13:05Z",
+  "at": "2026-12-31T21:14:35Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1646,6 +1646,19 @@
     ]
    },
    {
+    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
+    "who": "Claude 1, worker W12",
+    "state": "building",
+    "since": "2026-12-31T18:15:52Z",
+    "alive": "2026-12-31T21:14:05Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
     "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
     "who": "Claude 1, worker W13",
     "state": "building",
@@ -1676,7 +1689,7 @@
     "who": "Claude 1, worker W3",
     "state": "building",
     "since": "2026-12-31T20:56:46Z",
-    "alive": "2026-12-31T21:12:55Z",
+    "alive": "2026-12-31T21:13:08Z",
     "delivered": "2026-12-31T19:44:32Z",
     "until": null,
     "tools": [
@@ -1743,19 +1756,6 @@
     "until": null,
     "tools": [
      "City engine"
-    ]
-   },
-   {
-    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
-    "who": "Claude 1, worker W12",
-    "state": "silent",
-    "since": "2026-12-31T18:15:52Z",
-    "alive": "2026-12-31T18:40:35Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
     ]
    },
    {
@@ -2126,7 +2126,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T21:13:05Z",
+  "at": "2026-12-31T21:14:35Z",
   "to_check": 13,
   "accounts": [
    {
@@ -2352,7 +2352,7 @@
     "state": "working",
     "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
     "more": 0,
-    "sign": "2026-12-31T18:40:35Z",
+    "sign": "2026-12-31T21:14:05Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2433,7 +2433,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T21:12:55Z",
+    "sign": "2026-12-31T21:13:08Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3658,7 +3658,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T21:13:05Z",
+  "at": "2026-12-31T21:14:35Z",
   "newest": "2026-12-31T20:59:51Z",
   "rows": [
    {
@@ -4114,7 +4114,7 @@
      {
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
-      "read": null,
+      "read": "2026-12-31T21:13:08Z",
       "sign": "2026-12-31T21:05:35Z"
      }
     ]
