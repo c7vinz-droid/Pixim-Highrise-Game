@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:00:42Z",
+ "updated": "2026-12-31T11:02:40Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T11:00:35Z",
+   "last_seen": "2026-12-31T11:02:33Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T11:00:42Z"
+   "2026-12-31T11:02:39Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f28eb3b70be9",
+ "mark": "4042f70eb293",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T11:00:42Z",
+  "at": "2026-12-31T11:02:39Z",
   "rows": [
    {
     "job": "Tenants seen coming and going, sizes, old saves",
@@ -1607,6 +1607,18 @@
     ]
    },
    {
+    "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
+    "who": "Claude 1, worker W11",
+    "state": "building",
+    "since": "2026-12-31T01:43:08Z",
+    "alive": "2026-12-31T10:54:10Z",
+    "delivered": "2026-12-31T10:54:10Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
+   {
     "job": "Fair rent by quality, leaving, mood",
     "who": "Claude 1, worker W14",
     "state": "checking",
@@ -1630,6 +1642,19 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "Playing the violin like an expert: two moves for the library, violin and bow in Blender, her own tune, shown as a strip of pictures",
+    "who": "Claude 1, worker W4",
+    "state": "checking",
+    "since": "2026-12-31T11:00:42Z",
+    "alive": "2026-12-31T11:00:42Z",
+    "delivered": "2026-12-31T11:00:34Z",
+    "until": null,
+    "tools": [
+     "Blender",
+     "Test script"
     ]
    },
    {
@@ -1685,16 +1710,16 @@
     ]
    },
    {
-    "job": "Minato-Bay built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
+    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
+    "who": "Claude 1, worker W9",
     "state": "building",
-    "since": "2026-12-31T09:20:09Z",
-    "alive": "2026-12-31T10:46:35Z",
-    "delivered": "2026-12-31T10:46:35Z",
+    "since": "2026-12-31T11:00:52Z",
+    "alive": "2026-12-31T11:00:52Z",
+    "delivered": "2026-12-31T08:28:51Z",
     "until": null,
     "tools": [
      "City engine",
-     "Building engine"
+     "Test script"
     ]
    },
    {
@@ -1702,24 +1727,12 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T10:22:35Z",
-    "alive": "2026-12-31T10:46:35Z",
-    "delivered": "2026-12-31T10:46:35Z",
+    "alive": "2026-12-31T11:01:14Z",
+    "delivered": "2026-12-31T11:01:14Z",
     "until": null,
     "tools": [
      "City engine",
      "Building engine"
-    ]
-   },
-   {
-    "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
-    "who": "Claude 1, worker W11",
-    "state": "silent",
-    "since": "2026-12-31T01:43:08Z",
-    "alive": "2026-12-31T10:04:54Z",
-    "delivered": "2026-12-31T10:04:54Z",
-    "until": null,
-    "tools": [
-     "City engine"
     ]
    },
    {
@@ -1768,6 +1781,17 @@
     "state": "checking",
     "tools": [
      "City engine"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Playing the violin like an expert: two moves for the library, violin and bow in Blender, her own tune, shown as a strip of pictures",
+    "who": "Claude 1, worker W10",
+    "state": "checking",
+    "tools": [
+     "Blender",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1858,17 +1882,6 @@
      "City engine",
      "Blender",
      "Game code",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Tsukimi-cho built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W7",
-    "state": "check",
-    "tools": [
-     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2090,7 +2103,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T11:00:42Z",
+  "at": "2026-12-31T11:02:39Z",
   "to_check": 23,
   "accounts": [
    {
@@ -2240,7 +2253,7 @@
     "state": "working",
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
     "more": 0,
-    "sign": "2026-12-31T10:04:54Z",
+    "sign": "2026-12-31T10:54:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2321,19 +2334,18 @@
     "id": "CLAUDE-A1-W4",
     "account": "Claude 1",
     "who": "Claude 1, worker W4",
-    "state": "waits",
-    "job": "Every step of a mission names its movement, sound and camera; they come from the library of moves and the social engine; a check refuses a step without them",
-    "more": 2,
-    "sign": "2026-12-31T11:00:34Z",
+    "state": "checking",
+    "job": "Playing the violin like an expert: two moves for the library, violin and bow in Blender, her own tune, shown as a strip of pictures",
+    "more": 0,
+    "sign": "2026-12-31T11:00:42Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "Mission engine",
+    "since": "2026-12-31T11:00:42Z",
+    "engine": null,
     "tools": [
-     "Mission engine",
-     "Test script",
-     "Game code"
+     "Blender",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2427,14 +2439,14 @@
     "id": "CLAUDE-A1-W9",
     "account": "Claude 1",
     "who": "Claude 1, worker W9",
-    "state": "waits",
-    "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "state": "working",
+    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
     "more": 0,
-    "sign": "2026-12-31T08:28:51Z",
+    "sign": "2026-12-31T11:00:52Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-31T11:00:52Z",
     "engine": "City engine",
     "tools": [
      "City engine",
@@ -3407,13 +3419,13 @@
     "account": "Gemini",
     "who": "Gemini, art chat 1",
     "state": "working",
-    "job": "Minato-Bay built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "more": 1,
-    "sign": "2026-12-31T10:46:35Z",
+    "job": "Nagisa-Misaki built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "more": 0,
+    "sign": "2026-12-31T11:01:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T09:20:09Z",
+    "since": "2026-12-31T10:22:35Z",
     "engine": "City engine",
     "tools": [
      "City engine",
@@ -3498,49 +3510,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T11:00:42Z",
-  "newest": "2026-12-31T11:00:34Z",
+  "at": "2026-12-31T11:02:40Z",
+  "newest": "2026-12-31T11:01:14Z",
   "rows": [
-   {
-    "at": "2026-12-31T02:48:45Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T07:51:07Z",
-      "read": "2026-12-31T03:09:35Z",
-      "sign": "2026-12-31T10:59:39Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T03:10:03Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Board gave Shiokaze-ku built whole in 3D with the building  to W4 but it's W6's and handed in",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T07:51:07Z",
-      "read": "2026-12-31T04:45:12Z",
-      "sign": "2026-12-31T10:59:39Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T04:49:29Z",
     "who": "Claude 1 · W5",
@@ -4279,6 +4251,32 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Every step of a mission names its movement, sound and camera",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:00:52Z",
+    "who": "Claude 1 · W9",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Parks like real Japanese city gardens",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:01:14Z",
+    "who": "Gemini · art chat 1",
+    "ai": "Gemini",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Minato-Bay built whole in 3D with the building engine",
     "answers": []
    }
   ]
