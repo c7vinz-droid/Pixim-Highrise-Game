@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:03:52Z",
+ "updated": "2026-12-31T19:06:58Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T19:03:47Z",
+   "last_seen": "2026-12-31T19:06:54Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T19:03:52Z"
+   "2026-12-31T19:06:58Z"
   ]
  ],
  "by": "AUTO",
- "mark": "c16bdd30fa48",
+ "mark": "103522e0f9e0",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,20 +1580,8 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T19:03:52Z",
+  "at": "2026-12-31T19:06:58Z",
   "rows": [
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, lead",
-    "state": "building",
-    "since": "2026-12-31T17:46:43Z",
-    "alive": "2026-12-31T18:19:05Z",
-    "delivered": "2026-12-31T18:19:05Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
    {
     "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
     "who": "Claude 1, worker CHECK1",
@@ -1618,6 +1606,21 @@
     "tools": [
      "Blender",
      "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
+    "who": "Claude 1, worker SUP",
+    "state": "checking",
+    "since": "2026-12-31T17:50:38Z",
+    "alive": "2026-12-31T17:50:41Z",
+    "delivered": "2026-12-31T17:37:00Z",
+    "until": null,
+    "tools": [
+     "Blender",
+     "Build mode",
+     "Game code",
      "Test script"
     ]
    },
@@ -1658,6 +1661,18 @@
     ]
    },
    {
+    "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
+    "who": "Claude 1, worker W11",
+    "state": "building",
+    "since": "2026-12-31T19:04:08Z",
+    "alive": "2026-12-31T19:04:08Z",
+    "delivered": "2026-12-31T19:03:14Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
+   {
     "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
     "who": "Claude 1, worker W12",
     "state": "building",
@@ -1671,18 +1686,6 @@
     ]
    },
    {
-    "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
-    "who": "Claude 1, worker W13",
-    "state": "building",
-    "since": "2026-12-31T17:34:20Z",
-    "alive": "2026-12-31T18:19:17Z",
-    "delivered": "2026-12-31T18:19:17Z",
-    "until": null,
-    "tools": [
-     "People engine"
-    ]
-   },
-   {
     "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
     "who": "Claude 1, worker W2",
     "state": "building",
@@ -1692,19 +1695,6 @@
     "until": null,
     "tools": [
      "Landlord engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
-    "who": "Claude 1, worker W3",
-    "state": "building",
-    "since": "2026-12-31T16:03:22Z",
-    "alive": "2026-12-31T18:21:56Z",
-    "delivered": "2026-12-31T18:21:56Z",
-    "until": null,
-    "tools": [
-     "City engine",
      "Test script"
     ]
    },
@@ -1790,6 +1780,30 @@
    },
    {
     "job": "A part of the game",
+    "who": "Claude 1, lead",
+    "state": "silent",
+    "since": "2026-12-31T17:46:43Z",
+    "alive": "2026-12-31T18:19:05Z",
+    "delivered": "2026-12-31T18:19:05Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
+    "who": "Claude 1, worker W13",
+    "state": "silent",
+    "since": "2026-12-31T17:34:20Z",
+    "alive": "2026-12-31T18:19:17Z",
+    "delivered": "2026-12-31T18:19:17Z",
+    "until": null,
+    "tools": [
+     "People engine"
+    ]
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 1, worker W14",
     "state": "silent",
     "since": "2026-12-31T17:38:22Z",
@@ -1797,6 +1811,19 @@
     "delivered": "2026-12-31T11:23:37Z",
     "until": null,
     "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
+    "who": "Claude 1, worker W3",
+    "state": "silent",
+    "since": "2026-12-31T16:03:22Z",
+    "alive": "2026-12-31T18:21:56Z",
+    "delivered": "2026-12-31T18:21:56Z",
+    "until": null,
+    "tools": [
+     "City engine",
      "Test script"
     ]
    },
@@ -1827,6 +1854,19 @@
    }
   ],
   "built": [
+   {
+    "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
+    "who": "Claude 1, worker W6",
+    "state": "checking",
+    "tools": [
+     "Blender",
+     "Build mode",
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
    {
     "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
     "who": "Claude 1, worker W9",
@@ -1867,19 +1907,6 @@
     "who": "Gemini, art chat 1",
     "state": "check",
     "tools": null,
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
-    "who": "Claude 1, worker W6",
-    "state": "check",
-    "tools": [
-     "Blender",
-     "Build mode",
-     "Game code",
-     "Test script"
-    ],
     "tokens": null,
     "why": "not readable"
    },
@@ -2174,8 +2201,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T19:03:52Z",
-  "to_check": 7,
+  "at": "2026-12-31T19:06:58Z",
+  "to_check": 6,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2202,7 +2229,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T19:02:39Z",
+    "sign": "2026-12-31T19:04:26Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2299,18 +2326,23 @@
     "id": "CLAUDE-A1-SUP",
     "account": "Claude 1",
     "who": "Claude 1, worker SUP",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
     "more": 0,
     "sign": "2026-12-31T17:50:41Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-31T17:50:38Z",
+    "engine": "Building engine",
+    "tools": [
+     "Blender",
+     "Build mode",
+     "Game code",
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2377,21 +2409,20 @@
     "id": "CLAUDE-A1-W11",
     "account": "Claude 1",
     "who": "Claude 1, worker W11",
-    "state": "waits",
-    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
+    "state": "working",
+    "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
     "more": 0,
-    "sign": "2026-12-31T19:03:14Z",
+    "sign": "2026-12-31T19:04:08Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
+    "since": "2026-12-31T19:04:08Z",
+    "engine": "City engine",
     "tools": [
-     "Test script",
-     "Game code"
+     "City engine"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3715,29 +3746,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T19:03:52Z",
-  "newest": "2026-12-31T19:03:14Z",
+  "at": "2026-12-31T19:06:58Z",
+  "newest": "2026-12-31T19:04:10Z",
   "rows": [
-   {
-    "at": "2026-12-31T17:21:53Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · lead"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "T127: yes, the talk merge is yours, it stands on the board as SOC-UP",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": "2026-12-31T17:29:54Z",
-      "read": "2026-12-31T17:46:51Z",
-      "sign": "2026-12-31T17:50:41Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T17:21:56Z",
     "who": "Claude 1 · VICE1",
@@ -3835,7 +3846,7 @@
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
       "read": "2026-12-31T17:36:44Z",
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -3855,7 +3866,7 @@
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
       "read": "2026-12-31T17:36:46Z",
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -3914,7 +3925,7 @@
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
       "read": null,
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -3967,7 +3978,7 @@
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
       "read": null,
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -3987,7 +3998,7 @@
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
       "read": "2026-12-31T17:36:49Z",
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -4155,7 +4166,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:25Z",
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -4175,7 +4186,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:28Z",
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -4195,7 +4206,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": null,
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -4215,7 +4226,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:30Z",
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -4235,7 +4246,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T18:58:08Z",
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -4255,7 +4266,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:32Z",
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -4288,7 +4299,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:35Z",
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -4354,7 +4365,7 @@
       "who": "Head",
       "at": "2026-12-31T18:13:12Z",
       "read": "2026-12-31T18:07:03Z",
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -4453,7 +4464,7 @@
       "who": "Head",
       "at": "2026-12-31T18:23:29Z",
       "read": "2026-12-31T18:23:49Z",
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -4539,7 +4550,7 @@
       "who": "Head",
       "at": "2026-12-31T18:56:47Z",
       "read": null,
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -4642,7 +4653,7 @@
       "who": "Head",
       "at": "2026-12-31T19:02:31Z",
       "read": "2026-12-31T19:02:39Z",
-      "sign": "2026-12-31T19:02:39Z"
+      "sign": "2026-12-31T19:04:26Z"
      }
     ]
    },
@@ -4671,6 +4682,26 @@
     "text": "Finished, waits for a check",
     "job": "One look for every screen",
     "answers": []
+   },
+   {
+    "at": "2026-12-31T19:04:10Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · SUP"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "Stop the second test run. Your hour of tests counts, the board has the commit as tested and your claim is back",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
