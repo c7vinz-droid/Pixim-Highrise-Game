@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:59:36Z",
+ "updated": "2026-12-31T01:02:42Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T00:59:33Z",
+   "last_seen": "2026-12-31T01:02:39Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -172,7 +172,7 @@
    "account": "Gemini",
    "name": "Gemini, art chat 1",
    "state": "limit",
-   "last_seen": "2026-12-31T00:55:27Z",
+   "last_seen": "2026-12-31T00:59:47Z",
    "job": "Rests until Monday 21:15, week used up. Then: Sheets for you go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T00:55:27Z"
+   "2026-12-31T00:59:47Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T00:59:36Z"
+   "2026-12-31T01:02:41Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6a6fe7c386b3",
+ "mark": "26e7f98930c4",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,17 +1576,20 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T00:59:36Z",
+  "at": "2026-12-31T01:02:41Z",
   "rows": [
    {
-    "job": "A part of the game",
+    "job": "Takamine-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Claude 1, worker W1",
     "state": "checking",
-    "since": "2026-12-31T00:40:00Z",
-    "alive": "2026-12-31T00:40:00Z",
-    "delivered": "2026-12-31T00:39:12Z",
+    "since": "2026-12-31T01:02:31Z",
+    "alive": "2026-12-31T01:02:31Z",
+    "delivered": "2026-12-31T01:02:24Z",
     "until": null,
-    "tools": null
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
    },
    {
     "job": "The three checks that are red in the joined game, each by its cause: the stove counts as the tenant's while nobody lives there, a vehicle over a person in the street, the way home in two story scenes ends at another time",
@@ -1606,7 +1609,7 @@
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2026-12-31T00:16:44Z",
-    "alive": "2026-12-31T00:28:21Z",
+    "alive": "2026-12-31T01:00:37Z",
     "delivered": "2026-12-31T00:17:02Z",
     "until": null,
     "tools": [
@@ -1617,7 +1620,7 @@
    {
     "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
     "who": "Claude 1, worker W7",
-    "state": "building",
+    "state": "silent",
     "since": "2026-12-31T00:16:33Z",
     "alive": "2026-12-31T00:16:39Z",
     "delivered": null,
@@ -1630,12 +1633,15 @@
   ],
   "built": [
    {
-    "job": "A part of the game",
-    "who": "Head",
+    "job": "Takamine-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W10",
     "state": "checking",
-    "tools": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": "not counted"
+    "why": "not readable"
    },
    {
     "job": "Tenants seen coming and going, sizes, old saves",
@@ -1716,17 +1722,6 @@
     "why": "not readable"
    },
    {
-    "job": "Takamine-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W10",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Shops fit the room and its windows",
     "who": "Claude 1, worker W1",
     "state": "passed",
@@ -1751,6 +1746,14 @@
    {
     "job": "Bushes stand still at the foot",
     "who": "Claude 3, lead",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "Limit test 3: second check, then the packed file",
+    "who": "Claude 1, speed builder",
     "state": "passed",
     "tools": null,
     "tokens": null,
@@ -1972,8 +1975,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T00:59:36Z",
-  "to_check": 8,
+  "at": "2026-12-31T01:02:41Z",
+  "to_check": 7,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2037,17 +2040,20 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
     "state": "checking",
-    "job": "A part of the game",
+    "job": "Takamine-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T00:40:00Z",
+    "sign": "2026-12-31T01:02:31Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T00:40:00Z",
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-31T01:02:31Z",
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2177,7 +2183,7 @@
     "state": "working",
     "job": "Highway exits keep their distance to the deck in all wards, railway and highway apart in Sakura-dai, middle ramp in Asahi-dai",
     "more": 0,
-    "sign": "2026-12-31T00:28:21Z",
+    "sign": "2026-12-31T01:00:37Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3302,8 +3308,8 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T00:59:36Z",
-  "newest": "2026-12-31T00:59:29Z",
+  "at": "2026-12-31T01:02:42Z",
+  "newest": "2026-12-31T01:00:37Z",
   "rows": [
    {
     "at": "2026-12-30T12:22:41Z",
@@ -3357,26 +3363,6 @@
     "text": "Set to check",
     "job": null,
     "answers": []
-   },
-   {
-    "at": "2026-12-30T16:37:54Z",
-    "who": "Claude 2 · lead",
-    "ai": "Claude 2",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "NOT YET, 7",
-    "job": "Capsule machine",
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-30T23:55:18Z",
-      "read": null,
-      "sign": "2026-12-31T00:49:21Z"
-     }
-    ]
    },
    {
     "at": "2026-12-30T17:04:25Z",
@@ -4131,6 +4117,19 @@
     "kind": "news",
     "text": "Writes about this job",
     "job": "Eight wards have a market block",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T01:00:37Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "For the head: Shiokaze-ku built whole in 3D with the building  is pushed and noted above, but the board will not record it",
+    "job": "Shiokaze-ku built whole in 3D with the building engine",
     "answers": []
    }
   ]
