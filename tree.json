@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:56:46Z",
+ "updated": "2026-12-31T19:59:55Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T19:56:40Z",
+   "last_seen": "2026-12-31T19:59:50Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-31T19:28:21Z",
+ "counted": "2026-12-31T19:59:47Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T19:56:45Z"
+   "2026-12-31T19:59:54Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6629819797bb",
+ "mark": "f621b56e374b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1588,7 +1588,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T19:56:45Z",
+  "at": "2026-12-31T19:59:54Z",
   "rows": [
    {
     "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
@@ -2178,7 +2178,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T19:56:45Z",
+  "at": "2026-12-31T19:59:54Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2206,7 +2206,7 @@
     "state": "working",
     "job": "Sent back: Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
     "more": 0,
-    "sign": "2026-12-31T19:54:27Z",
+    "sign": "2026-12-31T19:56:51Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3716,7 +3716,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T19:56:46Z",
+  "at": "2026-12-31T19:59:55Z",
   "newest": "2026-12-31T19:54:27Z",
   "rows": [
    {
@@ -3735,7 +3735,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T18:58:08Z",
-      "sign": "2026-12-31T19:54:27Z"
+      "sign": "2026-12-31T19:56:51Z"
      }
     ]
    },
@@ -3755,7 +3755,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:32Z",
-      "sign": "2026-12-31T19:54:27Z"
+      "sign": "2026-12-31T19:56:51Z"
      }
     ]
    },
@@ -3788,7 +3788,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:35Z",
-      "sign": "2026-12-31T19:54:27Z"
+      "sign": "2026-12-31T19:56:51Z"
      }
     ]
    },
@@ -3854,7 +3854,7 @@
       "who": "Head",
       "at": "2026-12-31T18:13:12Z",
       "read": "2026-12-31T18:07:03Z",
-      "sign": "2026-12-31T19:54:27Z"
+      "sign": "2026-12-31T19:56:51Z"
      }
     ]
    },
@@ -3953,7 +3953,7 @@
       "who": "Head",
       "at": "2026-12-31T18:23:29Z",
       "read": "2026-12-31T18:23:49Z",
-      "sign": "2026-12-31T19:54:27Z"
+      "sign": "2026-12-31T19:56:51Z"
      }
     ]
    },
@@ -4039,7 +4039,7 @@
       "who": "Head",
       "at": "2026-12-31T18:56:47Z",
       "read": null,
-      "sign": "2026-12-31T19:54:27Z"
+      "sign": "2026-12-31T19:56:51Z"
      }
     ]
    },
@@ -4142,7 +4142,7 @@
       "who": "Head",
       "at": "2026-12-31T19:02:31Z",
       "read": "2026-12-31T19:02:39Z",
-      "sign": "2026-12-31T19:54:27Z"
+      "sign": "2026-12-31T19:56:51Z"
      }
     ]
    },
@@ -4219,7 +4219,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T19:54:27Z"
+      "sign": "2026-12-31T19:56:51Z"
      }
     ]
    },
@@ -4239,7 +4239,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T19:54:27Z"
+      "sign": "2026-12-31T19:56:51Z"
      }
     ]
    },
@@ -4279,7 +4279,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:40:18Z",
-      "sign": "2026-12-31T19:54:27Z"
+      "sign": "2026-12-31T19:56:51Z"
      }
     ]
    },
@@ -4312,7 +4312,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:39:06Z",
-      "sign": "2026-12-31T19:54:27Z"
+      "sign": "2026-12-31T19:56:51Z"
      }
     ]
    },
@@ -4372,7 +4372,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:22:36Z",
-      "sign": "2026-12-31T19:54:27Z"
+      "sign": "2026-12-31T19:56:51Z"
      }
     ]
    },
@@ -4543,7 +4543,7 @@
       "who": "Head",
       "at": "2026-12-31T19:40:08Z",
       "read": "2026-12-31T19:38:56Z",
-      "sign": "2026-12-31T19:54:27Z"
+      "sign": "2026-12-31T19:56:51Z"
      }
     ]
    },
@@ -4613,7 +4613,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2026-12-31T19:54:27Z"
+      "sign": "2026-12-31T19:56:51Z"
      }
     ]
    },
