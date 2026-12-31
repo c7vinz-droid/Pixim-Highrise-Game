@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:45:45Z",
+ "updated": "2026-12-31T17:49:15Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T17:45:41Z",
+   "last_seen": "2026-12-31T17:49:10Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T17:44:51Z",
+   "last_seen": "2026-12-31T17:48:19Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T17:44:51Z"
+   "2026-12-31T17:48:19Z"
   ],
   [
    "Log",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T17:45:45Z"
+   "2026-12-31T17:49:15Z"
   ]
  ],
  "by": "AUTO",
- "mark": "257126d75db4",
+ "mark": "5f79cf2b186e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,17 +1580,32 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T17:45:45Z",
+  "at": "2026-12-31T17:49:15Z",
   "rows": [
    {
-    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "job": "A part of the game",
     "who": "Claude 1, lead",
-    "state": "checking",
-    "since": "2026-12-31T17:01:34Z",
-    "alive": "2026-12-31T17:06:13Z",
+    "state": "building",
+    "since": "2026-12-31T17:46:43Z",
+    "alive": "2026-12-31T17:46:51Z",
     "delivered": "2026-12-31T14:25:20Z",
     "until": null,
-    "tools": null
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
+    "who": "Claude 1, worker CHECK1",
+    "state": "checking",
+    "since": "2026-12-31T17:46:12Z",
+    "alive": "2026-12-31T17:46:12Z",
+    "delivered": "2026-12-31T17:39:40Z",
+    "until": null,
+    "tools": [
+     "Mission engine",
+     "Test script"
+    ]
    },
    {
     "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
@@ -1612,8 +1627,8 @@
     "who": "Claude 1, worker W1",
     "state": "building",
     "since": "2026-12-31T17:41:27Z",
-    "alive": "2026-12-31T17:45:29Z",
-    "delivered": "2026-12-31T17:40:20Z",
+    "alive": "2026-12-31T17:47:48Z",
+    "delivered": "2026-12-31T17:47:41Z",
     "until": null,
     "tools": [
      "Landlord engine",
@@ -1625,7 +1640,7 @@
     "who": "Claude 1, worker W10",
     "state": "building",
     "since": "2026-12-31T15:04:27Z",
-    "alive": "2026-12-31T17:10:37Z",
+    "alive": "2026-12-31T17:49:00Z",
     "delivered": "2026-12-31T15:04:48Z",
     "until": null,
     "tools": [
@@ -1637,7 +1652,7 @@
     "who": "Claude 1, worker W13",
     "state": "building",
     "since": "2026-12-31T17:34:20Z",
-    "alive": "2026-12-31T17:35:09Z",
+    "alive": "2026-12-31T17:48:28Z",
     "delivered": "2026-12-31T17:33:30Z",
     "until": null,
     "tools": [
@@ -1764,14 +1779,6 @@
   ],
   "built": [
    {
-    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "checking",
-    "tools": null,
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
     "who": "Claude 1, worker W6",
     "state": "checking",
@@ -1785,23 +1792,39 @@
     "why": "not readable"
    },
    {
-    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
-    "who": "Claude 1, worker W9",
-    "state": "check",
+    "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
+    "who": "Claude 1, worker W1",
+    "state": "checking",
     "tools": [
-     "Blender",
-     "City engine",
+     "Mission engine",
      "Test script"
     ],
     "tokens": null,
     "why": "not readable"
    },
    {
-    "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
-    "who": "Claude 1, worker W1",
+    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Gemini, art chat 1",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Drawings of landmarks 8 (Sora-machi), 11 (Chuo-Sky) and 16 (Nagisa-Misaki) again: 11 own design, no letters, no stray colour squares; 8 a tower of its own, no letters; 16 white. 11 others are approved and stay untouched",
+    "who": "Gemini, art chat 1",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
+    "who": "Claude 1, worker W9",
     "state": "check",
     "tools": [
-     "Mission engine",
+     "Blender",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -1878,17 +1901,6 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
-   },
-   {
-    "job": "City engine, core: ends that fit, every road reached, green yellow red",
-    "who": "Claude 3, worker C",
-    "state": "passed",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
    }
   ]
  },
@@ -2106,8 +2118,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T17:45:45Z",
-  "to_check": 4,
+  "at": "2026-12-31T17:49:15Z",
+  "to_check": 5,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2167,18 +2179,21 @@
     "id": "CLAUDE-A1-CHECK1",
     "account": "Claude 1",
     "who": "Claude 1, worker CHECK1",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
     "more": 0,
-    "sign": "2026-12-31T17:39:40Z",
+    "sign": "2026-12-31T17:46:12Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-31T17:46:12Z",
+    "engine": "Mission engine",
+    "tools": [
+     "Mission engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2268,7 +2283,7 @@
     "state": "working",
     "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
     "more": 0,
-    "sign": "2026-12-31T17:45:29Z",
+    "sign": "2026-12-31T17:47:48Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2289,7 +2304,7 @@
     "state": "working",
     "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
     "more": 0,
-    "sign": "2026-12-31T17:10:37Z",
+    "sign": "2026-12-31T17:49:00Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2345,7 +2360,7 @@
     "state": "working",
     "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
     "more": 0,
-    "sign": "2026-12-31T17:35:09Z",
+    "sign": "2026-12-31T17:48:28Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2551,18 +2566,20 @@
     "id": "CLAUDE-V2",
     "account": "Claude 1",
     "who": "Claude 1, lead",
-    "state": "checking",
-    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "state": "working",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T17:06:13Z",
+    "sign": "2026-12-31T17:46:51Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T17:01:34Z",
-    "engine": "City engine",
-    "tools": null,
+    "since": "2026-12-31T17:46:43Z",
+    "engine": null,
+    "tools": [
+     "Test script"
+    ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3527,14 +3544,14 @@
     "account": "Gemini",
     "who": "Gemini, art chat 1",
     "state": "waits",
-    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "more": 0,
-    "sign": "2026-12-31T17:22:31Z",
+    "job": "Drawings of landmarks 8 (Sora-machi), 11 (Chuo-Sky) and 16 (Nagisa-Misaki) again: 11 own design, no letters, no stray colour squares; 8 a tower of its own, no letters; 16 white. 11 others are approved and stay untouched",
+    "more": 1,
+    "sign": "2026-12-31T17:48:51Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "City engine",
+    "engine": null,
     "tools": null,
     "tokens": null,
     "why": "not readable",
@@ -3615,57 +3632,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T17:45:45Z",
-  "newest": "2026-12-31T17:44:49Z",
+  "at": "2026-12-31T17:49:15Z",
+  "newest": "2026-12-31T17:48:51Z",
   "rows": [
-   {
-    "at": "2026-12-31T16:14:25Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "W7, plan 30 % more big lots out of small ones",
-    "job": "30 % more big lots out of small ones, from Chuo-Sky outward",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T16:16:36Z",
-    "who": "Claude 1 · W9",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Parks like real Japanese city gardens",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T16:20:00Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "W2, two corrections to my note above",
-    "job": "Rent by square metre that grows with every square and falls gently",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T16:20:02Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Rent by square metre that grows with every square and falls gently",
-    "answers": []
-   },
    {
     "at": "2026-12-31T16:20:41Z",
     "who": "Gemini · art chat 1",
@@ -3724,7 +3693,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-31T16:40:01Z",
+      "at": "2026-12-31T16:47:33Z",
       "read": "2026-12-31T16:32:52Z",
       "sign": "2026-12-31T17:40:54Z"
      }
@@ -3767,19 +3736,6 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Momiji-ga-oka built whole in 3D with the building engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T16:39:30Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "One look for every screen",
     "answers": []
    },
    {
@@ -4034,7 +3990,7 @@
      {
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
-      "read": null,
+      "read": "2026-12-31T17:46:51Z",
       "sign": "2026-12-31T17:37:06Z"
      }
     ]
@@ -4505,6 +4461,99 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-31T17:45:56Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · CHK2"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Ran before the split, yours now, one run each",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T17:46:00Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T17:47:44Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W2"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T17:47:48Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T17:48:51Z",
+    "who": "Gemini · art chat 1",
+    "ai": "Gemini",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Drawings of landmarks 8 (Sora-machi), 11 (Chuo-Sky) and 16…",
+    "answers": []
    }
   ]
  }
