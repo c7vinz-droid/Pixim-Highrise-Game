@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:36:16Z",
+ "updated": "2026-12-31T12:39:59Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T12:36:09Z",
+   "last_seen": "2026-12-31T12:39:53Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T12:27:10Z",
+   "last_seen": "2026-12-31T12:38:27Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T12:27:10Z"
+   "2026-12-31T12:38:27Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T12:36:16Z"
+   "2026-12-31T12:39:59Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a1249e6147b1",
+ "mark": "530cd8c75558",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T12:36:16Z",
+  "at": "2026-12-31T12:39:59Z",
   "rows": [
    {
     "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1596,7 +1596,7 @@
     "who": "Claude 1, worker CHECK1",
     "state": "checking",
     "since": "2026-12-31T12:35:18Z",
-    "alive": "2026-12-31T12:35:18Z",
+    "alive": "2026-12-31T12:36:20Z",
     "delivered": "2026-12-31T12:30:50Z",
     "until": null,
     "tools": [
@@ -1604,15 +1604,15 @@
     ]
    },
    {
-    "job": "Playing the violin like an expert: two moves for the library, violin and bow in Blender, her own tune, shown as a strip of pictures",
+    "job": "The player starts on the nearest free place from which most front doors can be reached, found at the bake, in all 16 wards",
     "who": "Claude 1, worker W10",
-    "state": "building",
-    "since": "2026-12-31T12:35:25Z",
-    "alive": "2026-12-31T12:35:50Z",
-    "delivered": null,
+    "state": "checking",
+    "since": "2026-12-31T12:37:44Z",
+    "alive": "2026-12-31T12:37:44Z",
+    "delivered": "2026-12-31T12:37:39Z",
     "until": null,
     "tools": [
-     "Blender",
+     "City engine",
      "Test script"
     ]
    },
@@ -1633,7 +1633,7 @@
     "who": "Claude 1, worker W2",
     "state": "building",
     "since": "2026-12-31T12:34:41Z",
-    "alive": "2026-12-31T12:36:09Z",
+    "alive": "2026-12-31T12:36:36Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1774,6 +1774,17 @@
     "why": "not readable"
    },
    {
+    "job": "The player starts on the nearest free place from which most front doors can be reached, found at the bake, in all 16 wards",
+    "who": "Claude 1, worker W2",
+    "state": "checking",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "Trains run through every ward with a railway, stop at the stations, crossings close before",
     "who": "Claude 1, worker W6",
     "state": "checking",
@@ -1867,14 +1878,6 @@
    },
    {
     "job": "Minato-Bay built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "check",
-    "tools": null,
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Nagisa-Misaki built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "check",
     "tools": null,
@@ -2097,7 +2100,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T12:36:16Z",
+  "at": "2026-12-31T12:39:59Z",
   "to_check": 17,
   "accounts": [
    {
@@ -2125,7 +2128,7 @@
     "state": "working",
     "job": "Gave out 2 new jobs",
     "more": 0,
-    "sign": "2026-12-31T12:32:38Z",
+    "sign": "2026-12-31T12:36:28Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2161,7 +2164,7 @@
     "state": "checking",
     "job": "Trains run through every ward with a railway, stop at the stations, crossings close before",
     "more": 0,
-    "sign": "2026-12-31T12:35:18Z",
+    "sign": "2026-12-31T12:36:20Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2275,17 +2278,17 @@
     "id": "CLAUDE-A1-W10",
     "account": "Claude 1",
     "who": "Claude 1, worker W10",
-    "state": "working",
-    "job": "Playing the violin like an expert: two moves for the library, violin and bow in Blender, her own tune, shown as a strip of pictures",
+    "state": "checking",
+    "job": "The player starts on the nearest free place from which most front doors can be reached, found at the bake, in all 16 wards",
     "more": 0,
-    "sign": "2026-12-31T12:35:50Z",
+    "sign": "2026-12-31T12:37:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T12:35:25Z",
-    "engine": null,
+    "since": "2026-12-31T12:37:44Z",
+    "engine": "City engine",
     "tools": [
-     "Blender",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2357,7 +2360,7 @@
     "state": "working",
     "job": "Fair rent by quality, leaving, mood",
     "more": 0,
-    "sign": "2026-12-31T12:36:09Z",
+    "sign": "2026-12-31T12:36:36Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3576,7 +3579,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T12:27:10Z",
+    "sign": "2026-12-31T12:38:27Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3590,22 +3593,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T12:36:16Z",
-  "newest": "2026-12-31T12:36:09Z",
+  "at": "2026-12-31T12:39:59Z",
+  "newest": "2026-12-31T12:37:39Z",
   "rows": [
-   {
-    "at": "2026-12-31T08:53:54Z",
-    "who": "Claude 1 · W8",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Ready FOR CHECK",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-31T09:10:52Z",
     "who": "Claude 1 · W3",
@@ -3949,7 +3939,7 @@
       "who": "Head",
       "at": "2026-12-31T11:26:14Z",
       "read": "2026-12-31T11:32:38Z",
-      "sign": "2026-12-31T12:32:38Z"
+      "sign": "2026-12-31T12:36:28Z"
      }
     ]
    },
@@ -4241,7 +4231,7 @@
       "who": "Head",
       "at": "2026-12-31T12:31:47Z",
       "read": "2026-12-31T12:32:03Z",
-      "sign": "2026-12-31T12:32:38Z"
+      "sign": "2026-12-31T12:36:28Z"
      }
     ]
    },
@@ -4269,17 +4259,6 @@
     "kind": "back",
     "text": "Checked, sent back for fixes",
     "job": "Kiri-ga-oka built whole in 3D with the building engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T12:32:38Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "2 new jobs are on the board",
-    "job": null,
     "answers": []
    },
    {
@@ -4371,6 +4350,30 @@
     "kind": "news",
     "text": "Plan for returned",
     "job": "Fair rent by quality, leaving, mood",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:36:28Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "W7, plan Shiokaze-ku built whole in 3D with the building  Shiokaze-ku, second turn",
+    "job": "Shiokaze-ku built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:37:39Z",
+    "who": "Claude 1 · W10",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Playing the violin like an expert",
     "answers": []
    }
   ]
