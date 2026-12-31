@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:20:12Z",
+ "updated": "2026-12-31T23:26:02Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T23:20:05Z",
+   "last_seen": "2026-12-31T23:25:56Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T23:20:11Z"
+   "2026-12-31T23:26:02Z"
   ]
  ],
  "by": "AUTO",
- "mark": "46418f3b87f1",
+ "mark": "2874a4db7f59",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,7 +1626,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T23:20:11Z",
+  "at": "2026-12-31T23:26:02Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1638,6 +1638,19 @@
     "until": null,
     "tools": [
      "Game code",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
+    "who": "Claude 1, worker SUP",
+    "state": "checking",
+    "since": "2026-12-31T23:25:46Z",
+    "alive": "2026-12-31T23:25:46Z",
+    "delivered": "2026-12-31T23:05:29Z",
+    "until": null,
+    "tools": [
+     "City engine",
      "Test script"
     ]
    },
@@ -1705,6 +1718,18 @@
     "tools": [
      "Game code",
      "Test script"
+    ]
+   },
+   {
+    "job": "Textures light on the phone and sharper close up: measure first, then a tiny version always loaded, the sharp one by distance, one fine-grain picture for each material near the player",
+    "who": "Claude 1, worker W6",
+    "state": "building",
+    "since": "2026-12-31T23:24:44Z",
+    "alive": "2026-12-31T23:24:44Z",
+    "delivered": "2026-12-31T16:57:56Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    },
    {
@@ -1835,6 +1860,17 @@
   ],
   "built": [
    {
+    "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
+    "who": "Claude 1, worker W10",
+    "state": "checking",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "check",
@@ -1847,17 +1883,6 @@
     "who": "Gemini, art chat 1",
     "state": "check",
     "tools": null,
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
-    "who": "Claude 1, worker W10",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
     "tokens": null,
     "why": "not readable"
    },
@@ -2170,8 +2195,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T23:20:11Z",
-  "to_check": 6,
+  "at": "2026-12-31T23:26:02Z",
+  "to_check": 5,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2288,18 +2313,21 @@
     "id": "CLAUDE-A1-SUP",
     "account": "Claude 1",
     "who": "Claude 1, worker SUP",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
     "more": 0,
-    "sign": "2026-12-31T23:05:29Z",
+    "sign": "2026-12-31T23:25:46Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-31T23:25:46Z",
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2535,21 +2563,20 @@
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "finished",
-    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
+    "state": "working",
+    "job": "Textures light on the phone and sharper close up: measure first, then a tiny version always loaded, the sharp one by distance, one fine-grain picture for each material near the player",
     "more": 0,
-    "sign": "2026-12-31T23:14:19Z",
+    "sign": "2026-12-31T23:24:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-31T23:24:44Z",
     "engine": "City engine",
     "tools": [
-     "City engine",
-     "Test script"
+     "City engine"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3702,20 +3729,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T23:20:12Z",
-  "newest": "2026-12-31T23:14:24Z",
+  "at": "2026-12-31T23:26:02Z",
+  "newest": "2026-12-31T23:24:44Z",
   "rows": [
-   {
-    "at": "2026-12-31T20:59:51Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "The 3 cut streets in Chuo-Sky are not from the crossing streets",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-31T21:15:05Z",
     "who": "Claude 1 · VICE1",
@@ -3778,7 +3794,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": "2026-12-31T22:24:21Z",
-      "sign": "2026-12-31T23:05:29Z"
+      "sign": "2026-12-31T23:25:46Z"
      }
     ]
    },
@@ -3932,7 +3948,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": "2026-12-31T22:24:24Z",
-      "sign": "2026-12-31T23:05:29Z"
+      "sign": "2026-12-31T23:25:46Z"
      }
     ]
    },
@@ -3986,7 +4002,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": null,
-      "sign": "2026-12-31T23:05:29Z"
+      "sign": "2026-12-31T23:25:46Z"
      }
     ]
    },
@@ -4296,7 +4312,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": "2026-12-31T22:24:43Z",
-      "sign": "2026-12-31T23:05:29Z"
+      "sign": "2026-12-31T23:25:46Z"
      }
     ]
    },
@@ -4316,7 +4332,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": null,
-      "sign": "2026-12-31T23:05:29Z"
+      "sign": "2026-12-31T23:25:46Z"
      }
     ]
    },
@@ -4478,7 +4494,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:24:35Z",
       "read": null,
-      "sign": "2026-12-31T23:05:29Z"
+      "sign": "2026-12-31T23:25:46Z"
      }
     ]
    },
@@ -4531,7 +4547,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T23:05:29Z",
       "read": null,
-      "sign": "2026-12-31T23:05:29Z"
+      "sign": "2026-12-31T23:25:46Z"
      }
     ]
    },
@@ -4584,7 +4600,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T23:05:29Z",
       "read": null,
-      "sign": "2026-12-31T23:05:29Z"
+      "sign": "2026-12-31T23:25:46Z"
      }
     ]
    },
@@ -4646,7 +4662,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T23:05:29Z",
       "read": null,
-      "sign": "2026-12-31T23:05:29Z"
+      "sign": "2026-12-31T23:25:46Z"
      }
     ]
    },
@@ -4711,9 +4727,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T23:25:46Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T23:25:46Z"
      }
     ]
    },
@@ -4731,11 +4747,24 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T23:25:46Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T23:25:46Z"
      }
     ]
+   },
+   {
+    "at": "2026-12-31T23:24:44Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Textures light on the phone and sharper close up",
+    "answers": []
    }
   ]
  }
