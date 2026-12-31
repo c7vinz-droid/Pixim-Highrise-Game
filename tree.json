@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:10:40Z",
+ "updated": "2026-12-31T20:12:24Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T20:10:35Z",
+   "last_seen": "2026-12-31T20:12:18Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T20:10:27Z",
+   "last_seen": "2026-12-31T20:11:01Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T20:10:27Z"
+   "2026-12-31T20:11:01Z"
   ],
   [
    "Log",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T20:10:39Z"
+   "2026-12-31T20:12:23Z"
   ]
  ],
  "by": "AUTO",
- "mark": "73be8811df0d",
+ "mark": "7dfc7b95f5cb",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T20:10:39Z",
+  "at": "2026-12-31T20:12:23Z",
   "rows": [
    {
     "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
@@ -1673,40 +1673,16 @@
     ]
    },
    {
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
-    "who": "Claude 1, worker W4",
-    "state": "building",
-    "since": "2026-12-31T20:09:24Z",
-    "alive": "2026-12-31T20:09:24Z",
-    "delivered": "2026-12-31T20:09:12Z",
-    "until": null,
-    "tools": [
-     "People engine"
-    ]
-   },
-   {
     "job": "Build mode asks the same book of used space: a thing that would stand in another is red, OK stays grey, it slips to the nearest free spot while the player moves it",
     "who": "Claude 1, worker W5",
     "state": "building",
     "since": "2026-12-31T19:34:25Z",
-    "alive": "2026-12-31T19:41:43Z",
-    "delivered": "2026-12-31T19:41:43Z",
+    "alive": "2026-12-31T20:03:39Z",
+    "delivered": "2026-12-31T20:03:39Z",
     "until": null,
     "tools": [
      "Build mode",
      "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W6",
-    "state": "building",
-    "since": "2026-12-31T19:25:45Z",
-    "alive": "2026-12-31T19:25:55Z",
-    "delivered": "2026-12-31T16:57:56Z",
-    "until": null,
-    "tools": [
-     "City engine"
     ]
    },
    {
@@ -1720,31 +1696,6 @@
     "tools": [
      "City engine",
      "Test script"
-    ]
-   },
-   {
-    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "building",
-    "since": "2026-12-31T20:03:00Z",
-    "alive": "2026-12-31T20:03:12Z",
-    "delivered": "2026-12-31T20:03:12Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
-    ]
-   },
-   {
-    "job": "Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
-    "who": "Gemini, art chat 1",
-    "state": "building",
-    "since": "2026-12-31T20:03:00Z",
-    "alive": "2026-12-31T20:03:12Z",
-    "delivered": "2026-12-31T19:20:03Z",
-    "until": null,
-    "tools": [
-     "Drawing"
     ]
    },
    {
@@ -1818,6 +1769,18 @@
     "until": null,
     "tools": [
      "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W6",
+    "state": "silent",
+    "since": "2026-12-31T19:25:45Z",
+    "alive": "2026-12-31T19:25:55Z",
+    "delivered": "2026-12-31T16:57:56Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    },
    {
@@ -1917,6 +1880,22 @@
     "why": "not readable"
    },
    {
+    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Gemini, art chat 1",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Gemini, art chat 1",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "check",
@@ -1950,26 +1929,6 @@
     "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
     "who": "Claude 1, worker W1, Claude 1, worker W2",
     "state": "check",
-    "tools": [
-     "Landlord",
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Three tests are red in today's game: street_life (a moving vehicle over a person, 9 times), behavior_ward (1 of 175), memory_rest (script error while leaving)",
-    "who": "Claude 1, lead",
-    "state": "check",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "job": "Fair rent by quality, leaving, mood",
-    "who": "Claude 1, worker W2, Claude 2, worker W2",
-    "state": "passed",
     "tools": [
      "Landlord",
      "Test script",
@@ -2194,8 +2153,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T20:10:40Z",
-  "to_check": 8,
+  "at": "2026-12-31T20:12:23Z",
+  "to_check": 11,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2523,17 +2482,19 @@
     "id": "CLAUDE-A1-W4",
     "account": "Claude 1",
     "who": "Claude 1, worker W4",
-    "state": "working",
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
+    "state": "waits",
+    "job": "The big crossing as the approved drawing: three tall corner buildings, every board and screen from the designed layout, no two alike, the crane square, the gate",
     "more": 0,
-    "sign": "2026-12-31T20:09:24Z",
+    "sign": "2026-12-31T20:11:42Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T20:09:24Z",
-    "engine": "Behavior engine",
+    "since": null,
+    "engine": "City engine",
     "tools": [
-     "People engine"
+     "City engine",
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2546,7 +2507,7 @@
     "state": "working",
     "job": "Build mode asks the same book of used space: a thing that would stand in another is red, OK stays grey, it slips to the nearest free spot while the player moves it",
     "more": 0,
-    "sign": "2026-12-31T19:41:43Z",
+    "sign": "2026-12-31T20:03:39Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3641,19 +3602,16 @@
     "id": "GOOGLE",
     "account": "Gemini",
     "who": "Gemini, art chat 1",
-    "state": "working",
-    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "more": 1,
-    "sign": "2026-12-31T20:03:12Z",
+    "state": "waits",
+    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "more": 3,
+    "sign": "2026-12-31T20:10:32Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T20:03:00Z",
+    "since": null,
     "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Building engine"
-    ],
+    "tools": null,
     "tokens": null,
     "why": "not readable",
     "runs": "model and effort not reported"
@@ -3733,88 +3691,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T20:10:40Z",
-  "newest": "2026-12-31T20:09:24Z",
+  "at": "2026-12-31T20:12:24Z",
+  "newest": "2026-12-31T20:11:28Z",
   "rows": [
-   {
-    "at": "2026-12-31T17:50:30Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Nothing stands inside another thing, second half",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:58:10Z",
-    "who": "Claude 1 · lead",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Three tests are red in today's game",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T18:04:27Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": "2026-12-31T19:10:49Z",
-      "read": null,
-      "sign": "2026-12-31T19:45:06Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T18:04:33Z",
-    "who": "Claude 1 · lead",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "CHECK-FAST step 2 works: tests run side by side with own home folders",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T18:13:12Z",
-      "read": "2026-12-31T18:07:03Z",
-      "sign": "2026-12-31T20:03:07Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T18:06:09Z",
-    "who": "Claude 1 · W7",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Ready FOR CHECK, 30 % more big lots out of small ones",
-    "job": "30 % more big lots out of small ones, from Chuo-Sky outward",
-    "answers": []
-   },
    {
     "at": "2026-12-31T18:08:28Z",
     "who": "Head",
@@ -4662,6 +4541,71 @@
    },
    {
     "at": "2026-12-31T20:09:24Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T20:10:31Z",
+    "who": "Gemini · art chat 1",
+    "ai": "Gemini",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Momiji-ga-oka built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T20:10:31Z",
+    "who": "Gemini · art chat 1",
+    "ai": "Gemini",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Two small things left on the landmark drawings (page, last section)",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T20:10:32Z",
+    "who": "Gemini · art chat 1",
+    "ai": "Gemini",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Wakaba-ku built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T20:10:54Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T20:11:28Z",
     "who": "Claude 1 · W4",
     "ai": "Claude 1",
     "to": [
