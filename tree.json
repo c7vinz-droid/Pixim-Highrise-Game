@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:37:33Z",
+ "updated": "2026-12-31T10:40:02Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T10:37:27Z",
+   "last_seen": "2026-12-31T10:39:55Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T10:37:33Z"
+   "2026-12-31T10:40:02Z"
   ]
  ],
  "by": "AUTO",
- "mark": "372f25ddc5e4",
+ "mark": "0b420d1611e7",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,8 +1576,35 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T10:37:33Z",
+  "at": "2026-12-31T10:40:02Z",
   "rows": [
+   {
+    "job": "The big crossing as approved: brand list, signs and moving screens in Blender by script, no two boards alike, placed by the city engine; crowd and light on wet ground",
+    "who": "Claude 1, worker W1",
+    "state": "building",
+    "since": "2026-12-31T03:12:18Z",
+    "alive": "2026-12-31T10:38:28Z",
+    "delivered": "2026-12-31T07:55:28Z",
+    "until": null,
+    "tools": [
+     "Blender",
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Playing the violin like an expert: two moves for the library, violin and bow in Blender, her own tune, shown as a strip of pictures",
+    "who": "Claude 1, worker W10",
+    "state": "building",
+    "since": "2026-12-31T10:38:23Z",
+    "alive": "2026-12-31T10:38:23Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Blender",
+     "Test script"
+    ]
+   },
    {
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
     "who": "Claude 1, worker W11",
@@ -1645,6 +1672,33 @@
     ]
    },
    {
+    "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, taken means moved or refused; the count over all 16 built wards reads zero",
+    "who": "Claude 1, worker W5",
+    "state": "building",
+    "since": "2026-12-31T08:25:47Z",
+    "alive": "2026-12-31T10:38:40Z",
+    "delivered": "2026-12-31T08:03:35Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W6",
+    "state": "building",
+    "since": "2026-12-31T08:15:26Z",
+    "alive": "2026-12-31T10:38:42Z",
+    "delivered": "2026-12-31T09:43:45Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
+    ]
+   },
+   {
     "job": "Sora-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Claude 1, worker W7",
     "state": "building",
@@ -1663,7 +1717,7 @@
     "state": "building",
     "since": "2026-12-31T03:12:18Z",
     "alive": "2026-12-31T10:23:46Z",
-    "delivered": "2026-12-31T09:43:09Z",
+    "delivered": "2026-12-31T10:23:37Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1674,8 +1728,8 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T09:29:44Z",
-    "alive": "2026-12-31T10:22:35Z",
-    "delivered": "2026-12-31T10:22:35Z",
+    "alive": "2026-12-31T10:34:36Z",
+    "delivered": "2026-12-31T10:34:36Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1687,7 +1741,7 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T09:20:09Z",
-    "alive": "2026-12-31T10:22:35Z",
+    "alive": "2026-12-31T10:34:36Z",
     "delivered": "2026-12-31T10:22:35Z",
     "until": null,
     "tools": [
@@ -1700,49 +1754,8 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T10:22:35Z",
-    "alive": "2026-12-31T10:22:35Z",
+    "alive": "2026-12-31T10:34:36Z",
     "delivered": "2026-12-31T10:22:35Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
-    ]
-   },
-   {
-    "job": "The big crossing as approved: brand list, signs and moving screens in Blender by script, no two boards alike, placed by the city engine; crowd and light on wet ground",
-    "who": "Claude 1, worker W1",
-    "state": "silent",
-    "since": "2026-12-31T03:12:18Z",
-    "alive": "2026-12-31T07:55:28Z",
-    "delivered": "2026-12-31T07:55:28Z",
-    "until": null,
-    "tools": [
-     "Blender",
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, taken means moved or refused; the count over all 16 built wards reads zero",
-    "who": "Claude 1, worker W5",
-    "state": "silent",
-    "since": "2026-12-31T08:25:47Z",
-    "alive": "2026-12-31T09:36:39Z",
-    "delivered": "2026-12-31T08:03:35Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W6",
-    "state": "silent",
-    "since": "2026-12-31T08:15:26Z",
-    "alive": "2026-12-31T09:43:48Z",
-    "delivered": "2026-12-31T09:43:45Z",
     "until": null,
     "tools": [
      "City engine",
@@ -2100,7 +2113,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T10:37:33Z",
+  "at": "2026-12-31T10:40:02Z",
   "to_check": 21,
   "accounts": [
    {
@@ -2167,7 +2180,7 @@
     "state": "working",
     "job": "The big crossing as approved: brand list, signs and moving screens in Blender by script, no two boards alike, placed by the city engine; crowd and light on wet ground",
     "more": 0,
-    "sign": "2026-12-31T07:55:28Z",
+    "sign": "2026-12-31T10:38:28Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2186,22 +2199,21 @@
     "id": "CLAUDE-A1-W10",
     "account": "Claude 1",
     "who": "Claude 1, worker W10",
-    "state": "waits",
-    "job": "Eight wards have a market block: all small lanes inside walking only, shops below, glass roof along the main lane, no layout change",
+    "state": "working",
+    "job": "Playing the violin like an expert: two moves for the library, violin and bow in Blender, her own tune, shown as a strip of pictures",
     "more": 0,
-    "sign": "2026-12-31T08:26:14Z",
+    "sign": "2026-12-31T10:38:23Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "City engine",
+    "since": "2026-12-31T10:38:23Z",
+    "engine": null,
     "tools": [
-     "City engine",
-     "Game code",
+     "Blender",
      "Test script"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2317,7 +2329,7 @@
     "state": "working",
     "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, taken means moved or refused; the count over all 16 built wards reads zero",
     "more": 0,
-    "sign": "2026-12-31T09:36:39Z",
+    "sign": "2026-12-31T10:38:40Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2339,7 +2351,7 @@
     "state": "working",
     "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T09:43:48Z",
+    "sign": "2026-12-31T10:38:42Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3379,7 +3391,7 @@
     "state": "working",
     "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 2,
-    "sign": "2026-12-31T10:22:35Z",
+    "sign": "2026-12-31T10:34:36Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3468,21 +3480,28 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T10:37:33Z",
-  "newest": "2026-12-31T10:37:13Z",
+  "at": "2026-12-31T10:40:02Z",
+  "newest": "2026-12-31T10:38:23Z",
   "rows": [
    {
-    "at": "2026-12-31T03:16:18Z",
-    "who": "Claude 1 · W5",
+    "at": "2026-12-31T03:10:03Z",
+    "who": "Claude 1 · W4",
     "ai": "Claude 1",
     "to": [
      "Head"
     ],
     "all": false,
-    "kind": "done",
-    "text": "Ready FOR CHECK",
+    "kind": "ask",
+    "text": "Board gave Shiokaze-ku built whole in 3D with the building  to W4 but it's W6's and handed in",
     "job": null,
-    "answers": []
+    "answers": [
+     {
+      "who": "Head",
+      "at": "2026-12-31T03:55:16Z",
+      "read": "2026-12-31T04:45:12Z",
+      "sign": "2026-12-31T10:35:31Z"
+     }
+    ]
    },
    {
     "at": "2026-12-31T03:16:19Z",
@@ -3680,19 +3699,6 @@
     "kind": "news",
     "text": "Writes about this job",
     "job": "The big crossing as approved",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T07:52:16Z",
-    "who": "Claude 1 · W10",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Takamine-dai built whole in 3D with the building engine",
     "answers": []
    },
    {
@@ -4231,6 +4237,19 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Every step of a mission names its movement, sound and camera",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T10:38:23Z",
+    "who": "Claude 1 · W10",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Playing the violin like an expert",
     "answers": []
    }
   ]
