@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:33:48Z",
+ "updated": "2026-12-31T12:36:16Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T12:33:41Z",
+   "last_seen": "2026-12-31T12:36:09Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T12:33:48Z"
+   "2026-12-31T12:36:16Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e14d6b518889",
+ "mark": "a1249e6147b1",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,19 +1576,97 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T12:33:48Z",
+  "at": "2026-12-31T12:36:16Z",
   "rows": [
    {
     "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker CHECK1",
+    "who": "Claude 1, lead",
     "state": "checking",
-    "since": "2026-12-31T12:30:53Z",
-    "alive": "2026-12-31T12:30:53Z",
-    "delivered": "2026-12-31T12:30:50Z",
+    "since": "2026-12-31T12:35:55Z",
+    "alive": "2026-12-31T12:35:55Z",
+    "delivered": "2026-12-31T12:28:24Z",
     "until": null,
     "tools": [
      "City engine",
      "Test script"
+    ]
+   },
+   {
+    "job": "Trains run through every ward with a railway, stop at the stations, crossings close before",
+    "who": "Claude 1, worker CHECK1",
+    "state": "checking",
+    "since": "2026-12-31T12:35:18Z",
+    "alive": "2026-12-31T12:35:18Z",
+    "delivered": "2026-12-31T12:30:50Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
+   {
+    "job": "Playing the violin like an expert: two moves for the library, violin and bow in Blender, her own tune, shown as a strip of pictures",
+    "who": "Claude 1, worker W10",
+    "state": "building",
+    "since": "2026-12-31T12:35:25Z",
+    "alive": "2026-12-31T12:35:50Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Blender",
+     "Test script"
+    ]
+   },
+   {
+    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
+    "who": "Claude 1, worker W13",
+    "state": "building",
+    "since": "2026-12-31T12:35:29Z",
+    "alive": "2026-12-31T12:35:29Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "People engine"
+    ]
+   },
+   {
+    "job": "Fair rent by quality, leaving, mood",
+    "who": "Claude 1, worker W2",
+    "state": "building",
+    "since": "2026-12-31T12:34:41Z",
+    "alive": "2026-12-31T12:36:09Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Landlord",
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
+    "who": "Claude 1, worker W3",
+    "state": "building",
+    "since": "2026-12-31T12:35:36Z",
+    "alive": "2026-12-31T12:35:36Z",
+    "delivered": "2026-12-31T11:32:57Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Every step of a mission names its movement, sound and camera; they come from the library of moves and the social engine; a check refuses a step without them",
+    "who": "Claude 1, worker W4",
+    "state": "building",
+    "since": "2026-12-31T12:35:16Z",
+    "alive": "2026-12-31T12:35:16Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Mission engine",
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1619,6 +1697,19 @@
     ]
    },
    {
+    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W7",
+    "state": "building",
+    "since": "2026-12-31T12:35:32Z",
+    "alive": "2026-12-31T12:35:32Z",
+    "delivered": "2026-12-31T12:15:58Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
+    ]
+   },
+   {
     "job": "Lakes and the sea are drawn in every ward that has them",
     "who": "Claude 1, worker W8",
     "state": "building",
@@ -1628,6 +1719,19 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
+    "who": "Claude 1, worker W9",
+    "state": "building",
+    "since": "2026-12-31T11:00:52Z",
+    "alive": "2026-12-31T12:35:41Z",
+    "delivered": "2026-12-31T11:44:49Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
     ]
    },
    {
@@ -1655,19 +1759,6 @@
     "tools": [
      "City engine"
     ]
-   },
-   {
-    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
-    "who": "Claude 1, worker W9",
-    "state": "silent",
-    "since": "2026-12-31T11:00:52Z",
-    "alive": "2026-12-31T11:44:49Z",
-    "delivered": "2026-12-31T11:44:49Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
    }
   ],
   "built": [
@@ -1678,6 +1769,16 @@
     "tools": [
      "City engine",
      "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Trains run through every ward with a railway, stop at the stations, crossings close before",
+    "who": "Claude 1, worker W6",
+    "state": "checking",
+    "tools": [
+     "City engine"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1779,34 +1880,22 @@
     "tools": null,
     "tokens": null,
     "why": "not readable"
-   },
-   {
-    "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
-    "who": "Claude 1, worker W7",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Game code",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
    }
   ]
  },
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2026-12-31T11:20:01Z",
+   "read": "2026-12-31T12:35:17Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 11,
+    "used": 14,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 26,
+    "used": 43,
     "full": "2026-12-31T14:40:00Z"
    }
   },
@@ -2008,8 +2097,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T12:33:48Z",
-  "to_check": 18,
+  "at": "2026-12-31T12:36:16Z",
+  "to_check": 17,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2070,17 +2159,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker CHECK1",
     "state": "checking",
-    "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "job": "Trains run through every ward with a railway, stop at the stations, crossings close before",
     "more": 0,
-    "sign": "2026-12-31T12:30:53Z",
+    "sign": "2026-12-31T12:35:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T12:30:53Z",
+    "since": "2026-12-31T12:35:18Z",
     "engine": "City engine",
     "tools": [
-     "City engine",
-     "Test script"
+     "City engine"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2187,18 +2275,17 @@
     "id": "CLAUDE-A1-W10",
     "account": "Claude 1",
     "who": "Claude 1, worker W10",
-    "state": "waits",
-    "job": "Eight wards have a market block: all small lanes inside walking only, shops below, glass roof along the main lane, no layout change",
+    "state": "working",
+    "job": "Playing the violin like an expert: two moves for the library, violin and bow in Blender, her own tune, shown as a strip of pictures",
     "more": 0,
-    "sign": "2026-12-31T10:47:08Z",
+    "sign": "2026-12-31T12:35:50Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "City engine",
+    "since": "2026-12-31T12:35:25Z",
+    "engine": null,
     "tools": [
-     "City engine",
-     "Game code",
+     "Blender",
      "Test script"
     ],
     "tokens": null,
@@ -2226,6 +2313,26 @@
     "runs": "model and effort not reported"
    },
    {
+    "id": "CLAUDE-A1-W13",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W13",
+    "state": "working",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
+    "more": 0,
+    "sign": "2026-12-31T12:35:29Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2026-12-31T12:35:29Z",
+    "engine": "Behavior engine",
+    "tools": [
+     "People engine"
+    ],
+    "tokens": null,
+    "why": "not counted",
+    "runs": "model and effort not reported"
+   },
+   {
     "id": "CLAUDE-A1-W14",
     "account": "Claude 1",
     "who": "Claude 1, worker W14",
@@ -2247,14 +2354,14 @@
     "id": "CLAUDE-A1-W2",
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
-    "state": "waits",
-    "job": "Tenants seen coming and going, sizes, old saves",
-    "more": 1,
-    "sign": "2026-12-31T11:05:17Z",
+    "state": "working",
+    "job": "Fair rent by quality, leaving, mood",
+    "more": 0,
+    "sign": "2026-12-31T12:36:09Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-31T12:34:41Z",
     "engine": null,
     "tools": [
      "Landlord",
@@ -2269,14 +2376,14 @@
     "id": "CLAUDE-A1-W3",
     "account": "Claude 1",
     "who": "Claude 1, worker W3",
-    "state": "waits",
-    "job": "The new metro entrances in the trial city, all 18: glass, tiled or planted roof by ward, a real stair one sees going down, name on one line, 3 m clear before it, light at night",
+    "state": "working",
+    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
     "more": 0,
-    "sign": "2026-12-31T11:32:57Z",
+    "sign": "2026-12-31T12:35:36Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-31T12:35:36Z",
     "engine": "City engine",
     "tools": [
      "City engine",
@@ -2290,18 +2397,19 @@
     "id": "CLAUDE-A1-W4",
     "account": "Claude 1",
     "who": "Claude 1, worker W4",
-    "state": "finished",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
+    "state": "working",
+    "job": "Every step of a mission names its movement, sound and camera; they come from the library of moves and the social engine; a check refuses a step without them",
     "more": 0,
-    "sign": "2026-12-31T11:03:37Z",
+    "sign": "2026-12-31T12:35:16Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "City engine",
+    "since": "2026-12-31T12:35:16Z",
+    "engine": "Mission engine",
     "tools": [
-     "City engine",
-     "Test script"
+     "Mission engine",
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2354,21 +2462,21 @@
     "id": "CLAUDE-A1-W7",
     "account": "Claude 1",
     "who": "Claude 1, worker W7",
-    "state": "waits",
-    "job": "A part of the game",
-    "more": 4,
-    "sign": "2026-12-31T12:16:53Z",
+    "state": "working",
+    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "more": 0,
+    "sign": "2026-12-31T12:35:32Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "Interior engine",
+    "since": "2026-12-31T12:35:32Z",
+    "engine": "City engine",
     "tools": [
-     "Test script",
-     "Game code"
+     "City engine",
+     "Building engine"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2398,7 +2506,7 @@
     "state": "working",
     "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
     "more": 0,
-    "sign": "2026-12-31T11:44:49Z",
+    "sign": "2026-12-31T12:35:41Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2416,18 +2524,21 @@
     "id": "CLAUDE-V2",
     "account": "Claude 1",
     "who": "Claude 1, lead",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T12:28:26Z",
+    "sign": "2026-12-31T12:35:55Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-31T12:35:55Z",
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3479,96 +3590,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T12:33:48Z",
-  "newest": "2026-12-31T12:32:38Z",
+  "at": "2026-12-31T12:36:16Z",
+  "newest": "2026-12-31T12:36:09Z",
   "rows": [
-   {
-    "at": "2026-12-31T08:08:40Z",
-    "who": "Claude 1 · W8",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Ready FOR CHECK",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T08:09:03Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T08:12:28Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Fair rent by quality ready for check",
-    "job": "Fair rent by quality, leaving, mood",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T08:12:29Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Fair rent by quality ready for check",
-    "job": "Fair rent by quality, leaving, mood",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T08:26:46Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "W5, NO-CLIP plan",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T08:28:29Z",
-    "who": "Claude 1 · W7",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T08:33:22Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "WARD-MRT: NOT YET 3",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-31T08:53:54Z",
     "who": "Claude 1 · W8",
@@ -4256,6 +4280,97 @@
     "kind": "news",
     "text": "2 new jobs are on the board",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:34:32Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Check of WARD-LOOK",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:35:16Z",
+    "who": "Claude 1 · W4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Every step of a mission names its movement, sound and camera",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:35:25Z",
+    "who": "Claude 1 · W10",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Playing the violin like an expert",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:35:29Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:35:32Z",
+    "who": "Claude 1 · W7",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Shiokaze-ku built whole in 3D with the building engine",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:35:36Z",
+    "who": "Claude 1 · W3",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "A road that leaves a ward goes on behind the border, in all 16 wards",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:36:09Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Plan for returned",
+    "job": "Fair rent by quality, leaving, mood",
     "answers": []
    }
   ]
