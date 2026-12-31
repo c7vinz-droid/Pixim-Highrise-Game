@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:06:57Z",
+ "updated": "2026-12-31T03:10:03Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T03:06:53Z",
+   "last_seen": "2026-12-31T03:10:00Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T03:06:57Z"
+   "2026-12-31T03:10:03Z"
   ]
  ],
  "by": "AUTO",
- "mark": "2f28cbd2bba6",
+ "mark": "4b1f3936fb23",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T03:06:57Z",
+  "at": "2026-12-31T03:10:03Z",
   "rows": [
    {
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
@@ -1602,6 +1602,16 @@
      "City engine",
      "Test script"
     ]
+   },
+   {
+    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W4",
+    "state": "checking",
+    "since": "2026-12-31T03:09:43Z",
+    "alive": "2026-12-31T03:09:50Z",
+    "delivered": "2026-12-31T03:05:33Z",
+    "until": null,
+    "tools": null
    },
    {
     "job": "Highway exits keep their distance to the deck in all wards, railway and highway apart in Sakura-dai, middle ramp in Asahi-dai",
@@ -1633,6 +1643,14 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W6",
+    "state": "checking",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    },
    {
     "job": "Tenants seen coming and going, sizes, old saves",
@@ -1728,19 +1746,6 @@
     "tools": [
      "Test script",
      "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W2",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Blender",
-     "Game code",
-     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1961,8 +1966,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T03:06:57Z",
-  "to_check": 14,
+  "at": "2026-12-31T03:10:03Z",
+  "to_check": 13,
   "accounts": [
    {
     "name": "Claude 1",
@@ -1987,9 +1992,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 4 new jobs",
+    "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T01:49:08Z",
+    "sign": "2026-12-31T03:09:35Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2126,21 +2131,18 @@
     "id": "CLAUDE-A1-W4",
     "account": "Claude 1",
     "who": "Claude 1, worker W4",
-    "state": "waits",
-    "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day, evening and night, before beside after; sheet of 12 random close-ups",
-    "more": 1,
-    "sign": "2026-12-31T03:05:33Z",
+    "state": "checking",
+    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "more": 0,
+    "sign": "2026-12-31T03:09:50Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-31T03:09:43Z",
     "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2166,8 +2168,8 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
     "state": "waits",
-    "job": "Highway exits keep their distance to the deck in all wards, railway and highway apart in Sakura-dai, middle ramp in Asahi-dai",
-    "more": 1,
+    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "more": 2,
     "sign": "2026-12-31T01:00:37Z",
     "until": null,
     "helpers": [],
@@ -3290,20 +3292,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T03:06:57Z",
-  "newest": "2026-12-31T03:05:33Z",
+  "at": "2026-12-31T03:10:03Z",
+  "newest": "2026-12-31T03:09:22Z",
   "rows": [
-   {
-    "at": "2026-12-30T23:55:18Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "18 new jobs are on the board",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-30T23:55:24Z",
     "who": "Claude 1 · W1",
@@ -3498,7 +3489,7 @@
       "who": "Head",
       "at": "2026-12-31T00:49:21Z",
       "read": null,
-      "sign": "2026-12-31T01:49:08Z"
+      "sign": "2026-12-31T03:09:35Z"
      }
     ]
    },
@@ -3735,7 +3726,7 @@
       "who": "Head",
       "at": "2026-12-31T01:38:27Z",
       "read": null,
-      "sign": "2026-12-31T01:49:08Z"
+      "sign": "2026-12-31T03:09:35Z"
      }
     ]
    },
@@ -3755,7 +3746,7 @@
       "who": "Head",
       "at": "2026-12-31T01:38:27Z",
       "read": null,
-      "sign": "2026-12-31T01:49:08Z"
+      "sign": "2026-12-31T03:09:35Z"
      }
     ]
    },
@@ -3847,7 +3838,7 @@
       "who": "Head",
       "at": "2026-12-31T01:49:08Z",
       "read": null,
-      "sign": "2026-12-31T01:49:08Z"
+      "sign": "2026-12-31T03:09:35Z"
      }
     ]
    },
@@ -3967,9 +3958,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T03:09:22Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T03:09:35Z"
      }
     ]
    },
@@ -4034,14 +4025,14 @@
     ],
     "all": false,
     "kind": "ask",
-    "text": "Director moved me to one job, after the striped road",
+    "text": "A short message",
     "job": null,
     "answers": [
      {
       "who": "Head",
-      "at": null,
-      "read": null,
-      "sign": null
+      "at": "2026-12-31T03:09:22Z",
+      "read": "2026-12-31T03:09:35Z",
+      "sign": "2026-12-31T03:09:35Z"
      }
     ]
    },
@@ -4080,8 +4071,8 @@
     ],
     "all": false,
     "kind": "news",
-    "text": "One job crossing corner",
-    "job": null,
+    "text": "The big crossing as approved crossing corner",
+    "job": "The big crossing as approved",
     "answers": []
    },
    {
@@ -4095,6 +4086,17 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Test piece of Hoshino-ku built alone in 2 minutes, same view day,…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T03:09:22Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
     "answers": []
    }
   ]
