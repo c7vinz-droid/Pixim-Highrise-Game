@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:15:46Z",
+ "updated": "2026-12-31T23:17:03Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T23:15:40Z",
+   "last_seen": "2026-12-31T23:16:57Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T23:15:46Z"
+   "2026-12-31T23:17:03Z"
   ]
  ],
  "by": "AUTO",
- "mark": "3c0f1e6b95d6",
+ "mark": "4c64eafaf2b9",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,7 +1626,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T23:15:46Z",
+  "at": "2026-12-31T23:17:03Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1691,6 +1691,19 @@
     "tools": [
      "Blender",
      "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W5",
+    "state": "building",
+    "since": "2026-12-31T21:40:54Z",
+    "alive": "2026-12-31T23:15:49Z",
+    "delivered": "2026-12-31T21:42:54Z",
+    "until": null,
+    "tools": [
+     "Game code",
      "Test script"
     ]
    },
@@ -1791,19 +1804,6 @@
     "until": null,
     "tools": [
      "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W5",
-    "state": "silent",
-    "since": "2026-12-31T21:40:54Z",
-    "alive": "2026-12-31T21:44:45Z",
-    "delivered": "2026-12-31T21:42:54Z",
-    "until": null,
-    "tools": [
-     "Game code",
      "Test script"
     ]
    },
@@ -2170,7 +2170,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T23:15:46Z",
+  "at": "2026-12-31T23:17:03Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2517,7 +2517,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T21:44:45Z",
+    "sign": "2026-12-31T23:15:49Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3702,7 +3702,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T23:15:46Z",
+  "at": "2026-12-31T23:17:03Z",
   "newest": "2026-12-31T23:14:24Z",
   "rows": [
    {
