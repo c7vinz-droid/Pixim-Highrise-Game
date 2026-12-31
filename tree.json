@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:23:28Z",
+ "updated": "2026-12-31T18:26:37Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T18:23:23Z",
+   "last_seen": "2026-12-31T18:26:32Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1492,7 +1492,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-31T17:55:24Z",
+ "counted": "2026-12-31T18:26:30Z",
  "ages": [
   [
    "Game parts",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T18:23:28Z"
+   "2026-12-31T18:26:37Z"
   ]
  ],
  "by": "AUTO",
- "mark": "c74e0a8c91c9",
+ "mark": "a35c1efa2a9b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T18:23:28Z",
+  "at": "2026-12-31T18:26:37Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1729,7 +1729,7 @@
     "who": "Claude 1, worker W7",
     "state": "building",
     "since": "2026-12-31T16:13:11Z",
-    "alive": "2026-12-31T18:06:09Z",
+    "alive": "2026-12-31T18:25:06Z",
     "delivered": "2026-12-31T14:27:32Z",
     "until": null,
     "tools": [
@@ -2143,7 +2143,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T18:23:28Z",
+  "at": "2026-12-31T18:26:37Z",
   "to_check": 5,
   "accounts": [
    {
@@ -2171,7 +2171,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T18:22:50Z",
+    "sign": "2026-12-31T18:23:49Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2537,7 +2537,7 @@
     "state": "working",
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
     "more": 0,
-    "sign": "2026-12-31T18:06:09Z",
+    "sign": "2026-12-31T18:25:06Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3680,29 +3680,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T18:23:28Z",
-  "newest": "2026-12-31T18:22:43Z",
+  "at": "2026-12-31T18:26:37Z",
+  "newest": "2026-12-31T18:23:49Z",
   "rows": [
-   {
-    "at": "2026-12-31T16:58:06Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": "2026-12-31T17:29:54Z",
-      "read": null,
-      "sign": "2026-12-31T17:50:41Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T17:00:48Z",
     "who": "Claude 1 · lead",
@@ -3719,7 +3699,7 @@
       "who": "Head",
       "at": "2026-12-31T17:19:33Z",
       "read": "2026-12-31T17:24:13Z",
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -3752,7 +3732,7 @@
       "who": "Head",
       "at": "2026-12-31T17:19:33Z",
       "read": "2026-12-31T17:21:51Z",
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -3772,7 +3752,7 @@
       "who": "Head",
       "at": "2026-12-31T17:19:33Z",
       "read": "2026-12-31T17:19:44Z",
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -3787,19 +3767,6 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "One look for every screen",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:13:37Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Tenants seen coming and going, sizes, old saves. Its money test is red",
     "answers": []
    },
    {
@@ -3987,7 +3954,7 @@
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
       "read": "2026-12-31T17:36:44Z",
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -4007,7 +3974,7 @@
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
       "read": "2026-12-31T17:36:46Z",
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -4066,7 +4033,7 @@
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
       "read": null,
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -4119,7 +4086,7 @@
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
       "read": null,
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -4139,7 +4106,7 @@
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
       "read": "2026-12-31T17:36:49Z",
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -4307,7 +4274,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:25Z",
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -4327,7 +4294,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:28Z",
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -4347,7 +4314,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": null,
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -4367,7 +4334,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:30Z",
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -4387,7 +4354,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": null,
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -4407,7 +4374,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:32Z",
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -4440,7 +4407,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:35Z",
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -4506,7 +4473,7 @@
       "who": "Head",
       "at": "2026-12-31T18:13:12Z",
       "read": "2026-12-31T18:07:03Z",
-      "sign": "2026-12-31T18:22:50Z"
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -4603,9 +4570,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
-      "read": null,
-      "sign": "2026-12-31T18:22:50Z"
+      "at": "2026-12-31T18:23:29Z",
+      "read": "2026-12-31T18:23:49Z",
+      "sign": "2026-12-31T18:23:49Z"
      }
     ]
    },
@@ -4650,6 +4617,30 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-31T18:23:29Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T18:23:49Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · lead"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
    }
   ]
  }
