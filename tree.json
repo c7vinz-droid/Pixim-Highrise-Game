@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:10:05Z",
+ "updated": "2026-12-31T19:13:12Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T19:10:00Z",
+   "last_seen": "2026-12-31T19:13:07Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T19:10:05Z"
+   "2026-12-31T19:13:12Z"
   ]
  ],
  "by": "AUTO",
- "mark": "2b1f67ccc43a",
+ "mark": "a304a6edc487",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,8 +1580,20 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T19:10:05Z",
+  "at": "2026-12-31T19:13:12Z",
   "rows": [
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, lead",
+    "state": "building",
+    "since": "2026-12-31T17:46:43Z",
+    "alive": "2026-12-31T19:10:53Z",
+    "delivered": "2026-12-31T18:19:05Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
    {
     "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
     "who": "Claude 1, worker CHECK1",
@@ -1610,18 +1622,16 @@
     ]
    },
    {
-    "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
+    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
     "who": "Claude 1, worker SUP",
     "state": "checking",
-    "since": "2026-12-31T17:50:38Z",
-    "alive": "2026-12-31T17:50:41Z",
-    "delivered": "2026-12-31T17:37:00Z",
+    "since": "2026-12-31T19:10:57Z",
+    "alive": "2026-12-31T19:10:57Z",
+    "delivered": "2026-12-31T19:10:49Z",
     "until": null,
     "tools": [
-     "Blender",
-     "Build mode",
-     "Game code",
-     "Test script"
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1727,70 +1737,6 @@
     ]
    },
    {
-    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
-    "who": "Claude 1, worker W6",
-    "state": "building",
-    "since": "2026-12-31T17:22:54Z",
-    "alive": "2026-12-31T18:53:48Z",
-    "delivered": "2026-12-31T18:48:30Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
-    "who": "Claude 1, worker W7",
-    "state": "building",
-    "since": "2026-12-31T16:13:11Z",
-    "alive": "2026-12-31T18:25:06Z",
-    "delivered": "2026-12-31T18:05:50Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "building",
-    "since": "2026-12-31T18:42:14Z",
-    "alive": "2026-12-31T18:42:14Z",
-    "delivered": "2026-12-31T17:48:51Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
-    ]
-   },
-   {
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "building",
-    "since": "2026-12-31T18:42:14Z",
-    "alive": "2026-12-31T18:42:14Z",
-    "delivered": "2026-12-31T17:48:51Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, lead",
-    "state": "silent",
-    "since": "2026-12-31T17:46:43Z",
-    "alive": "2026-12-31T18:19:05Z",
-    "delivered": "2026-12-31T18:19:05Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
-   {
     "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
     "who": "Claude 1, worker W13",
     "state": "silent",
@@ -1828,6 +1774,19 @@
     ]
    },
    {
+    "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
+    "who": "Claude 1, worker W7",
+    "state": "silent",
+    "since": "2026-12-31T16:13:11Z",
+    "alive": "2026-12-31T18:25:06Z",
+    "delivered": "2026-12-31T18:05:50Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
     "job": "Lakes and the sea are drawn in every ward that has them",
     "who": "Claude 1, worker W8",
     "state": "silent",
@@ -1855,19 +1814,6 @@
   ],
   "built": [
    {
-    "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
-    "who": "Claude 1, worker W6",
-    "state": "checking",
-    "tools": [
-     "Blender",
-     "Build mode",
-     "Game code",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
     "who": "Claude 1, worker W9",
     "state": "checking",
@@ -1886,6 +1832,17 @@
     "tools": [
      "Mission engine",
      "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
+    "who": "Claude 1, worker W11, Claude 1, worker W2",
+    "state": "checking",
+    "tools": [
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1941,17 +1898,6 @@
     "why": "not counted"
    },
    {
-    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
-    "who": "Claude 1, worker W11, Claude 1, worker W2",
-    "state": "check",
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Fair rent by quality, leaving, mood",
     "who": "Claude 1, worker W2, Claude 2, worker W2",
     "state": "passed",
@@ -1984,6 +1930,14 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Bushes stand still at the foot",
+    "who": "Claude 3, lead",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
@@ -2201,8 +2155,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T19:10:05Z",
-  "to_check": 6,
+  "at": "2026-12-31T19:13:12Z",
+  "to_check": 5,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2327,19 +2281,17 @@
     "account": "Claude 1",
     "who": "Claude 1, worker SUP",
     "state": "checking",
-    "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
+    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
     "more": 0,
-    "sign": "2026-12-31T17:50:41Z",
+    "sign": "2026-12-31T19:10:57Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T17:50:38Z",
-    "engine": "Building engine",
+    "since": "2026-12-31T19:10:57Z",
+    "engine": null,
     "tools": [
-     "Blender",
-     "Build mode",
-     "Game code",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2576,17 +2528,19 @@
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "working",
-    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
+    "state": "finished",
+    "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
     "more": 0,
-    "sign": "2026-12-31T18:53:48Z",
+    "sign": "2026-12-31T19:12:47Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T17:22:54Z",
-    "engine": "City engine",
+    "since": null,
+    "engine": "Building engine",
     "tools": [
-     "City engine",
+     "Blender",
+     "Build mode",
+     "Game code",
      "Test script"
     ],
     "tokens": null,
@@ -2662,7 +2616,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T18:19:05Z",
+    "sign": "2026-12-31T19:10:53Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3654,19 +3608,16 @@
     "id": "GOOGLE",
     "account": "Gemini",
     "who": "Gemini, art chat 1",
-    "state": "working",
-    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "more": 1,
+    "state": "waits",
+    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "more": 0,
     "sign": "2026-12-31T18:42:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T18:42:14Z",
+    "since": null,
     "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Building engine"
-    ],
+    "tools": null,
     "tokens": null,
     "why": "not readable",
     "runs": "model and effort not reported"
@@ -3746,110 +3697,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T19:10:05Z",
-  "newest": "2026-12-31T19:08:07Z",
+  "at": "2026-12-31T19:13:12Z",
+  "newest": "2026-12-31T19:12:25Z",
   "rows": [
-   {
-    "at": "2026-12-31T17:21:56Z",
-    "who": "Claude 1 · VICE1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Momiji-ga-oka built whole in 3D with the building engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:22:54Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "A changed picture or colour reaches everything by one command",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:24:05Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "2 new jobs are on the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:27:09Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:28:54Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:29:09Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T17:36:31Z",
-      "read": "2026-12-31T17:36:44Z",
-      "sign": "2026-12-31T19:08:09Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T17:30:30Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T17:36:31Z",
-      "read": "2026-12-31T17:36:46Z",
-      "sign": "2026-12-31T19:08:09Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T17:30:34Z",
     "who": "Claude 1 · W9",
@@ -3938,7 +3788,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:37:00Z",
       "read": null,
-      "sign": "2026-12-31T17:50:41Z"
+      "sign": "2026-12-31T19:10:57Z"
      }
     ]
    },
@@ -4087,9 +3937,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T17:50:41Z"
+      "sign": "2026-12-31T19:10:57Z"
      }
     ]
    },
@@ -4323,9 +4173,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T19:10:57Z"
      }
     ]
    },
@@ -4376,9 +4226,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T19:10:57Z"
      }
     ]
    },
@@ -4398,9 +4248,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T19:10:57Z"
      }
     ]
    },
@@ -4464,9 +4314,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T19:10:57Z"
      }
     ]
    },
@@ -4484,9 +4334,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T19:10:57Z"
      }
     ]
    },
@@ -4585,9 +4435,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T19:10:57Z"
      }
     ]
    },
@@ -4677,9 +4527,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T19:10:57Z"
      }
     ]
    },
@@ -4692,6 +4542,132 @@
     "kind": "news",
     "text": "1 new job is on the board",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:10:18Z",
+    "who": "Claude 1 · lead",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · CHECK1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Checks faster, from now on do NOT run the full set again",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T19:10:22Z",
+    "who": "Claude 1 · lead",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · CHK2"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Checks faster, from now on do NOT run the full set again",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T19:10:24Z",
+    "who": "Claude 1 · lead",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · SUP"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Checks faster, from now on do NOT run the full set again",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-31T19:10:57Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T19:10:28Z",
+    "who": "Claude 1 · lead",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T19:10:49Z",
+    "who": "Claude 1 · SUP",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Escalators in Build, up and down, beside the stairs and for every…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:10:53Z",
+    "who": "Claude 1 · lead",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "CHECK-FAST step 5 needs",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T19:12:25Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
     "answers": []
    }
   ]
