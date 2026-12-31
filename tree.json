@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:39:09Z",
+ "updated": "2026-12-31T14:41:49Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T14:39:02Z",
+   "last_seen": "2026-12-31T14:41:43Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T14:39:09Z"
+   "2026-12-31T14:41:49Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ac2c1146e97c",
+ "mark": "0ad34be81fed",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,7 +1584,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T14:39:09Z",
+  "at": "2026-12-31T14:41:49Z",
   "rows": [
    {
     "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
@@ -1891,7 +1891,7 @@
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 71,
+    "used": null,
     "full": "2026-12-31T14:40:00Z"
    }
   },
@@ -2093,7 +2093,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T14:39:09Z",
+  "at": "2026-12-31T14:41:49Z",
   "to_check": 5,
   "accounts": [
    {
@@ -3588,7 +3588,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T14:39:09Z",
+  "at": "2026-12-31T14:41:49Z",
   "newest": "2026-12-31T14:33:45Z",
   "rows": [
    {
