@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:15:38Z",
+ "updated": "2026-12-31T10:18:34Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T10:15:32Z",
+   "last_seen": "2026-12-31T10:18:27Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-31T09:47:13Z",
+ "counted": "2026-12-31T10:18:25Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T10:15:38Z"
+   "2026-12-31T10:18:33Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6ab7ae148f0a",
+ "mark": "5e3763ffa45c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T10:15:38Z",
+  "at": "2026-12-31T10:18:33Z",
   "rows": [
    {
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
@@ -2124,7 +2124,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T10:15:38Z",
+  "at": "2026-12-31T10:18:33Z",
   "to_check": 21,
   "accounts": [
    {
@@ -3492,7 +3492,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T10:15:38Z",
+  "at": "2026-12-31T10:18:33Z",
   "newest": "2026-12-31T10:11:17Z",
   "rows": [
    {
