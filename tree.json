@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:17:41Z",
+ "updated": "2026-12-31T13:20:51Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T13:17:35Z",
+   "last_seen": "2026-12-31T13:20:44Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1504,11 +1504,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T13:17:41Z"
+   "2026-12-31T13:20:51Z"
   ]
  ],
  "by": "AUTO",
- "mark": "b8c7986e0e52",
+ "mark": "e6b29814976a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1560,7 +1560,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T13:17:41Z",
+  "at": "2026-12-31T13:20:51Z",
   "rows": [
    {
     "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1605,8 +1605,8 @@
     "who": "Claude 1, worker W2",
     "state": "building",
     "since": "2026-12-31T12:34:41Z",
-    "alive": "2026-12-31T12:36:36Z",
-    "delivered": "2026-12-31T11:05:15Z",
+    "alive": "2026-12-31T13:17:58Z",
+    "delivered": "2026-12-31T13:17:58Z",
     "until": null,
     "tools": [
      "Landlord",
@@ -1641,20 +1641,6 @@
     ]
    },
    {
-    "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, taken means moved or refused; the count over all 16 built wards reads zero",
-    "who": "Claude 1, worker W5",
-    "state": "building",
-    "since": "2026-12-31T08:25:47Z",
-    "alive": "2026-12-31T12:33:02Z",
-    "delivered": "2026-12-31T11:53:56Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "Water passes under every road bridge and one sees it: openings, arches and piers by road width, river and ward, shade on the water, nothing in the way; pictures before and after",
     "who": "Claude 1, worker W6",
     "state": "building",
@@ -1675,19 +1661,6 @@
     "since": "2026-12-31T13:10:08Z",
     "alive": "2026-12-31T13:10:14Z",
     "delivered": "2026-12-31T13:10:05Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
-    "who": "Claude 1, worker W9",
-    "state": "building",
-    "since": "2026-12-31T11:00:52Z",
-    "alive": "2026-12-31T12:35:41Z",
-    "delivered": "2026-12-31T11:44:49Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1721,6 +1694,20 @@
     ]
    },
    {
+    "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, taken means moved or refused; the count over all 16 built wards reads zero",
+    "who": "Claude 1, worker W5",
+    "state": "silent",
+    "since": "2026-12-31T08:25:47Z",
+    "alive": "2026-12-31T12:33:02Z",
+    "delivered": "2026-12-31T11:53:56Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine",
+     "Test script"
+    ]
+   },
+   {
     "job": "Lakes and the sea are drawn in every ward that has them",
     "who": "Claude 1, worker W8",
     "state": "silent",
@@ -1730,6 +1717,19 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
+    "who": "Claude 1, worker W9",
+    "state": "silent",
+    "since": "2026-12-31T11:00:52Z",
+    "alive": "2026-12-31T12:35:41Z",
+    "delivered": "2026-12-31T11:44:49Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
     ]
    }
   ],
@@ -2072,7 +2072,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T13:17:41Z",
+  "at": "2026-12-31T13:20:51Z",
   "to_check": 20,
   "accounts": [
    {
@@ -2330,7 +2330,7 @@
     "state": "working",
     "job": "Fair rent by quality, leaving, mood",
     "more": 0,
-    "sign": "2026-12-31T12:36:36Z",
+    "sign": "2026-12-31T13:17:58Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3563,7 +3563,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T13:17:41Z",
+  "at": "2026-12-31T13:20:51Z",
   "newest": "2026-12-31T13:10:48Z",
   "rows": [
    {
