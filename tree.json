@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:42:06Z",
+ "updated": "2026-12-31T18:45:13Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T18:42:00Z",
+   "last_seen": "2026-12-31T18:45:08Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T18:42:05Z"
+   "2026-12-31T18:45:13Z"
   ]
  ],
  "by": "AUTO",
- "mark": "285dcc3a2ac4",
+ "mark": "53a8210c9b69",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T18:42:05Z",
+  "at": "2026-12-31T18:45:13Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1637,24 +1637,12 @@
     ]
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker VICE1",
-    "state": "building",
-    "since": "2026-12-31T17:59:08Z",
-    "alive": "2026-12-31T17:59:20Z",
-    "delivered": "2026-12-31T17:21:56Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
-   {
     "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
     "who": "Claude 1, worker W1",
     "state": "building",
     "since": "2026-12-31T17:50:30Z",
     "alive": "2026-12-31T18:28:39Z",
-    "delivered": "2026-12-31T17:40:20Z",
+    "delivered": "2026-12-31T18:13:30Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1667,6 +1655,31 @@
     "since": "2026-12-31T18:15:52Z",
     "alive": "2026-12-31T18:40:35Z",
     "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
+    "who": "Claude 1, worker W13",
+    "state": "building",
+    "since": "2026-12-31T17:34:20Z",
+    "alive": "2026-12-31T18:19:17Z",
+    "delivered": "2026-12-31T18:19:17Z",
+    "until": null,
+    "tools": [
+     "People engine"
+    ]
+   },
+   {
+    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
+    "who": "Claude 1, worker W3",
+    "state": "building",
+    "since": "2026-12-31T16:03:22Z",
+    "alive": "2026-12-31T18:21:56Z",
+    "delivered": "2026-12-31T18:21:56Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1688,25 +1701,12 @@
     ]
    },
    {
-    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
-    "who": "Claude 1, worker W6",
-    "state": "building",
-    "since": "2026-12-31T17:22:54Z",
-    "alive": "2026-12-31T17:59:48Z",
-    "delivered": "2026-12-31T16:57:56Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
     "who": "Claude 1, worker W7",
     "state": "building",
     "since": "2026-12-31T16:13:11Z",
     "alive": "2026-12-31T18:25:06Z",
-    "delivered": "2026-12-31T14:27:32Z",
+    "delivered": "2026-12-31T18:05:50Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1727,6 +1727,44 @@
     ]
    },
    {
+    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Gemini, art chat 1",
+    "state": "building",
+    "since": "2026-12-31T18:42:14Z",
+    "alive": "2026-12-31T18:42:14Z",
+    "delivered": "2026-12-31T17:48:51Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
+    ]
+   },
+   {
+    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Gemini, art chat 1",
+    "state": "building",
+    "since": "2026-12-31T18:42:14Z",
+    "alive": "2026-12-31T18:42:14Z",
+    "delivered": "2026-12-31T17:48:51Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker VICE1",
+    "state": "silent",
+    "since": "2026-12-31T17:59:08Z",
+    "alive": "2026-12-31T17:59:20Z",
+    "delivered": "2026-12-31T17:21:56Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
     "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
     "who": "Claude 1, worker W10",
     "state": "silent",
@@ -1736,18 +1774,6 @@
     "until": null,
     "tools": [
      "City engine"
-    ]
-   },
-   {
-    "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
-    "who": "Claude 1, worker W13",
-    "state": "silent",
-    "since": "2026-12-31T17:34:20Z",
-    "alive": "2026-12-31T17:48:28Z",
-    "delivered": "2026-12-31T17:33:30Z",
-    "until": null,
-    "tools": [
-     "People engine"
     ]
    },
    {
@@ -1768,25 +1794,12 @@
     "state": "silent",
     "since": "2026-12-31T17:27:32Z",
     "alive": "2026-12-31T17:56:22Z",
-    "delivered": "2026-12-31T17:13:28Z",
+    "delivered": "2026-12-31T17:28:00Z",
     "until": null,
     "tools": [
      "Landlord",
      "Test script",
      "Game code"
-    ]
-   },
-   {
-    "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
-    "who": "Claude 1, worker W3",
-    "state": "silent",
-    "since": "2026-12-31T16:03:22Z",
-    "alive": "2026-12-31T17:38:02Z",
-    "delivered": "2026-12-31T17:11:56Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
     ]
    },
    {
@@ -1799,6 +1812,19 @@
     "until": null,
     "tools": [
      "Blender",
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
+    "who": "Claude 1, worker W6",
+    "state": "silent",
+    "since": "2026-12-31T17:22:54Z",
+    "alive": "2026-12-31T17:59:48Z",
+    "delivered": "2026-12-31T16:57:56Z",
+    "until": null,
+    "tools": [
      "City engine",
      "Test script"
     ]
@@ -2157,7 +2183,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T18:42:05Z",
+  "at": "2026-12-31T18:45:13Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2407,7 +2433,7 @@
     "state": "working",
     "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
     "more": 0,
-    "sign": "2026-12-31T17:48:28Z",
+    "sign": "2026-12-31T18:19:17Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2469,7 +2495,7 @@
     "state": "working",
     "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
     "more": 0,
-    "sign": "2026-12-31T17:38:02Z",
+    "sign": "2026-12-31T18:21:56Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3609,16 +3635,19 @@
     "id": "GOOGLE",
     "account": "Gemini",
     "who": "Gemini, art chat 1",
-    "state": "waits",
-    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "more": 0,
-    "sign": "2026-12-31T17:59:08Z",
+    "state": "working",
+    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "more": 1,
+    "sign": "2026-12-31T18:42:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-31T18:42:14Z",
     "engine": "City engine",
-    "tools": null,
+    "tools": [
+     "City engine",
+     "Building engine"
+    ],
     "tokens": null,
     "why": "not readable",
     "runs": "model and effort not reported"
@@ -3698,9 +3727,29 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T18:42:06Z",
+  "at": "2026-12-31T18:45:13Z",
   "newest": "2026-12-31T18:40:31Z",
   "rows": [
+   {
+    "at": "2026-12-31T17:00:48Z",
+    "who": "Claude 1 · lead",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": "2026-12-31T17:21:33Z",
+      "read": "2026-12-31T17:24:13Z",
+      "sign": "2026-12-31T18:23:49Z"
+     }
+    ]
+   },
    {
     "at": "2026-12-31T17:05:01Z",
     "who": "Gemini · art chat 1",
@@ -3728,7 +3777,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-31T17:19:33Z",
+      "at": "2026-12-31T17:21:33Z",
       "read": "2026-12-31T17:21:51Z",
       "sign": "2026-12-31T18:23:49Z"
      }
@@ -3748,7 +3797,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-31T17:19:33Z",
+      "at": "2026-12-31T17:21:33Z",
       "read": "2026-12-31T17:19:44Z",
       "sign": "2026-12-31T18:23:49Z"
      }
@@ -3765,17 +3814,6 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "One look for every screen",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:19:33Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "16 new jobs are on the board",
-    "job": null,
     "answers": []
    },
    {
