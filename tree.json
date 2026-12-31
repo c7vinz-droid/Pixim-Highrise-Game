@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:28:48Z",
+ "updated": "2026-12-31T09:31:57Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T09:28:41Z",
+   "last_seen": "2026-12-31T09:31:51Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T09:28:47Z"
+   "2026-12-31T09:31:57Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6ab2a75ef62f",
+ "mark": "89d01f03b5e6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T09:28:47Z",
+  "at": "2026-12-31T09:31:57Z",
   "rows": [
    {
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
@@ -1588,6 +1588,19 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W6",
+    "state": "building",
+    "since": "2026-12-31T08:15:26Z",
+    "alive": "2026-12-31T09:29:41Z",
+    "delivered": "2026-12-31T08:15:17Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
     ]
    },
    {
@@ -1620,7 +1633,7 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T09:20:09Z",
-    "alive": "2026-12-31T09:28:43Z",
+    "alive": "2026-12-31T09:29:50Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1632,8 +1645,8 @@
     "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "building",
-    "since": "2026-12-31T09:28:42Z",
-    "alive": "2026-12-31T09:28:43Z",
+    "since": "2026-12-31T09:29:44Z",
+    "alive": "2026-12-31T09:29:50Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1646,7 +1659,7 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T09:20:09Z",
-    "alive": "2026-12-31T09:28:43Z",
+    "alive": "2026-12-31T09:29:50Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1659,7 +1672,7 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T09:20:09Z",
-    "alive": "2026-12-31T09:28:43Z",
+    "alive": "2026-12-31T09:29:50Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1672,7 +1685,7 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T09:20:09Z",
-    "alive": "2026-12-31T09:28:43Z",
+    "alive": "2026-12-31T09:29:50Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1685,8 +1698,8 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T09:20:09Z",
-    "alive": "2026-12-31T09:28:43Z",
-    "delivered": "2026-12-31T09:25:13Z",
+    "alive": "2026-12-31T09:29:50Z",
+    "delivered": "2026-12-31T09:29:50Z",
     "until": null,
     "tools": null
    },
@@ -1742,19 +1755,6 @@
      "City engine",
      "Building engine",
      "Test script"
-    ]
-   },
-   {
-    "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W6",
-    "state": "silent",
-    "since": "2026-12-31T08:15:26Z",
-    "alive": "2026-12-31T08:15:26Z",
-    "delivered": "2026-12-31T08:15:17Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
     ]
    }
   ],
@@ -2110,7 +2110,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T09:28:47Z",
+  "at": "2026-12-31T09:31:57Z",
   "to_check": 22,
   "accounts": [
    {
@@ -2343,7 +2343,7 @@
     "state": "working",
     "job": "Shiokaze-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T08:15:26Z",
+    "sign": "2026-12-31T09:29:41Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3383,7 +3383,7 @@
     "state": "working",
     "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 5,
-    "sign": "2026-12-31T09:28:43Z",
+    "sign": "2026-12-31T09:29:50Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3472,7 +3472,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T09:28:48Z",
+  "at": "2026-12-31T09:31:57Z",
   "newest": "2026-12-31T09:16:42Z",
   "rows": [
    {
