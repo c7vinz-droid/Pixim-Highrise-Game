@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:58:03Z",
+ "updated": "2026-12-31T22:01:11Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T21:57:59Z",
+   "last_seen": "2026-12-31T22:01:06Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T21:31:42Z",
+   "last_seen": "2026-12-31T22:00:54Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T21:31:42Z"
+   "2026-12-31T22:00:54Z"
   ],
   [
    "Log",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T21:58:03Z"
+   "2026-12-31T22:01:11Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ebbf72b739a4",
+ "mark": "9e89eae17019",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T21:58:03Z",
+  "at": "2026-12-31T22:01:11Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1596,14 +1596,30 @@
     ]
    },
    {
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
+    "who": "Claude 1, worker CHECK1",
+    "state": "checking",
+    "since": "2026-12-31T21:58:16Z",
+    "alive": "2026-12-31T22:00:15Z",
+    "delivered": "2026-12-31T22:00:04Z",
+    "until": null,
+    "tools": [
+     "People engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "since": "2026-12-31T21:15:46Z",
-    "alive": "2026-12-31T21:25:29Z",
+    "since": "2026-12-31T22:00:57Z",
+    "alive": "2026-12-31T22:00:57Z",
     "delivered": "2026-12-31T21:15:22Z",
     "until": null,
-    "tools": null
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
    },
    {
     "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
@@ -1633,11 +1649,11 @@
    {
     "job": "A part of the game",
     "who": "Claude 1, worker VICE1",
-    "state": "testing",
+    "state": "building",
     "since": "2026-12-31T21:38:12Z",
     "alive": "2026-12-31T21:38:12Z",
     "delivered": "2026-12-31T17:21:56Z",
-    "until": "2026-12-31T22:00:00Z",
+    "until": null,
     "tools": [
      "Test script"
     ]
@@ -1667,19 +1683,6 @@
     ]
    },
    {
-    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
-    "who": "Claude 1, worker W12",
-    "state": "building",
-    "since": "2026-12-31T18:15:52Z",
-    "alive": "2026-12-31T21:14:05Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "A part of the game",
     "who": "Claude 1, worker W14",
     "state": "building",
@@ -1697,23 +1700,10 @@
     "state": "building",
     "since": "2026-12-31T19:41:14Z",
     "alive": "2026-12-31T21:55:48Z",
-    "delivered": "2026-12-31T21:39:22Z",
+    "delivered": "2026-12-31T21:55:44Z",
     "until": null,
     "tools": [
      "Building engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W3",
-    "state": "building",
-    "since": "2026-12-31T20:56:46Z",
-    "alive": "2026-12-31T21:13:08Z",
-    "delivered": "2026-12-31T21:02:40Z",
-    "until": null,
-    "tools": [
-     "City engine",
      "Test script"
     ]
    },
@@ -1743,12 +1733,38 @@
     ]
    },
    {
+    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
+    "who": "Claude 1, worker W12",
+    "state": "silent",
+    "since": "2026-12-31T18:15:52Z",
+    "alive": "2026-12-31T21:14:05Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
     "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
     "who": "Claude 1, worker W13",
     "state": "silent",
     "since": "2026-12-31T19:27:40Z",
     "alive": "2026-12-31T20:39:30Z",
     "delivered": "2026-12-31T20:39:30Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W3",
+    "state": "silent",
+    "since": "2026-12-31T20:56:46Z",
+    "alive": "2026-12-31T21:13:08Z",
+    "delivered": "2026-12-31T21:02:40Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1783,10 +1799,13 @@
   ],
   "built": [
    {
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
+    "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
+    "who": "Claude 1, worker W13",
     "state": "checking",
-    "tools": null,
+    "tools": [
+     "People engine",
+     "Test script"
+    ],
     "tokens": null,
     "why": "not readable"
    },
@@ -1802,13 +1821,12 @@
     "why": "not readable"
    },
    {
-    "job": "Tenants seen coming and going, sizes, old saves. Its money test is red: economy_check, 16 of 15,900 lines, from day 317 on; the game without it is green. Find the one reason, the test stays as it is",
-    "who": "Claude 1, worker W1, Claude 1, worker W2, Claude 2, worker W10",
-    "state": "check",
+    "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
+    "who": "Claude 1, worker W1",
+    "state": "checking",
     "tools": [
-     "Landlord",
-     "Test script",
-     "Game code"
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1816,17 +1834,6 @@
    {
     "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "who": "Claude 1, worker W13, Claude 1, worker W14, Claude 1, worker W4, Claude 1, worker W5, Claude 1, worker W6, Claude 1, worker W7",
-    "state": "check",
-    "tools": [
-     "People engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
-    "who": "Claude 1, worker W13",
     "state": "check",
     "tools": [
      "People engine",
@@ -1906,6 +1913,14 @@
      "Test script",
      "Game code"
     ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
+    "who": "Gemini, art chat 1",
+    "state": "check",
+    "tools": null,
     "tokens": null,
     "why": "not readable"
    }
@@ -2125,8 +2140,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T21:58:03Z",
-  "to_check": 13,
+  "at": "2026-12-31T22:01:11Z",
+  "to_check": 10,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2186,18 +2201,21 @@
     "id": "CLAUDE-A1-CHECK1",
     "account": "Claude 1",
     "who": "Claude 1, worker CHECK1",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
     "more": 0,
-    "sign": "2026-12-31T21:57:14Z",
+    "sign": "2026-12-31T22:00:15Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-31T21:58:16Z",
+    "engine": "People engine",
+    "tools": [
+     "People engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2205,15 +2223,18 @@
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
     "more": 0,
-    "sign": "2026-12-31T21:25:29Z",
+    "sign": "2026-12-31T22:00:57Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T21:15:46Z",
+    "since": "2026-12-31T22:00:57Z",
     "engine": "City engine",
-    "tools": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
     "tokens": null,
     "why": "not readable",
     "runs": "model and effort not reported"
@@ -2264,11 +2285,11 @@
     "id": "CLAUDE-A1-VICE1",
     "account": "Claude 1",
     "who": "Claude 1, worker VICE1",
-    "state": "testing",
+    "state": "working",
     "job": "A part of the game",
     "more": 1,
     "sign": "2026-12-31T21:38:12Z",
-    "until": "2026-12-31T22:00:00Z",
+    "until": null,
     "helpers": [],
     "role": "worker",
     "since": "2026-12-31T21:36:52Z",
@@ -2286,7 +2307,7 @@
     "who": "Claude 1, worker W1",
     "state": "waits",
     "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
-    "more": 3,
+    "more": 2,
     "sign": "2026-12-31T21:19:27Z",
     "until": null,
     "helpers": [],
@@ -2783,7 +2804,7 @@
     "id": "CLAUDE-D1-W10",
     "account": "Claude 2",
     "who": "Claude 2, worker W10",
-    "state": "waits",
+    "state": "finished",
     "job": "Tenants seen coming and going, sizes, old saves. Its money test is red: economy_check, 16 of 15,900 lines, from day 317 on; the game without it is green. Find the one reason, the test stays as it is",
     "more": 0,
     "sign": "2026-12-30T04:13:58Z",
@@ -3572,14 +3593,14 @@
     "account": "Gemini",
     "who": "Gemini, art chat 1",
     "state": "waits",
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "more": 3,
+    "job": "Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
+    "more": 2,
     "sign": "2026-12-31T20:37:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "City engine",
+    "engine": null,
     "tools": null,
     "tokens": null,
     "why": "not readable",
@@ -3660,42 +3681,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T21:58:03Z",
-  "newest": "2026-12-31T21:57:46Z",
+  "at": "2026-12-31T22:01:11Z",
+  "newest": "2026-12-31T22:00:15Z",
   "rows": [
-   {
-    "at": "2026-12-31T20:00:32Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "WARD-RING, answer to T193",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T20:02:14Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T20:15:21Z",
-      "read": "2026-12-31T20:02:42Z",
-      "sign": "2026-12-31T21:57:46Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T20:10:31Z",
     "who": "Gemini · art chat 1",
@@ -4598,7 +4586,7 @@
      {
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
-      "read": null,
+      "read": "2026-12-31T22:00:08Z",
       "sign": "2026-12-31T21:57:46Z"
      }
     ]
@@ -4704,6 +4692,39 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T22:00:04Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Tenants seen coming and going, sizes, old saves. Its money test is red",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T22:00:15Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W14"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "UI-STD phone look: the supervisor has the screen look job, I have left it to them",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
       "at": null,
       "read": null,
       "sign": null
