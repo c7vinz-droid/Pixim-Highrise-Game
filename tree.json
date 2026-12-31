@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:13:51Z",
+ "updated": "2026-12-31T14:17:01Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T14:13:44Z",
+   "last_seen": "2026-12-31T14:16:54Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T14:03:56Z",
+   "last_seen": "2026-12-31T14:16:23Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T14:03:56Z"
+   "2026-12-31T14:16:23Z"
   ],
   [
    "Log",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T14:13:51Z"
+   "2026-12-31T14:17:01Z"
   ]
  ],
  "by": "AUTO",
- "mark": "0d30c4cf213a",
+ "mark": "84caefcbefbc",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1568,17 +1568,19 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T14:13:51Z",
+  "at": "2026-12-31T14:17:01Z",
   "rows": [
    {
-    "job": "A part of the game",
+    "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
     "who": "Claude 1, lead",
-    "state": "building",
-    "since": "2026-12-31T14:10:55Z",
-    "alive": "2026-12-31T14:10:55Z",
-    "delivered": "2026-12-31T13:56:28Z",
+    "state": "checking",
+    "since": "2026-12-31T14:15:48Z",
+    "alive": "2026-12-31T14:15:48Z",
+    "delivered": "2026-12-31T14:14:43Z",
     "until": null,
     "tools": [
+     "City engine",
+     "Game code",
      "Test script"
     ]
    },
@@ -1606,16 +1608,16 @@
     ]
    },
    {
-    "job": "Asahi-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker W2",
+    "job": "Water passes under every road bridge and one sees it: openings, arches and piers by road width, river and ward, shade on the water, nothing in the way; pictures before and after",
+    "who": "Claude 1, worker W6",
     "state": "building",
-    "since": "2026-12-31T13:30:09Z",
-    "alive": "2026-12-31T13:30:20Z",
-    "delivered": "2026-12-31T13:30:06Z",
+    "since": "2026-12-31T14:14:18Z",
+    "alive": "2026-12-31T14:14:18Z",
+    "delivered": "2026-12-31T14:13:53Z",
     "until": null,
     "tools": [
      "City engine",
-     "Building engine"
+     "Test script"
     ]
    },
    {
@@ -1640,6 +1642,19 @@
     "until": null,
     "tools": [
      "Test script"
+    ]
+   },
+   {
+    "job": "Asahi-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W2",
+    "state": "silent",
+    "since": "2026-12-31T13:30:09Z",
+    "alive": "2026-12-31T13:30:20Z",
+    "delivered": "2026-12-31T13:30:06Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine"
     ]
    },
    {
@@ -1683,19 +1698,6 @@
     ]
    },
    {
-    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16",
-    "who": "Claude 1, worker W6",
-    "state": "silent",
-    "since": "2026-12-31T13:28:40Z",
-    "alive": "2026-12-31T13:28:40Z",
-    "delivered": "2026-12-31T13:28:22Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "Chuo-Sky built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Claude 1, worker W7",
     "state": "silent",
@@ -1719,11 +1721,34 @@
     "why": "not counted"
    },
    {
+    "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
+    "who": "Claude 1, worker W7",
+    "state": "checking",
+    "tools": [
+     "City engine",
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "who": "Claude 1, worker W13, Claude 1, worker W14, Claude 1, worker W6, Claude 1, worker W7",
     "state": "check",
     "tools": [
      "People engine"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16",
+    "who": "Claude 1, worker W4, Claude 1, worker W6",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1758,18 +1783,6 @@
     "state": "check",
     "tools": [
      "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
-    "who": "Claude 1, worker W7",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Game code",
      "Test script"
     ],
     "tokens": null,
@@ -1812,14 +1825,6 @@
    {
     "job": "Bushes stand still at the foot",
     "who": "Claude 3, lead",
-    "state": "passed",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "job": "Limit test 3: second check, then the packed file",
-    "who": "Claude 1, speed builder",
     "state": "passed",
     "tools": null,
     "tokens": null,
@@ -2041,7 +2046,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T14:13:51Z",
+  "at": "2026-12-31T14:17:01Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2222,7 +2227,7 @@
     "state": "finished",
     "job": "Playing the violin like an expert: two moves for the library, violin and bow in Blender, her own tune, shown as a strip of pictures",
     "more": 0,
-    "sign": "2026-12-31T12:37:44Z",
+    "sign": "2026-12-31T12:37:43Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2385,13 +2390,13 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
     "state": "working",
-    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16",
+    "job": "Water passes under every road bridge and one sees it: openings, arches and piers by road width, river and ward, shade on the water, nothing in the way; pictures before and after",
     "more": 0,
-    "sign": "2026-12-31T13:28:40Z",
+    "sign": "2026-12-31T14:14:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T13:28:40Z",
+    "since": "2026-12-31T14:14:18Z",
     "engine": "City engine",
     "tools": [
      "City engine",
@@ -2466,20 +2471,22 @@
     "id": "CLAUDE-V2",
     "account": "Claude 1",
     "who": "Claude 1, lead",
-    "state": "working",
-    "job": "A part of the game",
+    "state": "checking",
+    "job": "The ground of shrines, temples and other big places is laid out and packed in all 16 wards, and roof colors change from house to house",
     "more": 0,
-    "sign": "2026-12-31T14:10:55Z",
+    "sign": "2026-12-31T14:15:48Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T14:10:55Z",
-    "engine": null,
+    "since": "2026-12-31T14:15:48Z",
+    "engine": "City engine",
     "tools": [
+     "City engine",
+     "Game code",
      "Test script"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3531,9 +3538,79 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T14:13:51Z",
-  "newest": "2026-12-31T14:10:47Z",
+  "at": "2026-12-31T14:17:01Z",
+  "newest": "2026-12-31T14:14:18Z",
   "rows": [
+   {
+    "at": "2026-12-31T11:31:23Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Drawing of the four taps that lease whole floors",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:32:52Z",
+    "who": "Claude 1 · W3",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Asks for something",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · lead",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T11:34:41Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Drawing of the four taps that lease whole floors",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:41:08Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "The parts of the bridge made in Blender by script",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:43:00Z",
+    "who": "Gemini · art chat 1",
+    "ai": "Gemini",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Nagisa-Misaki built whole in 3D with the building engine",
+    "answers": []
+   },
    {
     "at": "2026-12-31T11:44:49Z",
     "who": "Claude 1 · W9",
@@ -3709,71 +3786,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-31T12:35:16Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Every step of a mission names its movement, sound and camera",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T12:35:25Z",
-    "who": "Claude 1 · W10",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Playing the violin like an expert",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T12:35:29Z",
-    "who": "Claude 1 · W13",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T12:35:32Z",
-    "who": "Claude 1 · W7",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Shiokaze-ku built whole in 3D with the building engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T12:35:36Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "A road that leaves a ward goes on behind the border, in all 16 wards",
-    "answers": []
-   },
-   {
     "at": "2026-12-31T12:36:09Z",
     "who": "Claude 1 · W2",
     "ai": "Claude 1",
@@ -3821,17 +3833,6 @@
     "kind": "pass",
     "text": "Checked and passed",
     "job": "Trains run through every ward with a railway, stop at the stations,…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T12:47:34Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
     "answers": []
    },
    {
@@ -3885,19 +3886,6 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Every step of a mission names its movement, sound and camera",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T13:01:19Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Hoshino-ku built whole in 3D with the building engine",
     "answers": []
    },
    {
@@ -4356,6 +4344,32 @@
     "kind": "news",
     "text": "For the head",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:13:53Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "No car road ends at a footpath, steps, house or wall inside a ward,…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T14:14:18Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Water passes under every road bridge and one sees it",
     "answers": []
    }
   ]
