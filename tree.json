@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:43:09Z",
+ "updated": "2026-12-31T12:46:18Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T12:43:02Z",
+   "last_seen": "2026-12-31T12:46:12Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T12:41:01Z",
+   "last_seen": "2026-12-31T12:43:54Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T12:41:01Z"
+   "2026-12-31T12:43:54Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T12:43:09Z"
+   "2026-12-31T12:46:18Z"
   ]
  ],
  "by": "AUTO",
- "mark": "fd2e31bbafd4",
+ "mark": "5fbc2c2ca114",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T12:43:09Z",
+  "at": "2026-12-31T12:46:18Z",
   "rows": [
    {
     "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1592,15 +1592,16 @@
     ]
    },
    {
-    "job": "Trains run through every ward with a railway, stop at the stations, crossings close before",
+    "job": "Special places get their own building: hospital, inn, farm, aquarium, fish markets, ferry terminal, garden hotel, lighthouse, water tower",
     "who": "Claude 1, worker CHECK1",
     "state": "checking",
-    "since": "2026-12-31T12:35:18Z",
-    "alive": "2026-12-31T12:36:20Z",
-    "delivered": "2026-12-31T12:30:50Z",
+    "since": "2026-12-31T12:45:57Z",
+    "alive": "2026-12-31T12:45:57Z",
+    "delivered": "2026-12-31T12:45:49Z",
     "until": null,
     "tools": [
-     "City engine"
+     "Game code",
+     "Test script"
     ]
    },
    {
@@ -1774,22 +1775,23 @@
     "why": "not readable"
    },
    {
-    "job": "The player starts on the nearest free place from which most front doors can be reached, found at the bake, in all 16 wards",
-    "who": "Claude 1, worker W2",
+    "job": "Special places get their own building: hospital, inn, farm, aquarium, fish markets, ferry terminal, garden hotel, lighthouse, water tower",
+    "who": "Claude 1, worker W5",
     "state": "checking",
     "tools": [
-     "City engine",
+     "Game code",
      "Test script"
     ],
     "tokens": null,
     "why": "not readable"
    },
    {
-    "job": "Trains run through every ward with a railway, stop at the stations, crossings close before",
-    "who": "Claude 1, worker W6",
+    "job": "The player starts on the nearest free place from which most front doors can be reached, found at the bake, in all 16 wards",
+    "who": "Claude 1, worker W2",
     "state": "checking",
     "tools": [
-     "City engine"
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2100,8 +2102,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T12:43:09Z",
-  "to_check": 17,
+  "at": "2026-12-31T12:46:18Z",
+  "to_check": 16,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2162,16 +2164,17 @@
     "account": "Claude 1",
     "who": "Claude 1, worker CHECK1",
     "state": "checking",
-    "job": "Trains run through every ward with a railway, stop at the stations, crossings close before",
+    "job": "Special places get their own building: hospital, inn, farm, aquarium, fish markets, ferry terminal, garden hotel, lighthouse, water tower",
     "more": 0,
-    "sign": "2026-12-31T12:36:20Z",
+    "sign": "2026-12-31T12:45:57Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T12:35:18Z",
-    "engine": "City engine",
+    "since": "2026-12-31T12:45:57Z",
+    "engine": "Building engine",
     "tools": [
-     "City engine"
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3579,7 +3582,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T12:41:01Z",
+    "sign": "2026-12-31T12:43:54Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3593,9 +3596,22 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T12:43:09Z",
-  "newest": "2026-12-31T12:37:39Z",
+  "at": "2026-12-31T12:46:18Z",
+  "newest": "2026-12-31T12:45:49Z",
   "rows": [
+   {
+    "at": "2026-12-31T08:53:54Z",
+    "who": "Claude 1 · W8",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Ready FOR CHECK",
+    "job": null,
+    "answers": []
+   },
    {
     "at": "2026-12-31T09:10:52Z",
     "who": "Claude 1 · W3",
@@ -3869,32 +3885,6 @@
     "kind": "news",
     "text": "W7, plan CHUO-FRONT, first part",
     "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T11:13:21Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Drawing of the four taps that lease whole floors",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T11:14:21Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Drawing of the four taps that lease whole floors",
     "answers": []
    },
    {
@@ -4374,6 +4364,19 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Playing the violin like an expert",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T12:45:49Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Trains run through every ward with a railway, stop at the stations,…",
     "answers": []
    }
   ]
