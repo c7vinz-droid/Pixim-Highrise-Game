@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:17:42Z",
+ "updated": "2026-12-31T21:20:49Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T21:17:37Z",
+   "last_seen": "2026-12-31T21:20:44Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T21:17:42Z"
+   "2026-12-31T21:20:49Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ab5bf971373d",
+ "mark": "ac645aa69453",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T21:17:42Z",
+  "at": "2026-12-31T21:20:49Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1700,7 +1700,7 @@
     "state": "building",
     "since": "2026-12-31T20:56:46Z",
     "alive": "2026-12-31T21:13:08Z",
-    "delivered": "2026-12-31T19:44:32Z",
+    "delivered": "2026-12-31T21:02:40Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1712,8 +1712,8 @@
     "who": "Claude 1, worker W5",
     "state": "building",
     "since": "2026-12-31T20:50:40Z",
-    "alive": "2026-12-31T21:03:20Z",
-    "delivered": "2026-12-31T20:50:37Z",
+    "alive": "2026-12-31T21:10:20Z",
+    "delivered": "2026-12-31T21:10:20Z",
     "until": null,
     "tools": [
      "People engine"
@@ -2127,7 +2127,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T21:17:42Z",
+  "at": "2026-12-31T21:20:49Z",
   "to_check": 12,
   "accounts": [
    {
@@ -2155,7 +2155,7 @@
     "state": "working",
     "job": "Sent back: Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
     "more": 0,
-    "sign": "2026-12-31T21:05:35Z",
+    "sign": "2026-12-31T21:17:42Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2293,7 +2293,7 @@
     "state": "waits",
     "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
     "more": 4,
-    "sign": "2026-12-31T21:17:33Z",
+    "sign": "2026-12-31T21:19:27Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2477,7 +2477,7 @@
     "state": "working",
     "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "more": 0,
-    "sign": "2026-12-31T21:03:20Z",
+    "sign": "2026-12-31T21:10:20Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3660,49 +3660,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T21:17:42Z",
-  "newest": "2026-12-31T21:17:33Z",
+  "at": "2026-12-31T21:20:49Z",
+  "newest": "2026-12-31T21:18:20Z",
   "rows": [
-   {
-    "at": "2026-12-31T19:10:18Z",
-    "who": "Claude 1 · lead",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · CHECK1"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Checks faster, from now on do NOT run the full set again",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T19:21:40Z",
-      "read": null,
-      "sign": "2026-12-31T21:05:35Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T19:10:22Z",
-    "who": "Claude 1 · lead",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · CHK2"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Checks faster, from now on do NOT run the full set again",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T19:21:40Z",
-      "read": null,
-      "sign": "2026-12-31T21:05:35Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T19:10:24Z",
     "who": "Claude 1 · lead",
@@ -3739,7 +3699,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:40:18Z",
-      "sign": "2026-12-31T21:05:35Z"
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -3772,7 +3732,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:39:06Z",
-      "sign": "2026-12-31T21:05:35Z"
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -3832,7 +3792,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:22:36Z",
-      "sign": "2026-12-31T21:05:35Z"
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -4003,7 +3963,7 @@
       "who": "Head",
       "at": "2026-12-31T19:40:08Z",
       "read": "2026-12-31T19:38:56Z",
-      "sign": "2026-12-31T21:05:35Z"
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -4073,7 +4033,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": "2026-12-31T21:13:08Z",
-      "sign": "2026-12-31T21:05:35Z"
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -4159,7 +4119,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": "2026-12-31T20:02:42Z",
-      "sign": "2026-12-31T21:05:35Z"
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -4218,7 +4178,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": null,
-      "sign": "2026-12-31T21:05:35Z"
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -4238,7 +4198,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T20:14:55Z",
-      "sign": "2026-12-31T21:05:35Z"
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -4278,7 +4238,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T21:05:35Z"
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -4298,7 +4258,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T21:05:35Z"
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -4318,7 +4278,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T20:20:01Z",
-      "sign": "2026-12-31T21:05:35Z"
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -4338,7 +4298,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T21:05:35Z"
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -4378,7 +4338,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T21:05:16Z",
-      "sign": "2026-12-31T21:05:35Z"
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -4442,7 +4402,7 @@
       "who": "Head",
       "at": "2026-12-31T20:51:29Z",
       "read": "2026-12-31T21:05:25Z",
-      "sign": "2026-12-31T21:05:35Z"
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -4589,7 +4549,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T21:17:42Z"
      }
     ]
    },
@@ -4618,6 +4578,46 @@
     "text": "Finished, waits for a check",
     "job": "Nothing stands inside another thing, second half",
     "answers": []
+   },
+   {
+    "at": "2026-12-31T21:17:42Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · SUP"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T21:18:20Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W3"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Have you started the metro sign behind the pole and the two shut doors? MRT-SIGN came to me from the board",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
