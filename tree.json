@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:49:40Z",
+ "updated": "2026-12-31T20:52:01Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T20:49:34Z",
+   "last_seen": "2026-12-31T20:51:56Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T20:49:40Z"
+   "2026-12-31T20:52:01Z"
   ]
  ],
  "by": "AUTO",
- "mark": "7e6475bb4fd7",
+ "mark": "ca8dc843bb28",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T20:49:40Z",
+  "at": "2026-12-31T20:52:01Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1675,11 +1675,36 @@
     "who": "Claude 1, worker W2",
     "state": "building",
     "since": "2026-12-31T19:41:14Z",
-    "alive": "2026-12-31T20:30:19Z",
-    "delivered": "2026-12-31T20:30:19Z",
+    "alive": "2026-12-31T20:49:38Z",
+    "delivered": "2026-12-31T20:49:38Z",
     "until": null,
     "tools": [
      "Building engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
+    "who": "Claude 1, worker W5",
+    "state": "building",
+    "since": "2026-12-31T20:50:40Z",
+    "alive": "2026-12-31T20:50:40Z",
+    "delivered": "2026-12-31T20:50:37Z",
+    "until": null,
+    "tools": [
+     "People engine"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W9",
+    "state": "building",
+    "since": "2026-12-31T18:11:33Z",
+    "alive": "2026-12-31T20:51:45Z",
+    "delivered": "2026-12-31T20:51:34Z",
+    "until": null,
+    "tools": [
+     "Interior engine",
      "Test script"
     ]
    },
@@ -1721,19 +1746,6 @@
     ]
    },
    {
-    "job": "Build mode asks the same book of used space: a thing that would stand in another is red, OK stays grey, it slips to the nearest free spot while the player moves it",
-    "who": "Claude 1, worker W5",
-    "state": "silent",
-    "since": "2026-12-31T19:34:25Z",
-    "alive": "2026-12-31T20:03:39Z",
-    "delivered": "2026-12-31T20:03:39Z",
-    "until": null,
-    "tools": [
-     "Build mode",
-     "Test script"
-    ]
-   },
-   {
     "job": "A part of the game",
     "who": "Claude 1, worker W6",
     "state": "silent",
@@ -1768,19 +1780,6 @@
     "until": null,
     "tools": [
      "City engine"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W9",
-    "state": "silent",
-    "since": "2026-12-31T18:11:33Z",
-    "alive": "2026-12-31T18:12:05Z",
-    "delivered": "2026-12-31T17:30:34Z",
-    "until": null,
-    "tools": [
-     "Interior engine",
-     "Test script"
     ]
    }
   ],
@@ -1856,6 +1855,19 @@
     "why": "not readable"
    },
    {
+    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
+    "who": "Claude 1, worker W9",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Blender",
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
     "who": "Claude 1, worker W1",
     "state": "check",
@@ -1896,17 +1908,6 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
-   },
-   {
-    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
-    "who": "Claude 1, worker W11, Claude 1, worker W2",
-    "state": "check",
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
    }
   ]
  },
@@ -2124,8 +2125,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T20:49:40Z",
-  "to_check": 11,
+  "at": "2026-12-31T20:52:01Z",
+  "to_check": 13,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2152,7 +2153,7 @@
     "state": "working",
     "job": "Sent back: Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
     "more": 0,
-    "sign": "2026-12-31T20:44:56Z",
+    "sign": "2026-12-31T20:51:29Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2410,7 +2411,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T20:30:19Z",
+    "sign": "2026-12-31T20:49:38Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2470,20 +2471,19 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W5",
     "state": "working",
-    "job": "Build mode asks the same book of used space: a thing that would stand in another is red, OK stays grey, it slips to the nearest free spot while the player moves it",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "more": 0,
-    "sign": "2026-12-31T20:03:39Z",
+    "sign": "2026-12-31T20:50:40Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T19:34:25Z",
-    "engine": "Build mode",
+    "since": "2026-12-31T20:50:40Z",
+    "engine": "Behavior engine",
     "tools": [
-     "Build mode",
-     "Test script"
+     "People engine"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2554,7 +2554,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T18:12:05Z",
+    "sign": "2026-12-31T20:51:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3656,68 +3656,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T20:49:40Z",
-  "newest": "2026-12-31T20:47:54Z",
+  "at": "2026-12-31T20:52:01Z",
+  "newest": "2026-12-31T20:51:34Z",
   "rows": [
-   {
-    "at": "2026-12-31T18:56:50Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Tenants seen coming and going, sizes, old saves. Its money test is red",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T18:57:13Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Pace, rent one can see, statistics app",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T18:57:16Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": "2026-12-31T19:10:49Z",
-      "read": null,
-      "sign": "2026-12-31T19:45:06Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T18:58:43Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Lease with a number of its own, a \"!\" for every painted use, soft…",
-    "answers": []
-   },
    {
     "at": "2026-12-31T18:59:24Z",
     "who": "Claude 1 · W2",
@@ -3734,7 +3675,7 @@
       "who": "Head",
       "at": "2026-12-31T19:02:31Z",
       "read": "2026-12-31T19:02:39Z",
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -3811,7 +3752,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -3831,7 +3772,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -3871,7 +3812,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:40:18Z",
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -3904,7 +3845,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:39:06Z",
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -3964,7 +3905,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:22:36Z",
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -4135,7 +4076,7 @@
       "who": "Head",
       "at": "2026-12-31T19:40:08Z",
       "read": "2026-12-31T19:38:56Z",
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -4205,7 +4146,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": null,
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -4291,7 +4232,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": "2026-12-31T20:02:42Z",
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -4350,7 +4291,7 @@
       "who": "Head",
       "at": "2026-12-31T20:15:21Z",
       "read": null,
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -4370,7 +4311,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T20:14:55Z",
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -4410,7 +4351,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -4430,7 +4371,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -4450,7 +4391,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T20:20:01Z",
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -4470,7 +4411,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -4510,7 +4451,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": null,
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -4572,9 +4513,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T20:51:29Z",
       "read": null,
-      "sign": "2026-12-31T20:44:56Z"
+      "sign": "2026-12-31T20:51:29Z"
      }
     ]
    },
@@ -4629,6 +4570,56 @@
     "kind": "news",
     "text": "Where the Chuo-Sky crowd and streets stand",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T20:50:37Z",
+    "who": "Claude 1 · W5",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Build mode asks the same book of used space",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T20:50:40Z",
+    "who": "Claude 1 · W5",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T20:51:29Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "From Claude 1 · W9",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T20:51:34Z",
+    "who": "Claude 1 · W9",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Flower garden with a round glass house in Takamine-dai on the park…",
     "answers": []
    }
   ]
