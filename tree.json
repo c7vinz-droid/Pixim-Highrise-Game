@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:35:59Z",
+ "updated": "2026-12-31T14:39:09Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T14:35:52Z",
+   "last_seen": "2026-12-31T14:39:02Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T14:35:59Z"
+   "2026-12-31T14:39:09Z"
   ]
  ],
  "by": "AUTO",
- "mark": "975da82674af",
+ "mark": "ac2c1146e97c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,7 +1584,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T14:35:59Z",
+  "at": "2026-12-31T14:39:09Z",
   "rows": [
    {
     "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
@@ -1596,19 +1596,6 @@
     "until": null,
     "tools": [
      "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W13",
-    "state": "building",
-    "since": "2026-12-31T13:41:28Z",
-    "alive": "2026-12-31T13:51:27Z",
-    "delivered": "2026-12-31T13:51:27Z",
-    "until": null,
-    "tools": [
-     "Building engine",
      "Test script"
     ]
    },
@@ -1703,14 +1690,29 @@
     ]
    },
    {
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "job": "A part of the game",
     "who": "Head",
-    "state": "checking",
-    "since": "2026-12-31T14:31:50Z",
-    "alive": "2026-12-31T14:33:45Z",
+    "state": "building",
+    "since": "2026-12-31T14:38:26Z",
+    "alive": "2026-12-31T14:38:26Z",
     "delivered": "2026-12-31T13:12:48Z",
     "until": null,
-    "tools": null
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W13",
+    "state": "silent",
+    "since": "2026-12-31T13:41:28Z",
+    "alive": "2026-12-31T13:51:27Z",
+    "delivered": "2026-12-31T13:51:27Z",
+    "until": null,
+    "tools": [
+     "Building engine",
+     "Test script"
+    ]
    },
    {
     "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
@@ -1755,14 +1757,6 @@
   ],
   "built": [
    {
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "checking",
-    "tools": null,
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
     "who": "Claude 1, worker W3",
     "state": "checking",
@@ -1803,6 +1797,14 @@
      "Test script",
      "Game code"
     ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Gemini, art chat 1",
+    "state": "check",
+    "tools": null,
     "tokens": null,
     "why": "not readable"
    },
@@ -2091,8 +2093,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T14:35:59Z",
-  "to_check": 4,
+  "at": "2026-12-31T14:39:09Z",
+  "to_check": 5,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2116,18 +2118,20 @@
     "id": "CLAUDE-A1",
     "account": "Claude 1",
     "who": "Head",
-    "state": "checking",
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "state": "working",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T14:33:45Z",
+    "sign": "2026-12-31T14:38:26Z",
     "until": null,
     "helpers": [],
     "role": "head",
-    "since": "2026-12-31T14:31:50Z",
-    "engine": "City engine",
-    "tools": null,
+    "since": "2026-12-31T14:38:26Z",
+    "engine": null,
+    "tools": [
+     "Test script"
+    ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3584,7 +3588,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T14:35:59Z",
+  "at": "2026-12-31T14:39:09Z",
   "newest": "2026-12-31T14:33:45Z",
   "rows": [
    {
@@ -3642,7 +3646,7 @@
       "who": "Head",
       "at": "2026-12-31T12:36:28Z",
       "read": "2026-12-31T12:32:03Z",
-      "sign": "2026-12-31T14:33:45Z"
+      "sign": "2026-12-31T14:38:26Z"
      }
     ]
    },
@@ -3900,7 +3904,7 @@
       "who": "Head",
       "at": "2026-12-31T13:51:07Z",
       "read": "2026-12-31T14:03:18Z",
-      "sign": "2026-12-31T14:33:45Z"
+      "sign": "2026-12-31T14:38:26Z"
      }
     ]
    },
@@ -4094,7 +4098,7 @@
       "who": "Head",
       "at": "2026-12-31T13:55:19Z",
       "read": "2026-12-31T14:03:20Z",
-      "sign": "2026-12-31T14:33:45Z"
+      "sign": "2026-12-31T14:38:26Z"
      }
     ]
    },
