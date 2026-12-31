@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:24:46Z",
+ "updated": "2026-12-31T20:27:53Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T20:24:40Z",
+   "last_seen": "2026-12-31T20:27:48Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T20:20:40Z",
+   "last_seen": "2026-12-31T20:25:01Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T20:20:40Z"
+   "2026-12-31T20:25:01Z"
   ],
   [
    "Log",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T20:24:46Z"
+   "2026-12-31T20:27:53Z"
   ]
  ],
  "by": "AUTO",
- "mark": "b910a8800a33",
+ "mark": "6cd81325342e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T20:24:46Z",
+  "at": "2026-12-31T20:27:53Z",
   "rows": [
    {
     "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
@@ -2141,7 +2141,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T20:24:46Z",
+  "at": "2026-12-31T20:27:53Z",
   "to_check": 11,
   "accounts": [
    {
@@ -3677,7 +3677,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T20:24:46Z",
+  "at": "2026-12-31T20:27:53Z",
   "newest": "2026-12-31T20:19:38Z",
   "rows": [
    {
