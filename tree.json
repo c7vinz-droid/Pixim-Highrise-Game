@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:57:37Z",
+ "updated": "2026-12-31T19:00:45Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T18:57:32Z",
+   "last_seen": "2026-12-31T19:00:39Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T18:57:37Z"
+   "2026-12-31T19:00:44Z"
   ]
  ],
  "by": "AUTO",
- "mark": "3d5d2c168522",
+ "mark": "f85838110f46",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T18:57:37Z",
+  "at": "2026-12-31T19:00:44Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1658,15 +1658,16 @@
     ]
    },
    {
-    "job": "Pace, rent one can see, statistics app",
+    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
     "who": "Claude 1, worker W2",
     "state": "building",
-    "since": "2026-12-31T18:57:13Z",
-    "alive": "2026-12-31T18:57:13Z",
+    "since": "2026-12-31T18:58:43Z",
+    "alive": "2026-12-31T18:59:24Z",
     "delivered": "2026-12-31T18:56:50Z",
     "until": null,
     "tools": [
-     "Landlord"
+     "Landlord engine",
+     "Test script"
     ]
    },
    {
@@ -1687,8 +1688,8 @@
     "who": "Claude 1, worker W5",
     "state": "building",
     "since": "2026-12-31T15:27:35Z",
-    "alive": "2026-12-31T18:14:29Z",
-    "delivered": "2026-12-31T18:13:30Z",
+    "alive": "2026-12-31T18:55:00Z",
+    "delivered": "2026-12-31T18:55:00Z",
     "until": null,
     "tools": [
      "Game code",
@@ -2131,7 +2132,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T18:57:37Z",
+  "at": "2026-12-31T19:00:44Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2409,16 +2410,17 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "working",
-    "job": "Pace, rent one can see, statistics app",
+    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
     "more": 0,
-    "sign": "2026-12-31T18:57:13Z",
+    "sign": "2026-12-31T18:59:24Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T18:57:13Z",
-    "engine": null,
+    "since": "2026-12-31T18:58:43Z",
+    "engine": "Building engine",
     "tools": [
-     "Landlord"
+     "Landlord engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not counted",
@@ -2474,7 +2476,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T18:14:29Z",
+    "sign": "2026-12-31T18:55:00Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3663,42 +3665,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T18:57:37Z",
-  "newest": "2026-12-31T18:57:16Z",
+  "at": "2026-12-31T19:00:44Z",
+  "newest": "2026-12-31T18:59:24Z",
   "rows": [
-   {
-    "at": "2026-12-31T17:05:01Z",
-    "who": "Gemini · art chat 1",
-    "ai": "Gemini",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Rent by square metre that grows with every square and falls gently",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:06:54Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T17:24:05Z",
-      "read": "2026-12-31T17:19:44Z",
-      "sign": "2026-12-31T18:57:27Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T17:13:28Z",
     "who": "Claude 1 · W2",
@@ -3763,19 +3732,6 @@
     "kind": "back",
     "text": "Checked, sent back for fixes",
     "job": "Momiji-ga-oka built whole in 3D with the building engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:22:25Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
     "answers": []
    },
    {
@@ -4261,7 +4217,7 @@
      {
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
-      "read": null,
+      "read": "2026-12-31T18:58:08Z",
       "sign": "2026-12-31T18:57:27Z"
      }
     ]
@@ -4621,6 +4577,52 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T18:58:08Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W1"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T18:58:43Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Lease with a number of its own, a \"!\" for every painted use, soft…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T18:59:24Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "UI-STD came back. It is kept for Claude 1 · W11, no sign for 8 h, and one job waits on it",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
       "at": null,
       "read": null,
       "sign": null
