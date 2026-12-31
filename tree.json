@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:22:33Z",
+ "updated": "2026-12-31T19:25:40Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T19:22:28Z",
+   "last_seen": "2026-12-31T19:25:35Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T19:22:33Z"
+   "2026-12-31T19:25:40Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6cdaa86e6714",
+ "mark": "9d29d71e6c25",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T19:22:33Z",
+  "at": "2026-12-31T19:25:40Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1608,15 +1608,14 @@
     ]
    },
    {
-    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
+    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "since": "2026-12-31T18:31:06Z",
-    "alive": "2026-12-31T18:31:06Z",
-    "delivered": "2026-12-31T17:39:40Z",
+    "since": "2026-12-31T19:23:05Z",
+    "alive": "2026-12-31T19:23:05Z",
+    "delivered": "2026-12-31T19:23:00Z",
     "until": null,
     "tools": [
-     "Blender",
      "City engine",
      "Test script"
     ]
@@ -1671,19 +1670,6 @@
     ]
    },
    {
-    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
-    "who": "Claude 1, worker W12",
-    "state": "building",
-    "since": "2026-12-31T18:15:52Z",
-    "alive": "2026-12-31T18:40:35Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
     "who": "Claude 1, worker W2",
     "state": "building",
@@ -1711,16 +1697,15 @@
     ]
    },
    {
-    "job": "A part of the game",
+    "job": "Special places get their own building: hospital, inn, farm, aquarium, fish markets, ferry terminal, garden hotel, lighthouse, water tower. No whale and no lantern tower here: those are LM-12 and LM-04",
     "who": "Claude 1, worker W5",
     "state": "building",
-    "since": "2026-12-31T15:27:35Z",
-    "alive": "2026-12-31T18:55:00Z",
-    "delivered": "2026-12-31T18:55:00Z",
+    "since": "2026-12-31T19:24:45Z",
+    "alive": "2026-12-31T19:25:26Z",
+    "delivered": "2026-12-31T19:24:38Z",
     "until": null,
     "tools": [
      "Game code",
-     "City engine",
      "Test script"
     ]
    },
@@ -1742,7 +1727,7 @@
     "who": "Claude 1, worker W8",
     "state": "building",
     "since": "2026-12-31T03:12:18Z",
-    "alive": "2026-12-31T19:20:24Z",
+    "alive": "2026-12-31T19:24:42Z",
     "delivered": "2026-12-31T19:19:15Z",
     "until": null,
     "tools": [
@@ -1775,15 +1760,16 @@
     ]
    },
    {
-    "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
-    "who": "Claude 1, worker W13",
+    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
+    "who": "Claude 1, worker W12",
     "state": "silent",
-    "since": "2026-12-31T17:34:20Z",
-    "alive": "2026-12-31T18:19:17Z",
-    "delivered": "2026-12-31T18:19:17Z",
+    "since": "2026-12-31T18:15:52Z",
+    "alive": "2026-12-31T18:40:35Z",
+    "delivered": null,
     "until": null,
     "tools": [
-     "People engine"
+     "City engine",
+     "Test script"
     ]
    },
    {
@@ -1827,23 +1813,22 @@
   ],
   "built": [
    {
-    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
-    "who": "Claude 1, worker W9",
+    "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
+    "who": "Claude 1, worker W1",
     "state": "checking",
     "tools": [
-     "Blender",
-     "City engine",
+     "Mission engine",
      "Test script"
     ],
     "tokens": null,
     "why": "not readable"
    },
    {
-    "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
-    "who": "Claude 1, worker W1",
+    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
+    "who": "Claude 1, worker W4, Claude 1, worker W6",
     "state": "checking",
     "tools": [
-     "Mission engine",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -1873,10 +1858,33 @@
     "why": "not readable"
    },
    {
+    "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
+    "who": "Claude 1, worker W13",
+    "state": "check",
+    "tools": [
+     "People engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "check",
     "tools": null,
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W5",
+    "state": "check",
+    "tools": [
+     "Game code",
+     "City engine",
+     "Test script"
+    ],
     "tokens": null,
     "why": "not readable"
    },
@@ -1898,17 +1906,6 @@
     "tools": [
      "Test script",
      "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
-    "who": "Claude 1, worker W4, Claude 1, worker W6",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1937,17 +1934,6 @@
      "Landlord",
      "Test script",
      "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Shops fit the room and its windows",
-    "who": "Claude 1, worker W1",
-    "state": "passed",
-    "tools": [
-     "Test script",
-     "Landlord"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2168,8 +2154,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T19:22:33Z",
-  "to_check": 7,
+  "at": "2026-12-31T19:25:40Z",
+  "to_check": 8,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2196,7 +2182,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T19:22:19Z",
+    "sign": "2026-12-31T19:23:32Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2251,16 +2237,15 @@
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
+    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
     "more": 0,
-    "sign": "2026-12-31T18:31:06Z",
+    "sign": "2026-12-31T19:23:05Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T18:31:06Z",
+    "since": "2026-12-31T19:23:05Z",
     "engine": "City engine",
     "tools": [
-     "Blender",
      "City engine",
      "Test script"
     ],
@@ -2415,20 +2400,21 @@
     "id": "CLAUDE-A1-W13",
     "account": "Claude 1",
     "who": "Claude 1, worker W13",
-    "state": "working",
+    "state": "waits",
     "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
-    "more": 0,
-    "sign": "2026-12-31T18:19:17Z",
+    "more": 1,
+    "sign": "2026-12-31T19:25:34Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T17:34:20Z",
+    "since": null,
     "engine": "People engine",
     "tools": [
-     "People engine"
+     "People engine",
+     "Test script"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2520,17 +2506,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W5",
     "state": "working",
-    "job": "A part of the game",
+    "job": "Special places get their own building: hospital, inn, farm, aquarium, fish markets, ferry terminal, garden hotel, lighthouse, water tower. No whale and no lantern tower here: those are LM-12 and LM-04",
     "more": 0,
-    "sign": "2026-12-31T18:55:00Z",
+    "sign": "2026-12-31T19:25:26Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T15:27:35Z",
-    "engine": "City engine",
+    "since": "2026-12-31T19:24:45Z",
+    "engine": "Building engine",
     "tools": [
      "Game code",
-     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2586,7 +2571,7 @@
     "state": "working",
     "job": "Lakes and the sea are drawn in every ward that has them",
     "more": 0,
-    "sign": "2026-12-31T19:20:24Z",
+    "sign": "2026-12-31T19:24:42Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3711,108 +3696,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T19:22:33Z",
-  "newest": "2026-12-31T19:22:19Z",
+  "at": "2026-12-31T19:25:40Z",
+  "newest": "2026-12-31T19:25:09Z",
   "rows": [
-   {
-    "at": "2026-12-31T17:31:43Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · lead"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "CHECK-FAST first, then SOC-UP. The checks go to the two checkers and the supervisor",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": "2026-12-31T17:37:00Z",
-      "read": null,
-      "sign": "2026-12-31T19:10:57Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T17:33:21Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · CHK2"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T17:36:31Z",
-      "read": null,
-      "sign": "2026-12-31T19:22:19Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T17:33:24Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T17:36:31Z",
-      "read": "2026-12-31T17:36:49Z",
-      "sign": "2026-12-31T19:22:19Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T17:33:35Z",
-    "who": "Claude 1 · W13",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "One tower of 12 floors and one of 34 built by the building engine,…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:34:20Z",
-    "who": "Claude 1 · W13",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Men and women have their own faces in the maker, the dice and the…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:37:00Z",
-    "who": "Claude 1 · SUP",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "One look for every screen",
-    "answers": []
-   },
    {
     "at": "2026-12-31T17:38:02Z",
     "who": "Claude 1 · W3",
@@ -3938,7 +3824,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:25Z",
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -3958,7 +3844,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:28Z",
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -3978,7 +3864,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": null,
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -3998,7 +3884,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:30Z",
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -4018,7 +3904,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T18:58:08Z",
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -4038,7 +3924,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:32Z",
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -4071,7 +3957,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:35Z",
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -4137,7 +4023,7 @@
       "who": "Head",
       "at": "2026-12-31T18:13:12Z",
       "read": "2026-12-31T18:07:03Z",
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -4236,7 +4122,7 @@
       "who": "Head",
       "at": "2026-12-31T18:23:29Z",
       "read": "2026-12-31T18:23:49Z",
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -4322,7 +4208,7 @@
       "who": "Head",
       "at": "2026-12-31T18:56:47Z",
       "read": null,
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -4425,7 +4311,7 @@
       "who": "Head",
       "at": "2026-12-31T19:02:31Z",
       "read": "2026-12-31T19:02:39Z",
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -4502,7 +4388,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -4522,7 +4408,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -4562,7 +4448,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -4595,7 +4481,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T19:22:19Z"
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -4654,8 +4540,8 @@
      {
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
-      "read": null,
-      "sign": "2026-12-31T19:22:19Z"
+      "read": "2026-12-31T19:22:36Z",
+      "sign": "2026-12-31T19:23:32Z"
      }
     ]
    },
@@ -4689,6 +4575,89 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-31T19:23:00Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Flower garden with a round glass house in Takamine-dai on the park…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:23:22Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:23:29Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · lead"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "CHECK-FAST step 3 is on for all. From now on you push board scripts yourself. Your next steps",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T19:24:45Z",
+    "who": "Claude 1 · W5",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Special places get their own building",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:25:05Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Men and women have their own faces in the maker, the dice and the…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:25:09Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
+    "answers": []
    }
   ]
  }
