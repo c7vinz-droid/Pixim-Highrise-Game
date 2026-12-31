@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:57:02Z",
+ "updated": "2026-12-31T23:00:21Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T22:56:57Z",
+   "last_seen": "2026-12-31T23:00:15Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T22:57:02Z"
+   "2026-12-31T23:00:21Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f774b29fbf77",
+ "mark": "083c0549e566",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T22:57:02Z",
+  "at": "2026-12-31T23:00:21Z",
   "rows": [
    {
     "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
@@ -1741,7 +1741,7 @@
     "who": "Claude 1, worker W7",
     "state": "building",
     "since": "2026-12-31T16:13:11Z",
-    "alive": "2026-12-31T22:20:22Z",
+    "alive": "2026-12-31T22:59:31Z",
     "delivered": "2026-12-31T22:20:09Z",
     "until": null,
     "tools": [
@@ -2203,7 +2203,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T22:57:02Z",
+  "at": "2026-12-31T23:00:21Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2231,7 +2231,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T22:56:53Z",
+    "sign": "2026-12-31T22:59:55Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2596,7 +2596,7 @@
     "state": "working",
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
     "more": 0,
-    "sign": "2026-12-31T22:20:22Z",
+    "sign": "2026-12-31T22:59:31Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3739,29 +3739,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T22:57:02Z",
-  "newest": "2026-12-31T22:56:53Z",
+  "at": "2026-12-31T23:00:21Z",
+  "newest": "2026-12-31T22:59:55Z",
   "rows": [
-   {
-    "at": "2026-12-31T20:44:00Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Hearts after each part of every romance side sto holds by my runs but 'pass' is refused",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T20:51:29Z",
-      "read": "2026-12-31T21:05:25Z",
-      "sign": "2026-12-31T22:56:53Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T20:44:56Z",
     "who": "Head",
@@ -3905,7 +3885,7 @@
       "who": "Head",
       "at": "2026-12-31T21:22:46Z",
       "read": "2026-12-31T21:23:13Z",
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -3971,7 +3951,7 @@
       "who": "Head",
       "at": "2026-12-31T21:22:46Z",
       "read": null,
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -3991,7 +3971,7 @@
       "who": "Head",
       "at": "2026-12-31T21:36:35Z",
       "read": "2026-12-31T21:35:06Z",
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4018,7 +3998,7 @@
       "who": "Head",
       "at": "2026-12-31T21:36:35Z",
       "read": null,
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4065,7 +4045,7 @@
       "who": "Head",
       "at": "2026-12-31T21:37:41Z",
       "read": null,
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4085,7 +4065,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T21:37:50Z",
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4139,7 +4119,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4244,7 +4224,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T22:33:29Z",
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4265,7 +4245,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T21:44:53Z",
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4285,7 +4265,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4305,7 +4285,7 @@
       "who": "Head",
       "at": "2026-12-31T21:50:57Z",
       "read": "2026-12-31T21:50:08Z",
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4338,7 +4318,7 @@
       "who": "Head",
       "at": "2026-12-31T21:50:57Z",
       "read": null,
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4382,7 +4362,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": "2026-12-31T22:00:08Z",
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4415,7 +4395,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": null,
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4436,7 +4416,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": null,
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4522,7 +4502,7 @@
       "who": "Head",
       "at": "2026-12-31T22:09:22Z",
       "read": null,
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4542,7 +4522,7 @@
       "who": "Head",
       "at": "2026-12-31T22:09:22Z",
       "read": null,
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4684,7 +4664,7 @@
       "who": "Head",
       "at": "2026-12-31T22:51:30Z",
       "read": null,
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4735,9 +4715,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T22:59:55Z",
       "read": "2026-12-31T22:55:48Z",
-      "sign": "2026-12-31T22:56:53Z"
+      "sign": "2026-12-31T22:59:55Z"
      }
     ]
    },
@@ -4760,6 +4740,17 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-31T22:59:55Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
+    "answers": []
    }
   ]
  }
