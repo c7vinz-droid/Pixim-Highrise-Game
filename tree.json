@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:36:52Z",
+ "updated": "2026-12-31T17:40:00Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T17:36:47Z",
+   "last_seen": "2026-12-31T17:39:55Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T17:36:52Z"
+   "2026-12-31T17:40:00Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e6317ae9ceee",
+ "mark": "0985dae6a3ff",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T17:36:52Z",
+  "at": "2026-12-31T17:40:00Z",
   "rows": [
    {
     "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1593,26 +1593,18 @@
     "tools": null
    },
    {
-    "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
-    "who": "Claude 1, worker CHK2",
-    "state": "checking",
-    "since": "2026-12-31T17:07:17Z",
-    "alive": "2026-12-31T17:07:17Z",
-    "delivered": "2026-12-31T14:52:12Z",
-    "until": null,
-    "tools": null
-   },
-   {
-    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
+    "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
     "who": "Claude 1, worker SUP",
     "state": "checking",
-    "since": "2026-12-31T17:29:54Z",
-    "alive": "2026-12-31T17:29:54Z",
-    "delivered": "2026-12-31T10:55:43Z",
+    "since": "2026-12-31T17:37:06Z",
+    "alive": "2026-12-31T17:37:06Z",
+    "delivered": "2026-12-31T17:37:00Z",
     "until": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Blender",
+     "Build mode",
+     "Game code",
+     "Test script"
     ]
    },
    {
@@ -1653,6 +1645,18 @@
     ]
    },
    {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W14",
+    "state": "building",
+    "since": "2026-12-31T17:38:22Z",
+    "alive": "2026-12-31T17:38:22Z",
+    "delivered": "2026-12-31T11:23:37Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
     "job": "Tenants seen coming and going, sizes, old saves. Its money test is red: economy_check, 16 of 15,900 lines, from day 317 on; the game without it is green. Find the one reason, the test stays as it is",
     "who": "Claude 1, worker W2",
     "state": "building",
@@ -1671,7 +1675,7 @@
     "who": "Claude 1, worker W3",
     "state": "building",
     "since": "2026-12-31T16:03:22Z",
-    "alive": "2026-12-31T17:11:56Z",
+    "alive": "2026-12-31T17:38:02Z",
     "delivered": "2026-12-31T17:11:56Z",
     "until": null,
     "tools": [
@@ -1702,19 +1706,6 @@
     "until": null,
     "tools": [
      "Test script"
-    ]
-   },
-   {
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "building",
-    "since": "2026-12-31T17:22:31Z",
-    "alive": "2026-12-31T17:22:31Z",
-    "delivered": "2026-12-31T17:05:01Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
     ]
    },
    {
@@ -1794,28 +1785,9 @@
     "why": "not readable"
    },
    {
-    "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
-    "who": "Claude 1, worker W11",
-    "state": "checking",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
-    "who": "Claude 1, worker W2",
-    "state": "checking",
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
     "who": "Claude 1, worker W6",
-    "state": "check",
+    "state": "checking",
     "tools": [
      "Blender",
      "Build mode",
@@ -1908,6 +1880,28 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
+   },
+   {
+    "job": "City engine, core: ends that fit, every road reached, green yellow red",
+    "who": "Claude 3, worker C",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
+    "who": "Claude 3, worker C, Claude 3, worker W1",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
    }
   ]
  },
@@ -2125,8 +2119,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T17:36:52Z",
-  "to_check": 4,
+  "at": "2026-12-31T17:40:00Z",
+  "to_check": 3,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2153,7 +2147,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T17:36:46Z",
+    "sign": "2026-12-31T17:38:33Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2189,7 +2183,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T17:34:06Z",
+    "sign": "2026-12-31T17:39:40Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2204,18 +2198,18 @@
     "id": "CLAUDE-A1-CHK2",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
-    "state": "checking",
-    "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-31T17:07:17Z",
+    "sign": "2026-12-31T17:39:40Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T17:07:17Z",
-    "engine": "City engine",
+    "since": null,
+    "engine": null,
     "tools": null,
     "tokens": null,
-    "why": "not counted",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2244,17 +2238,19 @@
     "account": "Claude 1",
     "who": "Claude 1, worker SUP",
     "state": "checking",
-    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
+    "job": "Escalators in Build, up and down, beside the stairs and for every building: one tap turns the direction, two snap as a pair, one rides by standing, others too; the department stores use the same piece",
     "more": 0,
-    "sign": "2026-12-31T17:29:54Z",
+    "sign": "2026-12-31T17:37:06Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T17:29:54Z",
-    "engine": null,
+    "since": "2026-12-31T17:37:06Z",
+    "engine": "Building engine",
     "tools": [
-     "Test script",
-     "Game code"
+     "Blender",
+     "Build mode",
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2323,18 +2319,18 @@
     "id": "CLAUDE-A1-W11",
     "account": "Claude 1",
     "who": "Claude 1, worker W11",
-    "state": "waits",
-    "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
+    "state": "none",
+    "job": null,
     "more": 0,
     "sign": "2026-12-31T10:54:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "City engine",
+    "engine": null,
     "tools": null,
     "tokens": null,
-    "why": "not counted",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2361,18 +2357,20 @@
     "id": "CLAUDE-A1-W14",
     "account": "Claude 1",
     "who": "Claude 1, worker W14",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T17:31:10Z",
+    "sign": "2026-12-31T17:38:22Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-31T17:38:22Z",
     "engine": null,
-    "tools": null,
+    "tools": [
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2404,7 +2402,7 @@
     "state": "working",
     "job": "A road that leaves a ward goes on behind the border, in all 16 wards: the ring lays a road where a road goes out, and houses stand beside it",
     "more": 0,
-    "sign": "2026-12-31T17:11:56Z",
+    "sign": "2026-12-31T17:38:02Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3524,20 +3522,20 @@
     "account": "Gemini",
     "who": "Gemini, art chat 1",
     "state": "working",
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "more": 1,
+    "job": "Minami-Kawa built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "more": 0,
     "sign": "2026-12-31T17:22:31Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T17:22:31Z",
+    "since": "2026-12-31T17:00:14Z",
     "engine": "City engine",
     "tools": [
      "City engine",
      "Building engine"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3615,35 +3613,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T17:36:52Z",
-  "newest": "2026-12-31T17:34:20Z",
+  "at": "2026-12-31T17:40:00Z",
+  "newest": "2026-12-31T17:38:15Z",
   "rows": [
-   {
-    "at": "2026-12-31T15:51:58Z",
-    "who": "Claude 1 · VICE1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Flower garden with a round glass house in Takamine-dai on the park…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T15:55:03Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Fair rent by quality, leaving, mood",
-    "answers": []
-   },
    {
     "at": "2026-12-31T15:55:18Z",
     "who": "Claude 1 · CHECK1",
@@ -3686,7 +3658,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": "2026-12-31T17:29:54Z"
+      "sign": "2026-12-31T17:37:06Z"
      }
     ]
    },
@@ -3706,7 +3678,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
       "read": "2026-12-31T17:01:46Z",
-      "sign": "2026-12-31T17:29:54Z"
+      "sign": "2026-12-31T17:37:06Z"
      }
     ]
    },
@@ -3726,7 +3698,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": "2026-12-31T17:29:54Z"
+      "sign": "2026-12-31T17:37:06Z"
      }
     ]
    },
@@ -3746,7 +3718,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": "2026-12-31T17:29:54Z"
+      "sign": "2026-12-31T17:37:06Z"
      }
     ]
    },
@@ -3823,19 +3795,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-31T16:28:42Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Exactly one fuel station in each of the 16 wards",
-    "answers": []
-   },
-   {
     "at": "2026-12-31T16:28:44Z",
     "who": "Head",
     "ai": "Head",
@@ -3851,7 +3810,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": "2026-12-31T17:29:54Z"
+      "sign": "2026-12-31T17:37:06Z"
      }
     ]
    },
@@ -3869,9 +3828,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2026-12-31T16:32:13Z",
+      "at": "2026-12-31T16:34:20Z",
       "read": "2026-12-31T16:32:52Z",
-      "sign": "2026-12-31T17:36:46Z"
+      "sign": "2026-12-31T17:38:33Z"
      }
     ]
    },
@@ -4006,7 +3965,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": "2026-12-31T17:29:54Z"
+      "sign": "2026-12-31T17:37:06Z"
      }
     ]
    },
@@ -4065,7 +4024,7 @@
       "who": "Head",
       "at": "2026-12-31T17:19:33Z",
       "read": "2026-12-31T17:24:13Z",
-      "sign": "2026-12-31T17:36:46Z"
+      "sign": "2026-12-31T17:38:33Z"
      }
     ]
    },
@@ -4098,7 +4057,7 @@
       "who": "Head",
       "at": "2026-12-31T17:19:33Z",
       "read": "2026-12-31T17:21:51Z",
-      "sign": "2026-12-31T17:36:46Z"
+      "sign": "2026-12-31T17:38:33Z"
      }
     ]
    },
@@ -4118,7 +4077,7 @@
       "who": "Head",
       "at": "2026-12-31T17:19:33Z",
       "read": "2026-12-31T17:19:44Z",
-      "sign": "2026-12-31T17:36:46Z"
+      "sign": "2026-12-31T17:38:33Z"
      }
     ]
    },
@@ -4175,7 +4134,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": "2026-12-31T17:29:54Z"
+      "sign": "2026-12-31T17:37:06Z"
      }
     ]
    },
@@ -4206,7 +4165,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": "2026-12-31T17:29:54Z"
+      "sign": "2026-12-31T17:37:06Z"
      }
     ]
    },
@@ -4289,7 +4248,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T17:29:54Z",
       "read": null,
-      "sign": "2026-12-31T17:29:54Z"
+      "sign": "2026-12-31T17:37:06Z"
      }
     ]
    },
@@ -4333,7 +4292,7 @@
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
       "read": "2026-12-31T17:36:44Z",
-      "sign": "2026-12-31T17:36:46Z"
+      "sign": "2026-12-31T17:38:33Z"
      }
     ]
    },
@@ -4353,7 +4312,7 @@
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
       "read": "2026-12-31T17:36:46Z",
-      "sign": "2026-12-31T17:36:46Z"
+      "sign": "2026-12-31T17:38:33Z"
      }
     ]
    },
@@ -4412,7 +4371,7 @@
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
       "read": null,
-      "sign": "2026-12-31T17:36:46Z"
+      "sign": "2026-12-31T17:38:33Z"
      }
     ]
    },
@@ -4443,9 +4402,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T17:37:00Z",
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T17:37:06Z"
      }
     ]
    },
@@ -4465,7 +4424,7 @@
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
       "read": null,
-      "sign": "2026-12-31T17:36:46Z"
+      "sign": "2026-12-31T17:38:33Z"
      }
     ]
    },
@@ -4484,8 +4443,8 @@
      {
       "who": "Head",
       "at": "2026-12-31T17:36:31Z",
-      "read": null,
-      "sign": "2026-12-31T17:36:46Z"
+      "read": "2026-12-31T17:36:49Z",
+      "sign": "2026-12-31T17:38:33Z"
      }
     ]
    },
@@ -4513,6 +4472,45 @@
     "kind": "start",
     "text": "I take this job",
     "job": "Men and women have their own faces in the maker, the dice and the…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T17:37:00Z",
+    "who": "Claude 1 · SUP",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "One look for every screen",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T17:38:02Z",
+    "who": "Claude 1 · W3",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "WARD-RING handed in",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T17:38:15Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Main roads are lit at night in all wards, and the young cherry trees…",
     "answers": []
    }
   ]
