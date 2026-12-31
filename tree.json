@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:41:11Z",
+ "updated": "2026-12-31T19:44:17Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T19:41:06Z",
+   "last_seen": "2026-12-31T19:44:13Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T19:41:10Z"
+   "2026-12-31T19:44:17Z"
   ]
  ],
  "by": "AUTO",
- "mark": "4e12c3d18a83",
+ "mark": "134f61749fa9",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1588,7 +1588,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T19:41:10Z",
+  "at": "2026-12-31T19:44:17Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1607,7 +1607,7 @@
     "who": "Claude 1, worker CHECK1",
     "state": "checking",
     "since": "2026-12-31T18:25:00Z",
-    "alive": "2026-12-31T18:25:00Z",
+    "alive": "2026-12-31T19:43:01Z",
     "delivered": "2026-12-31T17:59:38Z",
     "until": null,
     "tools": [
@@ -1692,15 +1692,16 @@
     ]
    },
    {
-    "job": "Pace, rent one can see, statistics app",
+    "job": "A part of the game",
     "who": "Claude 1, worker W2",
     "state": "building",
-    "since": "2026-12-31T19:40:40Z",
-    "alive": "2026-12-31T19:40:54Z",
+    "since": "2026-12-31T19:41:14Z",
+    "alive": "2026-12-31T19:41:14Z",
     "delivered": "2026-12-31T19:40:35Z",
     "until": null,
     "tools": [
-     "Landlord"
+     "Building engine",
+     "Test script"
     ]
    },
    {
@@ -2178,7 +2179,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T19:41:10Z",
+  "at": "2026-12-31T19:44:17Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2242,7 +2243,7 @@
     "state": "checking",
     "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
     "more": 0,
-    "sign": "2026-12-31T18:25:00Z",
+    "sign": "2026-12-31T19:43:01Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2467,16 +2468,17 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "working",
-    "job": "Pace, rent one can see, statistics app",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T19:40:54Z",
+    "sign": "2026-12-31T19:41:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T19:40:40Z",
-    "engine": null,
+    "since": "2026-12-31T19:41:14Z",
+    "engine": "Building engine",
     "tools": [
-     "Landlord"
+     "Building engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not counted",
@@ -3716,7 +3718,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T19:41:10Z",
+  "at": "2026-12-31T19:44:17Z",
   "newest": "2026-12-31T19:40:40Z",
   "rows": [
    {
