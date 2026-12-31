@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:44:17Z",
+ "updated": "2026-12-31T19:47:24Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T19:44:13Z",
+   "last_seen": "2026-12-31T19:47:19Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T19:44:17Z"
+   "2026-12-31T19:47:24Z"
   ]
  ],
  "by": "AUTO",
- "mark": "134f61749fa9",
+ "mark": "b362b2561444",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1588,7 +1588,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T19:44:17Z",
+  "at": "2026-12-31T19:47:24Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1607,7 +1607,7 @@
     "who": "Claude 1, worker CHECK1",
     "state": "checking",
     "since": "2026-12-31T18:25:00Z",
-    "alive": "2026-12-31T19:43:01Z",
+    "alive": "2026-12-31T19:46:55Z",
     "delivered": "2026-12-31T17:59:38Z",
     "until": null,
     "tools": [
@@ -1630,28 +1630,16 @@
     ]
    },
    {
-    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
+    "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
     "who": "Claude 1, worker SUP",
     "state": "checking",
-    "since": "2026-12-31T19:10:57Z",
-    "alive": "2026-12-31T19:39:53Z",
-    "delivered": "2026-12-31T19:10:49Z",
+    "since": "2026-12-31T19:45:06Z",
+    "alive": "2026-12-31T19:45:06Z",
+    "delivered": "2026-12-31T19:44:54Z",
     "until": null,
     "tools": [
      "Test script",
      "Game code"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker VICE1",
-    "state": "building",
-    "since": "2026-12-31T17:59:08Z",
-    "alive": "2026-12-31T19:02:05Z",
-    "delivered": "2026-12-31T19:02:05Z",
-    "until": null,
-    "tools": [
-     "Test script"
     ]
    },
    {
@@ -1696,12 +1684,24 @@
     "who": "Claude 1, worker W2",
     "state": "building",
     "since": "2026-12-31T19:41:14Z",
-    "alive": "2026-12-31T19:41:14Z",
+    "alive": "2026-12-31T19:46:35Z",
     "delivered": "2026-12-31T19:40:35Z",
     "until": null,
     "tools": [
      "Building engine",
      "Test script"
+    ]
+   },
+   {
+    "job": "Pace, rent one can see, statistics app",
+    "who": "Claude 1, worker W3",
+    "state": "building",
+    "since": "2026-12-31T19:44:37Z",
+    "alive": "2026-12-31T19:44:49Z",
+    "delivered": "2026-12-31T19:44:32Z",
+    "until": null,
+    "tools": [
+     "Landlord"
     ]
    },
    {
@@ -1723,8 +1723,8 @@
     "who": "Claude 1, worker W5",
     "state": "building",
     "since": "2026-12-31T19:34:25Z",
-    "alive": "2026-12-31T19:34:25Z",
-    "delivered": "2026-12-31T19:24:38Z",
+    "alive": "2026-12-31T19:41:43Z",
+    "delivered": "2026-12-31T19:41:43Z",
     "until": null,
     "tools": [
      "Build mode",
@@ -1769,6 +1769,18 @@
     ]
    },
    {
+    "job": "A part of the game",
+    "who": "Claude 1, worker VICE1",
+    "state": "silent",
+    "since": "2026-12-31T17:59:08Z",
+    "alive": "2026-12-31T19:02:05Z",
+    "delivered": "2026-12-31T19:02:05Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
     "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
     "who": "Claude 1, worker W10",
     "state": "silent",
@@ -1802,19 +1814,6 @@
     "delivered": "2026-12-31T11:23:37Z",
     "until": null,
     "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W3",
-    "state": "silent",
-    "since": "2026-12-31T16:03:22Z",
-    "alive": "2026-12-31T18:21:56Z",
-    "delivered": "2026-12-31T18:21:56Z",
-    "until": null,
-    "tools": [
-     "City engine",
      "Test script"
     ]
    },
@@ -1857,8 +1856,8 @@
     "why": "not readable"
    },
    {
-    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
-    "who": "Claude 1, worker W11, Claude 1, worker W2",
+    "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
+    "who": "Claude 1, worker W1",
     "state": "checking",
     "tools": [
      "Test script",
@@ -1900,6 +1899,17 @@
    },
    {
     "job": "A part of the game",
+    "who": "Claude 1, worker W3",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 1, worker W13",
     "state": "check",
     "tools": [
@@ -1915,17 +1925,6 @@
     "state": "check",
     "tools": [
      "Landlord",
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
-    "who": "Claude 1, worker W1",
-    "state": "check",
-    "tools": [
      "Test script",
      "Game code"
     ],
@@ -2179,7 +2178,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T19:44:17Z",
+  "at": "2026-12-31T19:47:24Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2243,7 +2242,7 @@
     "state": "checking",
     "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
     "more": 0,
-    "sign": "2026-12-31T19:43:01Z",
+    "sign": "2026-12-31T19:46:55Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2305,13 +2304,13 @@
     "account": "Claude 1",
     "who": "Claude 1, worker SUP",
     "state": "checking",
-    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
+    "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
     "more": 0,
-    "sign": "2026-12-31T19:39:53Z",
+    "sign": "2026-12-31T19:45:06Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T19:10:57Z",
+    "since": "2026-12-31T19:45:06Z",
     "engine": null,
     "tools": [
      "Test script",
@@ -2470,7 +2469,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T19:41:14Z",
+    "sign": "2026-12-31T19:46:35Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2489,20 +2488,19 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W3",
     "state": "working",
-    "job": "A part of the game",
+    "job": "Pace, rent one can see, statistics app",
     "more": 0,
-    "sign": "2026-12-31T18:21:56Z",
+    "sign": "2026-12-31T19:44:49Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T16:03:22Z",
-    "engine": "City engine",
+    "since": "2026-12-31T19:44:37Z",
+    "engine": null,
     "tools": [
-     "City engine",
-     "Test script"
+     "Landlord"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2534,7 +2532,7 @@
     "state": "working",
     "job": "Build mode asks the same book of used space: a thing that would stand in another is red, OK stays grey, it slips to the nearest free spot while the player moves it",
     "more": 0,
-    "sign": "2026-12-31T19:34:25Z",
+    "sign": "2026-12-31T19:41:43Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3718,69 +3716,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T19:44:17Z",
-  "newest": "2026-12-31T19:40:40Z",
+  "at": "2026-12-31T19:47:24Z",
+  "newest": "2026-12-31T19:46:35Z",
   "rows": [
-   {
-    "at": "2026-12-31T17:41:41Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Hearts after each part of every romance side sto handed in",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T17:58:30Z",
-      "read": "2026-12-31T17:59:25Z",
-      "sign": "2026-12-31T19:40:32Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T17:44:49Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T17:58:30Z",
-      "read": "2026-12-31T17:59:28Z",
-      "sign": "2026-12-31T19:40:32Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T17:45:56Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · CHK2"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Ran before the split, yours now, one run each",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T17:58:30Z",
-      "read": null,
-      "sign": "2026-12-31T19:40:32Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T17:46:00Z",
     "who": "Claude 1 · CHECK1",
@@ -3916,7 +3854,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:39:53Z"
+      "sign": "2026-12-31T19:45:06Z"
      }
     ]
    },
@@ -3969,7 +3907,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:39:53Z"
+      "sign": "2026-12-31T19:45:06Z"
      }
     ]
    },
@@ -3991,7 +3929,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:39:53Z"
+      "sign": "2026-12-31T19:45:06Z"
      }
     ]
    },
@@ -4057,7 +3995,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:39:53Z"
+      "sign": "2026-12-31T19:45:06Z"
      }
     ]
    },
@@ -4077,7 +4015,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:39:53Z"
+      "sign": "2026-12-31T19:45:06Z"
      }
     ]
    },
@@ -4178,7 +4116,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:39:53Z"
+      "sign": "2026-12-31T19:45:06Z"
      }
     ]
    },
@@ -4270,7 +4208,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:39:53Z"
+      "sign": "2026-12-31T19:45:06Z"
      }
     ]
    },
@@ -4339,9 +4277,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T19:44:54Z",
       "read": null,
-      "sign": "2026-12-31T19:39:53Z"
+      "sign": "2026-12-31T19:45:06Z"
      }
     ]
    },
@@ -4483,9 +4421,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T19:44:54Z",
       "read": null,
-      "sign": "2026-12-31T19:39:53Z"
+      "sign": "2026-12-31T19:45:06Z"
      }
     ]
    },
@@ -4527,9 +4465,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T19:44:54Z",
       "read": null,
-      "sign": "2026-12-31T19:39:53Z"
+      "sign": "2026-12-31T19:45:06Z"
      }
     ]
    },
@@ -4678,6 +4616,52 @@
     "text": "I take this job",
     "job": "Pace, rent one can see, statistics app",
     "answers": []
+   },
+   {
+    "at": "2026-12-31T19:44:29Z",
+    "who": "Claude 1 · W3",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "WARD-RING handed in",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:44:54Z",
+    "who": "Claude 1 · SUP",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "One look for every screen",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:46:35Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W3"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
