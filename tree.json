@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:39:05Z",
+ "updated": "2026-12-31T13:42:23Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T13:38:58Z",
+   "last_seen": "2026-12-31T13:42:17Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T13:17:07Z",
+   "last_seen": "2026-12-31T13:40:08Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1496,7 +1496,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T13:17:07Z"
+   "2026-12-31T13:40:08Z"
   ],
   [
    "Log",
@@ -1504,11 +1504,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T13:39:04Z"
+   "2026-12-31T13:42:23Z"
   ]
  ],
  "by": "AUTO",
- "mark": "b583e7f93551",
+ "mark": "18e91811ea8d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1560,7 +1560,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T13:39:04Z",
+  "at": "2026-12-31T13:42:23Z",
   "rows": [
    {
     "job": "Midori-no-sato built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1586,6 +1586,19 @@
     "tools": [
      "City engine",
      "Game code",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W13",
+    "state": "building",
+    "since": "2026-12-31T13:41:28Z",
+    "alive": "2026-12-31T13:41:28Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Building engine",
      "Test script"
     ]
    },
@@ -1835,16 +1848,16 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2026-12-31T12:41:31Z",
+   "read": "2026-12-31T13:40:06Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 15,
+    "used": 18,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 48,
+    "used": 64,
     "full": "2026-12-31T14:40:00Z"
    }
   },
@@ -2046,8 +2059,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T13:39:04Z",
-  "to_check": 22,
+  "at": "2026-12-31T13:42:23Z",
+  "to_check": 19,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2110,7 +2123,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T13:05:55Z",
+    "sign": "2026-12-31T13:41:33Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2227,16 +2240,17 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W10",
     "state": "waits",
-    "job": "Playing the violin like an expert: two moves for the library, violin and bow in Blender, her own tune, shown as a strip of pictures",
-    "more": 1,
+    "job": "Eight wards have a market block: all small lanes inside walking only, shops below, glass roof along the main lane, no layout change",
+    "more": 0,
     "sign": "2026-12-31T12:37:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": null,
+    "engine": "City engine",
     "tools": [
-     "Blender",
+     "City engine",
+     "Game code",
      "Test script"
     ],
     "tokens": null,
@@ -2267,18 +2281,21 @@
     "id": "CLAUDE-A1-W13",
     "account": "Claude 1",
     "who": "Claude 1, worker W13",
-    "state": "none",
-    "job": null,
+    "state": "working",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T12:40:44Z",
+    "sign": "2026-12-31T13:41:28Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-31T13:41:28Z",
+    "engine": "Building engine",
+    "tools": [
+     "Building engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3538,48 +3555,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T13:39:04Z",
-  "newest": "2026-12-31T13:31:25Z",
+  "at": "2026-12-31T13:42:23Z",
+  "newest": "2026-12-31T13:41:33Z",
   "rows": [
-   {
-    "at": "2026-12-31T11:00:34Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Every step of a mission names its movement, sound and camera",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T11:01:14Z",
-    "who": "Gemini · art chat 1",
-    "ai": "Gemini",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Minato-Bay built whole in 3D with the building engine",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T11:03:09Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Playing the violin like an expert",
-    "answers": []
-   },
    {
     "at": "2026-12-31T11:03:17Z",
     "who": "Claude 1 · W2",
@@ -4351,6 +4329,45 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-31T13:41:07Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Every step of a mission names its movement, sound and camera",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T13:41:15Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Playing the violin like an expert",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T13:41:33Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "The player starts on the nearest free place from which most front…",
+    "answers": []
    }
   ]
  }
