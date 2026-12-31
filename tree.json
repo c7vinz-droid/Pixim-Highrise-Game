@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:32:25Z",
+ "updated": "2026-12-31T22:35:35Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T22:32:21Z",
+   "last_seen": "2026-12-31T22:35:30Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T22:12:58Z",
+   "last_seen": "2026-12-31T22:35:01Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1492,7 +1492,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-31T22:04:12Z",
+ "counted": "2026-12-31T22:35:27Z",
  "ages": [
   [
    "Game parts",
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T22:12:58Z"
+   "2026-12-31T22:35:01Z"
   ],
   [
    "Log",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T22:32:25Z"
+   "2026-12-31T22:35:35Z"
   ]
  ],
  "by": "AUTO",
- "mark": "2e01859be7be",
+ "mark": "70ce6c697ea9",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1610,7 +1610,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T22:32:25Z",
+  "at": "2026-12-31T22:35:35Z",
   "rows": [
    {
     "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
@@ -1672,6 +1672,19 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
+    "who": "Claude 1, worker W13",
+    "state": "building",
+    "since": "2026-12-31T19:27:40Z",
+    "alive": "2026-12-31T22:33:29Z",
+    "delivered": "2026-12-31T20:39:30Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
     ]
    },
    {
@@ -1797,19 +1810,6 @@
     "since": "2026-12-31T18:15:52Z",
     "alive": "2026-12-31T21:14:05Z",
     "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
-    "who": "Claude 1, worker W13",
-    "state": "silent",
-    "since": "2026-12-31T19:27:40Z",
-    "alive": "2026-12-31T20:39:30Z",
-    "delivered": "2026-12-31T20:39:30Z",
     "until": null,
     "tools": [
      "City engine",
@@ -2207,7 +2207,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T22:32:25Z",
+  "at": "2026-12-31T22:35:35Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2454,7 +2454,7 @@
     "state": "working",
     "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
     "more": 0,
-    "sign": "2026-12-31T20:39:30Z",
+    "sign": "2026-12-31T22:33:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3743,7 +3743,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T22:32:25Z",
+  "at": "2026-12-31T22:35:35Z",
   "newest": "2026-12-31T22:22:53Z",
   "rows": [
    {
@@ -4331,7 +4331,7 @@
      {
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
-      "read": null,
+      "read": "2026-12-31T22:33:29Z",
       "sign": "2026-12-31T22:23:05Z"
      }
     ]
