@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:38:04Z",
+ "updated": "2026-12-31T19:41:11Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T19:37:58Z",
+   "last_seen": "2026-12-31T19:41:06Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T19:38:04Z"
+   "2026-12-31T19:41:10Z"
   ]
  ],
  "by": "AUTO",
- "mark": "1ebfc1c79600",
+ "mark": "4e12c3d18a83",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1588,7 +1588,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T19:38:04Z",
+  "at": "2026-12-31T19:41:10Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1634,7 +1634,7 @@
     "who": "Claude 1, worker SUP",
     "state": "checking",
     "since": "2026-12-31T19:10:57Z",
-    "alive": "2026-12-31T19:10:57Z",
+    "alive": "2026-12-31T19:39:53Z",
     "delivered": "2026-12-31T19:10:49Z",
     "until": null,
     "tools": [
@@ -1692,16 +1692,15 @@
     ]
    },
    {
-    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
+    "job": "Pace, rent one can see, statistics app",
     "who": "Claude 1, worker W2",
     "state": "building",
-    "since": "2026-12-31T18:58:43Z",
-    "alive": "2026-12-31T19:03:33Z",
-    "delivered": "2026-12-31T19:03:30Z",
+    "since": "2026-12-31T19:40:40Z",
+    "alive": "2026-12-31T19:40:54Z",
+    "delivered": "2026-12-31T19:40:35Z",
     "until": null,
     "tools": [
-     "Landlord engine",
-     "Test script"
+     "Landlord"
     ]
    },
    {
@@ -1766,19 +1765,6 @@
     "until": null,
     "tools": [
      "City engine"
-    ]
-   },
-   {
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "building",
-    "since": "2026-12-31T19:20:02Z",
-    "alive": "2026-12-31T19:31:15Z",
-    "delivered": "2026-12-31T19:20:03Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine"
     ]
    },
    {
@@ -1923,6 +1909,18 @@
     "why": "not readable"
    },
    {
+    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
+    "who": "Claude 1, worker W1, Claude 1, worker W2",
+    "state": "check",
+    "tools": [
+     "Landlord",
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
     "who": "Claude 1, worker W1",
     "state": "check",
@@ -1940,14 +1938,6 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
-   },
-   {
-    "job": "Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
-    "who": "Gemini, art chat 1",
-    "state": "check",
-    "tools": null,
-    "tokens": null,
-    "why": "not readable"
    },
    {
     "job": "Fair rent by quality, leaving, mood",
@@ -1986,7 +1976,7 @@
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 67,
+    "used": null,
     "full": "2026-12-31T19:40:00Z"
    }
   },
@@ -2188,7 +2178,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T19:38:04Z",
+  "at": "2026-12-31T19:41:10Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2214,9 +2204,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 1 new job",
+    "job": "Sent back: Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
     "more": 0,
-    "sign": "2026-12-31T19:28:27Z",
+    "sign": "2026-12-31T19:40:32Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2316,7 +2306,7 @@
     "state": "checking",
     "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
     "more": 0,
-    "sign": "2026-12-31T19:10:57Z",
+    "sign": "2026-12-31T19:39:53Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2477,17 +2467,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "working",
-    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
+    "job": "Pace, rent one can see, statistics app",
     "more": 0,
-    "sign": "2026-12-31T19:03:33Z",
+    "sign": "2026-12-31T19:40:54Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T18:58:43Z",
-    "engine": "Building engine",
+    "since": "2026-12-31T19:40:40Z",
+    "engine": null,
     "tools": [
-     "Landlord engine",
-     "Test script"
+     "Landlord"
     ],
     "tokens": null,
     "why": "not counted",
@@ -3638,19 +3627,16 @@
     "id": "GOOGLE",
     "account": "Gemini",
     "who": "Gemini, art chat 1",
-    "state": "working",
-    "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "state": "waits",
+    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
     "sign": "2026-12-31T19:31:15Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T19:20:02Z",
+    "since": null,
     "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Building engine"
-    ],
+    "tools": null,
     "tokens": null,
     "why": "not readable",
     "runs": "model and effort not reported"
@@ -3730,46 +3716,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T19:38:04Z",
-  "newest": "2026-12-31T19:33:25Z",
+  "at": "2026-12-31T19:41:10Z",
+  "newest": "2026-12-31T19:40:40Z",
   "rows": [
-   {
-    "at": "2026-12-31T17:40:44Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:41:07Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Lease with a number of its own, a \"!\" for every painted use, soft…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:41:27Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Lease with a number of its own, a \"!\" for every painted use, soft…",
-    "answers": []
-   },
    {
     "at": "2026-12-31T17:41:41Z",
     "who": "Claude 1 · W1",
@@ -3786,7 +3735,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:25Z",
-      "sign": "2026-12-31T19:28:27Z"
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -3806,7 +3755,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:28Z",
-      "sign": "2026-12-31T19:28:27Z"
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -3826,7 +3775,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": null,
-      "sign": "2026-12-31T19:28:27Z"
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -3846,7 +3795,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:30Z",
-      "sign": "2026-12-31T19:28:27Z"
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -3866,7 +3815,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T18:58:08Z",
-      "sign": "2026-12-31T19:28:27Z"
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -3886,7 +3835,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:32Z",
-      "sign": "2026-12-31T19:28:27Z"
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -3919,7 +3868,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:35Z",
-      "sign": "2026-12-31T19:28:27Z"
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -3965,7 +3914,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:10:57Z"
+      "sign": "2026-12-31T19:39:53Z"
      }
     ]
    },
@@ -3985,7 +3934,7 @@
       "who": "Head",
       "at": "2026-12-31T18:13:12Z",
       "read": "2026-12-31T18:07:03Z",
-      "sign": "2026-12-31T19:28:27Z"
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -4018,7 +3967,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:10:57Z"
+      "sign": "2026-12-31T19:39:53Z"
      }
     ]
    },
@@ -4040,7 +3989,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:10:57Z"
+      "sign": "2026-12-31T19:39:53Z"
      }
     ]
    },
@@ -4084,7 +4033,7 @@
       "who": "Head",
       "at": "2026-12-31T18:23:29Z",
       "read": "2026-12-31T18:23:49Z",
-      "sign": "2026-12-31T19:28:27Z"
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -4106,7 +4055,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:10:57Z"
+      "sign": "2026-12-31T19:39:53Z"
      }
     ]
    },
@@ -4126,7 +4075,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:10:57Z"
+      "sign": "2026-12-31T19:39:53Z"
      }
     ]
    },
@@ -4170,7 +4119,7 @@
       "who": "Head",
       "at": "2026-12-31T18:56:47Z",
       "read": null,
-      "sign": "2026-12-31T19:28:27Z"
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -4227,7 +4176,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:10:57Z"
+      "sign": "2026-12-31T19:39:53Z"
      }
     ]
    },
@@ -4273,7 +4222,7 @@
       "who": "Head",
       "at": "2026-12-31T19:02:31Z",
       "read": "2026-12-31T19:02:39Z",
-      "sign": "2026-12-31T19:28:27Z"
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -4319,7 +4268,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T19:10:49Z",
       "read": null,
-      "sign": "2026-12-31T19:10:57Z"
+      "sign": "2026-12-31T19:39:53Z"
      }
     ]
    },
@@ -4350,7 +4299,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T19:28:27Z"
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -4370,7 +4319,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T19:28:27Z"
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -4390,7 +4339,7 @@
       "who": "Claude 1 · SUP",
       "at": null,
       "read": null,
-      "sign": "2026-12-31T19:10:57Z"
+      "sign": "2026-12-31T19:39:53Z"
      }
     ]
    },
@@ -4409,8 +4358,8 @@
      {
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
-      "read": null,
-      "sign": "2026-12-31T19:28:27Z"
+      "read": "2026-12-31T19:40:18Z",
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -4442,8 +4391,8 @@
      {
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
-      "read": null,
-      "sign": "2026-12-31T19:28:27Z"
+      "read": "2026-12-31T19:39:06Z",
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -4503,7 +4452,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:22:36Z",
-      "sign": "2026-12-31T19:28:27Z"
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -4534,7 +4483,7 @@
       "who": "Claude 1 · SUP",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T19:39:53Z"
      }
     ]
    },
@@ -4578,7 +4527,7 @@
       "who": "Claude 1 · SUP",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2026-12-31T19:39:53Z"
      }
     ]
    },
@@ -4672,9 +4621,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
-      "read": null,
-      "sign": null
+      "at": "2026-12-31T19:40:08Z",
+      "read": "2026-12-31T19:38:56Z",
+      "sign": "2026-12-31T19:40:32Z"
      }
     ]
    },
@@ -4689,6 +4638,43 @@
     "kind": "check",
     "text": "WARD-PLACES is stopped by 8 missing lines there, and CITY-MERGE needs that bake",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:40:32Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "Writes about this job",
+    "job": "Lease with a number of its own, a \"!\" for every painted use, soft…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:40:35Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Lease with a number of its own, a \"!\" for every painted use, soft…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:40:40Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Pace, rent one can see, statistics app",
     "answers": []
    }
   ]
