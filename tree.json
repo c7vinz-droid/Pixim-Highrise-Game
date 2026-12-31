@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:05:30Z",
+ "updated": "2026-12-31T12:08:39Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T12:05:23Z",
+   "last_seen": "2026-12-31T12:08:33Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T22:50:30Z",
-   "from": "CLAUDE-C1",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 6,
-   "text": "Checked: parts of the behavior engine"
-  },
   {
    "time": "2026-12-27T23:38:10Z",
    "from": "CLAUDE-C1",
@@ -1528,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T12:05:29Z"
+   "2026-12-31T12:08:39Z"
   ]
  ],
  "by": "AUTO",
- "mark": "cc8a19d4b0c4",
+ "mark": "517a0e6a68ec",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T12:05:29Z",
+  "at": "2026-12-31T12:08:39Z",
   "rows": [
    {
     "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
@@ -1649,6 +1641,19 @@
     "tools": [
      "City engine",
      "Building engine"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W7",
+    "state": "building",
+    "since": "2026-12-31T12:05:31Z",
+    "alive": "2026-12-31T12:05:31Z",
+    "delivered": "2026-12-31T12:05:21Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -2046,7 +2051,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T12:05:29Z",
+  "at": "2026-12-31T12:08:39Z",
   "to_check": 21,
   "accounts": [
    {
@@ -2397,17 +2402,16 @@
     "id": "CLAUDE-A1-W7",
     "account": "Claude 1",
     "who": "Claude 1, worker W7",
-    "state": "waits",
+    "state": "working",
     "job": "A part of the game",
-    "more": 3,
-    "sign": "2026-12-31T12:05:21Z",
+    "more": 0,
+    "sign": "2026-12-31T12:05:31Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "Building engine",
+    "since": "2026-12-31T12:05:31Z",
+    "engine": "Interior engine",
     "tools": [
-     "City engine",
      "Test script",
      "Game code"
     ],
@@ -3505,7 +3509,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T12:05:30Z",
+  "at": "2026-12-31T12:08:39Z",
   "newest": "2026-12-31T12:04:57Z",
   "rows": [
    {
