@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:21:17Z",
+ "updated": "2026-12-31T11:24:35Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T11:21:12Z",
+   "last_seen": "2026-12-31T11:24:29Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T11:21:17Z"
+   "2026-12-31T11:24:35Z"
   ]
  ],
  "by": "AUTO",
- "mark": "692422547d61",
+ "mark": "d82d5cef528b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1576,7 +1576,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T11:21:17Z",
+  "at": "2026-12-31T11:24:35Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1647,16 +1647,15 @@
     ]
    },
    {
-    "job": "A part of the game",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "who": "Claude 1, worker W14",
-    "state": "checking",
-    "since": "2026-12-31T11:15:23Z",
-    "alive": "2026-12-31T11:15:23Z",
-    "delivered": "2026-12-31T11:15:19Z",
+    "state": "building",
+    "since": "2026-12-31T11:23:50Z",
+    "alive": "2026-12-31T11:23:50Z",
+    "delivered": "2026-12-31T11:23:37Z",
     "until": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "People engine"
     ]
    },
    {
@@ -1678,8 +1677,8 @@
     "who": "Claude 1, worker W5",
     "state": "building",
     "since": "2026-12-31T08:25:47Z",
-    "alive": "2026-12-31T10:38:40Z",
-    "delivered": null,
+    "alive": "2026-12-31T11:19:17Z",
+    "delivered": "2026-12-31T11:19:17Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1713,6 +1712,18 @@
     ]
    },
    {
+    "job": "Lakes and the sea are drawn in every ward that has them",
+    "who": "Claude 1, worker W8",
+    "state": "building",
+    "since": "2026-12-31T03:12:18Z",
+    "alive": "2026-12-31T11:10:15Z",
+    "delivered": "2026-12-31T11:10:15Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
+   {
     "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
     "who": "Claude 1, worker W9",
     "state": "building",
@@ -1730,8 +1741,8 @@
     "who": "Gemini, art chat 1",
     "state": "building",
     "since": "2026-12-31T10:22:35Z",
-    "alive": "2026-12-31T11:01:14Z",
-    "delivered": "2026-12-31T11:01:14Z",
+    "alive": "2026-12-31T11:18:07Z",
+    "delivered": "2026-12-31T11:18:07Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1750,18 +1761,6 @@
      "Blender",
      "City engine",
      "Test script"
-    ]
-   },
-   {
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "who": "Claude 1, worker W8",
-    "state": "silent",
-    "since": "2026-12-31T03:12:18Z",
-    "alive": "2026-12-31T10:23:46Z",
-    "delivered": "2026-12-31T10:23:37Z",
-    "until": null,
-    "tools": [
-     "City engine"
     ]
    }
   ],
@@ -1810,17 +1809,6 @@
      "City engine",
      "Game code",
      "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W7",
-    "state": "checking",
-    "tools": [
-     "Test script",
-     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1902,22 +1890,30 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Asahi-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Claude 1, worker W2",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2026-12-31T10:49:26Z",
+   "read": "2026-12-31T11:20:01Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 10,
+    "used": 11,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 16,
+    "used": 26,
     "full": "2026-12-31T14:40:00Z"
    }
   },
@@ -2119,8 +2115,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T11:21:17Z",
-  "to_check": 17,
+  "at": "2026-12-31T11:24:35Z",
+  "to_check": 16,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2349,21 +2345,20 @@
     "id": "CLAUDE-A1-W14",
     "account": "Claude 1",
     "who": "Claude 1, worker W14",
-    "state": "checking",
-    "job": "A part of the game",
+    "state": "working",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "more": 0,
-    "sign": "2026-12-31T11:15:23Z",
+    "sign": "2026-12-31T11:23:50Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T11:15:23Z",
-    "engine": "Interior engine",
+    "since": "2026-12-31T11:23:50Z",
+    "engine": "Behavior engine",
     "tools": [
-     "Test script",
-     "Game code"
+     "People engine"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2438,7 +2433,7 @@
     "state": "working",
     "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, taken means moved or refused; the count over all 16 built wards reads zero",
     "more": 0,
-    "sign": "2026-12-31T10:38:40Z",
+    "sign": "2026-12-31T11:19:17Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2501,7 +2496,7 @@
     "state": "working",
     "job": "Lakes and the sea are drawn in every ward that has them",
     "more": 0,
-    "sign": "2026-12-31T10:23:46Z",
+    "sign": "2026-12-31T11:10:15Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3499,7 +3494,7 @@
     "state": "working",
     "job": "Nagisa-Misaki built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2026-12-31T11:01:14Z",
+    "sign": "2026-12-31T11:18:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3588,40 +3583,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T11:21:17Z",
-  "newest": "2026-12-31T11:15:19Z",
+  "at": "2026-12-31T11:24:35Z",
+  "newest": "2026-12-31T11:23:50Z",
   "rows": [
-   {
-    "at": "2026-12-31T06:55:40Z",
-    "who": "Claude 3 · lead",
-    "ai": "Claude 3",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T07:51:07Z",
-      "read": null,
-      "sign": "2026-12-31T11:17:55Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T07:51:07Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "The big crossing as approved",
-    "answers": []
-   },
    {
     "at": "2026-12-31T07:53:35Z",
     "who": "Claude 1 · W7",
@@ -3783,19 +3747,6 @@
     "kind": "news",
     "text": "WARD-MRT: NOT YET 3",
     "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T08:51:30Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "No car road ends at a footpath, steps, house or wall inside a ward,…",
     "answers": []
    },
    {
@@ -4351,6 +4302,52 @@
     "kind": "back",
     "text": "Checked, sent back for fixes",
     "job": "Fair rent by quality, leaving, mood",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:23:37Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Drawing of the four taps that lease whole floors",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:23:39Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "LEASE-UI and its card still show the old four taps in Build mode",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T11:23:50Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
     "answers": []
    }
   ]
