@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:31:03Z",
+ "updated": "2026-12-31T20:34:09Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T20:30:58Z",
+   "last_seen": "2026-12-31T20:34:04Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T20:30:03Z",
+   "last_seen": "2026-12-31T20:31:47Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -1504,7 +1504,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T20:30:03Z"
+   "2026-12-31T20:31:47Z"
   ],
   [
    "Log",
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T20:31:03Z"
+   "2026-12-31T20:34:09Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6b33f16be6dc",
+ "mark": "bc9a101fec65",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T20:31:03Z",
+  "at": "2026-12-31T20:34:09Z",
   "rows": [
    {
     "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
@@ -1644,19 +1644,6 @@
     "until": null,
     "tools": [
      "City engine"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W2",
-    "state": "building",
-    "since": "2026-12-31T19:41:14Z",
-    "alive": "2026-12-31T19:47:41Z",
-    "delivered": "2026-12-31T19:40:35Z",
-    "until": null,
-    "tools": [
-     "Building engine",
-     "Test script"
     ]
    },
    {
@@ -1743,6 +1730,19 @@
     "until": null,
     "tools": [
      "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "silent",
+    "since": "2026-12-31T19:41:14Z",
+    "alive": "2026-12-31T19:47:41Z",
+    "delivered": "2026-12-31T19:40:35Z",
+    "until": null,
+    "tools": [
+     "Building engine",
      "Test script"
     ]
    },
@@ -2141,7 +2141,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T20:31:03Z",
+  "at": "2026-12-31T20:34:09Z",
   "to_check": 11,
   "accounts": [
    {
@@ -3677,7 +3677,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T20:31:03Z",
+  "at": "2026-12-31T20:34:09Z",
   "newest": "2026-12-31T20:30:30Z",
   "rows": [
    {
