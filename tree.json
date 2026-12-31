@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:35:41Z",
+ "updated": "2026-12-31T23:38:52Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T23:35:35Z",
+   "last_seen": "2026-12-31T23:38:46Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1508,7 +1508,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-31T23:07:28Z",
+ "counted": "2026-12-31T23:38:44Z",
  "ages": [
   [
    "Game parts",
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T23:35:41Z"
+   "2026-12-31T23:38:52Z"
   ]
  ],
  "by": "AUTO",
- "mark": "abfdec1ac0b7",
+ "mark": "d7643d21e6e0",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,7 +1626,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T23:35:41Z",
+  "at": "2026-12-31T23:38:52Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1642,16 +1642,6 @@
     ]
    },
    {
-    "job": "Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
-    "who": "Claude 1, worker SUP",
-    "state": "checking",
-    "since": "2026-12-31T23:34:59Z",
-    "alive": "2026-12-31T23:35:26Z",
-    "delivered": "2026-12-31T23:34:50Z",
-    "until": null,
-    "tools": null
-   },
-   {
     "job": "A part of the game",
     "who": "Claude 1, worker VICE1",
     "state": "building",
@@ -1660,6 +1650,32 @@
     "delivered": "2026-12-31T22:55:34Z",
     "until": null,
     "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
+    "who": "Claude 1, worker W12",
+    "state": "building",
+    "since": "2026-12-31T18:15:52Z",
+    "alive": "2026-12-31T23:36:20Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "One new city layout with one number, made by one script that can run again in minutes: the plans of the trial city with Chuo-Sky's plan from the crossing's branch, then the road ends (worker 13), then the bigger lots (worker 7), then one fuel station a ward (worker 2). Lots fit the streets, not the other way round. After each step the road test and the city tests run on all 16 plans; a step that makes any number worse stops the script",
+    "who": "Claude 1, worker W12",
+    "state": "building",
+    "since": "2026-12-31T23:36:20Z",
+    "alive": "2026-12-31T23:36:20Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
      "Test script"
     ]
    },
@@ -1735,8 +1751,8 @@
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2026-12-31T23:24:44Z",
-    "alive": "2026-12-31T23:24:44Z",
-    "delivered": "2026-12-31T16:57:56Z",
+    "alive": "2026-12-31T23:37:02Z",
+    "delivered": "2026-12-31T23:37:02Z",
     "until": null,
     "tools": [
      "City engine"
@@ -1771,8 +1787,8 @@
     "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "building",
-    "since": "2026-12-31T23:35:36Z",
-    "alive": "2026-12-31T23:35:36Z",
+    "since": "2026-12-31T23:38:47Z",
+    "alive": "2026-12-31T23:38:47Z",
     "delivered": "2026-12-31T20:37:45Z",
     "until": null,
     "tools": [
@@ -1784,8 +1800,8 @@
     "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "building",
-    "since": "2026-12-31T23:35:36Z",
-    "alive": "2026-12-31T23:35:36Z",
+    "since": "2026-12-31T23:38:47Z",
+    "alive": "2026-12-31T23:38:47Z",
     "delivered": "2026-12-31T20:37:45Z",
     "until": null,
     "tools": [
@@ -1815,19 +1831,6 @@
     "until": null,
     "tools": [
      "City engine"
-    ]
-   },
-   {
-    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
-    "who": "Claude 1, worker W12",
-    "state": "silent",
-    "since": "2026-12-31T18:15:52Z",
-    "alive": "2026-12-31T21:14:05Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
     ]
    },
    {
@@ -1882,14 +1885,6 @@
    }
   ],
   "built": [
-   {
-    "job": "Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
-    "who": "Gemini, art chat 1",
-    "state": "checking",
-    "tools": null,
-    "tokens": null,
-    "why": "not readable"
-   },
    {
     "job": "Every front door can be reached and a car gets through every street, asked of the built ward",
     "who": "Claude 1, worker W10",
@@ -1999,6 +1994,17 @@
    {
     "job": "City engine: checks on the written plan, in seconds",
     "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: a ward is loaded from a list of things",
+    "who": "Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -2223,7 +2229,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T23:35:41Z",
+  "at": "2026-12-31T23:38:52Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2251,7 +2257,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T23:34:54Z",
+    "sign": "2026-12-31T23:36:24Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2341,18 +2347,18 @@
     "id": "CLAUDE-A1-SUP",
     "account": "Claude 1",
     "who": "Claude 1, worker SUP",
-    "state": "checking",
-    "job": "Two small things left on the landmark drawings (page, last section): 13 fish market, day and evening: only the three flags anew, waves, fish and a plain round sun, NO rays, all else stays; 8 Sora-machi: the evening picture of the same tower, same view, 08_sora_machi_night.png. The rest passed; 11 is not drawn again",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2026-12-31T23:35:26Z",
+    "sign": "2026-12-31T23:35:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T23:34:59Z",
+    "since": null,
     "engine": null,
     "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2442,8 +2448,8 @@
     "who": "Claude 1, worker W12",
     "state": "working",
     "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
-    "more": 0,
-    "sign": "2026-12-31T21:14:05Z",
+    "more": 1,
+    "sign": "2026-12-31T23:36:20Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2590,7 +2596,7 @@
     "state": "working",
     "job": "Textures light on the phone and sharper close up: measure first, then a tiny version always loaded, the sharp one by distance, one fine-grain picture for each material near the player",
     "more": 0,
-    "sign": "2026-12-31T23:24:44Z",
+    "sign": "2026-12-31T23:37:02Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3667,11 +3673,11 @@
     "state": "working",
     "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 1,
-    "sign": "2026-12-31T23:35:36Z",
+    "sign": "2026-12-31T23:38:47Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T23:35:36Z",
+    "since": "2026-12-31T23:38:47Z",
     "engine": "City engine",
     "tools": [
      "City engine",
@@ -3756,49 +3762,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T23:35:41Z",
-  "newest": "2026-12-31T23:34:54Z",
+  "at": "2026-12-31T23:38:52Z",
+  "newest": "2026-12-31T23:36:07Z",
   "rows": [
-   {
-    "at": "2026-12-31T21:17:42Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": "2026-12-31T22:22:18Z",
-      "read": "2026-12-31T22:24:21Z",
-      "sign": "2026-12-31T23:35:26Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T21:18:20Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · W3"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Have you started the metro sign behind the pole and the two shut doors? MRT-SIGN came to me from the board",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T21:22:46Z",
-      "read": null,
-      "sign": "2026-12-31T23:34:54Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T21:27:58Z",
     "who": "Claude 1 · lead",
@@ -3815,7 +3781,7 @@
       "who": "Head",
       "at": "2026-12-31T21:36:35Z",
       "read": "2026-12-31T21:35:06Z",
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -3842,7 +3808,7 @@
       "who": "Head",
       "at": "2026-12-31T21:36:35Z",
       "read": null,
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -3889,7 +3855,7 @@
       "who": "Head",
       "at": "2026-12-31T21:37:41Z",
       "read": null,
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -3909,7 +3875,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T21:37:50Z",
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -3929,7 +3895,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": "2026-12-31T22:24:24Z",
-      "sign": "2026-12-31T23:35:26Z"
+      "sign": "2026-12-31T23:35:45Z"
      }
     ]
    },
@@ -3963,7 +3929,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -3983,7 +3949,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": null,
-      "sign": "2026-12-31T23:35:26Z"
+      "sign": "2026-12-31T23:35:45Z"
      }
     ]
    },
@@ -4068,7 +4034,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T22:33:29Z",
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4089,7 +4055,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T21:44:53Z",
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4109,7 +4075,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4129,7 +4095,7 @@
       "who": "Head",
       "at": "2026-12-31T21:50:57Z",
       "read": "2026-12-31T21:50:08Z",
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4162,7 +4128,7 @@
       "who": "Head",
       "at": "2026-12-31T21:50:57Z",
       "read": null,
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4206,7 +4172,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": "2026-12-31T22:00:08Z",
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4239,7 +4205,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": null,
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4260,7 +4226,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": null,
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4293,7 +4259,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": "2026-12-31T22:24:43Z",
-      "sign": "2026-12-31T23:35:26Z"
+      "sign": "2026-12-31T23:35:45Z"
      }
     ]
    },
@@ -4313,7 +4279,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": "2026-12-31T23:35:23Z",
-      "sign": "2026-12-31T23:35:26Z"
+      "sign": "2026-12-31T23:35:45Z"
      }
     ]
    },
@@ -4346,7 +4312,7 @@
       "who": "Head",
       "at": "2026-12-31T22:09:22Z",
       "read": null,
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4366,7 +4332,7 @@
       "who": "Head",
       "at": "2026-12-31T22:09:22Z",
       "read": null,
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4475,7 +4441,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:24:35Z",
       "read": "2026-12-31T23:35:26Z",
-      "sign": "2026-12-31T23:35:26Z"
+      "sign": "2026-12-31T23:35:45Z"
      }
     ]
    },
@@ -4508,7 +4474,7 @@
       "who": "Head",
       "at": "2026-12-31T22:51:30Z",
       "read": null,
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4528,7 +4494,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T23:05:29Z",
       "read": null,
-      "sign": "2026-12-31T23:35:26Z"
+      "sign": "2026-12-31T23:35:45Z"
      }
     ]
    },
@@ -4561,7 +4527,7 @@
       "who": "Head",
       "at": "2026-12-31T22:59:55Z",
       "read": "2026-12-31T22:55:48Z",
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4581,7 +4547,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T23:05:29Z",
       "read": null,
-      "sign": "2026-12-31T23:35:26Z"
+      "sign": "2026-12-31T23:35:45Z"
      }
     ]
    },
@@ -4610,9 +4576,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T23:36:07Z",
       "read": null,
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4643,7 +4609,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T23:05:29Z",
       "read": null,
-      "sign": "2026-12-31T23:35:26Z"
+      "sign": "2026-12-31T23:35:45Z"
      }
     ]
    },
@@ -4687,9 +4653,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T23:36:07Z",
       "read": null,
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4710,7 +4676,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T23:25:46Z",
       "read": null,
-      "sign": "2026-12-31T23:35:26Z"
+      "sign": "2026-12-31T23:35:45Z"
      }
     ]
    },
@@ -4730,7 +4696,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T23:25:46Z",
       "read": null,
-      "sign": "2026-12-31T23:35:26Z"
+      "sign": "2026-12-31T23:35:45Z"
      }
     ]
    },
@@ -4762,9 +4728,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2026-12-31T23:36:07Z",
       "read": "2026-12-31T23:29:41Z",
-      "sign": "2026-12-31T23:34:54Z"
+      "sign": "2026-12-31T23:36:24Z"
      }
     ]
    },
@@ -4797,9 +4763,33 @@
       "who": "Claude 1 · SUP",
       "at": null,
       "read": null,
-      "sign": "2026-12-31T23:35:26Z"
+      "sign": "2026-12-31T23:35:45Z"
      }
     ]
+   },
+   {
+    "at": "2026-12-31T23:35:45Z",
+    "who": "Claude 1 · SUP",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "Two small things left on the landmark drawings (page, last section)",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T23:36:07Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
+    "answers": []
    }
   ]
  }
