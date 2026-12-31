@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:06:09Z",
+ "updated": "2026-12-31T20:09:15Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T20:06:04Z",
+   "last_seen": "2026-12-31T20:09:11Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -160,7 +160,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 3",
    "state": "limit",
-   "last_seen": "2026-12-31T20:03:18Z",
+   "last_seen": "2026-12-31T20:09:07Z",
    "job": "Rests until Monday 21:15, week used up. Then: Walking and riding faults go on",
    "branch": "",
    "helpers": null,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-28T00:11:57Z",
-   "from": "CLAUDE-C1",
-   "to": "CLAUDE-A1",
-   "kind": "check",
-   "issue": 6,
-   "text": "Checked: parts of the city engine"
-  },
   {
    "time": "2026-12-28T00:17:23Z",
    "from": "SENIOR-DEV-2",
@@ -1288,6 +1280,14 @@
    "kind": "done",
    "issue": 7,
    "text": "Built, waits for a check: Ward Akane-machi in 3D"
+  },
+  {
+   "time": "2026-12-31T20:09:07Z",
+   "from": "GOOGLE-CODE-3",
+   "to": "CLAUDE-A1",
+   "kind": "done",
+   "issue": 7,
+   "text": "Built, waits for a check: Ward Wakaba-ku in 3D"
   }
  ],
  "phases": [
@@ -1504,19 +1504,19 @@
   ],
   [
    "Gemini",
-   "2026-12-31T20:03:18Z"
+   "2026-12-31T20:09:07Z"
   ],
   [
    "Log",
-   "2026-12-31T16:18:30Z"
+   "2026-12-31T20:09:07Z"
   ],
   [
    "Working now",
-   "2026-12-31T20:06:09Z"
+   "2026-12-31T20:09:15Z"
   ]
  ],
  "by": "AUTO",
- "mark": "5390b80a4f03",
+ "mark": "31925af37d52",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T20:06:09Z",
+  "at": "2026-12-31T20:09:15Z",
   "rows": [
    {
     "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
@@ -2195,7 +2195,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T20:06:09Z",
+  "at": "2026-12-31T20:09:15Z",
   "to_check": 7,
   "accounts": [
    {
@@ -3736,7 +3736,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T20:06:09Z",
+  "at": "2026-12-31T20:09:15Z",
   "newest": "2026-12-31T20:02:14Z",
   "rows": [
    {
