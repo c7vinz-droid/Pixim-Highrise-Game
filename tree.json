@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:25:40Z",
+ "updated": "2026-12-31T19:28:29Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T19:25:35Z",
+   "last_seen": "2026-12-31T19:28:24Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -193,6 +193,14 @@
   }
  ],
  "log": [
+  {
+   "time": "2026-12-27T23:45:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Every big plan starts with the full list a real expert would write"
+  },
   {
    "time": "2026-12-28T00:11:57Z",
    "from": "CLAUDE-C1",
@@ -1492,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-31T18:57:30Z",
+ "counted": "2026-12-31T19:28:21Z",
  "ages": [
   [
    "Game parts",
@@ -1512,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T19:25:40Z"
+   "2026-12-31T19:28:28Z"
   ]
  ],
  "by": "AUTO",
- "mark": "9d29d71e6c25",
+ "mark": "a8332c95d353",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1588,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T19:25:40Z",
+  "at": "2026-12-31T19:28:28Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1608,14 +1616,15 @@
     ]
    },
    {
-    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
+    "job": "A part of the game",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "since": "2026-12-31T19:23:05Z",
-    "alive": "2026-12-31T19:23:05Z",
-    "delivered": "2026-12-31T19:23:00Z",
+    "since": "2026-12-31T19:27:58Z",
+    "alive": "2026-12-31T19:27:58Z",
+    "delivered": "2026-12-31T19:27:53Z",
     "until": null,
     "tools": [
+     "Game code",
      "City engine",
      "Test script"
     ]
@@ -1670,6 +1679,19 @@
     ]
    },
    {
+    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
+    "who": "Claude 1, worker W13",
+    "state": "building",
+    "since": "2026-12-31T19:27:40Z",
+    "alive": "2026-12-31T19:27:40Z",
+    "delivered": "2026-12-31T19:25:05Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
     "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
     "who": "Claude 1, worker W2",
     "state": "building",
@@ -1707,6 +1729,18 @@
     "tools": [
      "Game code",
      "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W6",
+    "state": "building",
+    "since": "2026-12-31T19:25:45Z",
+    "alive": "2026-12-31T19:25:55Z",
+    "delivered": "2026-12-31T16:57:56Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    },
    {
@@ -1813,22 +1847,23 @@
   ],
   "built": [
    {
-    "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
-    "who": "Claude 1, worker W1",
+    "job": "A part of the game",
+    "who": "Claude 1, worker W5",
     "state": "checking",
     "tools": [
-     "Mission engine",
+     "Game code",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
     "why": "not readable"
    },
    {
-    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
-    "who": "Claude 1, worker W4, Claude 1, worker W6",
+    "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
+    "who": "Claude 1, worker W1",
     "state": "checking",
     "tools": [
-     "City engine",
+     "Mission engine",
      "Test script"
     ],
     "tokens": null,
@@ -1878,18 +1913,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W5",
-    "state": "check",
-    "tools": [
-     "Game code",
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W13",
     "state": "check",
     "tools": [
@@ -1934,6 +1957,17 @@
      "Landlord",
      "Test script",
      "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Shops fit the room and its windows",
+    "who": "Claude 1, worker W1",
+    "state": "passed",
+    "tools": [
+     "Test script",
+     "Landlord"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2154,8 +2188,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T19:25:40Z",
-  "to_check": 8,
+  "at": "2026-12-31T19:28:28Z",
+  "to_check": 7,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2182,7 +2216,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T19:23:32Z",
+    "sign": "2026-12-31T19:28:13Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2237,15 +2271,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T19:23:05Z",
+    "sign": "2026-12-31T19:27:58Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T19:23:05Z",
+    "since": "2026-12-31T19:27:58Z",
     "engine": "City engine",
     "tools": [
+     "Game code",
      "City engine",
      "Test script"
     ],
@@ -2400,17 +2435,17 @@
     "id": "CLAUDE-A1-W13",
     "account": "Claude 1",
     "who": "Claude 1, worker W13",
-    "state": "waits",
-    "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
-    "more": 1,
-    "sign": "2026-12-31T19:25:34Z",
+    "state": "working",
+    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
+    "more": 0,
+    "sign": "2026-12-31T19:27:40Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "People engine",
+    "since": "2026-12-31T19:27:40Z",
+    "engine": "City engine",
     "tools": [
-     "People engine",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2526,21 +2561,20 @@
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "waits",
-    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
+    "state": "working",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T19:12:47Z",
+    "sign": "2026-12-31T19:25:55Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2026-12-31T19:25:45Z",
     "engine": "City engine",
     "tools": [
-     "City engine",
-     "Test script"
+     "City engine"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3696,61 +3730,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T19:25:40Z",
-  "newest": "2026-12-31T19:25:09Z",
+  "at": "2026-12-31T19:28:29Z",
+  "newest": "2026-12-31T19:27:53Z",
   "rows": [
-   {
-    "at": "2026-12-31T17:38:02Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "WARD-RING handed in",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:38:15Z",
-    "who": "Claude 1 · CHK2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Main roads are lit at night in all wards, and the young cherry trees…",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:40:20Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Hearts after each part of every romance side story",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T17:40:24Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Lease with a number of its own, a \"!\" for every painted use, soft…",
-    "answers": []
-   },
    {
     "at": "2026-12-31T17:40:27Z",
     "who": "Head",
@@ -3824,7 +3806,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:25Z",
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -3844,7 +3826,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:28Z",
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -3864,7 +3846,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": null,
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -3884,7 +3866,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:30Z",
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -3904,7 +3886,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T18:58:08Z",
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -3924,7 +3906,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:32Z",
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -3957,7 +3939,7 @@
       "who": "Head",
       "at": "2026-12-31T17:58:30Z",
       "read": "2026-12-31T17:59:35Z",
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -4023,7 +4005,7 @@
       "who": "Head",
       "at": "2026-12-31T18:13:12Z",
       "read": "2026-12-31T18:07:03Z",
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -4122,7 +4104,7 @@
       "who": "Head",
       "at": "2026-12-31T18:23:29Z",
       "read": "2026-12-31T18:23:49Z",
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -4208,7 +4190,7 @@
       "who": "Head",
       "at": "2026-12-31T18:56:47Z",
       "read": null,
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -4311,7 +4293,7 @@
       "who": "Head",
       "at": "2026-12-31T19:02:31Z",
       "read": "2026-12-31T19:02:39Z",
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -4388,7 +4370,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -4408,7 +4390,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -4448,7 +4430,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -4481,7 +4463,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": null,
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -4541,7 +4523,7 @@
       "who": "Head",
       "at": "2026-12-31T19:21:40Z",
       "read": "2026-12-31T19:22:36Z",
-      "sign": "2026-12-31T19:23:32Z"
+      "sign": "2026-12-31T19:28:13Z"
      }
     ]
    },
@@ -4657,6 +4639,56 @@
     "kind": "start",
     "text": "I take this job",
     "job": "People walk and talk in groups, one mood gives face, bubble and small…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:25:37Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:27:40Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "No car road ends at a footpath, steps, house or wall inside a ward,…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:27:50Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T19:27:53Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "A changed picture or colour reaches everything by one command",
     "answers": []
    }
   ]
