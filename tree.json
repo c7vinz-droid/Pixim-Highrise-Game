@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:04:21Z",
+ "updated": "2026-12-31T14:07:31Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T14:04:14Z",
+   "last_seen": "2026-12-31T14:07:24Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T14:04:21Z"
+   "2026-12-31T14:07:30Z"
   ]
  ],
  "by": "AUTO",
- "mark": "2d912eb401b4",
+ "mark": "f8b8662a4cc5",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1568,7 +1568,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T14:04:21Z",
+  "at": "2026-12-31T14:07:30Z",
   "rows": [
    {
     "job": "Sakura-dai built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1636,7 +1636,7 @@
     "who": "Head",
     "state": "building",
     "since": "2026-12-31T14:03:22Z",
-    "alive": "2026-12-31T14:03:47Z",
+    "alive": "2026-12-31T14:06:29Z",
     "delivered": "2026-12-31T13:12:48Z",
     "until": null,
     "tools": [
@@ -2031,7 +2031,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T14:04:21Z",
+  "at": "2026-12-31T14:07:30Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2059,7 +2059,7 @@
     "state": "working",
     "job": "Into the game: the table of mission movements, the three mended checks, no stops of the picture while walking (MIS-2, REDS-3, FREEZE-3). No change of the look",
     "more": 0,
-    "sign": "2026-12-31T14:03:47Z",
+    "sign": "2026-12-31T14:06:29Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3519,20 +3519,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T14:04:21Z",
-  "newest": "2026-12-31T13:56:28Z",
+  "at": "2026-12-31T14:07:30Z",
+  "newest": "2026-12-31T14:06:26Z",
   "rows": [
-   {
-    "at": "2026-12-31T11:34:41Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Drawing of the four taps that lease whole floors",
-    "answers": []
-   },
    {
     "at": "2026-12-31T11:41:08Z",
     "who": "Claude 1 · CHK2",
@@ -3690,7 +3679,7 @@
       "who": "Head",
       "at": "2026-12-31T12:31:47Z",
       "read": "2026-12-31T12:32:03Z",
-      "sign": "2026-12-31T14:03:47Z"
+      "sign": "2026-12-31T14:06:29Z"
      }
     ]
    },
@@ -4076,7 +4065,7 @@
       "who": "Head",
       "at": "2026-12-31T13:45:02Z",
       "read": "2026-12-31T14:03:18Z",
-      "sign": "2026-12-31T14:03:47Z"
+      "sign": "2026-12-31T14:06:29Z"
      }
     ]
    },
@@ -4270,7 +4259,7 @@
       "who": "Head",
       "at": "2026-12-31T13:55:19Z",
       "read": "2026-12-31T14:03:20Z",
-      "sign": "2026-12-31T14:03:47Z"
+      "sign": "2026-12-31T14:06:29Z"
      }
     ]
    },
@@ -4336,6 +4325,26 @@
     "text": "Checked and passed",
     "job": "Midori-no-sato built whole in 3D with the building engine",
     "answers": []
+   },
+   {
+    "at": "2026-12-31T14:06:26Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · SUP"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
