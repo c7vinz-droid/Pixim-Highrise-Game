@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:30:38Z",
+ "updated": "2026-12-31T17:33:45Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T17:30:34Z",
+   "last_seen": "2026-12-31T17:33:41Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T17:30:38Z"
+   "2026-12-31T17:33:45Z"
   ]
  ],
  "by": "AUTO",
- "mark": "c07a85237a79",
+ "mark": "c4336d345f38",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1580,7 +1580,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T17:30:38Z",
+  "at": "2026-12-31T17:33:45Z",
   "rows": [
    {
     "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1616,14 +1616,15 @@
     ]
    },
    {
-    "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
+    "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
     "who": "Claude 1, worker W1",
     "state": "building",
-    "since": "2026-12-31T16:05:10Z",
-    "alive": "2026-12-31T17:29:13Z",
-    "delivered": "2026-12-31T17:28:54Z",
+    "since": "2026-12-31T17:31:15Z",
+    "alive": "2026-12-31T17:31:47Z",
+    "delivered": "2026-12-31T17:31:07Z",
     "until": null,
     "tools": [
+     "Mission engine",
      "Test script"
     ]
    },
@@ -1637,6 +1638,18 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "One tower of 12 floors and one of 34 built by the building engine, beside the same two as they are",
+    "who": "Claude 1, worker W13",
+    "state": "building",
+    "since": "2026-12-31T17:33:35Z",
+    "alive": "2026-12-31T17:33:35Z",
+    "delivered": "2026-12-31T17:33:30Z",
+    "until": null,
+    "tools": [
+     "Building engine"
     ]
    },
    {
@@ -1680,6 +1693,18 @@
     ]
    },
    {
+    "job": "Two own violin pieces, slow and fast, four single notes, the squeaking bow and a toy violin; the slow one can stop in the middle of a phrase",
+    "who": "Claude 1, worker W9",
+    "state": "building",
+    "since": "2026-12-31T17:30:44Z",
+    "alive": "2026-12-31T17:30:44Z",
+    "delivered": "2026-12-31T17:30:34Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
     "job": "Wakaba-ku built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "building",
@@ -1703,19 +1728,6 @@
     "tools": [
      "City engine",
      "Building engine"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W13",
-    "state": "silent",
-    "since": "2026-12-31T13:41:28Z",
-    "alive": "2026-12-31T16:34:29Z",
-    "delivered": "2026-12-31T15:40:04Z",
-    "until": null,
-    "tools": [
-     "Building engine",
-     "Test script"
     ]
    },
    {
@@ -1814,6 +1826,40 @@
     "why": "not readable"
    },
    {
+    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
+    "who": "Claude 1, worker W9",
+    "state": "check",
+    "tools": [
+     "Blender",
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W13",
+    "state": "check",
+    "tools": [
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
+    "who": "Claude 1, worker W1",
+    "state": "check",
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "Fair rent by quality, leaving, mood",
     "who": "Claude 1, worker W2, Claude 2, worker W2",
     "state": "passed",
@@ -1862,39 +1908,6 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
-   },
-   {
-    "job": "City engine, core: ends that fit, every road reached, green yellow red",
-    "who": "Claude 3, worker C",
-    "state": "passed",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
-    "who": "Claude 3, worker C, Claude 3, worker W1",
-    "state": "passed",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
-    "who": "Head, Claude 3, worker C",
-    "state": "passed",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
    }
   ]
  },
@@ -2112,8 +2125,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T17:30:38Z",
-  "to_check": 1,
+  "at": "2026-12-31T17:33:45Z",
+  "to_check": 4,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2140,7 +2153,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T17:29:49Z",
+    "sign": "2026-12-31T17:31:43Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2176,7 +2189,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T17:30:30Z",
+    "sign": "2026-12-31T17:33:24Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2254,7 +2267,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T17:21:56Z",
+    "sign": "2026-12-31T17:31:19Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2270,15 +2283,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W1",
     "state": "working",
-    "job": "The camera behind the shoulder goes in with the view button: finished on 28 Dec, now on the newest game; fewer things drawn far away, pictures noon and dusk",
+    "job": "Hearts after each part of every romance side story: 80 to 100 points by its weight, the ending always 100, no gate skipped",
     "more": 0,
-    "sign": "2026-12-31T17:29:13Z",
+    "sign": "2026-12-31T17:31:47Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T16:05:10Z",
-    "engine": null,
+    "since": "2026-12-31T17:31:15Z",
+    "engine": "Mission engine",
     "tools": [
+     "Mission engine",
      "Test script"
     ],
     "tokens": null,
@@ -2328,17 +2342,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W13",
     "state": "working",
-    "job": "A part of the game",
+    "job": "One tower of 12 floors and one of 34 built by the building engine, beside the same two as they are",
     "more": 0,
-    "sign": "2026-12-31T16:34:29Z",
+    "sign": "2026-12-31T17:33:35Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T13:41:28Z",
+    "since": "2026-12-31T17:33:35Z",
     "engine": "Building engine",
     "tools": [
-     "Building engine",
-     "Test script"
+     "Building engine"
     ],
     "tokens": null,
     "why": "not counted",
@@ -2351,7 +2364,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T17:30:21Z",
+    "sign": "2026-12-31T17:31:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2515,21 +2528,20 @@
     "id": "CLAUDE-A1-W9",
     "account": "Claude 1",
     "who": "Claude 1, worker W9",
-    "state": "finished",
-    "job": "Parks like real Japanese city gardens: flowers in thick drifts by season, bushes, tree groups, a winding way to one heart, lamps at night. One park of Hoshino-ku first",
+    "state": "working",
+    "job": "Two own violin pieces, slow and fast, four single notes, the squeaking bow and a toy violin; the slow one can stop in the middle of a phrase",
     "more": 0,
-    "sign": "2026-12-31T17:23:55Z",
+    "sign": "2026-12-31T17:30:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "City engine",
+    "since": "2026-12-31T17:30:44Z",
+    "engine": null,
     "tools": [
-     "City engine",
      "Test script"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3603,117 +3615,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T17:30:38Z",
-  "newest": "2026-12-31T17:30:30Z",
+  "at": "2026-12-31T17:33:45Z",
+  "newest": "2026-12-31T17:33:35Z",
   "rows": [
-   {
-    "at": "2026-12-31T15:20:01Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": "2026-12-31T17:29:54Z",
-      "read": null,
-      "sign": "2026-12-31T17:29:54Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T15:22:32Z",
-    "who": "Claude 1 · W5",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T15:27:03Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Nothing can stand in another thing",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T15:39:10Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": "Rent by square metre that grows with every square and falls gently",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T15:41:22Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": "2026-12-31T17:29:54Z",
-      "read": null,
-      "sign": "2026-12-31T17:29:54Z"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T15:48:35Z",
-    "who": "Claude 1 · W4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "A changed picture or colour reaches everything by one command",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T15:49:53Z",
-    "who": "Claude 1 · lead",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Vice head 2 is on MAIN-RED now, do not give it out twice",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T16:04:44Z",
-      "read": "2026-12-31T16:05:29Z",
-      "sign": "2026-12-31T17:29:49Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T15:51:28Z",
     "who": "Claude 1 · W1",
@@ -3730,7 +3634,7 @@
       "who": "Head",
       "at": "2026-12-31T16:04:44Z",
       "read": "2026-12-31T16:04:57Z",
-      "sign": "2026-12-31T17:29:49Z"
+      "sign": "2026-12-31T17:31:43Z"
      }
     ]
    },
@@ -3891,19 +3795,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-31T16:16:40Z",
-    "who": "Claude 1 · W9",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Flower garden with a round glass house in Takamine-dai on the park…",
-    "answers": []
-   },
-   {
     "at": "2026-12-31T16:20:00Z",
     "who": "Head",
     "ai": "Head",
@@ -3925,19 +3816,6 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": "Rent by square metre that grows with every square and falls gently",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T16:20:08Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Exactly one fuel station in each of the 16 wards",
     "answers": []
    },
    {
@@ -4013,7 +3891,7 @@
       "who": "Head",
       "at": "2026-12-31T16:32:13Z",
       "read": "2026-12-31T16:32:52Z",
-      "sign": "2026-12-31T17:29:49Z"
+      "sign": "2026-12-31T17:31:43Z"
      }
     ]
    },
@@ -4207,7 +4085,7 @@
       "who": "Head",
       "at": "2026-12-31T17:19:33Z",
       "read": "2026-12-31T17:24:13Z",
-      "sign": "2026-12-31T17:29:49Z"
+      "sign": "2026-12-31T17:31:43Z"
      }
     ]
    },
@@ -4240,7 +4118,7 @@
       "who": "Head",
       "at": "2026-12-31T17:19:33Z",
       "read": "2026-12-31T17:21:51Z",
-      "sign": "2026-12-31T17:29:49Z"
+      "sign": "2026-12-31T17:31:43Z"
      }
     ]
    },
@@ -4260,7 +4138,7 @@
       "who": "Head",
       "at": "2026-12-31T17:19:33Z",
       "read": "2026-12-31T17:19:44Z",
-      "sign": "2026-12-31T17:29:49Z"
+      "sign": "2026-12-31T17:31:43Z"
      }
     ]
    },
@@ -4475,7 +4353,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2026-12-31T17:29:49Z"
+      "sign": "2026-12-31T17:31:43Z"
      }
     ]
    },
@@ -4495,9 +4373,154 @@
       "who": "Head",
       "at": null,
       "read": null,
+      "sign": "2026-12-31T17:31:43Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T17:30:34Z",
+    "who": "Claude 1 · W9",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Flower garden with a round glass house in Takamine-dai on the park…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T17:30:44Z",
+    "who": "Claude 1 · W9",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Two own violin pieces, slow and fast, four single notes, the…",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T17:31:07Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "The camera behind the shoulder goes in with the view button",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T17:31:10Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · VICE1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": "2026-12-31T17:31:43Z"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T17:31:15Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Hearts after each part of every romance side story",
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T17:31:43Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · lead"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "CHECK-FAST first, then SOC-UP. The checks go to the two checkers and the supervisor",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2026-12-31T17:33:21Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · CHK2"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T17:33:24Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T17:33:35Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "One tower of 12 floors and one of 34 built by the building engine,…",
+    "answers": []
    }
   ]
  }
