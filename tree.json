@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:52:54Z",
+ "updated": "2026-12-31T11:56:03Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T11:52:48Z",
+   "last_seen": "2026-12-31T11:55:57Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -193,14 +193,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-27T22:50:00Z",
-   "from": "owner",
-   "to": "CLAUDE-A1",
-   "kind": "order",
-   "issue": 6,
-   "text": "Zoning joins the city engine: the road decides what may be built beside it"
-  },
   {
    "time": "2026-12-27T22:50:30Z",
    "from": "CLAUDE-C1",
@@ -1304,6 +1296,14 @@
    "kind": "back",
    "issue": 6,
    "text": "Silent for more than an hour: Gemini, Art 2: 3D workshop"
+  },
+  {
+   "time": "2026-12-31T11:55:55Z",
+   "from": "CLAUDE-A1",
+   "to": "GOOGLE-CODE",
+   "kind": "back",
+   "issue": 6,
+   "text": "Silent for more than an hour: Gemini, Chat 1: missions"
   }
  ],
  "phases": [
@@ -1524,15 +1524,15 @@
   ],
   [
    "Log",
-   "2026-12-31T10:53:06Z"
+   "2026-12-31T11:55:55Z"
   ],
   [
    "Working now",
-   "2026-12-31T11:52:54Z"
+   "2026-12-31T11:56:03Z"
   ]
  ],
  "by": "AUTO",
- "mark": "db585c3d3612",
+ "mark": "f620f3224f5a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1584,7 +1584,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T11:52:54Z",
+  "at": "2026-12-31T11:56:03Z",
   "rows": [
    {
     "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
@@ -1643,8 +1643,8 @@
     "who": "Claude 1, worker W5",
     "state": "building",
     "since": "2026-12-31T08:25:47Z",
-    "alive": "2026-12-31T11:34:15Z",
-    "delivered": "2026-12-31T11:19:17Z",
+    "alive": "2026-12-31T11:54:00Z",
+    "delivered": "2026-12-31T11:53:56Z",
     "until": null,
     "tools": [
      "City engine",
@@ -2074,7 +2074,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T11:52:54Z",
+  "at": "2026-12-31T11:56:03Z",
   "to_check": 19,
   "accounts": [
    {
@@ -2100,9 +2100,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Sent back: Drawing of the four taps that lease whole floors: mark the space, place escalator and door, checklist green or red, offers; for store, office and hotel; no game code",
+    "job": "Gave out 10 new jobs",
     "more": 0,
-    "sign": "2026-12-31T11:34:41Z",
+    "sign": "2026-12-31T11:54:56Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2385,7 +2385,7 @@
     "state": "working",
     "job": "Nothing can stand in another thing: one book of used space asked by every maker and by Build mode, taken means moved or refused; the count over all 16 built wards reads zero",
     "more": 0,
-    "sign": "2026-12-31T11:34:15Z",
+    "sign": "2026-12-31T11:54:00Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3531,22 +3531,9 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T11:52:54Z",
-  "newest": "2026-12-31T11:48:17Z",
+  "at": "2026-12-31T11:56:03Z",
+  "newest": "2026-12-31T11:54:56Z",
   "rows": [
-   {
-    "at": "2026-12-31T08:09:03Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-31T08:12:28Z",
     "who": "Claude 1 · W2",
@@ -4131,7 +4118,7 @@
       "who": "Head",
       "at": "2026-12-31T11:26:14Z",
       "read": "2026-12-31T11:32:38Z",
-      "sign": "2026-12-31T11:34:41Z"
+      "sign": "2026-12-31T11:54:56Z"
      }
     ]
    },
@@ -4306,6 +4293,17 @@
     "all": false,
     "kind": "done",
     "text": "CHUO-FRONT, first part, ready FOR CHECK",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2026-12-31T11:54:56Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "10 new jobs are on the board",
     "job": null,
     "answers": []
    }
