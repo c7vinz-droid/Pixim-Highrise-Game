@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:23:04Z",
+ "updated": "2026-12-31T22:25:00Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2026-12-31T22:22:59Z",
+   "last_seen": "2026-12-31T22:24:54Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1512,11 +1512,11 @@
   ],
   [
    "Working now",
-   "2026-12-31T22:23:03Z"
+   "2026-12-31T22:24:59Z"
   ]
  ],
  "by": "AUTO",
- "mark": "4773484dc3cf",
+ "mark": "8b48edd6cb79",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1610,7 +1610,7 @@
   }
  ],
  "now": {
-  "at": "2026-12-31T22:23:03Z",
+  "at": "2026-12-31T22:24:59Z",
   "rows": [
    {
     "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
@@ -1622,6 +1622,19 @@
     "until": null,
     "tools": [
      "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
+    "who": "Claude 1, worker SUP",
+    "state": "checking",
+    "since": "2026-12-31T22:24:35Z",
+    "alive": "2026-12-31T22:24:43Z",
+    "delivered": "2026-12-31T22:22:53Z",
+    "until": null,
+    "tools": [
+     "People engine",
      "Test script"
     ]
    },
@@ -1868,22 +1881,22 @@
   ],
   "built": [
    {
-    "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
-    "who": "Claude 1, worker W1",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
+    "who": "Claude 1, worker W13, Claude 1, worker W14, Claude 1, worker W4, Claude 1, worker W5, Claude 1, worker W6, Claude 1, worker W7",
     "state": "checking",
     "tools": [
-     "City engine",
+     "People engine",
      "Test script"
     ],
     "tokens": null,
     "why": "not readable"
    },
    {
-    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
-    "who": "Claude 1, worker W13, Claude 1, worker W14, Claude 1, worker W4, Claude 1, worker W5, Claude 1, worker W6, Claude 1, worker W7",
-    "state": "check",
+    "job": "Nothing stands inside another thing, second half: yard things, plants, bins, bikes, signals and roof things ask the book of used space of worker 5; fences are his",
+    "who": "Claude 1, worker W1",
+    "state": "checking",
     "tools": [
-     "People engine",
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2206,8 +2219,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2026-12-31T22:23:03Z",
-  "to_check": 7,
+  "at": "2026-12-31T22:24:59Z",
+  "to_check": 6,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2234,7 +2247,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2026-12-31T22:22:57Z",
+    "sign": "2026-12-31T22:23:05Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2327,18 +2340,21 @@
     "id": "CLAUDE-A1-SUP",
     "account": "Claude 1",
     "who": "Claude 1, worker SUP",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "People walk and talk in groups, one mood gives face, bubble and small sound",
     "more": 0,
-    "sign": "2026-12-31T22:22:53Z",
+    "sign": "2026-12-31T22:24:43Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2026-12-31T22:24:35Z",
+    "engine": "Behavior engine",
+    "tools": [
+     "People engine",
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3739,7 +3755,7 @@
   ]
  },
  "chat": {
-  "at": "2026-12-31T22:23:04Z",
+  "at": "2026-12-31T22:25:00Z",
   "newest": "2026-12-31T22:22:53Z",
   "rows": [
    {
@@ -3757,8 +3773,8 @@
      {
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
-      "read": null,
-      "sign": "2026-12-31T22:22:53Z"
+      "read": "2026-12-31T22:24:12Z",
+      "sign": "2026-12-31T22:24:43Z"
      }
     ]
    },
@@ -3778,7 +3794,7 @@
       "who": "Head",
       "at": "2026-12-31T20:41:11Z",
       "read": "2026-12-31T21:05:16Z",
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -3821,8 +3837,8 @@
      {
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
-      "read": null,
-      "sign": "2026-12-31T22:22:53Z"
+      "read": "2026-12-31T22:24:15Z",
+      "sign": "2026-12-31T22:24:43Z"
      }
     ]
    },
@@ -3842,7 +3858,7 @@
       "who": "Head",
       "at": "2026-12-31T20:51:29Z",
       "read": "2026-12-31T21:05:25Z",
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -3861,8 +3877,8 @@
      {
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
-      "read": null,
-      "sign": "2026-12-31T22:22:53Z"
+      "read": "2026-12-31T22:24:18Z",
+      "sign": "2026-12-31T22:24:43Z"
      }
     ]
    },
@@ -3882,7 +3898,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": null,
-      "sign": "2026-12-31T22:22:53Z"
+      "sign": "2026-12-31T22:24:43Z"
      }
     ]
    },
@@ -3989,7 +4005,7 @@
       "who": "Head",
       "at": "2026-12-31T21:22:46Z",
       "read": "2026-12-31T21:23:13Z",
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4034,8 +4050,8 @@
      {
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
-      "read": null,
-      "sign": "2026-12-31T22:22:53Z"
+      "read": "2026-12-31T22:24:21Z",
+      "sign": "2026-12-31T22:24:43Z"
      }
     ]
    },
@@ -4055,7 +4071,7 @@
       "who": "Head",
       "at": "2026-12-31T21:22:46Z",
       "read": null,
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4075,7 +4091,7 @@
       "who": "Head",
       "at": "2026-12-31T21:36:35Z",
       "read": "2026-12-31T21:35:06Z",
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4102,7 +4118,7 @@
       "who": "Head",
       "at": "2026-12-31T21:36:35Z",
       "read": null,
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4149,7 +4165,7 @@
       "who": "Head",
       "at": "2026-12-31T21:37:41Z",
       "read": null,
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4169,7 +4185,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T21:37:50Z",
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4188,8 +4204,8 @@
      {
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
-      "read": null,
-      "sign": "2026-12-31T22:22:53Z"
+      "read": "2026-12-31T22:24:24Z",
+      "sign": "2026-12-31T22:24:43Z"
      }
     ]
    },
@@ -4223,7 +4239,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4243,7 +4259,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": null,
-      "sign": "2026-12-31T22:22:53Z"
+      "sign": "2026-12-31T22:24:43Z"
      }
     ]
    },
@@ -4328,7 +4344,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4349,7 +4365,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": "2026-12-31T21:44:53Z",
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4369,7 +4385,7 @@
       "who": "Head",
       "at": "2026-12-31T21:46:38Z",
       "read": null,
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4389,7 +4405,7 @@
       "who": "Head",
       "at": "2026-12-31T21:50:57Z",
       "read": "2026-12-31T21:50:08Z",
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4422,7 +4438,7 @@
       "who": "Head",
       "at": "2026-12-31T21:50:57Z",
       "read": null,
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4466,7 +4482,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": "2026-12-31T22:00:08Z",
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4499,7 +4515,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": null,
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4520,7 +4536,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": null,
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4552,8 +4568,8 @@
      {
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
-      "read": null,
-      "sign": "2026-12-31T22:22:53Z"
+      "read": "2026-12-31T22:24:43Z",
+      "sign": "2026-12-31T22:24:43Z"
      }
     ]
    },
@@ -4573,7 +4589,7 @@
       "who": "Claude 1 · SUP",
       "at": "2026-12-31T22:22:18Z",
       "read": null,
-      "sign": "2026-12-31T22:22:53Z"
+      "sign": "2026-12-31T22:24:43Z"
      }
     ]
    },
@@ -4606,7 +4622,7 @@
       "who": "Head",
       "at": "2026-12-31T22:09:22Z",
       "read": null,
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4626,7 +4642,7 @@
       "who": "Head",
       "at": "2026-12-31T22:09:22Z",
       "read": null,
-      "sign": "2026-12-31T22:22:57Z"
+      "sign": "2026-12-31T22:23:05Z"
      }
     ]
    },
@@ -4733,9 +4749,9 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
-      "at": null,
+      "at": "2026-12-31T22:24:35Z",
       "read": null,
-      "sign": "2026-12-31T22:22:53Z"
+      "sign": "2026-12-31T22:24:43Z"
      }
     ]
    },
