@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:00:27Z",
+ "updated": "2027-01-01T06:03:39Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T06:00:20Z",
+   "last_seen": "2027-01-01T06:03:33Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2027-01-01T05:31:53Z",
+ "counted": "2027-01-01T06:03:30Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T06:00:26Z"
+   "2027-01-01T06:03:39Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d534228d5317",
+ "mark": "6322564e631d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T06:00:26Z",
+  "at": "2027-01-01T06:03:39Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1788,18 +1788,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W9",
-    "state": "building",
-    "since": "2027-01-01T05:14:45Z",
-    "alive": "2027-01-01T05:16:53Z",
-    "delivered": "2027-01-01T05:16:53Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W10",
     "state": "silent",
     "since": "2027-01-01T02:42:25Z",
@@ -1871,6 +1859,18 @@
     "since": "2027-01-01T03:40:07Z",
     "alive": "2027-01-01T05:09:47Z",
     "delivered": "2027-01-01T05:01:26Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W9",
+    "state": "silent",
+    "since": "2027-01-01T05:14:45Z",
+    "alive": "2027-01-01T05:16:53Z",
+    "delivered": "2027-01-01T05:16:53Z",
     "until": null,
     "tools": [
      "Test script"
@@ -2222,7 +2222,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T06:00:26Z",
+  "at": "2027-01-01T06:03:39Z",
   "to_check": 1,
   "accounts": [
    {
@@ -3751,7 +3751,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T06:00:27Z",
+  "at": "2027-01-01T06:03:39Z",
   "newest": "2027-01-01T05:59:13Z",
   "rows": [
    {
