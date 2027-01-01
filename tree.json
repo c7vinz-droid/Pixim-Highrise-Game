@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:06:25Z",
+ "updated": "2027-01-01T08:09:39Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T08:06:20Z",
+   "last_seen": "2027-01-01T08:09:32Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2027-01-01T07:37:56Z",
+ "counted": "2027-01-01T08:09:28Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T08:06:25Z"
+   "2027-01-01T08:09:39Z"
   ]
  ],
  "by": "AUTO",
- "mark": "8f3ded819f70",
+ "mark": "422192ffe99e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,19 +1618,19 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T08:06:25Z",
+  "at": "2027-01-01T08:09:39Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Claude 1, worker CHECK1",
     "state": "checking",
-    "since": "2027-01-01T07:31:25Z",
-    "alive": "2027-01-01T07:32:51Z",
-    "delivered": "2027-01-01T07:31:21Z",
+    "since": "2027-01-01T08:07:55Z",
+    "alive": "2027-01-01T08:08:14Z",
+    "delivered": "2027-01-01T08:07:46Z",
     "until": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Game code",
+     "Test script"
     ]
    },
    {
@@ -1690,7 +1690,7 @@
     "state": "building",
     "since": "2026-12-31T18:15:52Z",
     "alive": "2027-01-01T08:01:51Z",
-    "delivered": "2027-01-01T04:58:27Z",
+    "delivered": "2027-01-01T08:01:17Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1711,16 +1711,16 @@
     ]
    },
    {
-    "job": "What is left of the texture command: colours of tower roofs, flat roofs and the far ring follow the colour file too; the pattern of tiled roofs becomes a picture, looking the same to the pixel; only pictures changed = only the sheet is painted again, same bytes as a whole build; packing the app refuses a ward with an old texture",
+    "job": "A part of the game",
     "who": "Claude 1, worker W13",
-    "state": "building",
-    "since": "2027-01-01T08:05:16Z",
-    "alive": "2027-01-01T08:05:16Z",
+    "state": "checking",
+    "since": "2027-01-01T08:09:03Z",
+    "alive": "2027-01-01T08:09:14Z",
     "delivered": "2026-12-31T19:25:05Z",
     "until": null,
     "tools": [
-     "City engine",
-     "Test script"
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1808,8 +1808,8 @@
     "who": "Claude 1, worker W7",
     "state": "building",
     "since": "2027-01-01T01:00:49Z",
-    "alive": "2027-01-01T07:32:48Z",
-    "delivered": "2027-01-01T07:32:48Z",
+    "alive": "2027-01-01T07:59:46Z",
+    "delivered": "2027-01-01T07:59:46Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1822,7 +1822,7 @@
     "who": "Claude 1, worker W7",
     "state": "building",
     "since": "2027-01-01T04:52:20Z",
-    "alive": "2027-01-01T07:32:48Z",
+    "alive": "2027-01-01T07:59:46Z",
     "delivered": "2027-01-01T06:51:24Z",
     "until": null,
     "tools": [
@@ -1834,8 +1834,8 @@
     "who": "Claude 1, worker W8",
     "state": "building",
     "since": "2027-01-01T07:43:32Z",
-    "alive": "2027-01-01T07:53:02Z",
-    "delivered": "2027-01-01T07:42:58Z",
+    "alive": "2027-01-01T07:54:48Z",
+    "delivered": "2027-01-01T07:54:48Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1847,8 +1847,8 @@
     "who": "Claude 1, worker W9",
     "state": "building",
     "since": "2027-01-01T07:55:13Z",
-    "alive": "2027-01-01T07:56:02Z",
-    "delivered": "2027-01-01T07:11:47Z",
+    "alive": "2027-01-01T08:05:02Z",
+    "delivered": "2027-01-01T08:05:02Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1871,7 +1871,18 @@
   "built": [
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W2, Claude 1, worker W6, Claude 1, worker W8",
+    "who": "Claude 1, worker W5",
+    "state": "checking",
+    "tools": [
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W9",
     "state": "checking",
     "tools": [
      "Test script",
@@ -1888,17 +1899,6 @@
      "City engine",
      "Test script",
      "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W5",
-    "state": "check",
-    "tools": [
-     "Game code",
-     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1960,17 +1960,6 @@
     "why": "not readable"
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W9",
-    "state": "check",
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Fair rent by quality, leaving, mood",
     "who": "Claude 1, worker W2, Claude 2, worker W2",
     "state": "passed",
@@ -2004,6 +1993,14 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Bushes stand still at the foot",
+    "who": "Claude 3, lead",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
@@ -2221,8 +2218,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T08:06:25Z",
-  "to_check": 8,
+  "at": "2027-01-01T08:09:39Z",
+  "to_check": 6,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2249,7 +2246,7 @@
     "state": "working",
     "job": "Gave out 18 new jobs",
     "more": 0,
-    "sign": "2027-01-01T08:00:52Z",
+    "sign": "2027-01-01T08:08:49Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2285,15 +2282,15 @@
     "state": "checking",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:32:51Z",
+    "sign": "2027-01-01T08:08:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T07:31:25Z",
-    "engine": null,
+    "since": "2027-01-01T08:07:55Z",
+    "engine": "Building engine",
     "tools": [
-     "Test script",
-     "Game code"
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2466,21 +2463,21 @@
     "id": "CLAUDE-A1-W13",
     "account": "Claude 1",
     "who": "Claude 1, worker W13",
-    "state": "working",
-    "job": "What is left of the texture command: colours of tower roofs, flat roofs and the far ring follow the colour file too; the pattern of tiled roofs becomes a picture, looking the same to the pixel; only pictures changed = only the sheet is painted again, same bytes as a whole build; packing the app refuses a ward with an old texture",
+    "state": "checking",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T08:05:16Z",
+    "sign": "2027-01-01T08:09:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T08:05:16Z",
-    "engine": "City engine",
+    "since": "2027-01-01T08:09:03Z",
+    "engine": null,
     "tools": [
-     "City engine",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2616,7 +2613,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2027-01-01T07:32:48Z",
+    "sign": "2027-01-01T07:59:46Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2638,7 +2635,7 @@
     "state": "working",
     "job": "The side streets are as full as before: the trial city lost 1 of 9 things beside its small streets (6.25 on 10 m on 30 December, 5.56 now); find which rule or merge took them away and bring them back by rule, never by lowering the test",
     "more": 0,
-    "sign": "2027-01-01T07:53:02Z",
+    "sign": "2027-01-01T07:54:48Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2659,7 +2656,7 @@
     "state": "working",
     "job": "The letters on shop signs can be read: today they are broken blocks in the running game, also close up (seen in the coin shop picture). Same names, same colours, one rule for every shop sign; before and after picture of one street at two distances",
     "more": 0,
-    "sign": "2027-01-01T07:56:02Z",
+    "sign": "2027-01-01T08:05:02Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3759,8 +3756,8 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T08:06:25Z",
-  "newest": "2027-01-01T08:05:16Z",
+  "at": "2027-01-01T08:09:39Z",
+  "newest": "2027-01-01T08:07:21Z",
   "rows": [
    {
     "at": "2027-01-01T03:52:50Z",
@@ -3838,9 +3835,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2027-01-01T06:04:11Z",
+      "at": "2027-01-01T06:04:20Z",
       "read": "2027-01-01T07:46:34Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -3871,22 +3868,11 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2027-01-01T06:04:11Z",
+      "at": "2027-01-01T06:04:20Z",
       "read": "2027-01-01T07:46:39Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
-   },
-   {
-    "at": "2027-01-01T06:04:11Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
-    "answers": []
    },
    {
     "at": "2027-01-01T06:09:59Z",
@@ -3924,7 +3910,7 @@
       "who": "Head",
       "at": "2027-01-01T06:17:10Z",
       "read": "2027-01-01T07:46:44Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -3957,7 +3943,7 @@
       "who": "Head",
       "at": "2027-01-01T06:41:00Z",
       "read": "2027-01-01T07:46:50Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -3988,7 +3974,7 @@
       "who": "Head",
       "at": "2027-01-01T06:41:00Z",
       "read": null,
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4008,7 +3994,7 @@
       "who": "Head",
       "at": "2027-01-01T06:41:00Z",
       "read": "2027-01-01T07:30:30Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4061,7 +4047,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": "2027-01-01T07:46:56Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4081,7 +4067,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": "2027-01-01T07:47:03Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4114,7 +4100,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": null,
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4135,7 +4121,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": "2027-01-01T07:47:15Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4155,7 +4141,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:47:22Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4176,7 +4162,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:47:29Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4242,7 +4228,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4288,7 +4274,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4308,7 +4294,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:47:36Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4328,7 +4314,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:47:45Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4395,7 +4381,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:47:53Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4415,7 +4401,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:50:38Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4435,7 +4421,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:48:03Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4456,7 +4442,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:48:12Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4478,7 +4464,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:48:21Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4500,7 +4486,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T08:00:52Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4520,7 +4506,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T08:00:45Z",
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4631,7 +4617,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4667,7 +4653,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4715,7 +4701,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T08:00:52Z"
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4735,7 +4721,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4755,7 +4741,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T08:08:49Z"
      }
     ]
    },
@@ -4774,6 +4760,19 @@
    },
    {
     "at": "2027-01-01T08:05:16Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "What is left of the texture command",
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T08:07:21Z",
     "who": "Claude 1 · W13",
     "ai": "Claude 1",
     "to": [
