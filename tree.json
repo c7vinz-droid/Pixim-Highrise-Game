@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:48:37Z",
+ "updated": "2027-01-01T02:51:46Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T02:48:31Z",
+   "last_seen": "2027-01-01T02:51:40Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T02:48:37Z"
+   "2027-01-01T02:51:45Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6ecc520d870b",
+ "mark": "7889ac60ef2e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,21 +1626,8 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T02:48:37Z",
+  "at": "2027-01-01T02:51:45Z",
   "rows": [
-   {
-    "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
-    "who": "Claude 1, worker CHECK1",
-    "state": "checking",
-    "since": "2027-01-01T01:10:04Z",
-    "alive": "2027-01-01T01:19:58Z",
-    "delivered": "2026-12-31T23:40:48Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
    {
     "job": "Bundle: AUTO-1 (a house with a manager or assistant runs by itself) and USE-1 (painted floor use, core). Fair rent and rent by size stay out until the first star is settled: JOIN-8",
     "who": "Claude 1, worker VICE1",
@@ -1782,6 +1769,31 @@
     ]
    },
    {
+    "job": "No car or bus ever drives over a person: his own car does it in 2 of 30 drives while turning, other vehicles in 0.3 % of all steps, mostly buses. Whoever turns looks along its whole way and waits",
+    "who": "Claude 1, worker W9",
+    "state": "building",
+    "since": "2026-12-31T22:07:11Z",
+    "alive": "2027-01-01T02:50:46Z",
+    "delivered": "2027-01-01T02:50:28Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W9",
+    "state": "building",
+    "since": "2026-12-31T22:07:11Z",
+    "alive": "2027-01-01T02:50:46Z",
+    "delivered": "2026-12-31T20:51:34Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
     "job": "A part of the game",
     "who": "Claude 1, lead",
     "state": "silent",
@@ -1885,45 +1897,9 @@
      "Game code",
      "Test script"
     ]
-   },
-   {
-    "job": "No car or bus ever drives over a person: his own car does it in 2 of 30 drives while turning, other vehicles in 0.3 % of all steps, mostly buses. Whoever turns looks along its whole way and waits",
-    "who": "Claude 1, worker W9",
-    "state": "silent",
-    "since": "2026-12-31T22:07:11Z",
-    "alive": "2026-12-31T22:07:11Z",
-    "delivered": "2026-12-31T20:51:34Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W9",
-    "state": "silent",
-    "since": "2026-12-31T22:07:11Z",
-    "alive": "2026-12-31T22:07:11Z",
-    "delivered": "2026-12-31T20:51:34Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ]
    }
   ],
   "built": [
-   {
-    "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
-    "who": "Claude 1, worker W7",
-    "state": "checking",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
    {
     "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
@@ -2033,6 +2009,16 @@
     "state": "passed",
     "tools": [
      "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "One list of faults for the whole game, green yellow red",
+    "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
      "Test script"
     ],
     "tokens": null,
@@ -2254,7 +2240,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T02:48:37Z",
+  "at": "2027-01-01T02:51:45Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2282,7 +2268,7 @@
     "state": "working",
     "job": "Put into the game: A part of the game",
     "more": 0,
-    "sign": "2027-01-01T02:43:07Z",
+    "sign": "2027-01-01T02:50:41Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2315,21 +2301,18 @@
     "id": "CLAUDE-A1-CHECK1",
     "account": "Claude 1",
     "who": "Claude 1, worker CHECK1",
-    "state": "checking",
-    "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2027-01-01T01:19:58Z",
+    "sign": "2027-01-01T02:51:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T01:10:04Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2689,7 +2672,7 @@
     "state": "working",
     "job": "No car or bus ever drives over a person: his own car does it in 2 of 30 drives while turning, other vehicles in 0.3 % of all steps, mostly buses. Whoever turns looks along its whole way and waits",
     "more": 1,
-    "sign": "2026-12-31T22:07:11Z",
+    "sign": "2027-01-01T02:50:46Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3791,35 +3774,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T02:48:37Z",
-  "newest": "2027-01-01T02:44:07Z",
+  "at": "2027-01-01T02:51:45Z",
+  "newest": "2027-01-01T02:50:50Z",
   "rows": [
-   {
-    "at": "2026-12-31T23:24:44Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Textures light on the phone and sharper close up",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T23:34:50Z",
-    "who": "Claude 1 · SUP",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Lease with a number of its own, a \"!\" for every painted use, soft…",
-    "answers": []
-   },
    {
     "at": "2026-12-31T23:35:45Z",
     "who": "Claude 1 · SUP",
@@ -3937,7 +3894,7 @@
       "who": "Head",
       "at": "2027-01-01T00:36:52Z",
       "read": "2027-01-01T01:25:25Z",
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4003,7 +3960,7 @@
       "who": "Head",
       "at": "2027-01-01T00:36:52Z",
       "read": "2027-01-01T01:24:46Z",
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4076,7 +4033,7 @@
       "who": "Head",
       "at": "2027-01-01T00:36:52Z",
       "read": null,
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4133,7 +4090,7 @@
       "who": "Head",
       "at": "2027-01-01T00:36:52Z",
       "read": null,
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4212,7 +4169,7 @@
       "who": "Head",
       "at": "2027-01-01T01:12:43Z",
       "read": "2027-01-01T01:24:50Z",
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4233,7 +4190,7 @@
       "who": "Head",
       "at": "2027-01-01T01:12:43Z",
       "read": "2027-01-01T01:12:52Z",
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      },
      {
       "who": "Claude 1 · SUP",
@@ -4401,7 +4358,7 @@
       "who": "Head",
       "at": "2027-01-01T01:26:11Z",
       "read": "2027-01-01T01:41:30Z",
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4512,7 +4469,7 @@
       "who": "Head",
       "at": "2027-01-01T02:19:44Z",
       "read": null,
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4553,7 +4510,7 @@
       "who": "Head",
       "at": "2027-01-01T02:19:44Z",
       "read": "2027-01-01T02:20:03Z",
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4573,7 +4530,7 @@
       "who": "Head",
       "at": "2027-01-01T02:19:44Z",
       "read": "2027-01-01T02:20:44Z",
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4617,7 +4574,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4637,7 +4594,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4657,7 +4614,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4691,7 +4648,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4742,9 +4699,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T02:50:41Z",
       "read": null,
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4762,9 +4719,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T02:50:41Z",
       "read": null,
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4802,9 +4759,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T02:50:41Z",
       "read": null,
-      "sign": "2027-01-01T02:43:07Z"
+      "sign": "2027-01-01T02:50:41Z"
      }
     ]
    },
@@ -4819,6 +4776,30 @@
     "kind": "done",
     "text": "Finished, waits for a check",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T02:50:41Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T02:50:50Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "30 % more big lots out of small ones, from Chuo-Sky outward",
     "answers": []
    }
   ]
