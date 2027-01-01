@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:01:09Z",
+ "updated": "2027-01-01T15:03:19Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T15:01:02Z",
+   "last_seen": "2027-01-01T15:03:13Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T15:01:08Z"
+   "2027-01-01T15:03:19Z"
   ]
  ],
  "by": "AUTO",
- "mark": "358f7585fbfe",
+ "mark": "508902843656",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T15:01:08Z",
+  "at": "2027-01-01T15:03:19Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1638,7 +1638,7 @@
     "who": "Claude 1, worker VICE1",
     "state": "building",
     "since": "2027-01-01T14:11:29Z",
-    "alive": "2027-01-01T14:30:56Z",
+    "alive": "2027-01-01T15:02:41Z",
     "delivered": "2026-12-31T17:21:56Z",
     "until": null,
     "tools": [
@@ -1693,6 +1693,19 @@
     "until": null,
     "tools": [
      "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W6",
+    "state": "building",
+    "since": "2027-01-01T15:03:01Z",
+    "alive": "2027-01-01T15:03:01Z",
+    "delivered": "2027-01-01T11:24:15Z",
+    "until": null,
+    "tools": [
+     "Game code",
      "Test script"
     ]
    },
@@ -2149,7 +2162,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T15:01:08Z",
+  "at": "2027-01-01T15:03:19Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2213,7 +2226,7 @@
     "state": "finished",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T14:28:49Z",
+    "sign": "2027-01-01T15:02:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2332,7 +2345,7 @@
     "state": "working",
     "job": "Joining the removals of dropped things, each as its own small bundle, the brush first. Nothing else rides along. Goes in during the lock",
     "more": 0,
-    "sign": "2027-01-01T14:30:56Z",
+    "sign": "2027-01-01T15:02:41Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2436,7 +2449,7 @@
     "state": "finished",
     "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
     "more": 0,
-    "sign": "2027-01-01T15:00:39Z",
+    "sign": "2027-01-01T15:01:03Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2637,18 +2650,18 @@
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "waits",
+    "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T14:42:59Z",
+    "sign": "2027-01-01T15:03:01Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2027-01-01T15:03:01Z",
     "engine": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Game code",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3804,55 +3817,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T15:01:09Z",
-  "newest": "2027-01-01T15:00:39Z",
+  "at": "2027-01-01T15:03:19Z",
+  "newest": "2027-01-01T15:02:10Z",
   "rows": [
-   {
-    "at": "2027-01-01T10:44:10Z",
-    "who": "Claude 1 · CHK4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "The side streets are as full as before",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T12:27:19Z",
-    "who": "Claude 1 · W9",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 3 · W2"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Asks for something",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · W2",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T12:29:28Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Scene engine of the stories",
-    "answers": []
-   },
    {
     "at": "2027-01-01T12:48:24Z",
     "who": "Head",
@@ -4022,26 +3989,6 @@
     "text": "I take this job",
     "job": "Joining the removals of dropped things, each as its own small bundle,…",
     "answers": []
-   },
-   {
-    "at": "2027-01-01T14:15:46Z",
-    "who": "Claude 1 · W16",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "This job is split as you said: +. The board doesn't let me claim one job",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T14:17:09Z",
-      "read": null,
-      "sign": "2027-01-01T14:58:28Z"
-     }
-    ]
    },
    {
     "at": "2027-01-01T14:16:00Z",
@@ -4241,7 +4188,7 @@
      {
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
-      "read": null,
+      "read": "2027-01-01T15:01:55Z",
       "sign": "2027-01-01T14:58:28Z"
      }
     ]
@@ -4888,6 +4835,100 @@
     "all": false,
     "kind": "ask",
     "text": "Road wear Hoshino, 'expected 21 approached stop lines, got 23'",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T15:01:03Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "For the aquarium ground take worker 17's entry",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T15:01:38Z",
+    "who": "An agent",
+    "ai": "Another account",
+    "to": [
+     "Claude 1 · SUP",
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "SILENT: CHATS to look at, no word and no push from Claude 1 · W10",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T15:01:38Z",
+    "who": "An agent",
+    "ai": "Another account",
+    "to": [
+     "Claude 1 · SUP",
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T15:02:10Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
     "job": null,
     "answers": [
      {
