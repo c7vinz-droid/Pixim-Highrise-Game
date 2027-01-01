@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:18:51Z",
+ "updated": "2027-01-01T01:20:18Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T01:18:44Z",
+   "last_seen": "2027-01-01T01:20:12Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T01:18:51Z"
+   "2027-01-01T01:20:18Z"
   ]
  ],
  "by": "AUTO",
- "mark": "bc31d801504e",
+ "mark": "ca3fea296c70",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,14 +1618,14 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T01:18:51Z",
+  "at": "2027-01-01T01:20:18Z",
   "rows": [
    {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
     "who": "Claude 1, worker CHECK1",
     "state": "checking",
     "since": "2027-01-01T01:10:04Z",
-    "alive": "2027-01-01T01:10:04Z",
+    "alive": "2027-01-01T01:19:58Z",
     "delivered": "2026-12-31T23:40:48Z",
     "until": null,
     "tools": [
@@ -1674,7 +1674,7 @@
     "state": "building",
     "since": "2026-12-31T22:22:49Z",
     "alive": "2027-01-01T01:13:46Z",
-    "delivered": "2026-12-31T23:31:15Z",
+    "delivered": "2027-01-01T01:07:08Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1688,7 +1688,7 @@
     "state": "building",
     "since": "2026-12-31T22:22:49Z",
     "alive": "2027-01-01T01:13:46Z",
-    "delivered": "2026-12-31T23:31:15Z",
+    "delivered": "2027-01-01T01:07:08Z",
     "until": null,
     "tools": [
      "Blender",
@@ -1727,8 +1727,8 @@
     "who": "Claude 1, worker W7",
     "state": "building",
     "since": "2027-01-01T01:00:49Z",
-    "alive": "2027-01-01T01:05:56Z",
-    "delivered": "2027-01-01T01:00:35Z",
+    "alive": "2027-01-01T01:14:07Z",
+    "delivered": "2027-01-01T01:14:07Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1920,6 +1920,22 @@
     "why": "not readable"
    },
    {
+    "job": "One drawing sheet of the roofed market street: roof, gate, inside by day and in the evening",
+    "who": "Gemini, art chat 1",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
+    "who": "Gemini, art chat 1",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "Fair rent by quality, leaving, mood",
     "who": "Claude 1, worker W2, Claude 2, worker W2",
     "state": "passed",
@@ -1995,28 +2011,6 @@
    {
     "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
     "who": "Head, Claude 3, worker C",
-    "state": "passed",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "City engine: checks on the written plan, in seconds",
-    "who": "Claude 3, worker W3",
-    "state": "passed",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "City engine: a ward is loaded from a list of things",
-    "who": "Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -2241,8 +2235,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T01:18:51Z",
-  "to_check": 0,
+  "at": "2027-01-01T01:20:18Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2305,7 +2299,7 @@
     "state": "checking",
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
     "more": 0,
-    "sign": "2027-01-01T01:10:04Z",
+    "sign": "2027-01-01T01:19:58Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2631,7 +2625,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T01:05:56Z",
+    "sign": "2027-01-01T01:14:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3687,14 +3681,14 @@
     "account": "Gemini",
     "who": "Gemini, art chat 1",
     "state": "waits",
-    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "more": 0,
-    "sign": "2026-12-31T23:48:31Z",
+    "job": "One drawing sheet of the roofed market street: roof, gate, inside by day and in the evening",
+    "more": 2,
+    "sign": "2027-01-01T01:18:38Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "City engine",
+    "engine": null,
     "tools": null,
     "tokens": null,
     "why": "not readable",
@@ -3775,42 +3769,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T01:18:51Z",
-  "newest": "2027-01-01T01:18:18Z",
+  "at": "2027-01-01T01:20:18Z",
+  "newest": "2027-01-01T01:19:58Z",
   "rows": [
-   {
-    "at": "2026-12-31T22:00:04Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Tenants seen coming and going, sizes, old saves. Its money test is red",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T22:00:15Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · W14"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "UI-STD phone look: the supervisor has the screen look job, I have left it to them",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T22:09:22Z",
-      "read": null,
-      "sign": "2027-01-01T01:18:18Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T22:04:45Z",
     "who": "Claude 1 · W10",
@@ -4785,6 +4746,39 @@
     "answers": [
      {
       "who": "Gemini · art chat 1",
+      "at": null,
+      "read": null,
+      "sign": "2027-01-01T01:18:38Z"
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T01:18:38Z",
+    "who": "Gemini · art chat 1",
+    "ai": "Gemini",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "One drawing sheet of the roofed market street",
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T01:19:58Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · SUP"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "UI-STD, my 17 on a built ward: 11 green. RED and new on the branch",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
       "at": null,
       "read": null,
       "sign": null
