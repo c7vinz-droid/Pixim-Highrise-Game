@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:35:02Z",
+ "updated": "2027-01-01T06:38:11Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T06:34:55Z",
+   "last_seen": "2027-01-01T06:38:04Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T06:35:02Z"
+   "2027-01-01T06:38:11Z"
   ]
  ],
  "by": "AUTO",
- "mark": "4f796acee37a",
+ "mark": "837657e1b8f6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T06:35:02Z",
+  "at": "2027-01-01T06:38:11Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1693,6 +1693,18 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "Two own violin pieces, slow and fast, four single notes, the squeaking bow and a toy violin; the slow one can stop in the middle of a phrase",
+    "who": "Claude 1, worker W2",
+    "state": "building",
+    "since": "2027-01-01T06:37:28Z",
+    "alive": "2027-01-01T06:37:28Z",
+    "delivered": "2027-01-01T05:21:32Z",
+    "until": null,
+    "tools": [
+     "Test script"
     ]
    },
    {
@@ -1798,19 +1810,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W2",
-    "state": "silent",
-    "since": "2027-01-01T03:54:37Z",
-    "alive": "2027-01-01T05:21:37Z",
-    "delivered": "2027-01-01T05:21:32Z",
-    "until": null,
-    "tools": [
-     "Landlord",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W4",
     "state": "silent",
     "since": "2026-12-31T22:22:49Z",
@@ -1834,19 +1833,6 @@
     "tools": [
      "Blender",
      "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
-    "state": "silent",
-    "since": "2027-01-01T01:13:46Z",
-    "alive": "2027-01-01T05:24:10Z",
-    "delivered": "2026-12-31T20:09:12Z",
-    "until": null,
-    "tools": [
-     "Building engine",
      "Test script"
     ]
    },
@@ -2221,7 +2207,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T06:35:02Z",
+  "at": "2027-01-01T06:38:11Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2249,7 +2235,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2027-01-01T06:18:08Z",
+    "sign": "2027-01-01T06:37:32Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2502,16 +2488,15 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "working",
-    "job": "A part of the game",
+    "job": "Two own violin pieces, slow and fast, four single notes, the squeaking bow and a toy violin; the slow one can stop in the middle of a phrase",
     "more": 0,
-    "sign": "2027-01-01T05:21:37Z",
+    "sign": "2027-01-01T06:37:28Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T03:54:37Z",
+    "since": "2027-01-01T06:37:28Z",
     "engine": null,
     "tools": [
-     "Landlord",
      "Test script"
     ],
     "tokens": null,
@@ -2544,7 +2529,7 @@
     "who": "Claude 1, worker W4",
     "state": "working",
     "job": "A part of the game",
-    "more": 2,
+    "more": 1,
     "sign": "2027-01-01T05:24:10Z",
     "until": null,
     "helpers": [],
@@ -3748,33 +3733,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T06:35:02Z",
-  "newest": "2027-01-01T06:20:49Z",
+  "at": "2027-01-01T06:38:11Z",
+  "newest": "2027-01-01T06:37:32Z",
   "rows": [
-   {
-    "at": "2027-01-01T02:50:41Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T02:50:50Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "30 % more big lots out of small ones, from Chuo-Sky outward",
-    "answers": []
-   },
    {
     "at": "2027-01-01T03:24:07Z",
     "who": "Head",
@@ -3872,7 +3833,7 @@
       "who": "Head",
       "at": "2027-01-01T03:51:12Z",
       "read": "2027-01-01T03:45:47Z",
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -3892,7 +3853,7 @@
       "who": "Head",
       "at": "2027-01-01T03:51:12Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -3977,7 +3938,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": "2027-01-01T03:54:43Z",
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -3997,7 +3958,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": "2027-01-01T05:31:13Z",
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4017,7 +3978,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4037,7 +3998,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": "2027-01-01T06:20:49Z",
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4057,7 +4018,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4077,7 +4038,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4097,7 +4058,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4138,7 +4099,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4159,7 +4120,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4179,7 +4140,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4199,7 +4160,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4220,7 +4181,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4272,7 +4233,7 @@
       "who": "Head",
       "at": "2027-01-01T04:57:38Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4292,7 +4253,7 @@
       "who": "Head",
       "at": "2027-01-01T05:09:43Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4343,7 +4304,7 @@
       "who": "Head",
       "at": "2027-01-01T05:30:04Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4422,7 +4383,7 @@
       "who": "Head",
       "at": "2027-01-01T05:30:04Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4453,7 +4414,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4473,7 +4434,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4494,7 +4455,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4514,7 +4475,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4555,7 +4516,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4588,7 +4549,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4639,7 +4600,7 @@
       "who": "Head",
       "at": "2027-01-01T06:17:10Z",
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4672,7 +4633,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4703,7 +4664,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4723,7 +4684,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T06:18:08Z"
+      "sign": "2027-01-01T06:37:32Z"
      }
     ]
    },
@@ -4765,6 +4726,39 @@
     "text": "Answers",
     "job": null,
     "answers": []
+   },
+   {
+    "at": "2027-01-01T06:37:28Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Two own violin pieces, slow and fast, four single notes, the…",
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T06:37:32Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · SUP"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
