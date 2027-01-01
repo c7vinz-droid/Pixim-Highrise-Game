@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:03:21Z",
+ "updated": "2027-01-01T07:06:33Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T07:03:15Z",
+   "last_seen": "2027-01-01T07:06:27Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2027-01-01T06:34:52Z",
+ "counted": "2027-01-01T07:06:24Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T07:03:21Z"
+   "2027-01-01T07:06:33Z"
   ]
  ],
  "by": "AUTO",
- "mark": "9ce30520fe88",
+ "mark": "ef4a849dfed3",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,20 +1618,8 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T07:03:21Z",
+  "at": "2027-01-01T07:06:33Z",
   "rows": [
-   {
-    "job": "The four slowest tests of the game run in parts side by side: market, city_network, road_lines, cars_on_road (road_join has it already). Same questions, same numbers, every part asks its own wards or streets and the parts together ask everything; the count of questions before and after stands in the note. Also shop_rooms (1,439 s alone) and layer_check (over 900 s): both pass the time limit, not the question",
-    "who": "Claude 1, worker CHK2",
-    "state": "building",
-    "since": "2027-01-01T06:19:13Z",
-    "alive": "2027-01-01T06:19:13Z",
-    "delivered": "2027-01-01T05:58:21Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W1",
@@ -1641,20 +1629,6 @@
     "delivered": "2027-01-01T05:48:22Z",
     "until": null,
     "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W10",
-    "state": "building",
-    "since": "2027-01-01T06:20:45Z",
-    "alive": "2027-01-01T06:20:58Z",
-    "delivered": "2026-12-31T21:43:15Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Game code",
      "Test script"
     ]
    },
@@ -1688,7 +1662,7 @@
     "who": "Claude 1, worker W3",
     "state": "testing",
     "since": "2027-01-01T01:51:25Z",
-    "alive": "2027-01-01T07:02:25Z",
+    "alive": "2027-01-01T07:05:07Z",
     "delivered": "2027-01-01T06:04:23Z",
     "until": "2027-01-01T07:55:00Z",
     "tools": [
@@ -1700,7 +1674,7 @@
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2027-01-01T07:02:11Z",
-    "alive": "2027-01-01T07:02:22Z",
+    "alive": "2027-01-01T07:05:17Z",
     "delivered": "2027-01-01T07:02:07Z",
     "until": null,
     "tools": [
@@ -1708,29 +1682,29 @@
     ]
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W7",
-    "state": "building",
-    "since": "2027-01-01T01:00:49Z",
-    "alive": "2027-01-01T06:21:26Z",
-    "delivered": "2027-01-01T03:48:36Z",
+    "job": "The four slowest tests of the game run in parts side by side: market, city_network, road_lines, cars_on_road (road_join has it already). Same questions, same numbers, every part asks its own wards or streets and the parts together ask everything; the count of questions before and after stands in the note. Also shop_rooms (1,439 s alone) and layer_check (over 900 s): both pass the time limit, not the question",
+    "who": "Claude 1, worker CHK2",
+    "state": "silent",
+    "since": "2027-01-01T06:19:13Z",
+    "alive": "2027-01-01T06:19:13Z",
+    "delivered": "2027-01-01T05:58:21Z",
     "until": null,
     "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
+     "Test script"
     ]
    },
    {
-    "job": "The bigger lots never get a front door nobody can reach: today 58 more doors stand more than 35 cm above or under their street without room for steps (22 > 80), nearly all at the 128 joined lots. Rule, in this order: the house's ground floor takes the height of the street at its door; the house steps back until the steps fit",
-    "who": "Claude 1, worker W7",
-    "state": "building",
-    "since": "2027-01-01T04:52:20Z",
-    "alive": "2027-01-01T06:21:26Z",
-    "delivered": "2027-01-01T05:37:29Z",
+    "job": "A part of the game",
+    "who": "Claude 1, worker W10",
+    "state": "silent",
+    "since": "2027-01-01T06:20:45Z",
+    "alive": "2027-01-01T06:20:58Z",
+    "delivered": "2026-12-31T21:43:15Z",
     "until": null,
     "tools": [
-     "City engine"
+     "City engine",
+     "Game code",
+     "Test script"
     ]
    },
    {
@@ -1822,6 +1796,32 @@
     "until": null,
     "tools": [
      "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W7",
+    "state": "silent",
+    "since": "2027-01-01T01:00:49Z",
+    "alive": "2027-01-01T06:21:26Z",
+    "delivered": "2027-01-01T03:48:36Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "The bigger lots never get a front door nobody can reach: today 58 more doors stand more than 35 cm above or under their street without room for steps (22 > 80), nearly all at the 128 joined lots. Rule, in this order: the house's ground floor takes the height of the street at its door; the house steps back until the steps fit",
+    "who": "Claude 1, worker W7",
+    "state": "silent",
+    "since": "2027-01-01T04:52:20Z",
+    "alive": "2027-01-01T06:21:26Z",
+    "delivered": "2027-01-01T05:37:29Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    },
    {
@@ -2196,7 +2196,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T07:03:21Z",
+  "at": "2027-01-01T07:06:33Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2500,7 +2500,7 @@
     "state": "testing",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:02:25Z",
+    "sign": "2027-01-01T07:05:07Z",
     "until": "2027-01-01T07:55:00Z",
     "helpers": [],
     "role": "worker",
@@ -2562,7 +2562,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:02:22Z",
+    "sign": "2027-01-01T07:05:17Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3723,20 +3723,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T07:03:21Z",
-  "newest": "2027-01-01T07:02:07Z",
+  "at": "2027-01-01T07:06:33Z",
+  "newest": "2027-01-01T07:05:17Z",
   "rows": [
-   {
-    "at": "2027-01-01T03:38:40Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "The coordinator told me to take the red tests, one fault at a time",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2027-01-01T03:43:44Z",
     "who": "Claude 1 · VICE1",
@@ -4765,6 +4754,26 @@
     "text": "Finished, waits for a check",
     "job": "Textures light on the phone and sharper close up",
     "answers": []
+   },
+   {
+    "at": "2027-01-01T07:05:17Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · CHECK1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
