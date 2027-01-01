@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:24:55Z",
+ "updated": "2027-01-01T19:34:03Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T19:24:49Z",
+   "last_seen": "2027-01-01T19:33:58Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T19:24:54Z"
+   "2027-01-01T19:34:03Z"
   ]
  ],
  "by": "AUTO",
- "mark": "2b87596f160a",
+ "mark": "747ebea10e50",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,18 +1594,19 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T19:24:54Z",
+  "at": "2027-01-01T19:34:03Z",
   "rows": [
    {
-    "job": "Joining the removals of dropped things, each as its own small bundle, the brush first. Nothing else rides along. Goes in during the lock",
-    "who": "Claude 1, worker VICE1",
-    "state": "silent",
-    "since": "2027-01-01T14:11:29Z",
-    "alive": "2027-01-01T15:37:19Z",
-    "delivered": "2026-12-31T17:21:56Z",
+    "job": "A part of the game",
+    "who": "Claude 1, worker CHK5",
+    "state": "checking",
+    "since": "2027-01-01T19:31:33Z",
+    "alive": "2027-01-01T19:31:59Z",
+    "delivered": null,
     "until": null,
     "tools": [
-     "Test script"
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1636,19 +1637,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W11",
-    "state": "silent",
-    "since": "2027-01-01T00:42:52Z",
-    "alive": "2027-01-01T12:39:34Z",
-    "delivered": "2027-01-01T12:39:34Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W12",
     "state": "silent",
     "since": "2026-12-31T18:15:52Z",
@@ -1670,19 +1658,6 @@
     "until": null,
     "tools": [
      "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
-    "who": "Claude 1, worker W18",
-    "state": "silent",
-    "since": "2027-01-01T13:47:27Z",
-    "alive": "2027-01-01T14:56:19Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
      "Test script"
     ]
    },
@@ -1785,7 +1760,7 @@
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W16, Claude 1, worker W6",
-    "state": "check",
+    "state": "checking",
     "tools": [
      "Test script",
      "Game code"
@@ -2126,8 +2101,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T19:24:54Z",
-  "to_check": 2,
+  "at": "2027-01-01T19:34:03Z",
+  "to_check": 1,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2264,18 +2239,21 @@
     "id": "CLAUDE-A1-CHK5",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK5",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T19:23:22Z",
+    "sign": "2027-01-01T19:31:59Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2027-01-01T19:31:33Z",
     "engine": null,
-    "tools": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2321,18 +2299,16 @@
     "id": "CLAUDE-A1-VICE1",
     "account": "Claude 1",
     "who": "Claude 1, worker VICE1",
-    "state": "working",
-    "job": "Joining the removals of dropped things, each as its own small bundle, the brush first. Nothing else rides along. Goes in during the lock",
+    "state": "finished",
+    "job": "A part of the game",
     "more": 0,
     "sign": "2027-01-01T15:37:19Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T14:11:29Z",
+    "since": null,
     "engine": null,
-    "tools": [
-     "Test script"
-    ],
+    "tools": null,
     "tokens": null,
     "why": "not counted",
     "runs": "model and effort not reported"
@@ -2383,21 +2359,21 @@
     "id": "CLAUDE-A1-W11",
     "account": "Claude 1",
     "who": "Claude 1, worker W11",
-    "state": "working",
-    "job": "A part of the game",
+    "state": "finished",
+    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
     "more": 0,
     "sign": "2027-01-01T12:39:34Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T00:42:52Z",
-    "engine": "City engine",
+    "since": null,
+    "engine": null,
     "tools": [
-     "City engine",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2521,21 +2497,18 @@
     "id": "CLAUDE-A1-W18",
     "account": "Claude 1",
     "who": "Claude 1, worker W18",
-    "state": "working",
-    "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
+    "state": "none",
+    "job": null,
     "more": 0,
     "sign": "2027-01-01T14:56:19Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T13:47:27Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3794,7 +3767,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T19:24:54Z",
+  "at": "2027-01-01T19:34:03Z",
   "newest": "2027-01-01T19:13:03Z",
   "rows": [
    {
