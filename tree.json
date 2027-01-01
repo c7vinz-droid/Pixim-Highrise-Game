@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:37:59Z",
+ "updated": "2027-01-01T04:41:10Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T04:37:53Z",
+   "last_seen": "2027-01-01T04:41:02Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -32,7 +32,7 @@
    "account": "Claude 1",
    "name": "Claude 1, builder 2",
    "state": "working",
-   "last_seen": "2027-01-01T02:27:45Z",
+   "last_seen": "2027-01-01T04:38:46Z",
    "job": "Joined into the game: parts of the behavior engine",
    "branch": "",
    "helpers": null,
@@ -193,6 +193,14 @@
   }
  ],
  "log": [
+  {
+   "time": "2026-12-27T22:50:00Z",
+   "from": "owner",
+   "to": "CLAUDE-A1",
+   "kind": "order",
+   "issue": 6,
+   "text": "Zoning joins the city engine: the road decides what may be built beside it"
+  },
   {
    "time": "2026-12-27T23:45:00Z",
    "from": "owner",
@@ -1508,7 +1516,7 @@
   ],
   [
    "Builders",
-   "2027-01-01T02:27:45Z"
+   "2027-01-01T04:38:46Z"
   ],
   [
    "Gemini",
@@ -1520,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T04:37:59Z"
+   "2027-01-01T04:41:09Z"
   ]
  ],
  "by": "AUTO",
- "mark": "96b5f7208200",
+ "mark": "b5048696dfc5",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1626,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T04:37:59Z",
+  "at": "2027-01-01T04:41:09Z",
   "rows": [
    {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
@@ -1715,7 +1723,7 @@
     "who": "Claude 1, worker W14",
     "state": "building",
     "since": "2027-01-01T02:37:06Z",
-    "alive": "2027-01-01T04:36:12Z",
+    "alive": "2027-01-01T04:40:27Z",
     "delivered": "2026-12-31T11:23:37Z",
     "until": null,
     "tools": [
@@ -1804,19 +1812,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W5",
-    "state": "building",
-    "since": "2026-12-31T21:40:54Z",
-    "alive": "2027-01-01T03:53:41Z",
-    "delivered": "2027-01-01T02:58:04Z",
-    "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2027-01-01T02:34:56Z",
@@ -1841,14 +1836,39 @@
     ]
    },
    {
-    "job": "Bundle: UI-STD, one look for every screen, alone. 15 jobs build on it, so it goes in front of every other bundle as soon as its check has passed",
-    "who": "Claude 1, worker VICE1",
-    "state": "silent",
-    "since": "2027-01-01T03:43:44Z",
-    "alive": "2027-01-01T03:43:44Z",
-    "delivered": "2026-12-31T17:21:56Z",
+    "job": "A part of the game",
+    "who": "Claude 1, worker W8",
+    "state": "building",
+    "since": "2026-12-31T23:42:36Z",
+    "alive": "2027-01-01T04:36:23Z",
+    "delivered": "2027-01-01T04:36:23Z",
     "until": null,
     "tools": [
+     "Game code"
+    ]
+   },
+   {
+    "job": "Lakes and the sea are drawn in every ward that has them",
+    "who": "Claude 1, worker W8",
+    "state": "building",
+    "since": "2026-12-31T03:12:18Z",
+    "alive": "2027-01-01T04:36:23Z",
+    "delivered": "2026-12-31T23:27:59Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W5",
+    "state": "silent",
+    "since": "2026-12-31T21:40:54Z",
+    "alive": "2027-01-01T03:53:41Z",
+    "delivered": "2027-01-01T02:58:04Z",
+    "until": null,
+    "tools": [
+     "Game code",
      "Test script"
     ]
    },
@@ -1864,30 +1884,6 @@
      "City engine",
      "Test script",
      "Game code"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W8",
-    "state": "silent",
-    "since": "2026-12-31T23:42:36Z",
-    "alive": "2027-01-01T03:45:03Z",
-    "delivered": "2027-01-01T03:45:03Z",
-    "until": null,
-    "tools": [
-     "Game code"
-    ]
-   },
-   {
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "who": "Claude 1, worker W8",
-    "state": "silent",
-    "since": "2026-12-31T03:12:18Z",
-    "alive": "2027-01-01T03:45:03Z",
-    "delivered": "2026-12-31T23:27:59Z",
-    "until": null,
-    "tools": [
-     "City engine"
     ]
    }
   ],
@@ -2232,7 +2228,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T04:37:59Z",
+  "at": "2027-01-01T04:41:09Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2373,18 +2369,16 @@
     "id": "CLAUDE-A1-VICE1",
     "account": "Claude 1",
     "who": "Claude 1, worker VICE1",
-    "state": "working",
-    "job": "Bundle: UI-STD, one look for every screen, alone. 15 jobs build on it, so it goes in front of every other bundle as soon as its check has passed",
+    "state": "finished",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T03:43:44Z",
+    "sign": "2027-01-01T04:39:41Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T03:43:44Z",
+    "since": null,
     "engine": null,
-    "tools": [
-     "Test script"
-    ],
+    "tools": null,
     "tokens": null,
     "why": "not counted",
     "runs": "model and effort not reported"
@@ -2500,7 +2494,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T04:36:12Z",
+    "sign": "2027-01-01T04:40:27Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2648,7 +2642,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2027-01-01T03:45:03Z",
+    "sign": "2027-01-01T04:36:23Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3770,33 +3764,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T04:37:59Z",
-  "newest": "2027-01-01T04:35:12Z",
+  "at": "2027-01-01T04:41:10Z",
+  "newest": "2027-01-01T04:40:16Z",
   "rows": [
-   {
-    "at": "2027-01-01T00:42:15Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "9 new jobs are on the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T00:43:23Z",
-    "who": "Claude 1 · SUP",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "One look for every screen",
-    "answers": []
-   },
    {
     "at": "2027-01-01T00:55:47Z",
     "who": "Claude 1 · W11",
@@ -3894,47 +3864,6 @@
     "text": "Checked and passed",
     "job": "One drawing sheet of the roofed market street",
     "answers": []
-   },
-   {
-    "at": "2027-01-01T01:41:21Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Head",
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T01:41:27Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
    },
    {
     "at": "2027-01-01T01:57:40Z",
@@ -4759,6 +4688,88 @@
     "all": false,
     "kind": "ask",
     "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T04:39:31Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · VICE1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T04:39:35Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T04:39:39Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Rest of the 12",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T04:40:16Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · VICE1",
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "I'm putting one job + OLD-CITY on the game's files and running the slow tests in parts",
     "job": null,
     "answers": [
      {
