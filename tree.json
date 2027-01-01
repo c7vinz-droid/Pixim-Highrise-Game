@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:38:27Z",
+ "updated": "2027-01-01T15:41:36Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T15:38:20Z",
+   "last_seen": "2027-01-01T15:41:29Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T15:38:26Z"
+   "2027-01-01T15:41:36Z"
   ]
  ],
  "by": "AUTO",
- "mark": "4c4d958f7cfe",
+ "mark": "8d1b097d7557",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,7 +1626,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T15:38:26Z",
+  "at": "2027-01-01T15:41:36Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1680,19 +1680,6 @@
     ]
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W12",
-    "state": "building",
-    "since": "2026-12-31T18:15:52Z",
-    "alive": "2027-01-01T14:54:25Z",
-    "delivered": "2027-01-01T14:44:06Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "A test that compares the floors of every built house with the floors its lot has in the layout, all wards, in every finished ward file. Allowed to differ: only the lots named in one list with the reason (the crossing lots 129, 102, 351, story houses, what the player built). Green on the trial city, and red with one house raised by a script",
     "who": "Claude 1, worker W15",
     "state": "building",
@@ -1709,8 +1696,8 @@
     "who": "Claude 1, worker W16",
     "state": "building",
     "since": "2027-01-01T15:17:34Z",
-    "alive": "2027-01-01T15:17:34Z",
-    "delivered": "2027-01-01T12:42:07Z",
+    "alive": "2027-01-01T15:17:54Z",
+    "delivered": "2027-01-01T15:17:54Z",
     "until": null,
     "tools": [
      "Game code",
@@ -1731,15 +1718,15 @@
     ]
    },
    {
-    "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
-    "who": "Claude 1, worker W18",
+    "job": "A part of the game",
+    "who": "Claude 1, worker W5",
     "state": "building",
-    "since": "2027-01-01T13:47:27Z",
-    "alive": "2027-01-01T14:56:19Z",
-    "delivered": null,
+    "since": "2027-01-01T15:39:27Z",
+    "alive": "2027-01-01T15:39:54Z",
+    "delivered": "2026-12-31T21:40:07Z",
     "until": null,
     "tools": [
-     "City engine",
+     "Game code",
      "Test script"
     ]
    },
@@ -1803,6 +1790,32 @@
     "since": "2027-01-01T00:42:52Z",
     "alive": "2027-01-01T12:39:34Z",
     "delivered": "2027-01-01T12:39:34Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W12",
+    "state": "silent",
+    "since": "2026-12-31T18:15:52Z",
+    "alive": "2027-01-01T14:54:25Z",
+    "delivered": "2027-01-01T14:44:06Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
+    "who": "Claude 1, worker W18",
+    "state": "silent",
+    "since": "2027-01-01T13:47:27Z",
+    "alive": "2027-01-01T14:56:19Z",
+    "delivered": null,
     "until": null,
     "tools": [
      "City engine",
@@ -1985,12 +1998,12 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2027-01-01T14:43:30Z",
+   "read": "2027-01-01T15:38:15Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 15,
+    "used": 17,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
@@ -2196,7 +2209,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T15:38:26Z",
+  "at": "2027-01-01T15:41:36Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2542,7 +2555,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T15:17:34Z",
+    "sign": "2027-01-01T15:17:54Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2666,21 +2679,21 @@
     "id": "CLAUDE-A1-W5",
     "account": "Claude 1",
     "who": "Claude 1, worker W5",
-    "state": "finished",
-    "job": "Build mode asks the same book of used space: a thing that would stand in another is red, OK stays grey, it slips to the nearest free spot while the player moves it",
+    "state": "working",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T11:17:26Z",
+    "sign": "2027-01-01T15:39:54Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": "Build mode",
+    "since": "2027-01-01T15:39:27Z",
+    "engine": null,
     "tools": [
-     "Build mode",
+     "Game code",
      "Test script"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3854,7 +3867,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T15:38:26Z",
+  "at": "2027-01-01T15:41:36Z",
   "newest": "2027-01-01T15:37:19Z",
   "rows": [
    {
