@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:49:50Z",
+ "updated": "2027-01-01T20:59:24Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T20:49:45Z",
+   "last_seen": "2027-01-01T20:59:19Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T20:49:50Z"
+   "2027-01-01T20:59:24Z"
   ]
  ],
  "by": "AUTO",
- "mark": "b9b0c3a5f82f",
+ "mark": "2c3fc756c1c2",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,7 +1594,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T20:49:50Z",
+  "at": "2027-01-01T20:59:24Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1624,19 +1624,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W12",
-    "state": "silent",
-    "since": "2026-12-31T18:15:52Z",
-    "alive": "2027-01-01T14:54:25Z",
-    "delivered": "2027-01-01T14:44:06Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W16",
     "state": "silent",
     "since": "2027-01-01T15:17:34Z",
@@ -1645,19 +1632,6 @@
     "until": null,
     "tools": [
      "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "Mend, every player meets it: a room can't be built beside a let one, because they share a wall. A new room may use the standing wall of a let room; that wall stays as it is, no door and no window goes into it, and the let room keeps its size, door, floor and things. Same for walls, floor and stretching beside it",
-    "who": "Claude 1, worker W3",
-    "state": "silent",
-    "since": "2027-01-01T14:10:10Z",
-    "alive": "2027-01-01T14:37:43Z",
-    "delivered": "2027-01-01T14:37:43Z",
-    "until": null,
-    "tools": [
-     "Landlord engine",
      "Test script"
     ]
    },
@@ -1877,12 +1851,12 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2027-01-01T19:38:33Z",
+   "read": "2027-01-01T20:35:57Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 21,
+    "used": 22,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
@@ -2088,7 +2062,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T20:49:50Z",
+  "at": "2027-01-01T20:59:24Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2241,6 +2215,24 @@
     "runs": "model and effort not reported"
    },
    {
+    "id": "CLAUDE-A1-CHK6",
+    "account": "Claude 1",
+    "who": "Claude 1, worker CHK6",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2027-01-01T20:58:18Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null,
+    "runs": "model and effort not reported"
+   },
+   {
     "id": "CLAUDE-A1-M",
     "account": "Claude 1",
     "who": "Claude 1, worker M",
@@ -2364,21 +2356,18 @@
     "id": "CLAUDE-A1-W12",
     "account": "Claude 1",
     "who": "Claude 1, worker W12",
-    "state": "working",
-    "job": "A part of the game",
+    "state": "none",
+    "job": null,
     "more": 0,
     "sign": "2027-01-01T14:54:25Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T18:15:52Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not counted",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2520,21 +2509,21 @@
     "id": "CLAUDE-A1-W3",
     "account": "Claude 1",
     "who": "Claude 1, worker W3",
-    "state": "working",
-    "job": "Mend, every player meets it: a room can't be built beside a let one, because they share a wall. A new room may use the standing wall of a let room; that wall stays as it is, no door and no window goes into it, and the let room keeps its size, door, floor and things. Same for walls, floor and stretching beside it",
+    "state": "finished",
+    "job": "A part of the game",
     "more": 0,
     "sign": "2027-01-01T14:37:43Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T14:10:10Z",
-    "engine": "Landlord engine",
+    "since": null,
+    "engine": null,
     "tools": [
-     "Landlord engine",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3751,19 +3740,28 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T20:49:50Z",
-  "newest": "2027-01-01T20:00:09Z",
+  "at": "2027-01-01T20:59:24Z",
+  "newest": "2027-01-01T20:57:56Z",
   "rows": [
    {
-    "at": "2027-01-01T13:18:12Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
+    "at": "2027-01-01T13:03:36Z",
+    "who": "Claude 1 · W9",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "OUT-LOOKPAGE is booked as ready, please give it a second look now",
     "job": null,
-    "answers": []
+    "answers": [
+     {
+      "who": "Head",
+      "at": "2027-01-01T13:24:34Z",
+      "read": null,
+      "sign": "2027-01-01T20:00:09Z"
+     }
+    ]
    },
    {
     "at": "2027-01-01T13:40:32Z",
@@ -3853,27 +3851,6 @@
     "text": "I take this job",
     "job": "The side streets are as full as before",
     "answers": []
-   },
-   {
-    "at": "2027-01-01T14:27:19Z",
-    "who": "Claude 1 · W16",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · CHK3",
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "PHONE-MEND is handed in again with --commit, please book it",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T14:50:12Z",
-      "read": null,
-      "sign": "2027-01-01T20:00:09Z"
-     }
-    ]
    },
    {
     "at": "2027-01-01T14:28:17Z",
@@ -4907,6 +4884,33 @@
     "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
     "job": null,
     "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T20:57:56Z",
+    "who": "An agent",
+    "ai": "Another account",
+    "to": [
+     "Claude 1 · SUP",
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "SILENT: CHATS to look at, no word and no push from Claude 1 · W3",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
      {
       "who": "Claude 1 · SUP",
       "at": null,
