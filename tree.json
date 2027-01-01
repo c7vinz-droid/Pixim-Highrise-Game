@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:22:23Z",
+ "updated": "2027-01-01T07:25:33Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T07:22:16Z",
+   "last_seen": "2027-01-01T07:25:26Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T07:22:22Z"
+   "2027-01-01T07:25:32Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f1545aa7a8cf",
+ "mark": "aae91725b0e6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,21 +1618,8 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T07:22:22Z",
+  "at": "2027-01-01T07:25:32Z",
   "rows": [
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker CHECK1",
-    "state": "checking",
-    "since": "2027-01-01T07:21:27Z",
-    "alive": "2027-01-01T07:21:38Z",
-    "delivered": "2027-01-01T05:27:02Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W1",
@@ -1776,7 +1763,7 @@
     "who": "Claude 1, worker W8",
     "state": "building",
     "since": "2027-01-01T07:20:55Z",
-    "alive": "2027-01-01T07:20:55Z",
+    "alive": "2027-01-01T07:24:20Z",
     "delivered": "2027-01-01T07:20:47Z",
     "until": null,
     "tools": [
@@ -1840,17 +1827,6 @@
   "built": [
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W3",
-    "state": "checking",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W2, Claude 1, worker W6, Claude 1, worker W8",
     "state": "check",
     "tools": [
@@ -1901,18 +1877,6 @@
     "tools": [
      "Landlord",
      "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W6",
-    "state": "check",
-    "tools": [
-     "Landlord",
-     "Test script",
-     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1973,6 +1937,22 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Bushes stand still at the foot",
+    "who": "Claude 3, lead",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "Limit test 3: second check, then the packed file",
+    "who": "Claude 1, speed builder",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
@@ -2190,8 +2170,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T07:22:22Z",
-  "to_check": 8,
+  "at": "2027-01-01T07:25:32Z",
+  "to_check": 7,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2251,21 +2231,18 @@
     "id": "CLAUDE-A1-CHECK1",
     "account": "Claude 1",
     "who": "Claude 1, worker CHECK1",
-    "state": "checking",
-    "job": "A part of the game",
+    "state": "finished",
+    "job": "Ten checks an hour, second half: built cities are fetched instead of built, and nobody looks again at a test that was red before",
     "more": 0,
-    "sign": "2027-01-01T07:21:38Z",
+    "sign": "2027-01-01T07:24:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T07:21:27Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2600,7 +2577,7 @@
     "state": "working",
     "job": "Lakes and the sea are drawn in every ward that has them",
     "more": 0,
-    "sign": "2027-01-01T07:20:55Z",
+    "sign": "2027-01-01T07:24:20Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3720,29 +3697,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T07:22:23Z",
-  "newest": "2027-01-01T07:21:00Z",
+  "at": "2027-01-01T07:25:33Z",
+  "newest": "2027-01-01T07:24:20Z",
   "rows": [
-   {
-    "at": "2027-01-01T04:34:23Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
    {
     "at": "2027-01-01T04:35:12Z",
     "who": "Claude 1 · W14",
@@ -4763,6 +4720,27 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T07:24:20Z",
+    "who": "Claude 1 · W8",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · VICE1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
       "at": null,
       "read": null,
       "sign": null
