@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:59:17Z",
+ "updated": "2027-01-01T10:03:24Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T09:59:10Z",
+   "last_seen": "2027-01-01T10:03:17Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2026-12-31T10:54:25Z",
+   "last_seen": "2027-01-01T10:00:59Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2026-12-31T09:11:21Z",
+   "last_seen": "2027-01-01T10:00:59Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2026-12-31T22:40:18Z"
+   "2027-01-01T10:00:59Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T09:59:16Z"
+   "2027-01-01T10:03:23Z"
   ]
  ],
  "by": "AUTO",
- "mark": "4685b3ebd399",
+ "mark": "eb52d68e6cfe",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T09:59:16Z",
+  "at": "2027-01-01T10:03:23Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1634,11 +1634,25 @@
     ]
    },
    {
+    "job": "Textures light on the phone and sharper close up: measure first, then a tiny version always loaded, the sharp one by distance, one fine-grain picture for each material near the player",
+    "who": "Claude 1, worker CHK2",
+    "state": "checking",
+    "since": "2027-01-01T10:00:52Z",
+    "alive": "2027-01-01T10:00:56Z",
+    "delivered": "2027-01-01T09:53:51Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
     "job": "Lakes and the sea are drawn in every ward that has them",
     "who": "Claude 1, worker CHK3",
     "state": "checking",
     "since": "2027-01-01T09:23:38Z",
-    "alive": "2027-01-01T09:23:38Z",
+    "alive": "2027-01-01T10:02:24Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1673,6 +1687,18 @@
     ]
    },
    {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W1",
+    "state": "building",
+    "since": "2027-01-01T03:45:52Z",
+    "alive": "2027-01-01T09:58:18Z",
+    "delivered": "2027-01-01T09:58:18Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
     "job": "The letters on shop signs can be read: today they are broken blocks in the running game, also close up (seen in the coin shop picture). Same names, same colours, one rule for every shop sign; before and after picture of one street at two distances",
     "who": "Claude 1, worker W15",
     "state": "building",
@@ -1690,7 +1716,7 @@
     "who": "Claude 1, worker W16",
     "state": "checking",
     "since": "2027-01-01T09:52:02Z",
-    "alive": "2027-01-01T09:56:56Z",
+    "alive": "2027-01-01T10:02:27Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1784,8 +1810,8 @@
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2027-01-01T09:39:27Z",
-    "alive": "2027-01-01T09:39:27Z",
-    "delivered": "2027-01-01T07:55:51Z",
+    "alive": "2027-01-01T09:57:31Z",
+    "delivered": "2027-01-01T09:57:31Z",
     "until": null,
     "tools": [
      "Game code",
@@ -1797,7 +1823,7 @@
     "who": "Claude 1, worker W6",
     "state": "testing",
     "since": "2027-01-01T07:55:56Z",
-    "alive": "2027-01-01T09:39:27Z",
+    "alive": "2027-01-01T09:57:31Z",
     "delivered": "2027-01-01T08:49:38Z",
     "until": "2027-01-01T11:25:00Z",
     "tools": [
@@ -1810,7 +1836,7 @@
     "who": "Claude 1, worker W7",
     "state": "building",
     "since": "2027-01-01T01:00:49Z",
-    "alive": "2027-01-01T09:29:11Z",
+    "alive": "2027-01-01T10:00:34Z",
     "delivered": "2027-01-01T09:29:11Z",
     "until": null,
     "tools": [
@@ -1824,7 +1850,7 @@
     "who": "Claude 1, worker W7",
     "state": "building",
     "since": "2027-01-01T04:52:20Z",
-    "alive": "2027-01-01T09:29:11Z",
+    "alive": "2027-01-01T10:00:34Z",
     "delivered": "2027-01-01T06:51:24Z",
     "until": null,
     "tools": [
@@ -1854,18 +1880,6 @@
     "until": null,
     "tools": [
      "Landlord",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W1",
-    "state": "silent",
-    "since": "2027-01-01T03:45:52Z",
-    "alive": "2027-01-01T09:10:39Z",
-    "delivered": "2027-01-01T08:44:44Z",
-    "until": null,
-    "tools": [
      "Test script"
     ]
    },
@@ -1959,6 +1973,18 @@
     "why": "not readable"
    },
    {
+    "job": "Textures light on the phone and sharper close up: measure first, then a tiny version always loaded, the sharp one by distance, one fine-grain picture for each material near the player",
+    "who": "Claude 1, worker W6",
+    "state": "checking",
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "The side streets are as full as before: the trial city lost 1 of 9 things beside its small streets (6.25 on 10 m on 30 December, 5.56 now); find which rule or merge took them away and bring them back by rule, never by lowering the test",
     "who": "Claude 1, worker W8",
     "state": "checking",
@@ -1987,18 +2013,6 @@
     "tools": [
      "City engine",
      "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Textures light on the phone and sharper close up: measure first, then a tiny version always loaded, the sharp one by distance, one fine-grain picture for each material near the player",
-    "who": "Claude 1, worker W6",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2278,8 +2292,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T09:59:16Z",
-  "to_check": 3,
+  "at": "2027-01-01T10:03:23Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2360,17 +2374,19 @@
     "id": "CLAUDE-A1-CHK2",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
-    "state": "finished",
-    "job": "The hand-in check stops a test that writes without end: over 20 MB of output or 200 script errors = stopped at once, red, with its first error shown. Today the whole output is kept in memory, one run wrote 28 GB",
+    "state": "checking",
+    "job": "Textures light on the phone and sharper close up: measure first, then a tiny version always loaded, the sharp one by distance, one fine-grain picture for each material near the player",
     "more": 0,
-    "sign": "2027-01-01T09:54:06Z",
+    "sign": "2027-01-01T10:00:56Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
+    "since": "2027-01-01T10:00:52Z",
+    "engine": "City engine",
     "tools": [
-     "Test script"
+     "City engine",
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2383,7 +2399,7 @@
     "state": "checking",
     "job": "Lakes and the sea are drawn in every ward that has them",
     "more": 0,
-    "sign": "2027-01-01T09:23:38Z",
+    "sign": "2027-01-01T10:02:24Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2485,7 +2501,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T09:10:39Z",
+    "sign": "2027-01-01T09:58:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2569,7 +2585,7 @@
     "state": "finished",
     "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
     "more": 0,
-    "sign": "2027-01-01T09:49:29Z",
+    "sign": "2027-01-01T10:01:51Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2631,7 +2647,7 @@
     "state": "checking",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T09:56:56Z",
+    "sign": "2027-01-01T10:02:27Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2779,7 +2795,7 @@
     "state": "testing",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2027-01-01T09:39:27Z",
+    "sign": "2027-01-01T09:57:31Z",
     "until": "2027-01-01T11:25:00Z",
     "helpers": [],
     "role": "worker",
@@ -2800,7 +2816,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2027-01-01T09:29:11Z",
+    "sign": "2027-01-01T10:00:34Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3943,71 +3959,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T09:59:17Z",
-  "newest": "2027-01-01T09:55:38Z",
+  "at": "2027-01-01T10:03:24Z",
+  "newest": "2027-01-01T10:02:24Z",
   "rows": [
-   {
-    "at": "2027-01-01T07:42:58Z",
-    "who": "Claude 1 · W8",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T07:43:32Z",
-    "who": "Claude 1 · W8",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "The side streets are as full as before",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T07:50:29Z",
-    "who": "Claude 1 · W13",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "After every part that goes into the trial city one call builds a…",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T07:54:07Z",
-    "who": "Claude 1 · VICE1",
-    "ai": "Claude 1",
-    "to": [
-     "Head",
-     "Claude 1 · CHECK1",
-     "Claude 1 · W14",
-     "Claude 1 · W6"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Vice head 1: no joining job can start yet",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T08:10:28Z",
-      "read": null,
-      "sign": "2027-01-01T09:35:40Z"
-     }
-    ]
-   },
    {
     "at": "2027-01-01T07:54:46Z",
     "who": "Claude 1 · W9",
@@ -5013,6 +4967,87 @@
     "text": "I take this job",
     "job": "Landmark",
     "answers": []
+   },
+   {
+    "at": "2027-01-01T10:00:34Z",
+    "who": "Claude 1 · W7",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Coordinator gave worker 7 a new job, please put it on the board as mine",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T10:01:44Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T10:01:51Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · lead"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T10:02:24Z",
+    "who": "Claude 1 · CHK3",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W5",
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "HOUSE-FLOORS and FLOORS-CHECK: BACK from checker 3",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
