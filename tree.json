@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:53:59Z",
+ "updated": "2027-01-01T03:57:12Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T03:53:53Z",
+   "last_seen": "2027-01-01T03:57:05Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2027-01-01T03:25:29Z",
+ "counted": "2027-01-01T03:57:02Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T03:53:59Z"
+   "2027-01-01T03:57:11Z"
   ]
  ],
  "by": "AUTO",
- "mark": "0e79f73de5d0",
+ "mark": "3e6457d55e79",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T03:53:59Z",
+  "at": "2027-01-01T03:57:11Z",
   "rows": [
    {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
@@ -1701,13 +1701,26 @@
     "who": "Claude 1, worker W2",
     "state": "testing",
     "since": "2027-01-01T02:31:17Z",
-    "alive": "2027-01-01T03:49:36Z",
+    "alive": "2027-01-01T03:54:37Z",
     "delivered": "2026-12-31T19:40:35Z",
     "until": "2027-01-01T05:30:00Z",
     "tools": [
      "Landlord",
      "Test script",
      "Game code"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "building",
+    "since": "2027-01-01T03:54:37Z",
+    "alive": "2027-01-01T03:54:37Z",
+    "delivered": "2026-12-31T19:40:35Z",
+    "until": null,
+    "tools": [
+     "Landlord",
+     "Test script"
     ]
    },
    {
@@ -1769,7 +1782,7 @@
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2027-01-01T02:34:56Z",
-    "alive": "2027-01-01T03:40:07Z",
+    "alive": "2027-01-01T03:54:29Z",
     "delivered": "2027-01-01T03:38:27Z",
     "until": null,
     "tools": [
@@ -1782,7 +1795,7 @@
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2027-01-01T03:40:07Z",
-    "alive": "2027-01-01T03:40:07Z",
+    "alive": "2027-01-01T03:54:29Z",
     "delivered": "2026-12-31T16:57:56Z",
     "until": null,
     "tools": [
@@ -1825,19 +1838,6 @@
     "until": null,
     "tools": [
      "City engine"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W9",
-    "state": "building",
-    "since": "2027-01-01T03:46:19Z",
-    "alive": "2027-01-01T03:52:45Z",
-    "delivered": "2026-12-31T20:51:34Z",
-    "until": null,
-    "tools": [
-     "Landlord",
-     "Test script"
     ]
    },
    {
@@ -2257,7 +2257,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T03:53:59Z",
+  "at": "2027-01-01T03:57:12Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2283,9 +2283,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 2 new jobs",
+    "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2027-01-01T03:53:38Z",
+    "sign": "2027-01-01T03:55:31Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2544,8 +2544,8 @@
     "who": "Claude 1, worker W2",
     "state": "testing",
     "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
-    "more": 0,
-    "sign": "2027-01-01T03:49:36Z",
+    "more": 1,
+    "sign": "2027-01-01T03:54:37Z",
     "until": "2027-01-01T05:30:00Z",
     "helpers": [],
     "role": "worker",
@@ -2630,7 +2630,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2027-01-01T03:40:07Z",
+    "sign": "2027-01-01T03:54:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2690,21 +2690,23 @@
     "id": "CLAUDE-A1-W9",
     "account": "Claude 1",
     "who": "Claude 1, worker W9",
-    "state": "working",
-    "job": "A part of the game",
+    "state": "finished",
+    "job": "Flower garden with a round glass house in Takamine-dai on the park lot he marked: waves of flowers, six cherry trees, a glass house one can walk into; no house goes",
     "more": 0,
     "sign": "2027-01-01T03:52:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T03:46:19Z",
-    "engine": null,
+    "since": null,
+    "engine": "City engine",
     "tools": [
-     "Landlord",
-     "Test script"
+     "City engine",
+     "Blender",
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3796,8 +3798,8 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T03:53:59Z",
-  "newest": "2027-01-01T03:53:41Z",
+  "at": "2027-01-01T03:57:12Z",
+  "newest": "2027-01-01T03:54:29Z",
   "rows": [
    {
     "at": "2027-01-01T00:36:27Z",
@@ -3835,33 +3837,6 @@
     "text": "Checked, sent back for fixes",
     "job": "One look for every screen",
     "answers": []
-   },
-   {
-    "at": "2027-01-01T00:52:53Z",
-    "who": "Claude 1 · W14",
-    "ai": "Claude 1",
-    "to": [
-     "Head",
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T01:12:43Z",
-      "read": "2027-01-01T01:12:52Z",
-      "sign": "2027-01-01T03:53:38Z"
-     },
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
    },
    {
     "at": "2027-01-01T00:55:47Z",
@@ -4021,7 +3996,7 @@
       "who": "Head",
       "at": "2027-01-01T01:26:11Z",
       "read": "2027-01-01T01:41:30Z",
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4119,7 +4094,7 @@
       "who": "Head",
       "at": "2027-01-01T02:19:44Z",
       "read": null,
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4160,7 +4135,7 @@
       "who": "Head",
       "at": "2027-01-01T02:19:44Z",
       "read": "2027-01-01T02:20:03Z",
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4180,7 +4155,7 @@
       "who": "Head",
       "at": "2027-01-01T02:19:44Z",
       "read": "2027-01-01T02:20:44Z",
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4224,7 +4199,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4244,7 +4219,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4264,7 +4239,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4298,7 +4273,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4351,7 +4326,7 @@
       "who": "Head",
       "at": "2027-01-01T02:50:41Z",
       "read": null,
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4371,7 +4346,7 @@
       "who": "Head",
       "at": "2027-01-01T02:50:41Z",
       "read": null,
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4411,7 +4386,7 @@
       "who": "Head",
       "at": "2027-01-01T02:50:41Z",
       "read": "2027-01-01T03:40:12Z",
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4468,7 +4443,7 @@
       "who": "Head",
       "at": "2027-01-01T03:24:07Z",
       "read": null,
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4488,7 +4463,7 @@
       "who": "Head",
       "at": "2027-01-01T03:24:07Z",
       "read": "2027-01-01T03:12:35Z",
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4554,7 +4529,7 @@
       "who": "Head",
       "at": "2027-01-01T03:31:45Z",
       "read": "2027-01-01T03:31:51Z",
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4666,7 +4641,7 @@
       "who": "Head",
       "at": "2027-01-01T03:51:12Z",
       "read": "2027-01-01T03:45:47Z",
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4686,7 +4661,7 @@
       "who": "Head",
       "at": "2027-01-01T03:51:12Z",
       "read": null,
-      "sign": "2027-01-01T03:53:38Z"
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4770,8 +4745,8 @@
      {
       "who": "Head",
       "at": null,
-      "read": null,
-      "sign": "2027-01-01T03:53:38Z"
+      "read": "2027-01-01T03:54:43Z",
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    },
@@ -4791,7 +4766,27 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T03:55:31Z"
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T03:54:29Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "For the creative head: property page needs a manager row",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": "2027-01-01T03:55:31Z"
      }
     ]
    }
