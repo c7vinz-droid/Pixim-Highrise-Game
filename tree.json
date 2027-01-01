@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:57:02Z",
+ "updated": "2027-01-01T07:00:12Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T06:56:56Z",
+   "last_seen": "2027-01-01T07:00:05Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T06:57:02Z"
+   "2027-01-01T07:00:11Z"
   ]
  ],
  "by": "AUTO",
- "mark": "69c1c1539101",
+ "mark": "d80d39f388c5",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T06:57:02Z",
+  "at": "2027-01-01T07:00:11Z",
   "rows": [
    {
     "job": "The four slowest tests of the game run in parts side by side: market, city_network, road_lines, cars_on_road (road_join has it already). Same questions, same numbers, every part asks its own wards or streets and the parts together ask everything; the count of questions before and after stands in the note. Also shop_rooms (1,439 s alone) and layer_check (over 900 s): both pass the time limit, not the question",
@@ -1700,7 +1700,7 @@
     "who": "Claude 1, worker W3",
     "state": "testing",
     "since": "2027-01-01T01:51:25Z",
-    "alive": "2027-01-01T06:54:04Z",
+    "alive": "2027-01-01T06:59:03Z",
     "delivered": "2027-01-01T06:04:23Z",
     "until": "2027-01-01T07:55:00Z",
     "tools": [
@@ -1708,12 +1708,12 @@
     ]
    },
    {
-    "job": "A test that compares the floors of every built house with the floors its lot has in the layout, all wards, in every finished ward file. Allowed to differ: only the lots named in one list with the reason (the crossing lots 129, 102, 351, story houses, what the player built). Green on the trial city, and red with one house raised by a script",
-    "who": "Claude 1, worker W5",
+    "job": "A part of the game",
+    "who": "Claude 1, worker W6",
     "state": "building",
-    "since": "2027-01-01T06:12:06Z",
-    "alive": "2027-01-01T06:12:06Z",
-    "delivered": "2026-12-31T21:40:07Z",
+    "since": "2027-01-01T06:57:03Z",
+    "alive": "2027-01-01T06:59:58Z",
+    "delivered": "2027-01-01T06:56:54Z",
     "until": null,
     "tools": [
      "Test script"
@@ -1809,6 +1809,18 @@
     "tools": [
      "Blender",
      "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A test that compares the floors of every built house with the floors its lot has in the layout, all wards, in every finished ward file. Allowed to differ: only the lots named in one list with the reason (the crossing lots 129, 102, 351, story houses, what the player built). Green on the trial city, and red with one house raised by a script",
+    "who": "Claude 1, worker W5",
+    "state": "silent",
+    "since": "2027-01-01T06:12:06Z",
+    "alive": "2027-01-01T06:12:06Z",
+    "delivered": "2026-12-31T21:40:07Z",
+    "until": null,
+    "tools": [
      "Test script"
     ]
    },
@@ -2183,7 +2195,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T06:57:02Z",
+  "at": "2027-01-01T07:00:11Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2487,7 +2499,7 @@
     "state": "testing",
     "job": "Pace, rent one can see, statistics app. First take in what vice head 1 joins of the fair rent (LAND-1B, USE-2), so the same code isn't changed twice",
     "more": 0,
-    "sign": "2027-01-01T06:54:04Z",
+    "sign": "2027-01-01T06:59:03Z",
     "until": "2027-01-01T07:55:00Z",
     "helpers": [],
     "role": "worker",
@@ -2546,22 +2558,20 @@
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "waits",
+    "state": "working",
     "job": "A part of the game",
-    "more": 1,
-    "sign": "2027-01-01T06:56:54Z",
+    "more": 0,
+    "sign": "2027-01-01T06:59:58Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2027-01-01T06:57:03Z",
     "engine": null,
     "tools": [
-     "Landlord",
-     "Test script",
-     "Game code"
+     "Test script"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3712,7 +3722,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T06:57:02Z",
+  "at": "2027-01-01T07:00:12Z",
   "newest": "2027-01-01T06:56:13Z",
   "rows": [
    {
