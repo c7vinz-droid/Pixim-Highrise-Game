@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:16:06Z",
+ "updated": "2027-01-01T12:19:53Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T12:15:58Z",
+   "last_seen": "2027-01-01T12:19:46Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T12:16:05Z"
+   "2027-01-01T12:19:52Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d99b148d6137",
+ "mark": "a62e4e44620b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,7 +1594,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T12:16:05Z",
+  "at": "2027-01-01T12:19:52Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1605,6 +1605,20 @@
     "delivered": "2027-01-01T09:04:29Z",
     "until": null,
     "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W10",
+    "state": "building",
+    "since": "2027-01-01T06:20:45Z",
+    "alive": "2027-01-01T12:10:28Z",
+    "delivered": "2027-01-01T12:10:28Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Game code",
      "Test script"
     ]
    },
@@ -1661,30 +1675,15 @@
     ]
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
+    "job": "A tap on the missing-furniture line leads to the room, and the player can add the missing piece while the tenant lives there (the rest stays the tenant's): build what's not there yet and show it by test",
+    "who": "Claude 1, worker W3",
     "state": "building",
-    "since": "2026-12-31T22:22:49Z",
-    "alive": "2027-01-01T11:31:55Z",
-    "delivered": "2027-01-01T11:31:55Z",
+    "since": "2027-01-01T11:29:30Z",
+    "alive": "2027-01-01T11:50:10Z",
+    "delivered": "2027-01-01T11:50:10Z",
     "until": null,
     "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
-    "state": "building",
-    "since": "2026-12-31T22:22:49Z",
-    "alive": "2027-01-01T11:31:55Z",
-    "delivered": "2027-01-01T11:31:55Z",
-    "until": null,
-    "tools": [
-     "Blender",
-     "City engine",
+     "Landlord",
      "Test script"
     ]
    },
@@ -1701,12 +1700,26 @@
     ]
    },
    {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W7",
+    "state": "building",
+    "since": "2027-01-01T01:00:49Z",
+    "alive": "2027-01-01T11:58:06Z",
+    "delivered": "2027-01-01T11:58:06Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
     "job": "Open lot edges: 22 in Hoshino-ku of the trial city (lot_edge_check), no fence, hedge or wall where the rule wants one. FIRST count again on the new layout, all 16 wards: what the new plan has closed by itself needs no work. Then find which rule leaves the rest out since the fence rule came in and mend the rule",
     "who": "Claude 1, worker W8",
     "state": "building",
     "since": "2027-01-01T09:29:48Z",
     "alive": "2027-01-01T12:11:49Z",
-    "delivered": "2027-01-01T08:14:06Z",
+    "delivered": "2027-01-01T12:10:51Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1722,20 +1735,6 @@
     "delivered": "2027-01-01T10:58:00Z",
     "until": null,
     "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W10",
-    "state": "silent",
-    "since": "2027-01-01T06:20:45Z",
-    "alive": "2027-01-01T11:14:11Z",
-    "delivered": "2027-01-01T11:14:06Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Game code",
      "Test script"
     ]
    },
@@ -1778,25 +1777,12 @@
     ]
    },
    {
-    "job": "A tap on the missing-furniture line leads to the room, and the player can add the missing piece while the tenant lives there (the rest stays the tenant's): build what's not there yet and show it by test",
-    "who": "Claude 1, worker W3",
-    "state": "silent",
-    "since": "2027-01-01T11:29:30Z",
-    "alive": "2027-01-01T11:29:30Z",
-    "delivered": "2027-01-01T05:51:48Z",
-    "until": null,
-    "tools": [
-     "Landlord",
-     "Test script"
-    ]
-   },
-   {
     "job": "A part of the game",
-    "who": "Claude 1, worker W7",
+    "who": "Claude 1, worker W4",
     "state": "silent",
-    "since": "2027-01-01T01:00:49Z",
-    "alive": "2027-01-01T11:23:07Z",
-    "delivered": "2027-01-01T11:23:07Z",
+    "since": "2026-12-31T22:22:49Z",
+    "alive": "2027-01-01T11:31:55Z",
+    "delivered": "2027-01-01T11:31:55Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1805,15 +1791,17 @@
     ]
    },
    {
-    "job": "The bigger lots never get a front door nobody can reach: today 58 more doors stand more than 35 cm above or under their street without room for steps (22 > 80), nearly all at the 128 joined lots. Rule, in this order: the house's ground floor takes the height of the street at its door; the house steps back until the steps fit",
-    "who": "Claude 1, worker W7",
+    "job": "A part of the game",
+    "who": "Claude 1, worker W4",
     "state": "silent",
-    "since": "2027-01-01T04:52:20Z",
-    "alive": "2027-01-01T11:23:07Z",
-    "delivered": "2027-01-01T06:51:24Z",
+    "since": "2026-12-31T22:22:49Z",
+    "alive": "2027-01-01T11:31:55Z",
+    "delivered": "2027-01-01T11:31:55Z",
     "until": null,
     "tools": [
-     "City engine"
+     "Blender",
+     "City engine",
+     "Test script"
     ]
    }
   ],
@@ -2161,7 +2149,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T12:16:05Z",
+  "at": "2027-01-01T12:19:52Z",
   "to_check": 0,
   "accounts": [
    {
@@ -2266,7 +2254,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T12:02:24Z",
+    "sign": "2027-01-01T12:18:52Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2381,7 +2369,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T11:14:11Z",
+    "sign": "2027-01-01T12:10:28Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2582,7 +2570,7 @@
     "state": "working",
     "job": "A tap on the missing-furniture line leads to the room, and the player can add the missing piece while the tenant lives there (the rest stays the tenant's): build what's not there yet and show it by test",
     "more": 0,
-    "sign": "2027-01-01T11:29:30Z",
+    "sign": "2027-01-01T11:50:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2665,8 +2653,8 @@
     "who": "Claude 1, worker W7",
     "state": "working",
     "job": "A part of the game",
-    "more": 1,
-    "sign": "2027-01-01T11:23:07Z",
+    "more": 0,
+    "sign": "2027-01-01T11:58:06Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2709,7 +2697,7 @@
     "state": "finished",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T09:52:49Z",
+    "sign": "2027-01-01T12:19:38Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3809,7 +3797,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T12:16:05Z",
+  "at": "2027-01-01T12:19:52Z",
   "newest": "2027-01-01T12:10:54Z",
   "rows": [
    {
