@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:28:31Z",
+ "updated": "2027-01-01T16:37:49Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T16:28:24Z",
+   "last_seen": "2027-01-01T16:37:42Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2027-01-01T16:06:35Z",
+ "counted": "2027-01-01T16:37:36Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T16:28:31Z"
+   "2027-01-01T16:37:49Z"
   ]
  ],
  "by": "AUTO",
- "mark": "2ff41f04c419",
+ "mark": "b8eceb196f2d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T16:28:31Z",
+  "at": "2027-01-01T16:37:49Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -2175,7 +2175,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T16:28:31Z",
+  "at": "2027-01-01T16:37:49Z",
   "to_check": 1,
   "accounts": [
    {
@@ -3816,7 +3816,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T16:39:19Z",
+    "sign": "2026-12-31T16:49:20Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3830,7 +3830,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T16:28:31Z",
+  "at": "2027-01-01T16:37:49Z",
   "newest": "2027-01-01T16:13:48Z",
   "rows": [
    {
