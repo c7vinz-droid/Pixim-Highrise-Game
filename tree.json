@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:25:33Z",
+ "updated": "2027-01-01T07:28:41Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T07:25:26Z",
+   "last_seen": "2027-01-01T07:28:35Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T07:25:32Z"
+   "2027-01-01T07:28:41Z"
   ]
  ],
  "by": "AUTO",
- "mark": "aae91725b0e6",
+ "mark": "085eedf7225e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,15 +1618,15 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T07:25:32Z",
+  "at": "2027-01-01T07:28:41Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W1",
     "state": "building",
     "since": "2027-01-01T03:45:52Z",
-    "alive": "2027-01-01T07:20:24Z",
-    "delivered": "2027-01-01T06:28:58Z",
+    "alive": "2027-01-01T07:26:33Z",
+    "delivered": "2027-01-01T07:26:26Z",
     "until": null,
     "tools": [
      "Test script"
@@ -1646,25 +1646,14 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W14",
-    "state": "building",
-    "since": "2027-01-01T06:41:00Z",
-    "alive": "2027-01-01T06:41:00Z",
-    "delivered": "2026-12-31T11:23:37Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "Two own violin pieces, slow and fast, four single notes, the squeaking bow and a toy violin; the slow one can stop in the middle of a phrase",
     "who": "Claude 1, worker W2",
     "state": "building",
-    "since": "2027-01-01T07:16:46Z",
-    "alive": "2027-01-01T07:20:06Z",
-    "delivered": "2027-01-01T06:38:35Z",
+    "since": "2027-01-01T07:27:46Z",
+    "alive": "2027-01-01T07:27:46Z",
+    "delivered": "2027-01-01T07:27:40Z",
     "until": null,
     "tools": [
+     "Building engine",
      "Test script"
     ]
    },
@@ -1763,7 +1752,7 @@
     "who": "Claude 1, worker W8",
     "state": "building",
     "since": "2027-01-01T07:20:55Z",
-    "alive": "2027-01-01T07:24:20Z",
+    "alive": "2027-01-01T07:26:05Z",
     "delivered": "2027-01-01T07:20:47Z",
     "until": null,
     "tools": [
@@ -1822,6 +1811,18 @@
      "City engine",
      "Test script"
     ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W14",
+    "state": "silent",
+    "since": "2027-01-01T06:41:00Z",
+    "alive": "2027-01-01T06:41:00Z",
+    "delivered": "2026-12-31T11:23:37Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
    }
   ],
   "built": [
@@ -1832,6 +1833,16 @@
     "tools": [
      "Test script",
      "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "Two own violin pieces, slow and fast, four single notes, the squeaking bow and a toy violin; the slow one can stop in the middle of a phrase",
+    "who": "Claude 1, worker W2, Claude 1, worker W9",
+    "state": "check",
+    "tools": [
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1941,14 +1952,6 @@
    {
     "job": "Bushes stand still at the foot",
     "who": "Claude 3, lead",
-    "state": "passed",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "job": "Limit test 3: second check, then the packed file",
-    "who": "Claude 1, speed builder",
     "state": "passed",
     "tools": null,
     "tokens": null,
@@ -2170,8 +2173,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T07:25:32Z",
-  "to_check": 7,
+  "at": "2027-01-01T07:28:41Z",
+  "to_check": 8,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2329,7 +2332,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:20:24Z",
+    "sign": "2027-01-01T07:26:33Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2451,15 +2454,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "working",
-    "job": "Two own violin pieces, slow and fast, four single notes, the squeaking bow and a toy violin; the slow one can stop in the middle of a phrase",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:20:06Z",
+    "sign": "2027-01-01T07:27:46Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T07:16:46Z",
-    "engine": null,
+    "since": "2027-01-01T07:27:46Z",
+    "engine": "Building engine",
     "tools": [
+     "Building engine",
      "Test script"
     ],
     "tokens": null,
@@ -2577,7 +2581,7 @@
     "state": "working",
     "job": "Lakes and the sea are drawn in every ward that has them",
     "more": 0,
-    "sign": "2027-01-01T07:24:20Z",
+    "sign": "2027-01-01T07:26:05Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2595,8 +2599,8 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W9",
     "state": "waits",
-    "job": "A part of the game",
-    "more": 0,
+    "job": "Two own violin pieces, slow and fast, four single notes, the squeaking bow and a toy violin; the slow one can stop in the middle of a phrase",
+    "more": 1,
     "sign": "2027-01-01T07:13:27Z",
     "until": null,
     "helpers": [],
@@ -2604,8 +2608,7 @@
     "since": null,
     "engine": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -3697,51 +3700,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T07:25:33Z",
-  "newest": "2027-01-01T07:24:20Z",
+  "at": "2027-01-01T07:28:41Z",
+  "newest": "2027-01-01T07:27:40Z",
   "rows": [
-   {
-    "at": "2027-01-01T04:35:12Z",
-    "who": "Claude 1 · W14",
-    "ai": "Claude 1",
-    "to": [
-     "Head",
-     "Claude 1 · VICE1"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T04:57:38Z",
-      "read": null,
-      "sign": "2027-01-01T07:21:00Z"
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T04:39:31Z",
-    "who": "Claude 1 · W14",
-    "ai": "Claude 1",
-    "to": [
-     "Head",
-     "Claude 1 · VICE1"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T04:57:38Z",
-      "read": null,
-      "sign": "2027-01-01T07:21:00Z"
-     }
-    ]
-   },
    {
     "at": "2027-01-01T04:39:35Z",
     "who": "Claude 1 · W14",
@@ -3858,7 +3819,7 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2027-01-01T05:09:43Z",
+      "at": "2027-01-01T05:12:21Z",
       "read": null,
       "sign": "2027-01-01T07:21:00Z"
      }
@@ -4746,6 +4707,39 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2027-01-01T07:26:29Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W13"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T07:27:40Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Two own violin pieces, slow and fast, four single notes, the…",
+    "answers": []
    }
   ]
  }
