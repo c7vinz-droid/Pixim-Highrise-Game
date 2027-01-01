@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:24:42Z",
+ "updated": "2027-01-01T08:28:31Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T08:24:36Z",
+   "last_seen": "2027-01-01T08:28:24Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T08:24:42Z"
+   "2027-01-01T08:28:31Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d213909d3271",
+ "mark": "ab7209fa2f6e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T08:24:42Z",
+  "at": "2027-01-01T08:28:31Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1649,8 +1649,8 @@
     "job": "A part of the game",
     "who": "Claude 1, worker VICE1",
     "state": "building",
-    "since": "2027-01-01T07:52:36Z",
-    "alive": "2027-01-01T07:54:07Z",
+    "since": "2027-01-01T08:27:30Z",
+    "alive": "2027-01-01T08:27:30Z",
     "delivered": "2026-12-31T17:21:56Z",
     "until": null,
     "tools": [
@@ -1993,16 +1993,16 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2027-01-01T07:57:21Z",
+   "read": "2027-01-01T08:27:03Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 69,
+    "used": 71,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 45,
+    "used": 59,
     "full": "2027-01-01T10:40:00Z"
    }
   },
@@ -2204,7 +2204,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T08:24:42Z",
+  "at": "2027-01-01T08:28:31Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2348,11 +2348,11 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:54:07Z",
+    "sign": "2027-01-01T08:27:30Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T07:52:36Z",
+    "since": "2027-01-01T08:27:30Z",
     "engine": null,
     "tools": [
      "Test script"
@@ -2452,7 +2452,7 @@
     "state": "finished",
     "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
     "more": 0,
-    "sign": "2027-01-01T08:19:19Z",
+    "sign": "2027-01-01T08:26:17Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3742,22 +3742,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T08:24:42Z",
-  "newest": "2027-01-01T08:23:47Z",
+  "at": "2027-01-01T08:28:31Z",
+  "newest": "2027-01-01T08:26:17Z",
   "rows": [
-   {
-    "at": "2027-01-01T05:26:05Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2027-01-01T05:27:02Z",
     "who": "Claude 1 · CHECK1",
@@ -3883,19 +3870,6 @@
       "sign": "2027-01-01T08:24:26Z"
      }
     ]
-   },
-   {
-    "at": "2027-01-01T06:19:13Z",
-    "who": "Claude 1 · CHK2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "The four slowest tests of the game run in parts side by side",
-    "answers": []
    },
    {
     "at": "2027-01-01T06:37:32Z",
@@ -4779,6 +4753,47 @@
     "text": "1 new job is on the board",
     "job": null,
     "answers": []
+   },
+   {
+    "at": "2027-01-01T08:26:11Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Crowd at Hoshino-ku with the plan's spot",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T08:26:17Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · W1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
