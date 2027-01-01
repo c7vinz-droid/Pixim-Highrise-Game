@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:42:04Z",
+ "updated": "2027-01-01T14:45:14Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T14:41:57Z",
+   "last_seen": "2027-01-01T14:45:07Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T14:42:03Z"
+   "2027-01-01T14:45:13Z"
   ]
  ],
  "by": "AUTO",
- "mark": "8761b412d246",
+ "mark": "904121324377",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T14:42:03Z",
+  "at": "2027-01-01T14:45:13Z",
   "rows": [
    {
     "job": "Joining the removals of dropped things, each as its own small bundle, the brush first. Nothing else rides along. Goes in during the lock",
@@ -1649,7 +1649,7 @@
     "who": "Claude 1, worker W12",
     "state": "building",
     "since": "2026-12-31T18:15:52Z",
-    "alive": "2027-01-01T14:23:34Z",
+    "alive": "2027-01-01T14:44:22Z",
     "delivered": "2027-01-01T12:44:24Z",
     "until": null,
     "tools": [
@@ -2136,7 +2136,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T14:42:03Z",
+  "at": "2027-01-01T14:45:14Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2241,7 +2241,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T14:40:06Z",
+    "sign": "2027-01-01T14:44:30Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2399,7 +2399,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T14:23:34Z",
+    "sign": "2027-01-01T14:44:22Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2624,7 +2624,7 @@
     "state": "finished",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T13:24:10Z",
+    "sign": "2027-01-01T14:42:59Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3788,68 +3788,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T14:42:04Z",
-  "newest": "2027-01-01T14:40:06Z",
+  "at": "2027-01-01T14:45:14Z",
+  "newest": "2027-01-01T14:44:30Z",
   "rows": [
-   {
-    "at": "2027-01-01T12:49:34Z",
-    "who": "Claude 1 · W18",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Landmark",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T13:00:40Z",
-    "who": "Claude 1 · W16",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "The side streets are as full as before",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T13:01:14Z",
-    "who": "Claude 1 · W16",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "The side streets are as full as before",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T13:03:36Z",
-    "who": "Claude 1 · W9",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "OUT-LOOKPAGE is booked as ready, please give it a second look now",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T13:18:12Z",
-      "read": null,
-      "sign": "2027-01-01T14:27:55Z"
-     }
-    ]
-   },
    {
     "at": "2027-01-01T13:04:41Z",
     "who": "Claude 1 · W2",
@@ -4896,6 +4837,81 @@
     "all": false,
     "kind": "ask",
     "text": "Looked at under the lock",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T14:42:59Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · CHK3"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": "2027-01-01T14:44:16Z",
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T14:44:16Z",
+    "who": "Claude 1 · CHK3",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W6"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T14:44:22Z",
+    "who": "Claude 1 · W12",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W13"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T14:44:30Z",
+    "who": "Claude 1 · CHK3",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · W6",
+     "Claude 1 · W16"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
     "job": null,
     "answers": [
      {
