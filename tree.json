@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:06:49Z",
+ "updated": "2027-01-01T06:09:59Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T06:06:42Z",
+   "last_seen": "2027-01-01T06:09:52Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T06:06:49Z"
+   "2027-01-01T06:09:59Z"
   ]
  ],
  "by": "AUTO",
- "mark": "38c36de67dd7",
+ "mark": "537d2d7b81bb",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T06:06:49Z",
+  "at": "2027-01-01T06:09:59Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1692,47 +1692,6 @@
     "until": "2027-01-01T07:55:00Z",
     "tools": [
      "Landlord"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
-    "state": "building",
-    "since": "2026-12-31T22:22:49Z",
-    "alive": "2027-01-01T05:24:10Z",
-    "delivered": "2027-01-01T05:24:10Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
-    "state": "building",
-    "since": "2026-12-31T22:22:49Z",
-    "alive": "2027-01-01T05:24:10Z",
-    "delivered": "2027-01-01T05:24:10Z",
-    "until": null,
-    "tools": [
-     "Blender",
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
-    "state": "building",
-    "since": "2027-01-01T01:13:46Z",
-    "alive": "2027-01-01T05:24:10Z",
-    "delivered": "2026-12-31T20:09:12Z",
-    "until": null,
-    "tools": [
-     "Building engine",
-     "Test script"
     ]
    },
    {
@@ -1836,6 +1795,47 @@
     "until": null,
     "tools": [
      "Landlord",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W4",
+    "state": "silent",
+    "since": "2026-12-31T22:22:49Z",
+    "alive": "2027-01-01T05:24:10Z",
+    "delivered": "2027-01-01T05:24:10Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W4",
+    "state": "silent",
+    "since": "2026-12-31T22:22:49Z",
+    "alive": "2027-01-01T05:24:10Z",
+    "delivered": "2027-01-01T05:24:10Z",
+    "until": null,
+    "tools": [
+     "Blender",
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W4",
+    "state": "silent",
+    "since": "2027-01-01T01:13:46Z",
+    "alive": "2027-01-01T05:24:10Z",
+    "delivered": "2026-12-31T20:09:12Z",
+    "until": null,
+    "tools": [
+     "Building engine",
      "Test script"
     ]
    },
@@ -2222,7 +2222,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T06:06:49Z",
+  "at": "2027-01-01T06:09:59Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2250,7 +2250,7 @@
     "state": "working",
     "job": "Put into the game: Ten checks an hour, second half: built cities are fetched instead of built, and nobody looks again at a test that was red before",
     "more": 0,
-    "sign": "2027-01-01T06:05:22Z",
+    "sign": "2027-01-01T06:09:49Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -3751,7 +3751,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T06:06:49Z",
+  "at": "2027-01-01T06:09:59Z",
   "newest": "2027-01-01T06:04:11Z",
   "rows": [
    {
@@ -3870,7 +3870,7 @@
       "who": "Head",
       "at": "2027-01-01T03:24:07Z",
       "read": "2027-01-01T03:12:35Z",
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -3936,7 +3936,7 @@
       "who": "Head",
       "at": "2027-01-01T03:31:45Z",
       "read": "2027-01-01T03:31:51Z",
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4035,7 +4035,7 @@
       "who": "Head",
       "at": "2027-01-01T03:51:12Z",
       "read": "2027-01-01T03:45:47Z",
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4055,7 +4055,7 @@
       "who": "Head",
       "at": "2027-01-01T03:51:12Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4140,7 +4140,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": "2027-01-01T03:54:43Z",
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4160,7 +4160,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": "2027-01-01T05:31:13Z",
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4180,7 +4180,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4200,7 +4200,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4220,7 +4220,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4240,7 +4240,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4260,7 +4260,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4301,7 +4301,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4322,7 +4322,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4342,7 +4342,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4362,7 +4362,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4383,7 +4383,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4435,7 +4435,7 @@
       "who": "Head",
       "at": "2027-01-01T04:57:38Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4455,7 +4455,7 @@
       "who": "Head",
       "at": "2027-01-01T05:09:43Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4506,7 +4506,7 @@
       "who": "Head",
       "at": "2027-01-01T05:30:04Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4585,7 +4585,7 @@
       "who": "Head",
       "at": "2027-01-01T05:30:04Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4616,7 +4616,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4636,7 +4636,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4657,7 +4657,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4677,7 +4677,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4718,7 +4718,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
@@ -4751,7 +4751,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T06:05:22Z"
+      "sign": "2027-01-01T06:09:49Z"
      }
     ]
    },
