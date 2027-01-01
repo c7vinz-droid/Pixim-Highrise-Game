@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:47:38Z",
+ "updated": "2027-01-01T07:50:47Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T07:47:30Z",
+   "last_seen": "2027-01-01T07:50:40Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T07:47:37Z"
+   "2027-01-01T07:50:47Z"
   ]
  ],
  "by": "AUTO",
- "mark": "39845417d3d5",
+ "mark": "b40c9553e20c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T07:47:37Z",
+  "at": "2027-01-01T07:50:47Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1642,6 +1642,19 @@
     "delivered": "2027-01-01T07:37:35Z",
     "until": null,
     "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W11",
+    "state": "building",
+    "since": "2027-01-01T00:42:52Z",
+    "alive": "2027-01-01T07:25:04Z",
+    "delivered": "2027-01-01T07:25:04Z",
+    "until": null,
+    "tools": [
+     "City engine",
      "Test script"
     ]
    },
@@ -1672,14 +1685,15 @@
     ]
    },
    {
-    "job": "Three tests are red in the trial city and green in today's game: arrow (one shows the wrong way), crossing_cars (a scooter stands), crowd (too few people). One cause each, mended in the trial city, no test line changed",
+    "job": "After every part that goes into the trial city one call builds a small square of each of the 16 wards, three at a time, and says in minutes which ward doesn't build and which part broke it; when the computer is free it builds the whole wards the part touches, most touched first, and looks for the start and the doors",
     "who": "Claude 1, worker W13",
     "state": "building",
-    "since": "2027-01-01T07:20:31Z",
-    "alive": "2027-01-01T07:20:35Z",
+    "since": "2027-01-01T07:50:29Z",
+    "alive": "2027-01-01T07:50:38Z",
     "delivered": "2026-12-31T19:25:05Z",
     "until": null,
     "tools": [
+     "City engine",
      "Test script"
     ]
    },
@@ -1702,10 +1716,38 @@
     "state": "testing",
     "since": "2027-01-01T01:51:25Z",
     "alive": "2027-01-01T07:44:24Z",
-    "delivered": "2027-01-01T06:04:23Z",
+    "delivered": "2027-01-01T07:44:14Z",
     "until": "2027-01-01T07:55:00Z",
     "tools": [
      "Landlord"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W4",
+    "state": "building",
+    "since": "2026-12-31T22:22:49Z",
+    "alive": "2027-01-01T07:27:18Z",
+    "delivered": "2027-01-01T07:27:18Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W4",
+    "state": "building",
+    "since": "2026-12-31T22:22:49Z",
+    "alive": "2027-01-01T07:27:18Z",
+    "delivered": "2027-01-01T07:27:18Z",
+    "until": null,
+    "tools": [
+     "Blender",
+     "City engine",
+     "Test script"
     ]
    },
    {
@@ -1727,11 +1769,37 @@
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2027-01-01T07:02:11Z",
-    "alive": "2027-01-01T07:40:23Z",
-    "delivered": "2027-01-01T07:02:07Z",
+    "alive": "2027-01-01T07:48:00Z",
+    "delivered": "2027-01-01T07:47:57Z",
     "until": null,
     "tools": [
      "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W7",
+    "state": "building",
+    "since": "2027-01-01T01:00:49Z",
+    "alive": "2027-01-01T07:32:48Z",
+    "delivered": "2027-01-01T07:32:48Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "The bigger lots never get a front door nobody can reach: today 58 more doors stand more than 35 cm above or under their street without room for steps (22 > 80), nearly all at the 128 joined lots. Rule, in this order: the house's ground floor takes the height of the street at its door; the house steps back until the steps fit",
+    "who": "Claude 1, worker W7",
+    "state": "building",
+    "since": "2027-01-01T04:52:20Z",
+    "alive": "2027-01-01T07:32:48Z",
+    "delivered": "2027-01-01T06:51:24Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    },
    {
@@ -1763,19 +1831,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W11",
-    "state": "silent",
-    "since": "2027-01-01T00:42:52Z",
-    "alive": "2027-01-01T04:16:45Z",
-    "delivered": "2027-01-01T04:16:45Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W14",
     "state": "silent",
     "since": "2027-01-01T06:41:00Z",
@@ -1784,60 +1839,6 @@
     "until": null,
     "tools": [
      "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
-    "state": "silent",
-    "since": "2026-12-31T22:22:49Z",
-    "alive": "2027-01-01T07:02:29Z",
-    "delivered": "2027-01-01T07:02:29Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
-    "state": "silent",
-    "since": "2026-12-31T22:22:49Z",
-    "alive": "2027-01-01T07:02:29Z",
-    "delivered": "2027-01-01T07:02:29Z",
-    "until": null,
-    "tools": [
-     "Blender",
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W7",
-    "state": "silent",
-    "since": "2027-01-01T01:00:49Z",
-    "alive": "2027-01-01T06:51:24Z",
-    "delivered": "2027-01-01T03:48:36Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "The bigger lots never get a front door nobody can reach: today 58 more doors stand more than 35 cm above or under their street without room for steps (22 > 80), nearly all at the 128 joined lots. Rule, in this order: the house's ground floor takes the height of the street at its door; the house steps back until the steps fit",
-    "who": "Claude 1, worker W7",
-    "state": "silent",
-    "since": "2027-01-01T04:52:20Z",
-    "alive": "2027-01-01T06:51:24Z",
-    "delivered": "2027-01-01T06:51:24Z",
-    "until": null,
-    "tools": [
-     "City engine"
     ]
    }
   ],
@@ -2191,7 +2192,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T07:47:37Z",
+  "at": "2027-01-01T07:50:47Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2219,7 +2220,7 @@
     "state": "working",
     "job": "Gave out 18 new jobs",
     "more": 0,
-    "sign": "2027-01-01T07:47:29Z",
+    "sign": "2027-01-01T07:50:04Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2395,7 +2396,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T04:16:45Z",
+    "sign": "2027-01-01T07:25:04Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2435,15 +2436,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W13",
     "state": "working",
-    "job": "Three tests are red in the trial city and green in today's game: arrow (one shows the wrong way), crossing_cars (a scooter stands), crowd (too few people). One cause each, mended in the trial city, no test line changed",
+    "job": "After every part that goes into the trial city one call builds a small square of each of the 16 wards, three at a time, and says in minutes which ward doesn't build and which part broke it; when the computer is free it builds the whole wards the part touches, most touched first, and looks for the start and the doors",
     "more": 0,
-    "sign": "2027-01-01T07:20:35Z",
+    "sign": "2027-01-01T07:50:38Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T07:20:31Z",
-    "engine": null,
+    "since": "2027-01-01T07:50:29Z",
+    "engine": "City engine",
     "tools": [
+     "City engine",
      "Test script"
     ],
     "tokens": null,
@@ -2518,7 +2520,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2027-01-01T07:02:29Z",
+    "sign": "2027-01-01T07:27:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2562,7 +2564,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:40:23Z",
+    "sign": "2027-01-01T07:48:00Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2582,7 +2584,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2027-01-01T06:51:24Z",
+    "sign": "2027-01-01T07:32:48Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3725,8 +3727,8 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T07:47:38Z",
-  "newest": "2027-01-01T07:47:15Z",
+  "at": "2027-01-01T07:50:47Z",
+  "newest": "2027-01-01T07:50:29Z",
   "rows": [
    {
     "at": "2027-01-01T05:27:02Z",
@@ -3740,46 +3742,6 @@
     "text": "Checked and passed",
     "job": "Lease with a number of its own, a \"!\" for every painted use, soft…",
     "answers": []
-   },
-   {
-    "at": "2027-01-01T05:27:06Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T05:27:15Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T05:30:04Z",
-      "read": "2027-01-01T07:46:21Z",
-      "sign": "2027-01-01T07:47:29Z"
-     }
-    ]
    },
    {
     "at": "2027-01-01T05:30:04Z",
@@ -3808,7 +3770,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": "2027-01-01T07:46:25Z",
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -3828,7 +3790,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": "2027-01-01T06:38:51Z",
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -3849,7 +3811,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": "2027-01-01T07:46:29Z",
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -3869,7 +3831,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": "2027-01-01T07:30:23Z",
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -3910,7 +3872,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": "2027-01-01T07:46:34Z",
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -3943,7 +3905,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": "2027-01-01T07:46:39Z",
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -3994,7 +3956,7 @@
       "who": "Head",
       "at": "2027-01-01T06:17:10Z",
       "read": "2027-01-01T07:46:44Z",
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4027,7 +3989,7 @@
       "who": "Head",
       "at": "2027-01-01T06:41:00Z",
       "read": "2027-01-01T07:46:50Z",
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4058,7 +4020,7 @@
       "who": "Head",
       "at": "2027-01-01T06:41:00Z",
       "read": null,
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4078,7 +4040,7 @@
       "who": "Head",
       "at": "2027-01-01T06:41:00Z",
       "read": "2027-01-01T07:30:30Z",
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4170,7 +4132,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": "2027-01-01T07:46:56Z",
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4190,7 +4152,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": "2027-01-01T07:47:03Z",
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4223,7 +4185,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": null,
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4244,7 +4206,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": "2027-01-01T07:47:15Z",
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4264,7 +4226,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:47:22Z",
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4285,7 +4247,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:47:29Z",
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4351,7 +4313,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4397,7 +4359,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4429,8 +4391,8 @@
      {
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
-      "read": null,
-      "sign": "2027-01-01T07:47:29Z"
+      "read": "2027-01-01T07:47:36Z",
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4462,8 +4424,8 @@
      {
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
-      "read": null,
-      "sign": "2027-01-01T07:47:29Z"
+      "read": "2027-01-01T07:47:45Z",
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4529,8 +4491,8 @@
      {
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
-      "read": null,
-      "sign": "2027-01-01T07:47:29Z"
+      "read": "2027-01-01T07:47:53Z",
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4549,8 +4511,8 @@
      {
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
-      "read": null,
-      "sign": "2027-01-01T07:47:29Z"
+      "read": "2027-01-01T07:50:38Z",
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4582,8 +4544,8 @@
      {
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
-      "read": null,
-      "sign": "2027-01-01T07:47:29Z"
+      "read": "2027-01-01T07:48:03Z",
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4603,8 +4565,8 @@
      {
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
-      "read": null,
-      "sign": "2027-01-01T07:47:29Z"
+      "read": "2027-01-01T07:48:12Z",
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4625,8 +4587,8 @@
      {
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
-      "read": null,
-      "sign": "2027-01-01T07:47:29Z"
+      "read": "2027-01-01T07:48:21Z",
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4648,7 +4610,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4668,7 +4630,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:47:29Z"
+      "sign": "2027-01-01T07:50:04Z"
      }
     ]
    },
@@ -4761,6 +4723,39 @@
     "kind": "news",
     "text": "Answers",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T07:48:00Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · CHECK1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": "2027-01-01T07:50:04Z"
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T07:50:29Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "After every part that goes into the trial city one call builds a…",
     "answers": []
    }
   ]
