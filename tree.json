@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:47:42Z",
+ "updated": "2027-01-01T09:50:52Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T09:47:35Z",
+   "last_seen": "2027-01-01T09:50:45Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T09:47:42Z"
+   "2027-01-01T09:50:52Z"
   ]
  ],
  "by": "AUTO",
- "mark": "9b87719bdc21",
+ "mark": "3979928e0f8b",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T09:47:42Z",
+  "at": "2027-01-01T09:50:52Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1638,7 +1638,7 @@
     "who": "Claude 1, worker CHK2",
     "state": "checking",
     "since": "2027-01-01T09:38:57Z",
-    "alive": "2027-01-01T09:39:42Z",
+    "alive": "2027-01-01T09:49:24Z",
     "delivered": "2027-01-01T09:38:48Z",
     "until": null,
     "tools": [
@@ -1679,7 +1679,7 @@
     "state": "building",
     "since": "2027-01-01T08:27:30Z",
     "alive": "2027-01-01T09:28:41Z",
-    "delivered": "2026-12-31T17:21:56Z",
+    "delivered": "2027-01-01T09:04:29Z",
     "until": null,
     "tools": [
      "Test script"
@@ -1715,8 +1715,8 @@
     "who": "Claude 1, worker W2",
     "state": "building",
     "since": "2027-01-01T07:27:46Z",
-    "alive": "2027-01-01T09:14:25Z",
-    "delivered": "2027-01-01T08:54:54Z",
+    "alive": "2027-01-01T09:49:45Z",
+    "delivered": "2027-01-01T09:49:45Z",
     "until": null,
     "tools": [
      "Building engine",
@@ -2242,7 +2242,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T09:47:42Z",
+  "at": "2027-01-01T09:50:52Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2327,7 +2327,7 @@
     "state": "checking",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T09:39:42Z",
+    "sign": "2027-01-01T09:49:24Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2534,7 +2534,7 @@
     "state": "finished",
     "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
     "more": 0,
-    "sign": "2027-01-01T09:36:09Z",
+    "sign": "2027-01-01T09:49:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2569,13 +2569,49 @@
     "runs": "model and effort not reported"
    },
    {
+    "id": "CLAUDE-A1-W17",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W17",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2027-01-01T09:50:43Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null,
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-W18",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W18",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2027-01-01T09:50:34Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null,
+    "runs": "model and effort not reported"
+   },
+   {
     "id": "CLAUDE-A1-W2",
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T09:14:25Z",
+    "sign": "2027-01-01T09:49:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3824,22 +3860,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T09:47:42Z",
-  "newest": "2027-01-01T09:44:55Z",
+  "at": "2027-01-01T09:50:52Z",
+  "newest": "2027-01-01T09:49:29Z",
   "rows": [
-   {
-    "at": "2027-01-01T07:12:05Z",
-    "who": "Claude 1 · W9",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "After every part that goes into the trial city one call builds a…",
-    "answers": []
-   },
    {
     "at": "2027-01-01T07:13:16Z",
     "who": "Claude 1 · W9",
@@ -4859,6 +4882,26 @@
    {
     "at": "2027-01-01T09:44:55Z",
     "who": "Claude 1 · W9",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T09:49:29Z",
+    "who": "Claude 1 · W13",
     "ai": "Claude 1",
     "to": [
      "Head"
