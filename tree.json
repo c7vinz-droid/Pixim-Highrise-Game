@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:58:04Z",
+ "updated": "2027-01-01T03:01:12Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T02:57:57Z",
+   "last_seen": "2027-01-01T03:01:06Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T02:58:03Z"
+   "2027-01-01T03:01:12Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ab44208da1c9",
+ "mark": "91b3c35227fc",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,7 +1626,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T02:58:03Z",
+  "at": "2027-01-01T03:01:12Z",
   "rows": [
    {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
@@ -2254,7 +2254,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T02:58:03Z",
+  "at": "2027-01-01T03:01:12Z",
   "to_check": 2,
   "accounts": [
    {
@@ -3791,7 +3791,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T02:58:04Z",
+  "at": "2027-01-01T03:01:12Z",
   "newest": "2027-01-01T02:52:48Z",
   "rows": [
    {
