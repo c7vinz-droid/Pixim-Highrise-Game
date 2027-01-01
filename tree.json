@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:10:00Z",
+ "updated": "2027-01-01T00:13:09Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T00:09:54Z",
+   "last_seen": "2027-01-01T00:13:03Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T00:10:00Z"
+   "2027-01-01T00:13:09Z"
   ]
  ],
  "by": "AUTO",
- "mark": "485d5e99e89a",
+ "mark": "d5ae9ca522c2",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,20 +1618,17 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T00:10:00Z",
+  "at": "2027-01-01T00:13:09Z",
   "rows": [
    {
-    "job": "A part of the game",
+    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "since": "2027-01-01T00:09:14Z",
-    "alive": "2027-01-01T00:09:14Z",
-    "delivered": "2026-12-31T23:05:45Z",
+    "since": "2027-01-01T00:10:44Z",
+    "alive": "2027-01-01T00:10:56Z",
+    "delivered": "2027-01-01T00:10:39Z",
     "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ]
+    "tools": null
    },
    {
     "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
@@ -1890,13 +1887,10 @@
   ],
   "built": [
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W13",
+    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "who": "Gemini, art chat 1",
     "state": "checking",
-    "tools": [
-     "Game code",
-     "Test script"
-    ],
+    "tools": null,
     "tokens": null,
     "why": "not readable"
    },
@@ -1913,14 +1907,6 @@
    },
    {
     "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "check",
-    "tools": null,
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "check",
     "tools": null,
@@ -2003,6 +1989,17 @@
    {
     "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
     "who": "Head, Claude 3, worker C",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: checks on the written plan, in seconds",
+    "who": "Claude 3, worker W3",
     "state": "passed",
     "tools": [
      "City engine",
@@ -2227,8 +2224,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T00:10:00Z",
-  "to_check": 2,
+  "at": "2027-01-01T00:13:09Z",
+  "to_check": 1,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2307,18 +2304,15 @@
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "job": "A part of the game",
+    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2027-01-01T00:09:14Z",
+    "sign": "2027-01-01T00:10:56Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T00:09:14Z",
-    "engine": "Building engine",
-    "tools": [
-     "Game code",
-     "Test script"
-    ],
+    "since": "2027-01-01T00:10:44Z",
+    "engine": "City engine",
+    "tools": null,
     "tokens": null,
     "why": "not readable",
     "runs": "model and effort not reported"
@@ -3763,7 +3757,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T00:10:00Z",
+  "at": "2027-01-01T00:13:09Z",
   "newest": "2027-01-01T00:07:53Z",
   "rows": [
    {
