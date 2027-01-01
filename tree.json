@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:37:11Z",
+ "updated": "2027-01-01T09:41:16Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T09:37:04Z",
+   "last_seen": "2027-01-01T09:41:08Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T09:37:11Z"
+   "2027-01-01T09:41:15Z"
   ]
  ],
  "by": "AUTO",
- "mark": "9d35d28d98e4",
+ "mark": "9bbbf07bf1e2",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T09:37:11Z",
+  "at": "2027-01-01T09:41:15Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1637,9 +1637,9 @@
     "job": "A part of the game",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "since": "2027-01-01T09:35:30Z",
-    "alive": "2027-01-01T09:35:34Z",
-    "delivered": "2027-01-01T05:58:21Z",
+    "since": "2027-01-01T09:38:57Z",
+    "alive": "2027-01-01T09:39:42Z",
+    "delivered": "2027-01-01T09:38:48Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1665,7 +1665,7 @@
     "who": "Claude 1, worker CHK4",
     "state": "checking",
     "since": "2027-01-01T09:32:54Z",
-    "alive": "2027-01-01T09:33:53Z",
+    "alive": "2027-01-01T09:39:09Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1740,9 +1740,22 @@
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W6",
+    "state": "building",
+    "since": "2027-01-01T09:39:27Z",
+    "alive": "2027-01-01T09:39:27Z",
+    "delivered": "2027-01-01T07:55:51Z",
+    "until": null,
+    "tools": [
+     "Game code",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W6",
     "state": "testing",
     "since": "2027-01-01T07:55:56Z",
-    "alive": "2027-01-01T09:37:00Z",
+    "alive": "2027-01-01T09:39:27Z",
     "delivered": "2027-01-01T08:49:38Z",
     "until": "2027-01-01T11:25:00Z",
     "tools": [
@@ -1908,7 +1921,7 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker CHECK1, Claude 1, worker W3, Claude 1, worker W6",
+    "who": "Claude 1, worker W1",
     "state": "checking",
     "tools": [
      "Test script",
@@ -1924,17 +1937,6 @@
     "tools": [
      "City engine",
      "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W1",
-    "state": "check",
-    "tools": [
-     "Test script",
-     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2015,6 +2017,14 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Bushes stand still at the foot",
+    "who": "Claude 3, lead",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
@@ -2232,8 +2242,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T09:37:11Z",
-  "to_check": 5,
+  "at": "2027-01-01T09:41:15Z",
+  "to_check": 4,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2317,11 +2327,11 @@
     "state": "checking",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T09:35:34Z",
+    "sign": "2027-01-01T09:39:42Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T09:35:30Z",
+    "since": "2027-01-01T09:38:57Z",
     "engine": null,
     "tools": [
      "Test script",
@@ -2360,7 +2370,7 @@
     "state": "checking",
     "job": "The side streets are as full as before: the trial city lost 1 of 9 things beside its small streets (6.25 on 10 m on 30 December, 5.56 now); find which rule or merge took them away and bring them back by rule, never by lowering the test",
     "more": 0,
-    "sign": "2027-01-01T09:33:53Z",
+    "sign": "2027-01-01T09:39:09Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2649,12 +2659,12 @@
     "who": "Claude 1, worker W6",
     "state": "testing",
     "job": "A part of the game",
-    "more": 0,
-    "sign": "2027-01-01T09:37:00Z",
+    "more": 1,
+    "sign": "2027-01-01T09:39:27Z",
     "until": "2027-01-01T11:25:00Z",
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T07:55:56Z",
+    "since": "2027-01-01T09:39:27Z",
     "engine": null,
     "tools": [
      "Game code",
@@ -3814,7 +3824,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T09:37:11Z",
+  "at": "2027-01-01T09:41:16Z",
   "newest": "2027-01-01T09:35:57Z",
   "rows": [
    {
