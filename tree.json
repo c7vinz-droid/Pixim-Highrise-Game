@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:14:05Z",
+ "updated": "2027-01-01T08:15:58Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T08:13:58Z",
+   "last_seen": "2027-01-01T08:15:51Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T08:14:05Z"
+   "2027-01-01T08:15:58Z"
   ]
  ],
  "by": "AUTO",
- "mark": "54b0fc24e3c2",
+ "mark": "152952420241",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T08:14:05Z",
+  "at": "2027-01-01T08:15:58Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1723,19 +1723,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W2",
-    "state": "building",
-    "since": "2027-01-01T07:27:46Z",
-    "alive": "2027-01-01T07:30:21Z",
-    "delivered": "2027-01-01T07:27:40Z",
-    "until": null,
-    "tools": [
-     "Building engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W3",
     "state": "building",
     "since": "2027-01-01T01:51:25Z",
@@ -1800,19 +1787,6 @@
     ]
    },
    {
-    "job": "The side streets are as full as before: the trial city lost 1 of 9 things beside its small streets (6.25 on 10 m on 30 December, 5.56 now); find which rule or merge took them away and bring them back by rule, never by lowering the test",
-    "who": "Claude 1, worker W8",
-    "state": "building",
-    "since": "2027-01-01T07:43:32Z",
-    "alive": "2027-01-01T07:54:48Z",
-    "delivered": "2027-01-01T07:54:48Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "The letters on shop signs can be read: today they are broken blocks in the running game, also close up (seen in the coin shop picture). Same names, same colours, one rule for every shop sign; before and after picture of one street at two distances",
     "who": "Claude 1, worker W9",
     "state": "building",
@@ -1847,6 +1821,19 @@
     "delivered": "2026-12-31T11:23:37Z",
     "until": null,
     "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "silent",
+    "since": "2027-01-01T07:27:46Z",
+    "alive": "2027-01-01T07:30:21Z",
+    "delivered": "2027-01-01T07:27:40Z",
+    "until": null,
+    "tools": [
+     "Building engine",
      "Test script"
     ]
    },
@@ -1949,6 +1936,17 @@
     "why": "not readable"
    },
    {
+    "job": "The side streets are as full as before: the trial city lost 1 of 9 things beside its small streets (6.25 on 10 m on 30 December, 5.56 now); find which rule or merge took them away and bring them back by rule, never by lowering the test",
+    "who": "Claude 1, worker W8",
+    "state": "check",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "A part of the game",
     "who": "Claude 1, worker W6",
     "state": "check",
@@ -1997,14 +1995,6 @@
    {
     "job": "Bushes stand still at the foot",
     "who": "Claude 3, lead",
-    "state": "passed",
-    "tools": null,
-    "tokens": null,
-    "why": "not counted"
-   },
-   {
-    "job": "Limit test 3: second check, then the packed file",
-    "who": "Claude 1, speed builder",
     "state": "passed",
     "tools": null,
     "tokens": null,
@@ -2226,8 +2216,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T08:14:05Z",
-  "to_check": 6,
+  "at": "2027-01-01T08:15:58Z",
+  "to_check": 7,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2639,21 +2629,21 @@
     "id": "CLAUDE-A1-W8",
     "account": "Claude 1",
     "who": "Claude 1, worker W8",
-    "state": "working",
+    "state": "waits",
     "job": "The side streets are as full as before: the trial city lost 1 of 9 things beside its small streets (6.25 on 10 m on 30 December, 5.56 now); find which rule or merge took them away and bring them back by rule, never by lowering the test",
-    "more": 0,
-    "sign": "2027-01-01T07:54:48Z",
+    "more": 1,
+    "sign": "2027-01-01T08:14:11Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T07:43:32Z",
+    "since": null,
     "engine": "City engine",
     "tools": [
      "City engine",
      "Test script"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3763,20 +3753,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T08:14:05Z",
-  "newest": "2027-01-01T08:12:38Z",
+  "at": "2027-01-01T08:15:58Z",
+  "newest": "2027-01-01T08:14:06Z",
   "rows": [
-   {
-    "at": "2027-01-01T03:52:50Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2027-01-01T05:16:56Z",
     "who": "Head",
@@ -4790,6 +4769,19 @@
     "kind": "start",
     "text": "I take this job",
     "job": "The four slowest tests of the game run in parts side by side",
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T08:14:06Z",
+    "who": "Claude 1 · W8",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "The side streets are as full as before",
     "answers": []
    }
   ]
