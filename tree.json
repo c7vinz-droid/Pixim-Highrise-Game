@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:48:20Z",
+ "updated": "2027-01-01T13:49:33Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T13:48:13Z",
+   "last_seen": "2027-01-01T13:49:26Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T13:48:20Z"
+   "2027-01-01T13:49:33Z"
   ]
  ],
  "by": "AUTO",
- "mark": "340ddaf4ee0f",
+ "mark": "4ad02a8c2ba4",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,7 +1594,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T13:48:20Z",
+  "at": "2027-01-01T13:49:33Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1603,19 +1603,6 @@
     "since": "2027-01-01T12:45:26Z",
     "alive": "2027-01-01T13:47:00Z",
     "delivered": "2027-01-01T12:01:48Z",
-    "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker CHK4",
-    "state": "checking",
-    "since": "2027-01-01T13:42:01Z",
-    "alive": "2027-01-01T13:48:07Z",
-    "delivered": "2027-01-01T13:43:21Z",
     "until": null,
     "tools": [
      "Game code",
@@ -1847,17 +1834,6 @@
   "built": [
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W9",
-    "state": "checking",
-    "tools": [
-     "Game code",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W16",
     "state": "checking",
     "tools": [
@@ -1962,6 +1938,17 @@
    {
     "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
     "who": "Claude 3, worker C, Claude 3, worker W1",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
+    "who": "Head, Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -2186,7 +2173,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T13:48:20Z",
+  "at": "2027-01-01T13:49:33Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2312,21 +2299,18 @@
     "id": "CLAUDE-A1-CHK4",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK4",
-    "state": "checking",
-    "job": "A part of the game",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2027-01-01T13:48:07Z",
+    "sign": "2027-01-01T13:49:09Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T13:42:01Z",
+    "since": null,
     "engine": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3846,7 +3830,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T13:48:20Z",
+  "at": "2027-01-01T13:49:33Z",
   "newest": "2027-01-01T13:47:43Z",
   "rows": [
    {
