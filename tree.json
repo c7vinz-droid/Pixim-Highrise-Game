@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:38:11Z",
+ "updated": "2027-01-01T06:39:45Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T06:38:04Z",
+   "last_seen": "2027-01-01T06:39:38Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T06:38:11Z"
+   "2027-01-01T06:39:45Z"
   ]
  ],
  "by": "AUTO",
- "mark": "837657e1b8f6",
+ "mark": "c8238045dfae",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T06:38:11Z",
+  "at": "2027-01-01T06:39:45Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1700,8 +1700,8 @@
     "who": "Claude 1, worker W2",
     "state": "building",
     "since": "2027-01-01T06:37:28Z",
-    "alive": "2027-01-01T06:37:28Z",
-    "delivered": "2027-01-01T05:21:32Z",
+    "alive": "2027-01-01T06:39:27Z",
+    "delivered": "2027-01-01T06:38:35Z",
     "until": null,
     "tools": [
      "Test script"
@@ -1897,6 +1897,17 @@
    },
    {
     "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "check",
+    "tools": [
+     "Landlord",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 1, worker W6",
     "state": "check",
     "tools": [
@@ -1972,17 +1983,6 @@
    {
     "job": "City engine, core: one path network for people, cars and Go in Hoshino-ku; vehicles through nothing",
     "who": "Claude 3, worker C, Claude 3, worker W1",
-    "state": "passed",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
-    "who": "Head, Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -2207,8 +2207,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T06:38:11Z",
-  "to_check": 3,
+  "at": "2027-01-01T06:39:45Z",
+  "to_check": 4,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2490,7 +2490,7 @@
     "state": "working",
     "job": "Two own violin pieces, slow and fast, four single notes, the squeaking bow and a toy violin; the slow one can stop in the middle of a phrase",
     "more": 0,
-    "sign": "2027-01-01T06:37:28Z",
+    "sign": "2027-01-01T06:39:27Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3733,20 +3733,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T06:38:11Z",
-  "newest": "2027-01-01T06:37:32Z",
+  "at": "2027-01-01T06:39:45Z",
+  "newest": "2027-01-01T06:38:51Z",
   "rows": [
-   {
-    "at": "2027-01-01T03:24:07Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2027-01-01T03:28:57Z",
     "who": "Head",
@@ -4433,7 +4422,7 @@
      {
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
-      "read": null,
+      "read": "2027-01-01T06:38:51Z",
       "sign": "2027-01-01T06:37:32Z"
      }
     ]
@@ -4759,6 +4748,19 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2027-01-01T06:38:51Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W8"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Answers",
+    "job": null,
+    "answers": []
    }
   ]
  }
