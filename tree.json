@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:49:33Z",
+ "updated": "2027-01-01T13:51:30Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T13:49:26Z",
+   "last_seen": "2027-01-01T13:51:23Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T13:49:33Z"
+   "2027-01-01T13:51:30Z"
   ]
  ],
  "by": "AUTO",
- "mark": "4ad02a8c2ba4",
+ "mark": "06b3d3732472",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,7 +1594,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T13:49:33Z",
+  "at": "2027-01-01T13:51:30Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1628,6 +1628,18 @@
     "since": "2027-01-01T03:45:52Z",
     "alive": "2027-01-01T13:40:35Z",
     "delivered": "2027-01-01T13:40:35Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "A test that compares the floors of every built house with the floors its lot has in the layout, all wards, in every finished ward file. Allowed to differ: only the lots named in one list with the reason (the crossing lots 129, 102, 351, story houses, what the player built). Green on the trial city, and red with one house raised by a script",
+    "who": "Claude 1, worker W15",
+    "state": "building",
+    "since": "2027-01-01T11:03:10Z",
+    "alive": "2027-01-01T13:51:05Z",
+    "delivered": null,
     "until": null,
     "tools": [
      "Test script"
@@ -1787,18 +1799,6 @@
     "until": null,
     "tools": [
      "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A test that compares the floors of every built house with the floors its lot has in the layout, all wards, in every finished ward file. Allowed to differ: only the lots named in one list with the reason (the crossing lots 129, 102, 351, story houses, what the player built). Green on the trial city, and red with one house raised by a script",
-    "who": "Claude 1, worker W15",
-    "state": "silent",
-    "since": "2027-01-01T11:03:10Z",
-    "alive": "2027-01-01T12:55:02Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
      "Test script"
     ]
    },
@@ -2173,7 +2173,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T13:49:33Z",
+  "at": "2027-01-01T13:51:30Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2302,7 +2302,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T13:49:09Z",
+    "sign": "2027-01-01T13:49:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2484,7 +2484,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T13:47:43Z",
+    "sign": "2027-01-01T13:50:23Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2502,7 +2502,7 @@
     "state": "working",
     "job": "A test that compares the floors of every built house with the floors its lot has in the layout, all wards, in every finished ward file. Allowed to differ: only the lots named in one list with the reason (the crossing lots 129, 102, 351, story houses, what the player built). Green on the trial city, and red with one house raised by a script",
     "more": 0,
-    "sign": "2027-01-01T12:55:02Z",
+    "sign": "2027-01-01T13:51:05Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3830,83 +3830,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T13:49:33Z",
-  "newest": "2027-01-01T13:47:43Z",
+  "at": "2027-01-01T13:51:30Z",
+  "newest": "2027-01-01T13:51:05Z",
   "rows": [
-   {
-    "at": "2027-01-01T12:01:41Z",
-    "who": "Claude 1 · W18",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Landmark",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T12:27:19Z",
-    "who": "Claude 1 · W9",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 3 · W2"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Asks for something",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · W2",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T12:27:41Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T12:27:48Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Head",
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
    {
     "at": "2027-01-01T12:29:14Z",
     "who": "Head",
@@ -4933,7 +4859,7 @@
      {
       "who": "Head",
       "at": null,
-      "read": null,
+      "read": "2027-01-01T13:49:44Z",
       "sign": null
      }
     ]
@@ -4954,6 +4880,79 @@
    {
     "at": "2027-01-01T13:47:43Z",
     "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T13:49:44Z",
+    "who": "Claude 1 · CHK4",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · CHK3"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Booked, passed with 9",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T13:50:17Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W17"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T13:50:23Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T13:51:05Z",
+    "who": "Claude 1 · W15",
     "ai": "Claude 1",
     "to": [
      "Head"
