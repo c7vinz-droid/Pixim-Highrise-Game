@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:19:27Z",
+ "updated": "2027-01-01T00:22:36Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T00:19:21Z",
+   "last_seen": "2027-01-01T00:22:29Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T00:19:26Z"
+   "2027-01-01T00:22:36Z"
   ]
  ],
  "by": "AUTO",
- "mark": "76cc7948e4d8",
+ "mark": "30fb70d99d0a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T00:19:26Z",
+  "at": "2027-01-01T00:22:36Z",
   "rows": [
    {
     "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1686,7 +1686,7 @@
     "who": "Claude 1, worker W13",
     "state": "building",
     "since": "2026-12-31T19:27:40Z",
-    "alive": "2027-01-01T00:04:12Z",
+    "alive": "2027-01-01T00:20:57Z",
     "delivered": "2027-01-01T00:04:12Z",
     "until": null,
     "tools": [
@@ -1711,13 +1711,12 @@
     "job": "A part of the game",
     "who": "Claude 1, worker W3",
     "state": "building",
-    "since": "2027-01-01T00:19:16Z",
-    "alive": "2027-01-01T00:19:16Z",
+    "since": "2027-01-01T00:19:39Z",
+    "alive": "2027-01-01T00:20:18Z",
     "delivered": "2026-12-31T19:44:32Z",
     "until": null,
     "tools": [
-     "Interior engine",
-     "Test script"
+     "City engine"
     ]
    },
    {
@@ -1731,18 +1730,6 @@
     "tools": [
      "Game code",
      "Test script"
-    ]
-   },
-   {
-    "job": "Textures light on the phone and sharper close up: measure first, then a tiny version always loaded, the sharp one by distance, one fine-grain picture for each material near the player",
-    "who": "Claude 1, worker W6",
-    "state": "building",
-    "since": "2026-12-31T23:24:44Z",
-    "alive": "2026-12-31T23:37:02Z",
-    "delivered": "2026-12-31T23:37:02Z",
-    "until": null,
-    "tools": [
-     "City engine"
     ]
    },
    {
@@ -1844,6 +1831,18 @@
      "Blender",
      "City engine",
      "Test script"
+    ]
+   },
+   {
+    "job": "Textures light on the phone and sharper close up: measure first, then a tiny version always loaded, the sharp one by distance, one fine-grain picture for each material near the player",
+    "who": "Claude 1, worker W6",
+    "state": "silent",
+    "since": "2026-12-31T23:24:44Z",
+    "alive": "2026-12-31T23:37:02Z",
+    "delivered": "2026-12-31T23:37:02Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    },
    {
@@ -2224,7 +2223,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T00:19:26Z",
+  "at": "2027-01-01T00:22:36Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2468,7 +2467,7 @@
     "state": "working",
     "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
     "more": 0,
-    "sign": "2027-01-01T00:04:12Z",
+    "sign": "2027-01-01T00:20:57Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2530,15 +2529,14 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T00:19:16Z",
+    "sign": "2027-01-01T00:20:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T00:19:16Z",
-    "engine": "Interior engine",
+    "since": "2027-01-01T00:19:39Z",
+    "engine": "City engine",
     "tools": [
-     "Interior engine",
-     "Test script"
+     "City engine"
     ],
     "tokens": null,
     "why": "not counted",
@@ -3757,22 +3755,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T00:19:27Z",
-  "newest": "2027-01-01T00:17:23Z",
+  "at": "2027-01-01T00:22:36Z",
+  "newest": "2027-01-01T00:20:57Z",
   "rows": [
-   {
-    "at": "2026-12-31T21:49:03Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · W9"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Flower garden with a round glass house in Takamine-dai on the park…",
-    "answers": []
-   },
    {
     "at": "2026-12-31T21:49:33Z",
     "who": "Claude 1 · W14",
@@ -4761,6 +4746,26 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T00:20:57Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W12"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
       "at": null,
       "read": null,
       "sign": null
