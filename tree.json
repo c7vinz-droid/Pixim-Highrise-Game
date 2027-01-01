@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:20:18Z",
+ "updated": "2027-01-01T01:21:59Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T01:20:12Z",
+   "last_seen": "2027-01-01T01:21:53Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T01:20:18Z"
+   "2027-01-01T01:21:59Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ca3fea296c70",
+ "mark": "36c28d3e89e7",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T01:20:18Z",
+  "at": "2027-01-01T01:21:59Z",
   "rows": [
    {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
@@ -1650,6 +1650,32 @@
     "since": "2027-01-01T00:42:52Z",
     "alive": "2027-01-01T00:55:47Z",
     "delivered": "2026-12-31T19:03:14Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
+    "who": "Claude 1, worker W12",
+    "state": "building",
+    "since": "2026-12-31T18:15:52Z",
+    "alive": "2027-01-01T01:21:00Z",
+    "delivered": "2027-01-01T01:20:50Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "One new city layout with one number, made by one script that can run again in minutes: the plans of the trial city with Chuo-Sky's plan from the crossing's branch, then the road ends (worker 13), then the bigger lots (worker 7), then one fuel station a ward (worker 2). Lots fit the streets, not the other way round. After each step the road test and the city tests run on all 16 plans; a step that makes any number worse stops the script",
+    "who": "Claude 1, worker W12",
+    "state": "building",
+    "since": "2026-12-31T23:36:20Z",
+    "alive": "2027-01-01T01:21:00Z",
+    "delivered": null,
     "until": null,
     "tools": [
      "City engine",
@@ -1771,32 +1797,6 @@
     "until": null,
     "tools": [
      "City engine"
-    ]
-   },
-   {
-    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
-    "who": "Claude 1, worker W12",
-    "state": "silent",
-    "since": "2026-12-31T18:15:52Z",
-    "alive": "2027-01-01T00:20:10Z",
-    "delivered": "2027-01-01T00:20:10Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "One new city layout with one number, made by one script that can run again in minutes: the plans of the trial city with Chuo-Sky's plan from the crossing's branch, then the road ends (worker 13), then the bigger lots (worker 7), then one fuel station a ward (worker 2). Lots fit the streets, not the other way round. After each step the road test and the city tests run on all 16 plans; a step that makes any number worse stops the script",
-    "who": "Claude 1, worker W12",
-    "state": "silent",
-    "since": "2026-12-31T23:36:20Z",
-    "alive": "2027-01-01T00:20:10Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
     ]
    },
    {
@@ -2235,7 +2235,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T01:20:18Z",
+  "at": "2027-01-01T01:21:59Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2459,7 +2459,7 @@
     "state": "working",
     "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
     "more": 1,
-    "sign": "2027-01-01T00:20:10Z",
+    "sign": "2027-01-01T01:21:00Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3769,7 +3769,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T01:20:18Z",
+  "at": "2027-01-01T01:21:59Z",
   "newest": "2027-01-01T01:19:58Z",
   "rows": [
    {
