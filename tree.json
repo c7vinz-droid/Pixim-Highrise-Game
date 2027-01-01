@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:13:37Z",
+ "updated": "2027-01-01T13:16:47Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T13:13:30Z",
+   "last_seen": "2027-01-01T13:16:40Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T13:13:37Z"
+   "2027-01-01T13:16:46Z"
   ]
  ],
  "by": "AUTO",
- "mark": "9a545cc1779f",
+ "mark": "83fed3f13830",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,7 +1594,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T13:13:37Z",
+  "at": "2027-01-01T13:16:46Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1710,32 +1710,6 @@
     ]
    },
    {
-    "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
-    "who": "Claude 1, worker W3",
-    "state": "building",
-    "since": "2027-01-01T12:29:28Z",
-    "alive": "2027-01-01T12:29:28Z",
-    "delivered": "2027-01-01T05:51:48Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W3",
-    "state": "building",
-    "since": "2027-01-01T12:29:28Z",
-    "alive": "2027-01-01T12:29:28Z",
-    "delivered": "2027-01-01T05:51:48Z",
-    "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ]
-   },
-   {
     "job": "A part of the game",
     "who": "Claude 1, worker W4",
     "state": "building",
@@ -1793,7 +1767,7 @@
     "who": "Head",
     "state": "building",
     "since": "2027-01-01T13:11:17Z",
-    "alive": "2027-01-01T13:12:55Z",
+    "alive": "2027-01-01T13:15:20Z",
     "delivered": "2026-12-31T21:57:42Z",
     "until": null,
     "tools": [
@@ -1811,6 +1785,32 @@
     "until": null,
     "tools": [
      "City engine",
+     "Game code",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
+    "who": "Claude 1, worker W3",
+    "state": "silent",
+    "since": "2027-01-01T12:29:28Z",
+    "alive": "2027-01-01T12:29:28Z",
+    "delivered": "2027-01-01T05:51:48Z",
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W3",
+    "state": "silent",
+    "since": "2027-01-01T12:29:28Z",
+    "alive": "2027-01-01T12:29:28Z",
+    "delivered": "2027-01-01T05:51:48Z",
+    "until": null,
+    "tools": [
      "Game code",
      "Test script"
     ]
@@ -2175,7 +2175,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T13:13:37Z",
+  "at": "2027-01-01T13:16:46Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2203,7 +2203,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T13:12:55Z",
+    "sign": "2027-01-01T13:15:20Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2304,7 +2304,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T13:13:14Z",
+    "sign": "2027-01-01T13:16:22Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3832,7 +3832,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T13:13:37Z",
+  "at": "2027-01-01T13:16:47Z",
   "newest": "2027-01-01T13:13:15Z",
   "rows": [
    {
@@ -3888,7 +3888,7 @@
       "who": "Head",
       "at": "2027-01-01T11:56:26Z",
       "read": "2027-01-01T11:48:43Z",
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -3908,7 +3908,7 @@
       "who": "Head",
       "at": "2027-01-01T11:56:26Z",
       "read": "2027-01-01T11:55:38Z",
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -3941,7 +3941,7 @@
       "who": "Head",
       "at": "2027-01-01T11:56:26Z",
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4005,7 +4005,7 @@
       "who": "Head",
       "at": "2027-01-01T12:29:14Z",
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4040,7 +4040,7 @@
       "who": "Head",
       "at": "2027-01-01T12:29:14Z",
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4061,7 +4061,7 @@
       "who": "Head",
       "at": "2027-01-01T12:29:14Z",
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4082,7 +4082,7 @@
       "who": "Head",
       "at": "2027-01-01T12:29:14Z",
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      },
      {
       "who": "Claude 1 · SUP",
@@ -4109,7 +4109,7 @@
       "who": "Head",
       "at": "2027-01-01T12:29:14Z",
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      },
      {
       "who": "Claude 1 · SUP",
@@ -4135,7 +4135,7 @@
       "who": "Head",
       "at": "2027-01-01T12:29:14Z",
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4175,7 +4175,7 @@
       "who": "Head",
       "at": "2027-01-01T12:29:14Z",
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4281,7 +4281,7 @@
       "who": "Head",
       "at": "2027-01-01T12:37:26Z",
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4302,7 +4302,7 @@
       "who": "Head",
       "at": "2027-01-01T12:37:26Z",
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4322,7 +4322,7 @@
       "who": "Head",
       "at": "2027-01-01T12:37:26Z",
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4342,7 +4342,7 @@
       "who": "Head",
       "at": "2027-01-01T12:37:26Z",
       "read": "2027-01-01T12:34:35Z",
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4362,7 +4362,7 @@
       "who": "Head",
       "at": "2027-01-01T12:37:26Z",
       "read": "2027-01-01T12:38:32Z",
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4382,7 +4382,7 @@
       "who": "Head",
       "at": "2027-01-01T12:37:26Z",
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4402,7 +4402,7 @@
       "who": "Head",
       "at": "2027-01-01T12:37:26Z",
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4447,7 +4447,7 @@
       "who": "Head",
       "at": "2027-01-01T12:48:24Z",
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4499,7 +4499,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4534,7 +4534,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4555,7 +4555,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4575,7 +4575,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4595,7 +4595,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4615,7 +4615,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4637,7 +4637,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4684,7 +4684,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4706,7 +4706,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4727,7 +4727,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4747,7 +4747,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4767,7 +4767,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4800,7 +4800,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4822,7 +4822,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4862,7 +4862,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4882,7 +4882,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4902,7 +4902,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T13:12:55Z"
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4923,7 +4923,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T13:15:20Z"
      }
     ]
    },
@@ -4944,7 +4944,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T13:15:20Z"
      },
      {
       "who": "Claude 1 · SUP",
@@ -4971,7 +4971,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T13:15:20Z"
      },
      {
       "who": "Claude 1 · SUP",
