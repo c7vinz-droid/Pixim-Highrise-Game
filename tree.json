@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:06:31Z",
+ "updated": "2027-01-01T19:15:40Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T19:06:23Z",
+   "last_seen": "2027-01-01T19:15:35Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T19:06:28Z"
+   "2027-01-01T19:15:40Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f2c5bdfb2700",
+ "mark": "67ab6dc63b46",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,21 +1594,8 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T19:06:28Z",
+  "at": "2027-01-01T19:15:40Z",
   "rows": [
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker CHK3",
-    "state": "checking",
-    "since": "2027-01-01T14:54:44Z",
-    "alive": "2027-01-01T15:11:54Z",
-    "delivered": "2027-01-01T12:01:48Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ]
-   },
    {
     "job": "Joining the removals of dropped things, each as its own small bundle, the brush first. Nothing else rides along. Goes in during the lock",
     "who": "Claude 1, worker VICE1",
@@ -1670,18 +1657,6 @@
     "until": null,
     "tools": [
      "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A test that compares the floors of every built house with the floors its lot has in the layout, all wards, in every finished ward file. Allowed to differ: only the lots named in one list with the reason (the crossing lots 129, 102, 351, story houses, what the player built). Green on the trial city, and red with one house raised by a script",
-    "who": "Claude 1, worker W15",
-    "state": "silent",
-    "since": "2027-01-01T11:03:10Z",
-    "alive": "2027-01-01T15:03:49Z",
-    "delivered": "2027-01-01T13:59:11Z",
-    "until": null,
-    "tools": [
      "Test script"
     ]
    },
@@ -1810,7 +1785,7 @@
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W16, Claude 1, worker W6",
-    "state": "checking",
+    "state": "check",
     "tools": [
      "Test script",
      "Game code"
@@ -2151,8 +2126,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T19:06:29Z",
-  "to_check": 1,
+  "at": "2027-01-01T19:15:40Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2253,21 +2228,18 @@
     "id": "CLAUDE-A1-CHK3",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK3",
-    "state": "checking",
-    "job": "A part of the game",
+    "state": "none",
+    "job": null,
     "more": 0,
     "sign": "2027-01-01T15:11:54Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T14:54:44Z",
+    "since": null,
     "engine": null,
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2278,6 +2250,24 @@
     "job": null,
     "more": 0,
     "sign": "2027-01-01T15:05:32Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": null,
+    "engine": null,
+    "tools": null,
+    "tokens": null,
+    "why": null,
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-CHK5",
+    "account": "Claude 1",
+    "who": "Claude 1, worker CHK5",
+    "state": "none",
+    "job": null,
+    "more": 0,
+    "sign": "2027-01-01T19:14:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2474,20 +2464,18 @@
     "id": "CLAUDE-A1-W15",
     "account": "Claude 1",
     "who": "Claude 1, worker W15",
-    "state": "working",
-    "job": "A test that compares the floors of every built house with the floors its lot has in the layout, all wards, in every finished ward file. Allowed to differ: only the lots named in one list with the reason (the crossing lots 129, 102, 351, story houses, what the player built). Green on the trial city, and red with one house raised by a script",
+    "state": "none",
+    "job": null,
     "more": 0,
     "sign": "2027-01-01T15:03:49Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T11:03:10Z",
+    "since": null,
     "engine": null,
-    "tools": [
-     "Test script"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not counted",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3806,8 +3794,8 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T19:06:31Z",
-  "newest": "2027-01-01T16:13:48Z",
+  "at": "2027-01-01T19:15:40Z",
+  "newest": "2027-01-01T19:13:03Z",
   "rows": [
    {
     "at": "2027-01-01T13:18:12Z",
@@ -3908,26 +3896,6 @@
     "text": "I take this job",
     "job": "The side streets are as full as before",
     "answers": []
-   },
-   {
-    "at": "2027-01-01T14:23:34Z",
-    "who": "Claude 1 · W12",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · W6"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T14:50:12Z",
-      "read": "2027-01-01T15:01:55Z",
-      "sign": "2027-01-01T16:13:48Z"
-     }
-    ]
    },
    {
     "at": "2027-01-01T14:23:38Z",
@@ -4956,6 +4924,33 @@
     "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
     "job": null,
     "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T19:13:03Z",
+    "who": "An agent",
+    "ai": "Another account",
+    "to": [
+     "Claude 1 · SUP",
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "SILENT: CHATS to look at, no word and no push from Claude 1 · W11",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
      {
       "who": "Claude 1 · SUP",
       "at": null,
