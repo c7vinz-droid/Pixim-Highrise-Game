@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:57:53Z",
+ "updated": "2027-01-01T14:00:40Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T13:57:47Z",
+   "last_seen": "2027-01-01T14:00:32Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T13:57:53Z"
+   "2027-01-01T14:00:40Z"
   ]
  ],
  "by": "AUTO",
- "mark": "bdeb8b98cf54",
+ "mark": "b805cd23ec82",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,7 +1594,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T13:57:53Z",
+  "at": "2027-01-01T14:00:40Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1638,7 +1638,7 @@
     "who": "Claude 1, worker W15",
     "state": "building",
     "since": "2027-01-01T11:03:10Z",
-    "alive": "2027-01-01T13:51:05Z",
+    "alive": "2027-01-01T14:00:28Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -2160,7 +2160,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T13:57:53Z",
+  "at": "2027-01-01T14:00:40Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2486,7 +2486,7 @@
     "state": "working",
     "job": "A test that compares the floors of every built house with the floors its lot has in the layout, all wards, in every finished ward file. Allowed to differ: only the lots named in one list with the reason (the crossing lots 129, 102, 351, story houses, what the player built). Green on the trial city, and red with one house raised by a script",
     "more": 0,
-    "sign": "2027-01-01T13:51:05Z",
+    "sign": "2027-01-01T14:00:28Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3814,8 +3814,8 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T13:57:53Z",
-  "newest": "2027-01-01T13:56:20Z",
+  "at": "2027-01-01T14:00:40Z",
+  "newest": "2027-01-01T14:00:28Z",
   "rows": [
    {
     "at": "2027-01-01T12:29:14Z",
@@ -3840,27 +3840,6 @@
     "text": "I take this job",
     "job": "Scene engine of the stories",
     "answers": []
-   },
-   {
-    "at": "2027-01-01T12:31:13Z",
-    "who": "Claude 1 · W12",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · W5",
-     "Claude 1 · W11"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Shut doors in the two trial wards, with lot numbers",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T12:37:26Z",
-      "read": null,
-      "sign": "2027-01-01T13:45:13Z"
-     }
-    ]
    },
    {
     "at": "2027-01-01T12:31:19Z",
@@ -4943,6 +4922,27 @@
     "all": false,
     "kind": "ask",
     "text": "PHONE-MEND: I run your mend now, whole and with a planted fault",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T14:00:28Z",
+    "who": "Claude 1 · W15",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W5",
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "FLOORS-CHECK for your branch: take commit by its number",
     "job": null,
     "answers": [
      {
