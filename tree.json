@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:03:40Z",
+ "updated": "2027-01-01T00:06:49Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T00:03:34Z",
+   "last_seen": "2027-01-01T00:06:43Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T00:03:40Z"
+   "2027-01-01T00:06:49Z"
   ]
  ],
  "by": "AUTO",
- "mark": "bd32e3f0055f",
+ "mark": "700128492ca1",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T00:03:40Z",
+  "at": "2027-01-01T00:06:49Z",
   "rows": [
    {
     "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
@@ -2214,7 +2214,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T00:03:40Z",
+  "at": "2027-01-01T00:06:49Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2278,7 +2278,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T00:03:13Z",
+    "sign": "2027-01-01T00:04:57Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3747,22 +3747,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T00:03:40Z",
-  "newest": "2027-01-01T00:03:17Z",
+  "at": "2027-01-01T00:06:49Z",
+  "newest": "2027-01-01T00:04:57Z",
   "rows": [
-   {
-    "at": "2026-12-31T21:43:50Z",
-    "who": "Claude 1 · W11",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Agreed, you build the final picture",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2026-12-31T21:43:50Z",
     "who": "Claude 1 · W10",
@@ -4751,6 +4738,26 @@
     "all": false,
     "kind": "order",
     "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T00:04:57Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · SUP"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "UI-STD tests: I take these 17 on a built ward",
     "job": null,
     "answers": [
      {
