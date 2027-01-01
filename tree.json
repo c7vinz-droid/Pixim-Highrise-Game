@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:57:59Z",
+ "updated": "2027-01-01T15:01:09Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T14:57:52Z",
+   "last_seen": "2027-01-01T15:01:02Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T14:57:59Z"
+   "2027-01-01T15:01:08Z"
   ]
  ],
  "by": "AUTO",
- "mark": "cbfb4ced24f3",
+ "mark": "358f7585fbfe",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,14 +1618,14 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T14:57:59Z",
+  "at": "2027-01-01T15:01:08Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Claude 1, worker CHK3",
     "state": "checking",
     "since": "2027-01-01T14:54:44Z",
-    "alive": "2027-01-01T14:54:44Z",
+    "alive": "2027-01-01T14:59:52Z",
     "delivered": "2027-01-01T12:01:48Z",
     "until": null,
     "tools": [
@@ -2149,7 +2149,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T14:57:59Z",
+  "at": "2027-01-01T15:01:08Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2177,7 +2177,7 @@
     "state": "working",
     "job": "Gave out 7 new jobs",
     "more": 0,
-    "sign": "2027-01-01T14:57:48Z",
+    "sign": "2027-01-01T14:58:28Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2254,7 +2254,7 @@
     "state": "checking",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T14:54:44Z",
+    "sign": "2027-01-01T14:59:52Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2436,7 +2436,7 @@
     "state": "finished",
     "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
     "more": 0,
-    "sign": "2027-01-01T12:20:20Z",
+    "sign": "2027-01-01T15:00:39Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3790,7 +3790,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T14:03:56Z",
+    "sign": "2026-12-31T14:16:23Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3804,9 +3804,66 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T14:57:59Z",
-  "newest": "2027-01-01T14:54:25Z",
+  "at": "2027-01-01T15:01:09Z",
+  "newest": "2027-01-01T15:00:39Z",
   "rows": [
+   {
+    "at": "2027-01-01T10:44:10Z",
+    "who": "Claude 1 · CHK4",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "The side streets are as full as before",
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T12:27:19Z",
+    "who": "Claude 1 · W9",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 3 · W2"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Asks for something",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 3 · W2",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T12:29:28Z",
+    "who": "Claude 1 · W3",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Scene engine of the stories",
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T12:48:24Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
+    "answers": []
+   },
    {
     "at": "2027-01-01T12:49:34Z",
     "who": "Claude 1 · W18",
@@ -3862,7 +3919,7 @@
       "who": "Head",
       "at": "2027-01-01T13:18:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -3941,48 +3998,6 @@
     "answers": []
    },
    {
-    "at": "2027-01-01T14:05:30Z",
-    "who": "Claude 1 · CHK3",
-    "ai": "Claude 1",
-    "to": [
-     "Head",
-     "Claude 1 · VICE1"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T14:17:09Z",
-      "read": null,
-      "sign": "2027-01-01T14:57:48Z"
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T14:10:00Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head",
-     "Claude 1 · W13"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Car-over: cars over people 1 in 12 runs. Longest stand 98-280 s, not 90. Any word from worker 13?",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T14:17:09Z",
-      "read": "2027-01-01T14:20:29Z",
-      "sign": "2027-01-01T14:57:48Z"
-     }
-    ]
-   },
-   {
     "at": "2027-01-01T14:10:10Z",
     "who": "Claude 1 · W3",
     "ai": "Claude 1",
@@ -4009,100 +4024,6 @@
     "answers": []
    },
    {
-    "at": "2027-01-01T14:12:20Z",
-    "who": "Claude 1 · W8",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T14:17:09Z",
-      "read": null,
-      "sign": "2027-01-01T14:57:48Z"
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T14:15:01Z",
-    "who": "An agent",
-    "ai": "Another account",
-    "to": [
-     "Claude 1 · SUP",
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "SILENT: CHATS to look at, no word and no push from Claude 1 · W10",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T14:17:09Z",
-      "read": null,
-      "sign": "2027-01-01T14:57:48Z"
-     },
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T14:15:01Z",
-    "who": "An agent",
-    "ai": "Another account",
-    "to": [
-     "Claude 1 · SUP",
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T14:17:09Z",
-      "read": null,
-      "sign": "2027-01-01T14:57:48Z"
-     },
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T14:15:23Z",
-    "who": "Claude 1 · W16",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · CHK3"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "PHONE-MEND is booked ready. One thing to know",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T14:17:09Z",
-      "read": "2027-01-01T14:22:10Z",
-      "sign": "2027-01-01T14:57:48Z"
-     }
-    ]
-   },
-   {
     "at": "2027-01-01T14:15:46Z",
     "who": "Claude 1 · W16",
     "ai": "Claude 1",
@@ -4118,7 +4039,7 @@
       "who": "Head",
       "at": "2027-01-01T14:17:09Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4192,7 +4113,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": "2027-01-01T14:30:19Z",
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4213,7 +4134,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": "2027-01-01T14:26:52Z",
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4234,7 +4155,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": "2027-01-01T14:27:27Z",
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4255,7 +4176,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": "2027-01-01T14:27:37Z",
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      },
      {
       "who": "Claude 1 · SUP",
@@ -4264,19 +4185,6 @@
       "sign": null
      }
     ]
-   },
-   {
-    "at": "2027-01-01T14:22:10Z",
-    "who": "Claude 1 · CHK3",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · W16"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
    },
    {
     "at": "2027-01-01T14:23:22Z",
@@ -4294,7 +4202,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4314,7 +4222,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4334,7 +4242,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4355,7 +4263,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": "2027-01-01T14:27:47Z",
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4376,7 +4284,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4397,7 +4305,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4419,7 +4327,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4440,7 +4348,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4461,7 +4369,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      },
      {
       "who": "Claude 1 · SUP",
@@ -4487,7 +4395,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": "2027-01-01T14:30:23Z",
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4533,7 +4441,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4553,7 +4461,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4573,7 +4481,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": "2027-01-01T14:39:08Z",
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4593,7 +4501,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4615,7 +4523,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4648,7 +4556,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4669,7 +4577,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4689,7 +4597,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": "2027-01-01T14:44:16Z",
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4722,7 +4630,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4744,7 +4652,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4767,7 +4675,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4790,7 +4698,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4813,7 +4721,7 @@
       "who": "Head",
       "at": "2027-01-01T14:50:12Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4834,7 +4742,7 @@
       "who": "Head",
       "at": "2027-01-01T14:53:18Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4854,7 +4762,7 @@
       "who": "Head",
       "at": "2027-01-01T14:53:18Z",
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4905,7 +4813,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T14:57:48Z"
+      "sign": "2027-01-01T14:58:28Z"
      }
     ]
    },
@@ -4923,6 +4831,67 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T14:59:11Z",
+    "who": "Claude 1 · CHK3",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · RULES"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T14:59:52Z",
+    "who": "Claude 1 · CHK3",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W3"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T15:00:39Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Road wear Hoshino, 'expected 21 approached stop lines, got 23'",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
       "at": null,
       "read": null,
       "sign": null
