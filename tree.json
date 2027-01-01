@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:50:59Z",
+ "updated": "2027-01-01T15:54:10Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T15:50:52Z",
+   "last_seen": "2027-01-01T15:54:02Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T15:50:59Z"
+   "2027-01-01T15:54:09Z"
   ]
  ],
  "by": "AUTO",
- "mark": "217dc618745e",
+ "mark": "e29e3109bedc",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,7 +1626,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T15:50:59Z",
+  "at": "2027-01-01T15:54:09Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1713,32 +1713,6 @@
     "since": "2027-01-01T15:03:01Z",
     "alive": "2027-01-01T15:35:22Z",
     "delivered": "2027-01-01T11:24:15Z",
-    "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "Open lot edges: 22 in Hoshino-ku of the trial city (lot_edge_check), no fence, hedge or wall where the rule wants one. FIRST count again on the new layout, all 16 wards: what the new plan has closed by itself needs no work. Then find which rule leaves the rest out since the fence rule came in and mend the rule",
-    "who": "Claude 1, worker W8",
-    "state": "building",
-    "since": "2027-01-01T09:29:48Z",
-    "alive": "2027-01-01T15:06:17Z",
-    "delivered": "2027-01-01T15:06:10Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W9",
-    "state": "building",
-    "since": "2027-01-01T15:08:17Z",
-    "alive": "2027-01-01T15:08:17Z",
-    "delivered": "2027-01-01T14:20:07Z",
     "until": null,
     "tools": [
      "Game code",
@@ -1861,6 +1835,32 @@
      "City engine",
      "Test script",
      "Game code"
+    ]
+   },
+   {
+    "job": "Open lot edges: 22 in Hoshino-ku of the trial city (lot_edge_check), no fence, hedge or wall where the rule wants one. FIRST count again on the new layout, all 16 wards: what the new plan has closed by itself needs no work. Then find which rule leaves the rest out since the fence rule came in and mend the rule",
+    "who": "Claude 1, worker W8",
+    "state": "silent",
+    "since": "2027-01-01T09:29:48Z",
+    "alive": "2027-01-01T15:06:17Z",
+    "delivered": "2027-01-01T15:06:10Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W9",
+    "state": "silent",
+    "since": "2027-01-01T15:08:17Z",
+    "alive": "2027-01-01T15:08:17Z",
+    "delivered": "2027-01-01T14:20:07Z",
+    "until": null,
+    "tools": [
+     "Game code",
+     "Test script"
     ]
    }
   ],
@@ -2209,7 +2209,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T15:50:59Z",
+  "at": "2027-01-01T15:54:09Z",
   "to_check": 1,
   "accounts": [
    {
@@ -3867,7 +3867,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T15:50:59Z",
+  "at": "2027-01-01T15:54:10Z",
   "newest": "2027-01-01T15:37:19Z",
   "rows": [
    {
