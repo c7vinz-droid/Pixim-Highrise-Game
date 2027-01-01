@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:05:54Z",
+ "updated": "2027-01-01T02:09:03Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T02:05:47Z",
+   "last_seen": "2027-01-01T02:08:56Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T02:05:54Z"
+   "2027-01-01T02:09:03Z"
   ]
  ],
  "by": "AUTO",
- "mark": "557898e67efb",
+ "mark": "0e7e37167b62",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T02:05:54Z",
+  "at": "2027-01-01T02:09:03Z",
   "rows": [
    {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
@@ -1659,32 +1659,6 @@
     ]
    },
    {
-    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
-    "who": "Claude 1, worker W12",
-    "state": "building",
-    "since": "2026-12-31T18:15:52Z",
-    "alive": "2027-01-01T01:21:00Z",
-    "delivered": "2027-01-01T01:20:50Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "One new city layout with one number, made by one script that can run again in minutes: the plans of the trial city with Chuo-Sky's plan from the crossing's branch, then the road ends (worker 13), then the bigger lots (worker 7), then one fuel station a ward (worker 2). Lots fit the streets, not the other way round. After each step the road test and the city tests run on all 16 plans; a step that makes any number worse stops the script",
-    "who": "Claude 1, worker W12",
-    "state": "building",
-    "since": "2026-12-31T23:36:20Z",
-    "alive": "2027-01-01T01:21:00Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
     "who": "Claude 1, worker W13",
     "state": "building",
@@ -1694,6 +1668,18 @@
     "until": null,
     "tools": [
      "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W14",
+    "state": "building",
+    "since": "2026-12-31T21:52:30Z",
+    "alive": "2027-01-01T02:08:46Z",
+    "delivered": "2026-12-31T11:23:37Z",
+    "until": null,
+    "tools": [
      "Test script"
     ]
    },
@@ -1772,14 +1758,28 @@
     ]
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W14",
+    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
+    "who": "Claude 1, worker W12",
     "state": "silent",
-    "since": "2026-12-31T21:52:30Z",
-    "alive": "2027-01-01T00:52:53Z",
-    "delivered": "2026-12-31T11:23:37Z",
+    "since": "2026-12-31T18:15:52Z",
+    "alive": "2027-01-01T01:21:00Z",
+    "delivered": "2027-01-01T01:20:50Z",
     "until": null,
     "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "One new city layout with one number, made by one script that can run again in minutes: the plans of the trial city with Chuo-Sky's plan from the crossing's branch, then the road ends (worker 13), then the bigger lots (worker 7), then one fuel station a ward (worker 2). Lots fit the streets, not the other way round. After each step the road test and the city tests run on all 16 plans; a step that makes any number worse stops the script",
+    "who": "Claude 1, worker W12",
+    "state": "silent",
+    "since": "2026-12-31T23:36:20Z",
+    "alive": "2027-01-01T01:21:00Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
      "Test script"
     ]
    },
@@ -2243,7 +2243,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T02:05:54Z",
+  "at": "2027-01-01T02:09:03Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2509,7 +2509,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T00:52:53Z",
+    "sign": "2027-01-01T02:08:46Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3777,42 +3777,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T02:05:54Z",
-  "newest": "2027-01-01T02:02:16Z",
+  "at": "2027-01-01T02:09:03Z",
+  "newest": "2027-01-01T02:07:56Z",
   "rows": [
-   {
-    "at": "2026-12-31T22:48:04Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Textures light on the phone and sharper close up",
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T22:55:36Z",
-    "who": "Claude 1 · VICE1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Coin shops in: the game's files. My miss",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T22:59:55Z",
-      "read": "2026-12-31T22:55:48Z",
-      "sign": "2027-01-01T02:02:16Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T22:56:53Z",
     "who": "Head",
@@ -4801,6 +4768,47 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T02:06:47Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · VICE1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T02:07:56Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · VICE1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Vice head 1: one job is yours to put in, I may not push the game's files",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
       "at": null,
       "read": null,
       "sign": null
