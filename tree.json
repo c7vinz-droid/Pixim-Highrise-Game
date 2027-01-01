@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:22:28Z",
+ "updated": "2027-01-01T05:25:40Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T05:22:21Z",
+   "last_seen": "2027-01-01T05:25:33Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T05:22:28Z"
+   "2027-01-01T05:25:40Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e775a164f6ca",
+ "mark": "dcfb01dfc53e",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,8 +1626,22 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T05:22:28Z",
+  "at": "2027-01-01T05:25:40Z",
   "rows": [
+   {
+    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
+    "who": "Claude 1, worker CHECK1",
+    "state": "checking",
+    "since": "2027-01-01T05:25:04Z",
+    "alive": "2027-01-01T05:25:04Z",
+    "delivered": "2027-01-01T05:19:09Z",
+    "until": null,
+    "tools": [
+     "Landlord",
+     "Test script",
+     "Game code"
+    ]
+   },
    {
     "job": "A part of the game",
     "who": "Claude 1, worker CHK2",
@@ -1875,6 +1889,18 @@
   ],
   "built": [
    {
+    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
+    "who": "Claude 1, worker W1, Claude 1, worker W2",
+    "state": "checking",
+    "tools": [
+     "Landlord",
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "A part of the game",
     "who": "Claude 1, worker W1, Claude 1, worker W3",
     "state": "checking",
@@ -1890,18 +1916,6 @@
     "who": "Gemini, art chat 1",
     "state": "check",
     "tools": null,
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
-    "who": "Claude 1, worker W1, Claude 1, worker W2",
-    "state": "check",
-    "tools": [
-     "Landlord",
-     "Test script",
-     "Game code"
-    ],
     "tokens": null,
     "why": "not readable"
    },
@@ -2216,8 +2230,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T05:22:28Z",
-  "to_check": 3,
+  "at": "2027-01-01T05:25:40Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2277,18 +2291,22 @@
     "id": "CLAUDE-A1-CHECK1",
     "account": "Claude 1",
     "who": "Claude 1, worker CHECK1",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
     "more": 0,
-    "sign": "2027-01-01T05:21:17Z",
+    "sign": "2027-01-01T05:25:04Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2027-01-01T05:25:04Z",
+    "engine": "Building engine",
+    "tools": [
+     "Landlord",
+     "Test script",
+     "Game code"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3743,7 +3761,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T05:22:28Z",
+  "at": "2027-01-01T05:25:40Z",
   "newest": "2027-01-01T05:21:32Z",
   "rows": [
    {
