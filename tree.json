@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:52:00Z",
+ "updated": "2027-01-01T07:53:57Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T07:51:53Z",
+   "last_seen": "2027-01-01T07:53:50Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T07:51:59Z"
+   "2027-01-01T07:53:56Z"
   ]
  ],
  "by": "AUTO",
- "mark": "8219143e5d2d",
+ "mark": "290d16895f26",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T07:51:59Z",
+  "at": "2027-01-01T07:53:56Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1631,6 +1631,18 @@
     "tools": [
      "Test script",
      "Game code"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker VICE1",
+    "state": "building",
+    "since": "2027-01-01T07:52:36Z",
+    "alive": "2027-01-01T07:53:26Z",
+    "delivered": "2026-12-31T17:21:56Z",
+    "until": null,
+    "tools": [
+     "Test script"
     ]
    },
    {
@@ -1807,7 +1819,7 @@
     "who": "Claude 1, worker W8",
     "state": "building",
     "since": "2027-01-01T07:43:32Z",
-    "alive": "2027-01-01T07:43:32Z",
+    "alive": "2027-01-01T07:53:02Z",
     "delivered": "2027-01-01T07:42:58Z",
     "until": null,
     "tools": [
@@ -2192,7 +2204,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T07:51:59Z",
+  "at": "2027-01-01T07:53:56Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2220,7 +2232,7 @@
     "state": "working",
     "job": "Gave out 18 new jobs",
     "more": 0,
-    "sign": "2027-01-01T07:50:04Z",
+    "sign": "2027-01-01T07:53:21Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2333,16 +2345,18 @@
     "id": "CLAUDE-A1-VICE1",
     "account": "Claude 1",
     "who": "Claude 1, worker VICE1",
-    "state": "finished",
+    "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T06:53:50Z",
+    "sign": "2027-01-01T07:53:26Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2027-01-01T07:52:36Z",
     "engine": null,
-    "tools": null,
+    "tools": [
+     "Test script"
+    ],
     "tokens": null,
     "why": "not counted",
     "runs": "model and effort not reported"
@@ -2606,7 +2620,7 @@
     "state": "working",
     "job": "The side streets are as full as before: the trial city lost 1 of 9 things beside its small streets (6.25 on 10 m on 30 December, 5.56 now); find which rule or merge took them away and bring them back by rule, never by lowering the test",
     "more": 0,
-    "sign": "2027-01-01T07:43:32Z",
+    "sign": "2027-01-01T07:53:02Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2627,7 +2641,7 @@
     "state": "waits",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:13:27Z",
+    "sign": "2027-01-01T07:52:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3727,9 +3741,112 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T07:51:59Z",
+  "at": "2027-01-01T07:53:56Z",
   "newest": "2027-01-01T07:50:29Z",
   "rows": [
+   {
+    "at": "2027-01-01T03:36:57Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "From Claude 1 · W9",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T03:38:40Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "The coordinator told me to take the red tests, one fault at a time",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T03:51:12Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · W9"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "Please take one job off my name and give it to worker 2",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · W9",
+      "at": "2027-01-01T07:11:47Z",
+      "read": null,
+      "sign": "2027-01-01T07:52:45Z"
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T03:52:26Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "The hand-in check stops a test that writes without end",
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T03:52:50Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T05:16:56Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T05:21:32Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "done",
+    "text": "Finished, waits for a check",
+    "job": "Lease with a number of its own, a \"!\" for every painted use, soft…",
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T05:26:05Z",
+    "who": "Claude 1 · W3",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Writes about this job",
+    "job": null,
+    "answers": []
+   },
    {
     "at": "2027-01-01T05:27:02Z",
     "who": "Claude 1 · CHECK1",
@@ -3755,46 +3872,6 @@
     "answers": []
    },
    {
-    "at": "2027-01-01T05:31:38Z",
-    "who": "Claude 1 · W1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T06:04:11Z",
-      "read": "2027-01-01T07:46:25Z",
-      "sign": "2027-01-01T07:50:04Z"
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T05:33:45Z",
-    "who": "Claude 1 · W8",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · W2"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T06:04:11Z",
-      "read": "2027-01-01T06:38:51Z",
-      "sign": "2027-01-01T07:50:04Z"
-     }
-    ]
-   },
-   {
     "at": "2027-01-01T05:37:48Z",
     "who": "Claude 1 · CHECK1",
     "ai": "Claude 1",
@@ -3811,7 +3888,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": "2027-01-01T07:46:29Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -3831,7 +3908,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": "2027-01-01T07:30:23Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -3872,7 +3949,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": "2027-01-01T07:46:34Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -3905,7 +3982,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": "2027-01-01T07:46:39Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -3956,7 +4033,7 @@
       "who": "Head",
       "at": "2027-01-01T06:17:10Z",
       "read": "2027-01-01T07:46:44Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -3989,7 +4066,7 @@
       "who": "Head",
       "at": "2027-01-01T06:41:00Z",
       "read": "2027-01-01T07:46:50Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4020,7 +4097,7 @@
       "who": "Head",
       "at": "2027-01-01T06:41:00Z",
       "read": null,
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4040,7 +4117,7 @@
       "who": "Head",
       "at": "2027-01-01T06:41:00Z",
       "read": "2027-01-01T07:30:30Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4055,32 +4132,6 @@
     "kind": "start",
     "text": "I take this job",
     "job": "The four slowest tests of the game run in parts side by side",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T06:20:23Z",
-    "who": "Claude 1 · W10",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Two own violin pieces, slow and fast, four single notes, the…",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T06:37:28Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Two own violin pieces, slow and fast, four single notes, the…",
     "answers": []
    },
    {
@@ -4104,19 +4155,6 @@
     ]
    },
    {
-    "at": "2027-01-01T06:38:51Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · W8"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Answers",
-    "job": null,
-    "answers": []
-   },
-   {
     "at": "2027-01-01T06:40:11Z",
     "who": "Claude 1 · W2",
     "ai": "Claude 1",
@@ -4132,7 +4170,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": "2027-01-01T07:46:56Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4152,7 +4190,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": "2027-01-01T07:47:03Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4185,7 +4223,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": null,
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4206,7 +4244,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": "2027-01-01T07:47:15Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4226,7 +4264,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:47:22Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4247,7 +4285,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:47:29Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4313,7 +4351,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4359,22 +4397,9 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
-   },
-   {
-    "at": "2027-01-01T07:15:39Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Two own violin pieces, slow and fast, four single notes, the…",
-    "answers": []
    },
    {
     "at": "2027-01-01T07:16:33Z",
@@ -4392,22 +4417,9 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:47:36Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
-   },
-   {
-    "at": "2027-01-01T07:16:46Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Two own violin pieces, slow and fast, four single notes, the…",
-    "answers": []
    },
    {
     "at": "2027-01-01T07:19:14Z",
@@ -4425,7 +4437,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:47:45Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4492,7 +4504,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:47:53Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4512,22 +4524,9 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:50:38Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
-   },
-   {
-    "at": "2027-01-01T07:27:40Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "Two own violin pieces, slow and fast, four single notes, the…",
-    "answers": []
    },
    {
     "at": "2027-01-01T07:28:59Z",
@@ -4545,7 +4544,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:48:03Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4566,7 +4565,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:48:12Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4588,7 +4587,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:48:21Z",
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4610,7 +4609,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4630,7 +4629,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
@@ -4741,7 +4740,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T07:50:04Z"
+      "sign": "2027-01-01T07:53:21Z"
      }
     ]
    },
