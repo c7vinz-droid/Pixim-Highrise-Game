@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:07:16Z",
+ "updated": "2027-01-01T14:10:26Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T14:07:08Z",
+   "last_seen": "2027-01-01T14:10:19Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T14:07:16Z"
+   "2027-01-01T14:10:26Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e7127e2caa5c",
+ "mark": "9ff848ae9f67",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,7 +1594,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T14:07:16Z",
+  "at": "2027-01-01T14:10:26Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1626,7 +1626,7 @@
     "who": "Claude 1, worker W1",
     "state": "building",
     "since": "2027-01-01T03:45:52Z",
-    "alive": "2027-01-01T13:40:35Z",
+    "alive": "2027-01-01T14:10:00Z",
     "delivered": "2027-01-01T13:40:35Z",
     "until": null,
     "tools": [
@@ -1684,28 +1684,15 @@
     ]
    },
    {
-    "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
+    "job": "Mend, every player meets it: a room can't be built beside a let one, because they share a wall. A new room may use the standing wall of a let room; that wall stays as it is, no door and no window goes into it, and the let room keeps its size, door, floor and things. Same for walls, floor and stretching beside it",
     "who": "Claude 1, worker W3",
     "state": "building",
-    "since": "2027-01-01T12:29:28Z",
-    "alive": "2027-01-01T13:57:16Z",
+    "since": "2027-01-01T14:10:10Z",
+    "alive": "2027-01-01T14:10:10Z",
     "delivered": "2027-01-01T05:51:48Z",
     "until": null,
     "tools": [
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W3",
-    "state": "building",
-    "since": "2027-01-01T12:29:28Z",
-    "alive": "2027-01-01T13:57:16Z",
-    "delivered": "2027-01-01T05:51:48Z",
-    "until": null,
-    "tools": [
-     "Game code",
+     "Landlord engine",
      "Test script"
     ]
    },
@@ -1721,19 +1708,6 @@
      "City engine",
      "Test script",
      "Game code"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W9",
-    "state": "building",
-    "since": "2027-01-01T13:23:01Z",
-    "alive": "2027-01-01T13:23:01Z",
-    "delivered": "2027-01-01T12:53:38Z",
-    "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
     ]
    },
    {
@@ -1814,6 +1788,19 @@
     "until": null,
     "tools": [
      "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W9",
+    "state": "silent",
+    "since": "2027-01-01T13:23:01Z",
+    "alive": "2027-01-01T13:23:01Z",
+    "delivered": "2027-01-01T12:53:38Z",
+    "until": null,
+    "tools": [
+     "Game code",
      "Test script"
     ]
    }
@@ -1949,12 +1936,12 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2027-01-01T13:20:23Z",
+   "read": "2027-01-01T13:47:39Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 12,
+    "used": 13,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
@@ -2160,7 +2147,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T14:07:16Z",
+  "at": "2027-01-01T14:10:26Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2363,7 +2350,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T13:40:35Z",
+    "sign": "2027-01-01T14:10:00Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2584,20 +2571,20 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W3",
     "state": "working",
-    "job": "Scene engine of the stories: acting, shots, feelings and things checks green again, feet on the ground, then all 12 acts",
-    "more": 1,
-    "sign": "2027-01-01T13:57:16Z",
+    "job": "Mend, every player meets it: a room can't be built beside a let one, because they share a wall. A new room may use the standing wall of a let room; that wall stays as it is, no door and no window goes into it, and the let room keeps its size, door, floor and things. Same for walls, floor and stretching beside it",
+    "more": 0,
+    "sign": "2027-01-01T14:10:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T12:29:28Z",
-    "engine": null,
+    "since": "2027-01-01T14:10:10Z",
+    "engine": "Landlord engine",
     "tools": [
-     "Test script",
-     "Game code"
+     "Landlord engine",
+     "Test script"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3814,22 +3801,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T14:07:16Z",
-  "newest": "2027-01-01T14:05:39Z",
+  "at": "2027-01-01T14:10:26Z",
+  "newest": "2027-01-01T14:10:10Z",
   "rows": [
-   {
-    "at": "2027-01-01T12:01:41Z",
-    "who": "Claude 1 · W18",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Landmark",
-    "answers": []
-   },
    {
     "at": "2027-01-01T12:27:19Z",
     "who": "Claude 1 · W9",
@@ -3873,30 +3847,6 @@
     "text": "I take this job",
     "job": "Scene engine of the stories",
     "answers": []
-   },
-   {
-    "at": "2027-01-01T12:46:43Z",
-    "who": "Claude 1 · VICE1",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · CHK3",
-     "Claude 1 · CHK4",
-     "Claude 1 · W6",
-     "Claude 1 · W14",
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Director: brush, 133 greens that may have run without a built city run once more, one shared queue",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T12:48:24Z",
-      "read": null,
-      "sign": "2027-01-01T14:05:28Z"
-     }
-    ]
    },
    {
     "at": "2027-01-01T12:48:24Z",
@@ -4938,6 +4888,40 @@
     "kind": "news",
     "text": "I look at it now",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T14:10:00Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · W13"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Car-over: cars over people 1 in 12 runs. Longest stand 98-280 s, not 90. Any word from worker 13?",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T14:10:10Z",
+    "who": "Claude 1 · W3",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Mend, every player meets it",
     "answers": []
    }
   ]
