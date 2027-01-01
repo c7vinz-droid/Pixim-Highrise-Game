@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:54:01Z",
+ "updated": "2027-01-01T05:57:16Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T05:53:54Z",
+   "last_seen": "2027-01-01T05:57:05Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T05:54:00Z"
+   "2027-01-01T05:57:16Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6cb21931d7aa",
+ "mark": "51e62c7a8fc3",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,16 +1618,29 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T05:54:00Z",
+  "at": "2027-01-01T05:57:16Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Claude 1, worker CHECK1",
-    "state": "building",
-    "since": "2027-01-01T05:38:15Z",
-    "alive": "2027-01-01T05:39:31Z",
+    "state": "checking",
+    "since": "2027-01-01T05:55:20Z",
+    "alive": "2027-01-01T05:55:20Z",
     "delivered": "2027-01-01T05:27:02Z",
     "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker CHECK1",
+    "state": "testing",
+    "since": "2027-01-01T05:38:15Z",
+    "alive": "2027-01-01T05:55:20Z",
+    "delivered": "2027-01-01T05:27:02Z",
+    "until": "2027-01-01T06:35:00Z",
     "tools": [
      "Test script"
     ]
@@ -1636,8 +1649,8 @@
     "job": "Ten checks an hour, second half: built cities are fetched instead of built, and nobody looks again at a test that was red before",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "since": "2027-01-01T05:52:56Z",
-    "alive": "2027-01-01T05:52:56Z",
+    "since": "2027-01-01T05:55:53Z",
+    "alive": "2027-01-01T05:55:56Z",
     "delivered": "2027-01-01T05:52:51Z",
     "until": null,
     "tools": null
@@ -1647,7 +1660,7 @@
     "who": "Claude 1, worker W1",
     "state": "building",
     "since": "2027-01-01T03:45:52Z",
-    "alive": "2027-01-01T05:48:37Z",
+    "alive": "2027-01-01T05:55:44Z",
     "delivered": "2027-01-01T05:48:22Z",
     "until": null,
     "tools": [
@@ -1672,23 +1685,11 @@
     "who": "Claude 1, worker W3",
     "state": "testing",
     "since": "2027-01-01T01:51:25Z",
-    "alive": "2027-01-01T05:51:48Z",
+    "alive": "2027-01-01T05:56:12Z",
     "delivered": "2027-01-01T05:51:48Z",
-    "until": "2027-01-01T06:30:00Z",
+    "until": "2027-01-01T07:55:00Z",
     "tools": [
      "Landlord"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W6",
-    "state": "building",
-    "since": "2027-01-01T03:40:07Z",
-    "alive": "2027-01-01T05:09:47Z",
-    "delivered": "2027-01-01T04:53:37Z",
-    "until": null,
-    "tools": [
-     "Test script"
     ]
    },
    {
@@ -1859,9 +1860,32 @@
      "Game code",
      "Test script"
     ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W6",
+    "state": "silent",
+    "since": "2027-01-01T03:40:07Z",
+    "alive": "2027-01-01T05:09:47Z",
+    "delivered": "2027-01-01T04:53:37Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
    }
   ],
   "built": [
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W3",
+    "state": "checking",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
    {
     "job": "Ten checks an hour, second half: built cities are fetched instead of built, and nobody looks again at a test that was red before",
     "who": "Claude 1, worker CHECK1",
@@ -1869,17 +1893,6 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W3",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
    },
    {
     "job": "A part of the game",
@@ -2203,8 +2216,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T05:54:00Z",
-  "to_check": 3,
+  "at": "2027-01-01T05:57:16Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2264,11 +2277,11 @@
     "id": "CLAUDE-A1-CHECK1",
     "account": "Claude 1",
     "who": "Claude 1, worker CHECK1",
-    "state": "working",
+    "state": "testing",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T05:39:31Z",
-    "until": null,
+    "sign": "2027-01-01T05:55:20Z",
+    "until": "2027-01-01T06:35:00Z",
     "helpers": [],
     "role": "worker",
     "since": "2027-01-01T05:38:15Z",
@@ -2287,11 +2300,11 @@
     "state": "checking",
     "job": "Ten checks an hour, second half: built cities are fetched instead of built, and nobody looks again at a test that was red before",
     "more": 0,
-    "sign": "2027-01-01T05:52:56Z",
+    "sign": "2027-01-01T05:55:56Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T05:52:56Z",
+    "since": "2027-01-01T05:55:53Z",
     "engine": null,
     "tools": null,
     "tokens": null,
@@ -2362,7 +2375,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T05:48:37Z",
+    "sign": "2027-01-01T05:55:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2505,8 +2518,8 @@
     "state": "testing",
     "job": "Pace, rent one can see, statistics app. First take in what vice head 1 joins of the fair rent (LAND-1B, USE-2), so the same code isn't changed twice",
     "more": 0,
-    "sign": "2027-01-01T05:51:48Z",
-    "until": "2027-01-01T06:30:00Z",
+    "sign": "2027-01-01T05:56:12Z",
+    "until": "2027-01-01T07:55:00Z",
     "helpers": [],
     "role": "worker",
     "since": "2027-01-01T01:51:25Z",
@@ -3729,22 +3742,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T05:54:01Z",
-  "newest": "2027-01-01T05:48:34Z",
+  "at": "2027-01-01T05:57:16Z",
+  "newest": "2027-01-01T05:54:54Z",
   "rows": [
-   {
-    "at": "2027-01-01T00:55:47Z",
-    "who": "Claude 1 · W11",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Head: where the tower \"fade\" stands, so nobody writes a second one",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2027-01-01T01:00:35Z",
     "who": "Claude 1 · W7",
@@ -4732,6 +4732,27 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T05:54:54Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · CHK2"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
       "at": null,
       "read": null,
       "sign": null
