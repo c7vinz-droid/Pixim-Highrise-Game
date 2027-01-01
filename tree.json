@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:19:18Z",
+ "updated": "2027-01-01T10:22:28Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T10:19:11Z",
+   "last_seen": "2027-01-01T10:22:22Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -148,7 +148,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 2",
    "state": "working",
-   "last_seen": "2027-01-01T10:06:58Z",
+   "last_seen": "2027-01-01T10:22:06Z",
    "job": "Works on parts of the city engine",
    "branch": "",
    "helpers": null,
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2027-01-01T10:16:22Z"
+   "2027-01-01T10:22:06Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T10:19:18Z"
+   "2027-01-01T10:22:28Z"
   ]
  ],
  "by": "AUTO",
- "mark": "accd1ccaff2a",
+ "mark": "519aad2af6d8",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T10:19:18Z",
+  "at": "2027-01-01T10:22:28Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1631,20 +1631,6 @@
     "tools": [
      "Game code",
      "Test script"
-    ]
-   },
-   {
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "who": "Claude 1, worker CHK3",
-    "state": "checking",
-    "since": "2027-01-01T09:23:38Z",
-    "alive": "2027-01-01T10:02:24Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
     ]
    },
    {
@@ -1936,18 +1922,6 @@
   ],
   "built": [
    {
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "who": "Claude 1, worker W8",
-    "state": "checking",
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "A part of the game",
     "who": "Claude 1, worker W5",
     "state": "checking",
@@ -2057,6 +2031,17 @@
     "tools": [
      "Test script",
      "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine, core: ends that fit, every road reached, green yellow red",
+    "who": "Claude 3, worker C",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2277,7 +2262,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T10:19:18Z",
+  "at": "2027-01-01T10:22:28Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2303,9 +2288,9 @@
     "account": "Claude 1",
     "who": "Head",
     "state": "working",
-    "job": "Gave out 1 new job",
+    "job": "Gave out 11 new jobs",
     "more": 0,
-    "sign": "2027-01-01T10:18:42Z",
+    "sign": "2027-01-01T10:21:21Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2362,7 +2347,7 @@
     "state": "finished",
     "job": "The hand-in check stops a test that writes without end: over 20 MB of output or 200 script errors = stopped at once, red, with its first error shown. Today the whole output is kept in memory, one run wrote 28 GB",
     "more": 0,
-    "sign": "2027-01-01T10:19:06Z",
+    "sign": "2027-01-01T10:19:35Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2379,22 +2364,18 @@
     "id": "CLAUDE-A1-CHK3",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK3",
-    "state": "checking",
-    "job": "Lakes and the sea are drawn in every ward that has them",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2027-01-01T10:02:24Z",
+    "sign": "2027-01-01T10:22:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T09:23:38Z",
-    "engine": "City engine",
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ],
+    "since": null,
+    "engine": null,
+    "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -2568,7 +2549,7 @@
     "state": "finished",
     "job": "Men and women have their own faces in the maker, the dice and the crowd; hair and clothes stay free",
     "more": 0,
-    "sign": "2027-01-01T10:01:51Z",
+    "sign": "2027-01-01T10:19:25Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2863,7 +2844,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T09:25:39Z",
+    "sign": "2027-01-01T10:21:36Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3942,68 +3923,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T10:19:18Z",
-  "newest": "2027-01-01T10:18:42Z",
+  "at": "2027-01-01T10:22:28Z",
+  "newest": "2027-01-01T10:22:18Z",
   "rows": [
-   {
-    "at": "2027-01-01T08:05:16Z",
-    "who": "Claude 1 · W13",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "What is left of the texture command",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T08:07:21Z",
-    "who": "Claude 1 · W13",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "What is left of the texture command",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T08:10:34Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T08:11:56Z",
-    "who": "Claude 1 · W13",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Three tests are red in the trial city and green in today's game",
-    "answers": []
-   },
    {
     "at": "2027-01-01T08:12:38Z",
     "who": "Claude 1 · CHK2",
@@ -4046,7 +3968,7 @@
       "who": "Head",
       "at": "2027-01-01T08:23:47Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4066,7 +3988,7 @@
       "who": "Head",
       "at": "2027-01-01T08:23:47Z",
       "read": "2027-01-01T08:24:26Z",
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4097,7 +4019,7 @@
       "who": "Head",
       "at": "2027-01-01T08:44:12Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4118,7 +4040,7 @@
       "who": "Head",
       "at": "2027-01-01T08:44:12Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4158,7 +4080,7 @@
       "who": "Head",
       "at": "2027-01-01T08:44:12Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4179,7 +4101,7 @@
       "who": "Head",
       "at": "2027-01-01T08:49:40Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4199,7 +4121,7 @@
       "who": "Head",
       "at": "2027-01-01T08:49:40Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4231,7 +4153,7 @@
       "who": "Head",
       "at": "2027-01-01T08:53:23Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4265,7 +4187,7 @@
       "who": "Head",
       "at": "2027-01-01T09:00:36Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4295,9 +4217,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4316,9 +4238,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4336,9 +4258,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4356,9 +4278,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4377,9 +4299,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4397,9 +4319,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4417,9 +4339,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4437,9 +4359,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4458,9 +4380,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4492,9 +4414,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4512,9 +4434,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4532,9 +4454,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4554,9 +4476,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4587,9 +4509,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4607,9 +4529,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4668,9 +4590,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4729,9 +4651,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4762,9 +4684,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": "2027-01-01T10:03:20Z",
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4782,9 +4704,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4818,9 +4740,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4864,9 +4786,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4884,9 +4806,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4925,9 +4847,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4946,9 +4868,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4968,9 +4890,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -4988,9 +4910,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      }
     ]
    },
@@ -5009,9 +4931,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T10:21:21Z",
       "read": null,
-      "sign": "2027-01-01T10:18:42Z"
+      "sign": "2027-01-01T10:21:21Z"
      },
      {
       "who": "Claude 1 · SUP",
@@ -5053,6 +4975,74 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2027-01-01T10:19:25Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": "2027-01-01T10:21:21Z",
+      "read": null,
+      "sign": "2027-01-01T10:21:21Z"
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T10:21:21Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "11 new jobs are on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T10:21:36Z",
+    "who": "Claude 1 · lead",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · W1",
+     "Claude 1 · W12",
+     "Claude 1 · W13",
+     "Claude 1 · W2"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "16 wards, what is not in city-all yet: fuel lots",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T10:22:18Z",
+    "who": "Claude 1 · CHK3",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Lakes and the sea are drawn in every ward that has them",
+    "answers": []
    }
   ]
  }
