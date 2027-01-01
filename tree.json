@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:29:01Z",
+ "updated": "2027-01-01T13:32:30Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T13:28:53Z",
+   "last_seen": "2027-01-01T13:32:23Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T13:29:01Z"
+   "2027-01-01T13:32:30Z"
   ]
  ],
  "by": "AUTO",
- "mark": "4980e64cb8e0",
+ "mark": "40448f66dfde",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,14 +1594,14 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T13:29:01Z",
+  "at": "2027-01-01T13:32:30Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Claude 1, worker CHK3",
     "state": "checking",
     "since": "2027-01-01T12:45:26Z",
-    "alive": "2027-01-01T13:28:41Z",
+    "alive": "2027-01-01T13:29:45Z",
     "delivered": "2027-01-01T12:01:48Z",
     "until": null,
     "tools": [
@@ -1650,7 +1650,7 @@
     "who": "Claude 1, worker W16",
     "state": "building",
     "since": "2027-01-01T13:22:43Z",
-    "alive": "2027-01-01T13:22:43Z",
+    "alive": "2027-01-01T13:32:22Z",
     "delivered": "2027-01-01T12:42:07Z",
     "until": null,
     "tools": [
@@ -2186,7 +2186,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T13:29:01Z",
+  "at": "2027-01-01T13:32:30Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2294,7 +2294,7 @@
     "state": "checking",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T13:28:41Z",
+    "sign": "2027-01-01T13:29:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2497,7 +2497,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T13:22:23Z",
+    "sign": "2027-01-01T13:29:11Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2535,7 +2535,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T13:22:43Z",
+    "sign": "2027-01-01T13:32:22Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3844,20 +3844,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T13:29:01Z",
-  "newest": "2027-01-01T13:26:37Z",
+  "at": "2027-01-01T13:32:30Z",
+  "newest": "2027-01-01T13:29:45Z",
   "rows": [
-   {
-    "at": "2027-01-01T11:19:34Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "6 new jobs are on the board",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2027-01-01T11:25:01Z",
     "who": "Claude 1 · W6",
@@ -3918,26 +3907,6 @@
     "text": "1 new job is on the board",
     "job": null,
     "answers": []
-   },
-   {
-    "at": "2027-01-01T11:56:32Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
    },
    {
     "at": "2027-01-01T12:00:19Z",
@@ -4981,6 +4950,47 @@
     "text": "Vice head 1: read",
     "job": null,
     "answers": []
+   },
+   {
+    "at": "2027-01-01T13:29:11Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T13:29:45Z",
+    "who": "Claude 1 · CHK3",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · RULES"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "The board holds OUT-PHONE against me, so it gives me neither OUT-BRUSH nor OUT-LOOKPAGE",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
