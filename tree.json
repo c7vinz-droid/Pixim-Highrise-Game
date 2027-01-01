@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:22:23Z",
+ "updated": "2027-01-01T09:25:32Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T09:22:16Z",
+   "last_seen": "2027-01-01T09:25:26Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T09:22:23Z"
+   "2027-01-01T09:25:32Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a3f134e4f6d8",
+ "mark": "ac315a8eeb6d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T09:22:23Z",
+  "at": "2027-01-01T09:25:32Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1642,6 +1642,20 @@
     "delivered": "2027-01-01T05:58:21Z",
     "until": null,
     "tools": null
+   },
+   {
+    "job": "Lakes and the sea are drawn in every ward that has them",
+    "who": "Claude 1, worker CHK3",
+    "state": "checking",
+    "since": "2027-01-01T09:23:38Z",
+    "alive": "2027-01-01T09:23:38Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ]
    },
    {
     "job": "A part of the game",
@@ -1853,6 +1867,18 @@
   ],
   "built": [
    {
+    "job": "Lakes and the sea are drawn in every ward that has them",
+    "who": "Claude 1, worker W8",
+    "state": "checking",
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "A part of the game",
     "who": "Claude 1, worker W5",
     "state": "checking",
@@ -1870,18 +1896,6 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
-   },
-   {
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "who": "Claude 1, worker W8",
-    "state": "check",
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
    },
    {
     "job": "A part of the game",
@@ -2201,8 +2215,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T09:22:23Z",
-  "to_check": 7,
+  "at": "2027-01-01T09:25:32Z",
+  "to_check": 6,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2229,7 +2243,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2027-01-01T09:11:31Z",
+    "sign": "2027-01-01T09:23:41Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2295,6 +2309,28 @@
     "tools": null,
     "tokens": null,
     "why": "not counted",
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-CHK3",
+    "account": "Claude 1",
+    "who": "Claude 1, worker CHK3",
+    "state": "checking",
+    "job": "Lakes and the sea are drawn in every ward that has them",
+    "more": 0,
+    "sign": "2027-01-01T09:23:38Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2027-01-01T09:23:38Z",
+    "engine": "City engine",
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2657,7 +2693,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T06:22:17Z",
+    "sign": "2027-01-01T09:25:18Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3736,7 +3772,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T09:22:23Z",
+  "at": "2027-01-01T09:25:32Z",
   "newest": "2027-01-01T09:21:17Z",
   "rows": [
    {
@@ -3755,7 +3791,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -3827,7 +3863,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:47:45Z",
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -3894,7 +3930,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:47:53Z",
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -3914,7 +3950,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:50:38Z",
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -3934,7 +3970,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:48:03Z",
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -3955,7 +3991,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:48:12Z",
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -3977,7 +4013,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T07:48:21Z",
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -3999,7 +4035,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T08:00:52Z",
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4019,7 +4055,7 @@
       "who": "Head",
       "at": "2027-01-01T07:39:47Z",
       "read": "2027-01-01T08:00:45Z",
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4117,7 +4153,7 @@
       "who": "Head",
       "at": "2027-01-01T08:10:28Z",
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4153,7 +4189,7 @@
       "who": "Head",
       "at": "2027-01-01T08:10:28Z",
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4201,7 +4237,7 @@
       "who": "Head",
       "at": "2027-01-01T08:10:28Z",
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4221,7 +4257,7 @@
       "who": "Head",
       "at": "2027-01-01T08:10:28Z",
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4241,7 +4277,7 @@
       "who": "Head",
       "at": "2027-01-01T08:10:28Z",
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4359,7 +4395,7 @@
       "who": "Head",
       "at": "2027-01-01T08:23:47Z",
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4379,7 +4415,7 @@
       "who": "Head",
       "at": "2027-01-01T08:23:47Z",
       "read": "2027-01-01T08:24:26Z",
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4410,7 +4446,7 @@
       "who": "Head",
       "at": "2027-01-01T08:44:12Z",
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4431,7 +4467,7 @@
       "who": "Head",
       "at": "2027-01-01T08:44:12Z",
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4471,7 +4507,7 @@
       "who": "Head",
       "at": "2027-01-01T08:44:12Z",
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4492,7 +4528,7 @@
       "who": "Head",
       "at": "2027-01-01T08:49:40Z",
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4512,7 +4548,7 @@
       "who": "Head",
       "at": "2027-01-01T08:49:40Z",
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4544,7 +4580,7 @@
       "who": "Head",
       "at": "2027-01-01T08:53:23Z",
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4578,7 +4614,7 @@
       "who": "Head",
       "at": "2027-01-01T09:00:36Z",
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4610,7 +4646,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4631,7 +4667,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4651,7 +4687,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4671,7 +4707,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": "2027-01-01T09:11:31Z"
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4692,7 +4728,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4712,7 +4748,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4732,7 +4768,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4752,7 +4788,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
@@ -4773,7 +4809,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T09:23:41Z"
      }
     ]
    },
