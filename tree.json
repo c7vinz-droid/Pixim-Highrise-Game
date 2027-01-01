@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:53:55Z",
+ "updated": "2027-01-01T08:56:11Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T08:53:48Z",
+   "last_seen": "2027-01-01T08:56:04Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T08:53:55Z"
+   "2027-01-01T08:56:11Z"
   ]
  ],
  "by": "AUTO",
- "mark": "c0d9daaec987",
+ "mark": "a79194532a46",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T08:53:55Z",
+  "at": "2027-01-01T08:56:11Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1684,6 +1684,19 @@
    },
    {
     "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "building",
+    "since": "2027-01-01T07:27:46Z",
+    "alive": "2027-01-01T08:54:44Z",
+    "delivered": "2027-01-01T07:27:40Z",
+    "until": null,
+    "tools": [
+     "Building engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 1, worker W3",
     "state": "building",
     "since": "2027-01-01T01:51:25Z",
@@ -1712,8 +1725,8 @@
     "who": "Claude 1, worker W9",
     "state": "building",
     "since": "2027-01-01T07:55:13Z",
-    "alive": "2027-01-01T08:11:41Z",
-    "delivered": "2027-01-01T08:05:02Z",
+    "alive": "2027-01-01T08:55:56Z",
+    "delivered": "2027-01-01T08:11:13Z",
     "until": null,
     "tools": [
      "Test script",
@@ -1754,19 +1767,6 @@
     "delivered": "2026-12-31T11:23:37Z",
     "until": null,
     "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W2",
-    "state": "silent",
-    "since": "2027-01-01T07:27:46Z",
-    "alive": "2027-01-01T07:30:21Z",
-    "delivered": "2027-01-01T07:27:40Z",
-    "until": null,
-    "tools": [
-     "Building engine",
      "Test script"
     ]
    },
@@ -1978,16 +1978,16 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2027-01-01T08:27:03Z",
+   "read": "2027-01-01T08:55:01Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 71,
+    "used": 74,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 59,
+    "used": 72,
     "full": "2027-01-01T10:40:00Z"
    }
   },
@@ -2189,7 +2189,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T08:53:55Z",
+  "at": "2027-01-01T08:56:11Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2476,7 +2476,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:30:21Z",
+    "sign": "2027-01-01T08:54:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2625,7 +2625,7 @@
     "state": "working",
     "job": "The letters on shop signs can be read: today they are broken blocks in the running game, also close up (seen in the coin shop picture). Same names, same colours, one rule for every shop sign; before and after picture of one street at two distances",
     "more": 0,
-    "sign": "2027-01-01T08:11:41Z",
+    "sign": "2027-01-01T08:55:56Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3725,7 +3725,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T08:53:55Z",
+  "at": "2027-01-01T08:56:11Z",
   "newest": "2027-01-01T08:51:52Z",
   "rows": [
    {
