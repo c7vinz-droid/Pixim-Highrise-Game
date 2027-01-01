@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:35:06Z",
+ "updated": "2027-01-01T03:37:02Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T03:34:59Z",
+   "last_seen": "2027-01-01T03:36:56Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T03:35:05Z"
+   "2027-01-01T03:37:02Z"
   ]
  ],
  "by": "AUTO",
- "mark": "c50d0bb00c64",
+ "mark": "8e8fc82b174d",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T03:35:05Z",
+  "at": "2027-01-01T03:37:02Z",
   "rows": [
    {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
@@ -1913,17 +1913,6 @@
     "why": "not readable"
    },
    {
-    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
-    "who": "Claude 1, worker W11, Claude 1, worker W2",
-    "state": "check",
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "Fair rent by quality, leaving, mood",
     "who": "Claude 1, worker W2, Claude 2, worker W2",
     "state": "passed",
@@ -2010,6 +1999,17 @@
    {
     "job": "City engine: checks on the written plan, in seconds",
     "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: a ward is loaded from a list of things",
+    "who": "Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -2234,8 +2234,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T03:35:05Z",
-  "to_check": 2,
+  "at": "2027-01-01T03:37:02Z",
+  "to_check": 1,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2262,7 +2262,7 @@
     "state": "working",
     "job": "Put into the game: A part of the game",
     "more": 0,
-    "sign": "2027-01-01T03:31:51Z",
+    "sign": "2027-01-01T03:36:57Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2319,7 +2319,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T02:40:31Z",
+    "sign": "2027-01-01T03:36:55Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3772,33 +3772,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T03:35:06Z",
-  "newest": "2027-01-01T03:31:45Z",
+  "at": "2027-01-01T03:37:02Z",
+  "newest": "2027-01-01T03:36:57Z",
   "rows": [
-   {
-    "at": "2026-12-31T23:36:07Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2026-12-31T23:40:48Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Every front door can be reached and a car gets through every street,…",
-    "answers": []
-   },
    {
     "at": "2026-12-31T23:48:31Z",
     "who": "Gemini · art chat 1",
@@ -3887,7 +3863,7 @@
       "who": "Head",
       "at": "2027-01-01T00:36:52Z",
       "read": null,
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -3944,7 +3920,7 @@
       "who": "Head",
       "at": "2027-01-01T00:36:52Z",
       "read": null,
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4023,7 +3999,7 @@
       "who": "Head",
       "at": "2027-01-01T01:12:43Z",
       "read": "2027-01-01T01:24:50Z",
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4044,7 +4020,7 @@
       "who": "Head",
       "at": "2027-01-01T01:12:43Z",
       "read": "2027-01-01T01:12:52Z",
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      },
      {
       "who": "Claude 1 · SUP",
@@ -4212,7 +4188,7 @@
       "who": "Head",
       "at": "2027-01-01T01:26:11Z",
       "read": "2027-01-01T01:41:30Z",
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4310,7 +4286,7 @@
       "who": "Head",
       "at": "2027-01-01T02:19:44Z",
       "read": null,
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4351,7 +4327,7 @@
       "who": "Head",
       "at": "2027-01-01T02:19:44Z",
       "read": "2027-01-01T02:20:03Z",
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4371,7 +4347,7 @@
       "who": "Head",
       "at": "2027-01-01T02:19:44Z",
       "read": "2027-01-01T02:20:44Z",
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4415,7 +4391,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4435,7 +4411,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4455,7 +4431,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4489,7 +4465,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4542,7 +4518,7 @@
       "who": "Head",
       "at": "2027-01-01T02:50:41Z",
       "read": null,
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4562,7 +4538,7 @@
       "who": "Head",
       "at": "2027-01-01T02:50:41Z",
       "read": null,
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4602,7 +4578,7 @@
       "who": "Head",
       "at": "2027-01-01T02:50:41Z",
       "read": null,
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4659,7 +4635,7 @@
       "who": "Head",
       "at": "2027-01-01T03:24:07Z",
       "read": null,
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4679,7 +4655,7 @@
       "who": "Head",
       "at": "2027-01-01T03:24:07Z",
       "read": "2027-01-01T03:12:35Z",
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4745,7 +4721,7 @@
       "who": "Head",
       "at": "2027-01-01T03:31:45Z",
       "read": "2027-01-01T03:31:51Z",
-      "sign": "2027-01-01T03:31:51Z"
+      "sign": "2027-01-01T03:36:57Z"
      }
     ]
    },
@@ -4779,6 +4755,30 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2027-01-01T03:35:52Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "One look for every screen",
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T03:36:57Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "From Claude 1 · W9",
+    "job": null,
+    "answers": []
    }
   ]
  }
