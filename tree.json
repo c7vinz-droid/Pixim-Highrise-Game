@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:51:33Z",
+ "updated": "2027-01-01T14:53:09Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T14:51:26Z",
+   "last_seen": "2027-01-01T14:53:02Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T14:51:33Z"
+   "2027-01-01T14:53:08Z"
   ]
  ],
  "by": "AUTO",
- "mark": "006d90bbabd6",
+ "mark": "79ad17ffb5f0",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T14:51:33Z",
+  "at": "2027-01-01T14:53:08Z",
   "rows": [
    {
     "job": "Joining the removals of dropped things, each as its own small bundle, the brush first. Nothing else rides along. Goes in during the lock",
@@ -2136,7 +2136,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T14:51:33Z",
+  "at": "2027-01-01T14:53:08Z",
   "to_check": 1,
   "accounts": [
    {
@@ -3774,7 +3774,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T13:42:54Z",
+    "sign": "2026-12-31T13:57:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3788,7 +3788,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T14:51:33Z",
+  "at": "2027-01-01T14:53:08Z",
   "newest": "2027-01-01T14:50:49Z",
   "rows": [
    {
