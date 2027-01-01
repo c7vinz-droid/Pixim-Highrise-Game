@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:03:17Z",
+ "updated": "2027-01-01T09:06:27Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T09:03:11Z",
+   "last_seen": "2027-01-01T09:06:20Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T09:03:17Z"
+   "2027-01-01T09:06:27Z"
   ]
  ],
  "by": "AUTO",
- "mark": "3844b7c1466c",
+ "mark": "d2dc3ff73089",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T09:03:17Z",
+  "at": "2027-01-01T09:06:27Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1699,24 +1699,12 @@
     "who": "Claude 1, worker W2",
     "state": "building",
     "since": "2027-01-01T07:27:46Z",
-    "alive": "2027-01-01T08:54:54Z",
+    "alive": "2027-01-01T09:06:15Z",
     "delivered": "2027-01-01T08:54:54Z",
     "until": null,
     "tools": [
      "Building engine",
      "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W3",
-    "state": "building",
-    "since": "2027-01-01T01:51:25Z",
-    "alive": "2027-01-01T08:19:05Z",
-    "delivered": "2027-01-01T07:44:14Z",
-    "until": null,
-    "tools": [
-     "Landlord"
     ]
    },
    {
@@ -1836,6 +1824,18 @@
     "until": null,
     "tools": [
      "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W3",
+    "state": "silent",
+    "since": "2027-01-01T01:51:25Z",
+    "alive": "2027-01-01T08:19:05Z",
+    "delivered": "2027-01-01T07:44:14Z",
+    "until": null,
+    "tools": [
+     "Landlord"
     ]
    }
   ],
@@ -2189,7 +2189,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T09:03:17Z",
+  "at": "2027-01-01T09:06:27Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2476,7 +2476,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T08:54:54Z",
+    "sign": "2027-01-01T09:06:15Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3725,22 +3725,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T09:03:17Z",
-  "newest": "2027-01-01T09:00:36Z",
+  "at": "2027-01-01T09:06:27Z",
+  "newest": "2027-01-01T09:06:15Z",
   "rows": [
-   {
-    "at": "2027-01-01T05:58:21Z",
-    "who": "Claude 1 · CHK2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "Ten checks an hour, second half",
-    "answers": []
-   },
    {
     "at": "2027-01-01T06:40:43Z",
     "who": "Claude 1 · W2",
@@ -4762,6 +4749,27 @@
     "text": "Writes about this job",
     "job": "The numbers behind the reviews of a property, 0 to 5, out of the…",
     "answers": []
+   },
+   {
+    "at": "2027-01-01T09:06:15Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · W13"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
