@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:28:50Z",
+ "updated": "2027-01-01T05:32:02Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T05:28:43Z",
+   "last_seen": "2027-01-01T05:31:56Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1508,7 +1508,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2027-01-01T05:00:17Z",
+ "counted": "2027-01-01T05:31:53Z",
  "ages": [
   [
    "Game parts",
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T05:28:50Z"
+   "2027-01-01T05:32:02Z"
   ]
  ],
  "by": "AUTO",
- "mark": "60db2c63566a",
+ "mark": "8559423686e7",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,18 +1626,30 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T05:28:50Z",
+  "at": "2027-01-01T05:32:02Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
     "since": "2027-01-01T04:43:18Z",
-    "alive": "2027-01-01T04:43:18Z",
+    "alive": "2027-01-01T05:31:40Z",
     "delivered": "2027-01-01T03:52:26Z",
     "until": null,
     "tools": [
      "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W1",
+    "state": "building",
+    "since": "2027-01-01T03:45:52Z",
+    "alive": "2027-01-01T05:31:38Z",
+    "delivered": "2027-01-01T04:20:20Z",
+    "until": null,
+    "tools": [
      "Test script"
     ]
    },
@@ -1782,18 +1794,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W1",
-    "state": "silent",
-    "since": "2027-01-01T03:45:52Z",
-    "alive": "2027-01-01T04:20:20Z",
-    "delivered": "2027-01-01T04:20:20Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W10",
     "state": "silent",
     "since": "2027-01-01T02:42:25Z",
@@ -1886,14 +1886,6 @@
     "why": "not readable"
    },
    {
-    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "check",
-    "tools": null,
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
     "who": "Claude 1, worker W7",
     "state": "check",
@@ -1903,6 +1895,14 @@
     ],
     "tokens": null,
     "why": "not readable"
+   },
+   {
+    "job": "Ten checks an hour, second half: built cities are fetched instead of built, and nobody looks again at a test that was red before",
+    "who": "Claude 1, worker CHECK1",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    },
    {
     "job": "Fair rent by quality, leaving, mood",
@@ -2215,7 +2215,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T05:28:50Z",
+  "at": "2027-01-01T05:32:02Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2243,7 +2243,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2027-01-01T05:27:06Z",
+    "sign": "2027-01-01T05:31:53Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2276,10 +2276,10 @@
     "id": "CLAUDE-A1-CHECK1",
     "account": "Claude 1",
     "who": "Claude 1, worker CHECK1",
-    "state": "none",
-    "job": null,
+    "state": "waits",
+    "job": "Ten checks an hour, second half: built cities are fetched instead of built, and nobody looks again at a test that was red before",
     "more": 0,
-    "sign": "2027-01-01T05:27:15Z",
+    "sign": "2027-01-01T05:31:46Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2287,7 +2287,7 @@
     "engine": null,
     "tools": null,
     "tokens": null,
-    "why": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2297,7 +2297,7 @@
     "state": "checking",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T04:43:18Z",
+    "sign": "2027-01-01T05:31:40Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2357,7 +2357,7 @@
     "state": "finished",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T04:39:41Z",
+    "sign": "2027-01-01T05:31:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2375,7 +2375,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T04:20:20Z",
+    "sign": "2027-01-01T05:31:38Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3653,15 +3653,15 @@
     "id": "GOOGLE",
     "account": "Gemini",
     "who": "Gemini, art chat 1",
-    "state": "waits",
-    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "state": "finished",
+    "job": "One drawing sheet of the roofed market street: roof, gate, inside by day and in the evening",
     "more": 0,
     "sign": "2027-01-01T01:18:38Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": "City engine",
+    "engine": null,
     "tools": null,
     "tokens": null,
     "why": "not readable",
@@ -3742,22 +3742,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T05:28:50Z",
-  "newest": "2027-01-01T05:27:15Z",
+  "at": "2027-01-01T05:32:02Z",
+  "newest": "2027-01-01T05:31:38Z",
   "rows": [
-   {
-    "at": "2027-01-01T01:18:38Z",
-    "who": "Gemini · art chat 1",
-    "ai": "Gemini",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "One drawing sheet of the roofed market street",
-    "answers": []
-   },
    {
     "at": "2027-01-01T01:23:21Z",
     "who": "Head",
@@ -3844,26 +3831,6 @@
     "answers": []
    },
    {
-    "at": "2027-01-01T02:35:11Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "Free since now, they only waited for a held folder",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
     "at": "2027-01-01T02:38:09Z",
     "who": "Claude 1 · W10",
     "ai": "Claude 1",
@@ -3879,7 +3846,7 @@
       "who": "Head",
       "at": "2027-01-01T02:50:41Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -3899,7 +3866,7 @@
       "who": "Head",
       "at": "2027-01-01T02:50:41Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -3939,7 +3906,7 @@
       "who": "Head",
       "at": "2027-01-01T02:50:41Z",
       "read": "2027-01-01T03:40:12Z",
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -3996,7 +3963,7 @@
       "who": "Head",
       "at": "2027-01-01T03:24:07Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4016,7 +3983,7 @@
       "who": "Head",
       "at": "2027-01-01T03:24:07Z",
       "read": "2027-01-01T03:12:35Z",
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4082,7 +4049,7 @@
       "who": "Head",
       "at": "2027-01-01T03:31:45Z",
       "read": "2027-01-01T03:31:51Z",
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4194,7 +4161,7 @@
       "who": "Head",
       "at": "2027-01-01T03:51:12Z",
       "read": "2027-01-01T03:45:47Z",
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4214,7 +4181,7 @@
       "who": "Head",
       "at": "2027-01-01T03:51:12Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4299,7 +4266,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": "2027-01-01T03:54:43Z",
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4318,8 +4285,8 @@
      {
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
-      "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "read": "2027-01-01T05:31:13Z",
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4339,7 +4306,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4359,7 +4326,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4379,7 +4346,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4399,7 +4366,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4419,7 +4386,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4460,7 +4427,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4481,7 +4448,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4501,7 +4468,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4521,7 +4488,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4542,7 +4509,7 @@
       "who": "Head",
       "at": "2027-01-01T04:51:29Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4594,7 +4561,7 @@
       "who": "Head",
       "at": "2027-01-01T04:57:38Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4614,7 +4581,7 @@
       "who": "Head",
       "at": "2027-01-01T05:09:43Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4663,9 +4630,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T05:30:04Z",
       "read": null,
-      "sign": "2027-01-01T05:27:06Z"
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    },
@@ -4742,9 +4709,40 @@
     "answers": [
      {
       "who": "Head",
+      "at": "2027-01-01T05:30:04Z",
+      "read": null,
+      "sign": "2027-01-01T05:31:53Z"
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T05:30:04Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "1 new job is on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T05:31:38Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T05:31:53Z"
      }
     ]
    }
