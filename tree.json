@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:03:03Z",
+ "updated": "2027-01-01T01:06:13Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T01:02:56Z",
+   "last_seen": "2027-01-01T01:06:06Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T01:03:03Z"
+   "2027-01-01T01:06:13Z"
   ]
  ],
  "by": "AUTO",
- "mark": "17c40a1c2a3f",
+ "mark": "4c1879d40fbe",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T01:03:03Z",
+  "at": "2027-01-01T01:06:13Z",
   "rows": [
    {
     "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1644,45 +1644,6 @@
     ]
    },
    {
-    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
-    "who": "Claude 1, worker W12",
-    "state": "building",
-    "since": "2026-12-31T18:15:52Z",
-    "alive": "2027-01-01T00:20:10Z",
-    "delivered": "2027-01-01T00:20:10Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "One new city layout with one number, made by one script that can run again in minutes: the plans of the trial city with Chuo-Sky's plan from the crossing's branch, then the road ends (worker 13), then the bigger lots (worker 7), then one fuel station a ward (worker 2). Lots fit the streets, not the other way round. After each step the road test and the city tests run on all 16 plans; a step that makes any number worse stops the script",
-    "who": "Claude 1, worker W12",
-    "state": "building",
-    "since": "2026-12-31T23:36:20Z",
-    "alive": "2027-01-01T00:20:10Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
-    "who": "Claude 1, worker W13",
-    "state": "building",
-    "since": "2026-12-31T19:27:40Z",
-    "alive": "2027-01-01T00:20:57Z",
-    "delivered": "2027-01-01T00:20:44Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "A part of the game",
     "who": "Claude 1, worker W14",
     "state": "building",
@@ -1696,23 +1657,11 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W3",
-    "state": "building",
-    "since": "2027-01-01T00:19:39Z",
-    "alive": "2027-01-01T00:20:18Z",
-    "delivered": "2026-12-31T19:44:32Z",
-    "until": null,
-    "tools": [
-     "City engine"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W5",
     "state": "building",
     "since": "2026-12-31T21:40:54Z",
-    "alive": "2027-01-01T00:43:43Z",
-    "delivered": "2026-12-31T21:42:54Z",
+    "alive": "2027-01-01T01:03:22Z",
+    "delivered": "2027-01-01T00:43:50Z",
     "until": null,
     "tools": [
      "Game code",
@@ -1724,7 +1673,7 @@
     "who": "Claude 1, worker W7",
     "state": "building",
     "since": "2027-01-01T01:00:49Z",
-    "alive": "2027-01-01T01:00:49Z",
+    "alive": "2027-01-01T01:05:56Z",
     "delivered": "2027-01-01T01:00:35Z",
     "until": null,
     "tools": [
@@ -1795,6 +1744,45 @@
     ]
    },
    {
+    "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
+    "who": "Claude 1, worker W12",
+    "state": "silent",
+    "since": "2026-12-31T18:15:52Z",
+    "alive": "2027-01-01T00:20:10Z",
+    "delivered": "2027-01-01T00:20:10Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "One new city layout with one number, made by one script that can run again in minutes: the plans of the trial city with Chuo-Sky's plan from the crossing's branch, then the road ends (worker 13), then the bigger lots (worker 7), then one fuel station a ward (worker 2). Lots fit the streets, not the other way round. After each step the road test and the city tests run on all 16 plans; a step that makes any number worse stops the script",
+    "who": "Claude 1, worker W12",
+    "state": "silent",
+    "since": "2026-12-31T23:36:20Z",
+    "alive": "2027-01-01T00:20:10Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
+    "who": "Claude 1, worker W13",
+    "state": "silent",
+    "since": "2026-12-31T19:27:40Z",
+    "alive": "2027-01-01T00:20:57Z",
+    "delivered": "2027-01-01T00:20:44Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
     "job": "A part of the game",
     "who": "Claude 1, worker W2",
     "state": "silent",
@@ -1805,6 +1793,18 @@
     "tools": [
      "Building engine",
      "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W3",
+    "state": "silent",
+    "since": "2027-01-01T00:19:39Z",
+    "alive": "2027-01-01T00:20:18Z",
+    "delivered": "2026-12-31T19:44:32Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    },
    {
@@ -2215,7 +2215,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T01:03:03Z",
+  "at": "2027-01-01T01:06:13Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2561,7 +2561,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T00:43:43Z",
+    "sign": "2027-01-01T01:03:22Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2602,7 +2602,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T01:00:49Z",
+    "sign": "2027-01-01T01:05:56Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3746,7 +3746,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T01:03:03Z",
+  "at": "2027-01-01T01:06:13Z",
   "newest": "2027-01-01T01:00:35Z",
   "rows": [
    {
