@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:06:49Z",
+ "updated": "2027-01-01T00:10:00Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T00:06:43Z",
+   "last_seen": "2027-01-01T00:09:54Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2026-12-31T23:38:44Z",
+ "counted": "2027-01-01T00:09:52Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T00:06:49Z"
+   "2027-01-01T00:10:00Z"
   ]
  ],
  "by": "AUTO",
- "mark": "700128492ca1",
+ "mark": "485d5e99e89a",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,8 +1618,21 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T00:06:49Z",
+  "at": "2027-01-01T00:10:00Z",
   "rows": [
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker CHK2",
+    "state": "checking",
+    "since": "2027-01-01T00:09:14Z",
+    "alive": "2027-01-01T00:09:14Z",
+    "delivered": "2026-12-31T23:05:45Z",
+    "until": null,
+    "tools": [
+     "Game code",
+     "Test script"
+    ]
+   },
    {
     "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
     "who": "Claude 1, worker SUP",
@@ -1638,7 +1651,7 @@
     "who": "Claude 1, worker W11",
     "state": "building",
     "since": "2026-12-31T19:04:08Z",
-    "alive": "2026-12-31T23:50:12Z",
+    "alive": "2027-01-01T00:07:53Z",
     "delivered": "2026-12-31T19:16:07Z",
     "until": null,
     "tools": [
@@ -1650,7 +1663,7 @@
     "who": "Claude 1, worker W12",
     "state": "building",
     "since": "2026-12-31T18:15:52Z",
-    "alive": "2026-12-31T23:58:00Z",
+    "alive": "2027-01-01T00:07:19Z",
     "delivered": "2026-12-31T23:30:11Z",
     "until": null,
     "tools": [
@@ -1663,7 +1676,7 @@
     "who": "Claude 1, worker W12",
     "state": "building",
     "since": "2026-12-31T23:36:20Z",
-    "alive": "2026-12-31T23:58:00Z",
+    "alive": "2027-01-01T00:07:19Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1676,8 +1689,8 @@
     "who": "Claude 1, worker W13",
     "state": "building",
     "since": "2026-12-31T19:27:40Z",
-    "alive": "2026-12-31T23:58:16Z",
-    "delivered": "2026-12-31T23:39:38Z",
+    "alive": "2027-01-01T00:04:12Z",
+    "delivered": "2027-01-01T00:04:12Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1769,7 +1782,7 @@
     "state": "building",
     "since": "2026-12-31T23:42:36Z",
     "alive": "2026-12-31T23:57:07Z",
-    "delivered": "2026-12-31T23:44:27Z",
+    "delivered": "2026-12-31T23:56:11Z",
     "until": null,
     "tools": [
      "Game code"
@@ -1877,6 +1890,17 @@
   ],
   "built": [
    {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W13",
+    "state": "checking",
+    "tools": [
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
     "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
     "who": "Claude 1, worker W11, Claude 1, worker W2",
     "state": "checking",
@@ -1900,17 +1924,6 @@
     "who": "Gemini, art chat 1",
     "state": "check",
     "tools": null,
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W13",
-    "state": "check",
-    "tools": [
-     "Game code",
-     "Test script"
-    ],
     "tokens": null,
     "why": "not readable"
    },
@@ -2214,8 +2227,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T00:06:49Z",
-  "to_check": 3,
+  "at": "2027-01-01T00:10:00Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2293,18 +2306,21 @@
     "id": "CLAUDE-A1-CHK2",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
-    "state": "none",
-    "job": null,
+    "state": "checking",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T00:00:56Z",
+    "sign": "2027-01-01T00:09:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
-    "engine": null,
-    "tools": null,
+    "since": "2027-01-01T00:09:14Z",
+    "engine": "Building engine",
+    "tools": [
+     "Game code",
+     "Test script"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2417,7 +2433,7 @@
     "state": "working",
     "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
     "more": 0,
-    "sign": "2026-12-31T23:50:12Z",
+    "sign": "2027-01-01T00:07:53Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2437,7 +2453,7 @@
     "state": "working",
     "job": "Into the trial city, one part after the other, those with a Claude pass first: BRIDGE-1, WARD-RAMPS, WARD-TRAINS, PARK-1, FUEL-1 (model only), DOOR-WAY, WARD-3's own files. Railway, markets, places, lamps and the crossing as each passes. After each: city checks on two wards. All 16 wards are built again ONCE, at the end",
     "more": 1,
-    "sign": "2026-12-31T23:58:00Z",
+    "sign": "2027-01-01T00:07:19Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2458,7 +2474,7 @@
     "state": "working",
     "job": "No car road ends at a footpath, steps, house or wall inside a ward, and a car gets through every street of the built ward: one rule for all 16. The second half of \"every door and street reachable\": the 235 places where a car stops and the 10 streets nobody can walk; doors are worker 10's",
     "more": 0,
-    "sign": "2026-12-31T23:58:16Z",
+    "sign": "2027-01-01T00:04:12Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3747,29 +3763,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T00:06:49Z",
-  "newest": "2027-01-01T00:04:57Z",
+  "at": "2027-01-01T00:10:00Z",
+  "newest": "2027-01-01T00:07:53Z",
   "rows": [
-   {
-    "at": "2026-12-31T21:43:50Z",
-    "who": "Claude 1 · W10",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · W13"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "WARD-ROADS car stops",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2026-12-31T21:46:38Z",
-      "read": "2026-12-31T22:33:29Z",
-      "sign": "2027-01-01T00:03:17Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T21:44:41Z",
     "who": "Claude 1 · W5",
@@ -3936,7 +3932,7 @@
      {
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
-      "read": null,
+      "read": "2027-01-01T00:07:14Z",
       "sign": "2027-01-01T00:03:17Z"
      }
     ]
@@ -4767,6 +4763,19 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2027-01-01T00:07:53Z",
+    "who": "Claude 1 · W11",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "UI-STD, supervisor's questions",
+    "job": null,
+    "answers": []
    }
   ]
  }
