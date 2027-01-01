@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:28:41Z",
+ "updated": "2027-01-01T07:31:26Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T07:28:35Z",
+   "last_seen": "2027-01-01T07:31:19Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T07:28:41Z"
+   "2027-01-01T07:31:26Z"
   ]
  ],
  "by": "AUTO",
- "mark": "085eedf7225e",
+ "mark": "95e4b0ad50ce",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,17 +1618,56 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T07:28:41Z",
+  "at": "2027-01-01T07:31:26Z",
   "rows": [
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker CHECK1",
+    "state": "checking",
+    "since": "2027-01-01T07:29:55Z",
+    "alive": "2027-01-01T07:29:55Z",
+    "delivered": "2027-01-01T07:24:07Z",
+    "until": null,
+    "tools": [
+     "Landlord",
+     "Test script"
+    ]
+   },
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W1",
     "state": "building",
     "since": "2027-01-01T03:45:52Z",
-    "alive": "2027-01-01T07:26:33Z",
+    "alive": "2027-01-01T07:31:07Z",
     "delivered": "2027-01-01T07:26:26Z",
     "until": null,
     "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W12",
+    "state": "building",
+    "since": "2026-12-31T18:15:52Z",
+    "alive": "2027-01-01T07:30:30Z",
+    "delivered": "2027-01-01T04:58:27Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "One new city layout with one number, made by one script that can run again in minutes: the plans of the trial city with Chuo-Sky's plan from the crossing's branch, then the road ends (worker 13), then the bigger lots (worker 7), then one fuel station a ward (worker 2). Lots fit the streets, not the other way round. After each step the road test and the city tests run on all 16 plans; a step that makes any number worse stops the script",
+    "who": "Claude 1, worker W12",
+    "state": "building",
+    "since": "2026-12-31T23:36:20Z",
+    "alive": "2027-01-01T07:30:30Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "City engine",
      "Test script"
     ]
    },
@@ -1649,7 +1688,7 @@
     "who": "Claude 1, worker W2",
     "state": "building",
     "since": "2027-01-01T07:27:46Z",
-    "alive": "2027-01-01T07:27:46Z",
+    "alive": "2027-01-01T07:30:21Z",
     "delivered": "2027-01-01T07:27:40Z",
     "until": null,
     "tools": [
@@ -1702,8 +1741,8 @@
     "who": "Claude 1, worker W5",
     "state": "building",
     "since": "2027-01-01T06:12:06Z",
-    "alive": "2027-01-01T07:19:14Z",
-    "delivered": "2026-12-31T21:40:07Z",
+    "alive": "2027-01-01T07:29:29Z",
+    "delivered": "2027-01-01T07:28:48Z",
     "until": null,
     "tools": [
      "Test script"
@@ -1788,32 +1827,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W12",
-    "state": "silent",
-    "since": "2026-12-31T18:15:52Z",
-    "alive": "2027-01-01T04:58:38Z",
-    "delivered": "2027-01-01T04:58:27Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "One new city layout with one number, made by one script that can run again in minutes: the plans of the trial city with Chuo-Sky's plan from the crossing's branch, then the road ends (worker 13), then the bigger lots (worker 7), then one fuel station a ward (worker 2). Lots fit the streets, not the other way round. After each step the road test and the city tests run on all 16 plans; a step that makes any number worse stops the script",
-    "who": "Claude 1, worker W12",
-    "state": "silent",
-    "since": "2026-12-31T23:36:20Z",
-    "alive": "2027-01-01T04:58:38Z",
-    "delivered": null,
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W14",
     "state": "silent",
     "since": "2027-01-01T06:41:00Z",
@@ -1826,6 +1839,17 @@
    }
   ],
   "built": [
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "checking",
+    "tools": [
+     "Landlord",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W2, Claude 1, worker W6, Claude 1, worker W8",
@@ -1877,17 +1901,6 @@
      "City engine",
      "Test script",
      "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W2",
-    "state": "check",
-    "tools": [
-     "Landlord",
-     "Test script"
     ],
     "tokens": null,
     "why": "not readable"
@@ -2173,8 +2186,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T07:28:41Z",
-  "to_check": 8,
+  "at": "2027-01-01T07:31:26Z",
+  "to_check": 7,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2234,18 +2247,21 @@
     "id": "CLAUDE-A1-CHECK1",
     "account": "Claude 1",
     "who": "Claude 1, worker CHECK1",
-    "state": "finished",
-    "job": "Ten checks an hour, second half: built cities are fetched instead of built, and nobody looks again at a test that was red before",
+    "state": "checking",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:24:44Z",
+    "sign": "2027-01-01T07:29:55Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2027-01-01T07:29:55Z",
     "engine": null,
-    "tools": null,
+    "tools": [
+     "Landlord",
+     "Test script"
+    ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -2332,7 +2348,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:26:33Z",
+    "sign": "2027-01-01T07:31:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2395,7 +2411,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2027-01-01T04:58:38Z",
+    "sign": "2027-01-01T07:30:30Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2456,7 +2472,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:27:46Z",
+    "sign": "2027-01-01T07:30:21Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2519,7 +2535,7 @@
     "state": "working",
     "job": "A test that compares the floors of every built house with the floors its lot has in the layout, all wards, in every finished ward file. Allowed to differ: only the lots named in one list with the reason (the crossing lots 129, 102, 351, story houses, what the player built). Green on the trial city, and red with one house raised by a script",
     "more": 0,
-    "sign": "2027-01-01T07:19:14Z",
+    "sign": "2027-01-01T07:29:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3700,70 +3716,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T07:28:41Z",
-  "newest": "2027-01-01T07:27:40Z",
+  "at": "2027-01-01T07:31:26Z",
+  "newest": "2027-01-01T07:30:21Z",
   "rows": [
-   {
-    "at": "2027-01-01T04:39:35Z",
-    "who": "Claude 1 · W14",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T04:57:38Z",
-      "read": null,
-      "sign": "2027-01-01T07:21:00Z"
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T04:39:39Z",
-    "who": "Claude 1 · W14",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Rest of the 12",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T04:57:38Z",
-      "read": null,
-      "sign": "2027-01-01T07:21:00Z"
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T04:40:16Z",
-    "who": "Claude 1 · W14",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · VICE1",
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "I'm putting one job + OLD-CITY on the game's files and running the slow tests in parts",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T04:57:38Z",
-      "read": null,
-      "sign": "2027-01-01T07:21:00Z"
-     }
-    ]
-   },
    {
     "at": "2027-01-01T04:43:29Z",
     "who": "Head",
@@ -3819,8 +3774,8 @@
     "answers": [
      {
       "who": "Head",
-      "at": "2027-01-01T05:12:21Z",
-      "read": null,
+      "at": "2027-01-01T05:16:56Z",
+      "read": "2027-01-01T07:30:16Z",
       "sign": "2027-01-01T07:21:00Z"
      }
     ]
@@ -4042,7 +3997,7 @@
      {
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
-      "read": null,
+      "read": "2027-01-01T07:30:23Z",
       "sign": "2027-01-01T07:21:00Z"
      }
     ]
@@ -4251,7 +4206,7 @@
      {
       "who": "Head",
       "at": "2027-01-01T06:41:00Z",
-      "read": null,
+      "read": "2027-01-01T07:30:30Z",
       "sign": "2027-01-01T07:21:00Z"
      }
     ]
@@ -4740,6 +4695,69 @@
     "text": "Finished, waits for a check",
     "job": "Two own violin pieces, slow and fast, four single notes, the…",
     "answers": []
+   },
+   {
+    "at": "2027-01-01T07:28:59Z",
+    "who": "Claude 1 · W5",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T07:29:50Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · W6"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "MAP-RAIL: don't build it again. Checker 1 had it finished when the board gave it to W6",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T07:30:21Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · W13",
+     "Claude 1 · W4"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
