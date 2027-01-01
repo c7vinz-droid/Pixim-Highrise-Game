@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:13:09Z",
+ "updated": "2027-01-01T00:16:18Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T00:13:03Z",
+   "last_seen": "2027-01-01T00:16:12Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T00:13:09Z"
+   "2027-01-01T00:16:18Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d5ae9ca522c2",
+ "mark": "9106df974860",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T00:13:09Z",
+  "at": "2027-01-01T00:16:18Z",
   "rows": [
    {
     "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
@@ -1699,8 +1699,8 @@
     "who": "Claude 1, worker W2",
     "state": "building",
     "since": "2026-12-31T19:41:14Z",
-    "alive": "2026-12-31T23:33:23Z",
-    "delivered": "2026-12-31T23:33:23Z",
+    "alive": "2027-01-01T00:12:45Z",
+    "delivered": "2027-01-01T00:12:45Z",
     "until": null,
     "tools": [
      "Building engine",
@@ -1716,34 +1716,6 @@
     "delivered": "2026-12-31T21:13:04Z",
     "until": null,
     "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "The big crossing as the approved drawing: three tall corner buildings, every board and screen from the designed layout, no two alike, the crane square, the gate",
-    "who": "Claude 1, worker W4",
-    "state": "building",
-    "since": "2026-12-31T22:22:49Z",
-    "alive": "2026-12-31T23:31:15Z",
-    "delivered": "2026-12-31T23:31:15Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "Raise lots 102, 129 and 351 to the drawing's floors after the new building shapes, then hang the 351 waiting boards and the one large screen (sora_curve) that finds no wall",
-    "who": "Claude 1, worker W4",
-    "state": "building",
-    "since": "2026-12-31T22:22:49Z",
-    "alive": "2026-12-31T23:31:15Z",
-    "delivered": "2026-12-31T23:31:15Z",
-    "until": null,
-    "tools": [
-     "Blender",
      "City engine",
      "Test script"
     ]
@@ -1843,6 +1815,34 @@
     "delivered": "2026-12-31T11:23:37Z",
     "until": null,
     "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "The big crossing as the approved drawing: three tall corner buildings, every board and screen from the designed layout, no two alike, the crane square, the gate",
+    "who": "Claude 1, worker W4",
+    "state": "silent",
+    "since": "2026-12-31T22:22:49Z",
+    "alive": "2026-12-31T23:31:15Z",
+    "delivered": "2026-12-31T23:31:15Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "Raise lots 102, 129 and 351 to the drawing's floors after the new building shapes, then hang the 351 waiting boards and the one large screen (sora_curve) that finds no wall",
+    "who": "Claude 1, worker W4",
+    "state": "silent",
+    "since": "2026-12-31T22:22:49Z",
+    "alive": "2026-12-31T23:31:15Z",
+    "delivered": "2026-12-31T23:31:15Z",
+    "until": null,
+    "tools": [
+     "Blender",
+     "City engine",
      "Test script"
     ]
    },
@@ -2224,7 +2224,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T00:13:09Z",
+  "at": "2027-01-01T00:16:18Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2509,7 +2509,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2026-12-31T23:33:23Z",
+    "sign": "2027-01-01T00:12:45Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3757,7 +3757,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T00:13:09Z",
+  "at": "2027-01-01T00:16:18Z",
   "newest": "2027-01-01T00:07:53Z",
   "rows": [
    {
