@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:50:52Z",
+ "updated": "2027-01-01T09:54:02Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T09:50:45Z",
+   "last_seen": "2027-01-01T09:53:55Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T09:50:52Z"
+   "2027-01-01T09:54:02Z"
   ]
  ],
  "by": "AUTO",
- "mark": "3979928e0f8b",
+ "mark": "556b0325f0ae",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T09:50:52Z",
+  "at": "2027-01-01T09:54:02Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1631,19 +1631,6 @@
     "tools": [
      "Game code",
      "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker CHK2",
-    "state": "checking",
-    "since": "2027-01-01T09:38:57Z",
-    "alive": "2027-01-01T09:49:24Z",
-    "delivered": "2027-01-01T09:38:48Z",
-    "until": null,
-    "tools": [
-     "Test script",
-     "Game code"
     ]
    },
    {
@@ -1698,16 +1685,42 @@
     ]
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W12",
+    "job": "The letters on shop signs can be read: today they are broken blocks in the running game, also close up (seen in the coin shop picture). Same names, same colours, one rule for every shop sign; before and after picture of one street at two distances",
+    "who": "Claude 1, worker W15",
     "state": "building",
-    "since": "2026-12-31T18:15:52Z",
-    "alive": "2027-01-01T09:07:08Z",
-    "delivered": "2027-01-01T09:07:04Z",
+    "since": "2027-01-01T09:51:19Z",
+    "alive": "2027-01-01T09:51:24Z",
+    "delivered": null,
     "until": null,
     "tools": [
-     "City engine",
-     "Test script"
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W16",
+    "state": "checking",
+    "since": "2027-01-01T09:52:02Z",
+    "alive": "2027-01-01T09:52:18Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "Landmark: whale aquarium of Shiokaze-ku, copied exactly from the approved drawing, a script in Blender, day and night, near and far",
+    "who": "Claude 1, worker W17",
+    "state": "building",
+    "since": "2027-01-01T09:52:25Z",
+    "alive": "2027-01-01T09:53:53Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Blender",
+     "City engine"
     ]
    },
    {
@@ -1748,6 +1761,20 @@
     "tools": [
      "Blender",
      "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Every built house has the floors its lot has in the layout: 89 of 333 houses in Chuo-Sky don't (an office with 2 instead of 8). Two causes: 65 lots too small for their planned kind became 2-floor homes, 24 are held down by the recipe's own floor limit. One rule: where no recipe fits, a shell with the plan's floors. Nobody builds all 16 wards before the test shows 0, or a written reason for each house left",
+    "who": "Claude 1, worker W5",
+    "state": "building",
+    "since": "2027-01-01T07:46:12Z",
+    "alive": "2027-01-01T09:51:58Z",
+    "delivered": "2026-12-31T21:40:07Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine",
      "Test script"
     ]
    },
@@ -1821,7 +1848,7 @@
     "who": "Claude 1, worker W9",
     "state": "building",
     "since": "2027-01-01T08:56:13Z",
-    "alive": "2027-01-01T09:44:55Z",
+    "alive": "2027-01-01T09:52:49Z",
     "delivered": "2027-01-01T09:00:33Z",
     "until": null,
     "tools": [
@@ -1858,6 +1885,19 @@
    },
    {
     "job": "A part of the game",
+    "who": "Claude 1, worker W12",
+    "state": "silent",
+    "since": "2026-12-31T18:15:52Z",
+    "alive": "2027-01-01T09:07:08Z",
+    "delivered": "2027-01-01T09:07:04Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 1, worker W14",
     "state": "silent",
     "since": "2027-01-01T06:41:00Z",
@@ -1878,20 +1918,6 @@
     "until": null,
     "tools": [
      "Landlord"
-    ]
-   },
-   {
-    "job": "Every built house has the floors its lot has in the layout: 89 of 333 houses in Chuo-Sky don't (an office with 2 instead of 8). Two causes: 65 lots too small for their planned kind became 2-floor homes, 24 are held down by the recipe's own floor limit. One rule: where no recipe fits, a shell with the plan's floors. Nobody builds all 16 wards before the test shows 0, or a written reason for each house left",
-    "who": "Claude 1, worker W5",
-    "state": "silent",
-    "since": "2027-01-01T07:46:12Z",
-    "alive": "2027-01-01T08:58:01Z",
-    "delivered": "2026-12-31T21:40:07Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine",
-     "Test script"
     ]
    }
   ],
@@ -1920,23 +1946,23 @@
     "why": "not readable"
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W1",
-    "state": "checking",
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "The side streets are as full as before: the trial city lost 1 of 9 things beside its small streets (6.25 on 10 m on 30 December, 5.56 now); find which rule or merge took them away and bring them back by rule, never by lowering the test",
     "who": "Claude 1, worker W8",
     "state": "checking",
     "tools": [
      "City engine",
      "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W6",
+    "state": "checking",
+    "tools": [
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable"
@@ -1971,17 +1997,6 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W6",
-    "state": "check",
-    "tools": [
-     "Test script",
-     "Game code"
-    ],
-    "tokens": null,
-    "why": "not readable"
    },
    {
     "job": "Fair rent by quality, leaving, mood",
@@ -2025,23 +2040,31 @@
     "tools": null,
     "tokens": null,
     "why": "not counted"
+   },
+   {
+    "job": "Limit test 3: second check, then the packed file",
+    "who": "Claude 1, speed builder",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
    }
   ]
  },
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2027-01-01T09:05:11Z",
+   "read": "2027-01-01T09:49:46Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 74,
+    "used": 2,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 74,
-    "full": "2027-01-01T10:40:00Z"
+    "used": 0,
+    "full": null
    }
   },
   {
@@ -2242,8 +2265,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T09:50:52Z",
-  "to_check": 4,
+  "at": "2027-01-01T09:54:02Z",
+  "to_check": 3,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2324,18 +2347,17 @@
     "id": "CLAUDE-A1-CHK2",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
-    "state": "checking",
-    "job": "A part of the game",
+    "state": "finished",
+    "job": "The hand-in check stops a test that writes without end: over 20 MB of output or 200 script errors = stopped at once, red, with its first error shown. Today the whole output is kept in memory, one run wrote 28 GB",
     "more": 0,
-    "sign": "2027-01-01T09:49:24Z",
+    "sign": "2027-01-01T09:53:51Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T09:38:57Z",
+    "since": null,
     "engine": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2569,21 +2591,66 @@
     "runs": "model and effort not reported"
    },
    {
-    "id": "CLAUDE-A1-W17",
+    "id": "CLAUDE-A1-W15",
     "account": "Claude 1",
-    "who": "Claude 1, worker W17",
-    "state": "none",
-    "job": null,
+    "who": "Claude 1, worker W15",
+    "state": "working",
+    "job": "The letters on shop signs can be read: today they are broken blocks in the running game, also close up (seen in the coin shop picture). Same names, same colours, one rule for every shop sign; before and after picture of one street at two distances",
     "more": 0,
-    "sign": "2027-01-01T09:50:43Z",
+    "sign": "2027-01-01T09:51:24Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2027-01-01T09:51:19Z",
     "engine": null,
-    "tools": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
     "tokens": null,
-    "why": null,
+    "why": "not counted",
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-W16",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W16",
+    "state": "checking",
+    "job": "A part of the game",
+    "more": 0,
+    "sign": "2027-01-01T09:52:18Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2027-01-01T09:52:02Z",
+    "engine": null,
+    "tools": [
+     "Test script",
+     "Game code"
+    ],
+    "tokens": null,
+    "why": "not readable",
+    "runs": "model and effort not reported"
+   },
+   {
+    "id": "CLAUDE-A1-W17",
+    "account": "Claude 1",
+    "who": "Claude 1, worker W17",
+    "state": "working",
+    "job": "Landmark: whale aquarium of Shiokaze-ku, copied exactly from the approved drawing, a script in Blender, day and night, near and far",
+    "more": 0,
+    "sign": "2027-01-01T09:53:53Z",
+    "until": null,
+    "helpers": [],
+    "role": "worker",
+    "since": "2027-01-01T09:52:25Z",
+    "engine": "City engine",
+    "tools": [
+     "Blender",
+     "City engine"
+    ],
+    "tokens": null,
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -2593,7 +2660,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T09:50:34Z",
+    "sign": "2027-01-01T09:51:50Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2674,7 +2741,7 @@
     "state": "working",
     "job": "Every built house has the floors its lot has in the layout: 89 of 333 houses in Chuo-Sky don't (an office with 2 instead of 8). Two causes: 65 lots too small for their planned kind became 2-floor homes, 24 are held down by the recipe's own floor limit. One rule: where no recipe fits, a shell with the plan's floors. Nobody builds all 16 wards before the test shows 0, or a written reason for each house left",
     "more": 0,
-    "sign": "2027-01-01T08:58:01Z",
+    "sign": "2027-01-01T09:51:58Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2760,7 +2827,7 @@
     "state": "working",
     "job": "The numbers behind the reviews of a property, 0 to 5, out of the happiness of everybody who lives or works in it. A bad one brings fewer people, never none, a good one more. A bad one names its reason; this job puts the real numbers into it",
     "more": 0,
-    "sign": "2027-01-01T09:44:55Z",
+    "sign": "2027-01-01T09:52:49Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3860,48 +3927,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T09:50:52Z",
-  "newest": "2027-01-01T09:49:29Z",
+  "at": "2027-01-01T09:54:02Z",
+  "newest": "2027-01-01T09:52:25Z",
   "rows": [
-   {
-    "at": "2027-01-01T07:13:16Z",
-    "who": "Claude 1 · W9",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "After every part that goes into the trial city one call builds a…",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T07:20:31Z",
-    "who": "Claude 1 · W13",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Three tests are red in the trial city and green in today's game",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T07:20:55Z",
-    "who": "Claude 1 · W8",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "answers": []
-   },
    {
     "at": "2027-01-01T07:39:47Z",
     "who": "Head",
@@ -4918,6 +4946,55 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2027-01-01T09:51:19Z",
+    "who": "Claude 1 · W15",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "The letters on shop signs can be read",
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T09:51:24Z",
+    "who": "Claude 1 · W15",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · W13",
+     "Claude 1 · W5",
+     "Claude 1 · W9"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T09:52:25Z",
+    "who": "Claude 1 · W17",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Landmark",
+    "answers": []
    }
   ]
  }
