@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:59:43Z",
+ "updated": "2027-01-01T02:02:26Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T01:59:37Z",
+   "last_seen": "2027-01-01T02:02:20Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T01:59:43Z"
+   "2027-01-01T02:02:26Z"
   ]
  ],
  "by": "AUTO",
- "mark": "81589b95e69d",
+ "mark": "e2ac0b769ac6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T01:59:43Z",
+  "at": "2027-01-01T02:02:26Z",
   "rows": [
    {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
@@ -1823,18 +1823,6 @@
     "tools": [
      "Game code",
      "Test script"
-    ]
-   },
-   {
-    "job": "Textures light on the phone and sharper close up: measure first, then a tiny version always loaded, the sharp one by distance, one fine-grain picture for each material near the player",
-    "who": "Claude 1, worker W6",
-    "state": "silent",
-    "since": "2026-12-31T23:24:44Z",
-    "alive": "2026-12-31T23:37:02Z",
-    "delivered": "2026-12-31T23:37:02Z",
-    "until": null,
-    "tools": [
-     "City engine"
     ]
    },
    {
@@ -2243,7 +2231,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T01:59:43Z",
+  "at": "2027-01-01T02:02:26Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2271,7 +2259,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2027-01-01T01:51:47Z",
+    "sign": "2027-01-01T02:02:16Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2610,20 +2598,21 @@
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "working",
-    "job": "Textures light on the phone and sharper close up: measure first, then a tiny version always loaded, the sharp one by distance, one fine-grain picture for each material near the player",
+    "state": "finished",
+    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
     "more": 0,
-    "sign": "2026-12-31T23:37:02Z",
+    "sign": "2027-01-01T02:02:09Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T23:24:44Z",
+    "since": null,
     "engine": "City engine",
     "tools": [
-     "City engine"
+     "City engine",
+     "Test script"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3777,29 +3766,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T01:59:43Z",
-  "newest": "2027-01-01T01:57:40Z",
+  "at": "2027-01-01T02:02:26Z",
+  "newest": "2027-01-01T02:02:16Z",
   "rows": [
-   {
-    "at": "2026-12-31T22:48:01Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": "2026-12-31T23:05:29Z",
-      "read": null,
-      "sign": "2027-01-01T00:43:23Z"
-     }
-    ]
-   },
    {
     "at": "2026-12-31T22:48:04Z",
     "who": "Claude 1 · W6",
@@ -3829,7 +3798,7 @@
       "who": "Head",
       "at": "2026-12-31T22:59:55Z",
       "read": "2026-12-31T22:55:48Z",
-      "sign": "2027-01-01T01:51:47Z"
+      "sign": "2027-01-01T02:02:16Z"
      }
     ]
    },
@@ -3880,7 +3849,7 @@
       "who": "Head",
       "at": "2026-12-31T23:36:07Z",
       "read": null,
-      "sign": "2027-01-01T01:51:47Z"
+      "sign": "2027-01-01T02:02:16Z"
      }
     ]
    },
@@ -3957,7 +3926,7 @@
       "who": "Head",
       "at": "2026-12-31T23:36:07Z",
       "read": null,
-      "sign": "2027-01-01T01:51:47Z"
+      "sign": "2027-01-01T02:02:16Z"
      }
     ]
    },
@@ -4032,7 +4001,7 @@
       "who": "Head",
       "at": "2026-12-31T23:36:07Z",
       "read": "2026-12-31T23:29:41Z",
-      "sign": "2027-01-01T01:51:47Z"
+      "sign": "2027-01-01T02:02:16Z"
      }
     ]
    },
@@ -4109,7 +4078,7 @@
       "who": "Head",
       "at": "2026-12-31T23:42:36Z",
       "read": null,
-      "sign": "2027-01-01T01:51:47Z"
+      "sign": "2027-01-01T02:02:16Z"
      }
     ]
    },
@@ -4228,7 +4197,7 @@
       "who": "Head",
       "at": "2027-01-01T00:36:52Z",
       "read": "2027-01-01T01:25:25Z",
-      "sign": "2027-01-01T01:51:47Z"
+      "sign": "2027-01-01T02:02:16Z"
      }
     ]
    },
@@ -4294,7 +4263,7 @@
       "who": "Head",
       "at": "2027-01-01T00:36:52Z",
       "read": "2027-01-01T01:24:46Z",
-      "sign": "2027-01-01T01:51:47Z"
+      "sign": "2027-01-01T02:02:16Z"
      }
     ]
    },
@@ -4367,7 +4336,7 @@
       "who": "Head",
       "at": "2027-01-01T00:36:52Z",
       "read": null,
-      "sign": "2027-01-01T01:51:47Z"
+      "sign": "2027-01-01T02:02:16Z"
      }
     ]
    },
@@ -4424,7 +4393,7 @@
       "who": "Head",
       "at": "2027-01-01T00:36:52Z",
       "read": null,
-      "sign": "2027-01-01T01:51:47Z"
+      "sign": "2027-01-01T02:02:16Z"
      }
     ]
    },
@@ -4503,7 +4472,7 @@
       "who": "Head",
       "at": "2027-01-01T01:12:43Z",
       "read": "2027-01-01T01:24:50Z",
-      "sign": "2027-01-01T01:51:47Z"
+      "sign": "2027-01-01T02:02:16Z"
      }
     ]
    },
@@ -4524,7 +4493,7 @@
       "who": "Head",
       "at": "2027-01-01T01:12:43Z",
       "read": "2027-01-01T01:12:52Z",
-      "sign": "2027-01-01T01:51:47Z"
+      "sign": "2027-01-01T02:02:16Z"
      },
      {
       "who": "Claude 1 · SUP",
@@ -4692,7 +4661,7 @@
       "who": "Head",
       "at": "2027-01-01T01:26:11Z",
       "read": "2027-01-01T01:41:30Z",
-      "sign": "2027-01-01T01:51:47Z"
+      "sign": "2027-01-01T02:02:16Z"
      }
     ]
    },
@@ -4801,6 +4770,26 @@
     "answers": [
      {
       "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": "2027-01-01T02:02:16Z"
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T02:02:16Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [
+     "Claude 1 · SUP"
+    ],
+    "all": false,
+    "kind": "order",
+    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
+    "job": null,
+    "answers": [
+     {
+      "who": "Claude 1 · SUP",
       "at": null,
       "read": null,
       "sign": null
