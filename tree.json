@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:10:31Z",
+ "updated": "2027-01-01T12:13:42Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T12:10:25Z",
+   "last_seen": "2027-01-01T12:13:35Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T12:10:31Z"
+   "2027-01-01T12:13:41Z"
   ]
  ],
  "by": "AUTO",
- "mark": "8a4bb1c2bf2f",
+ "mark": "69976adfea22",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,7 +1594,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T12:10:31Z",
+  "at": "2027-01-01T12:13:41Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1727,25 +1727,11 @@
     ]
    },
    {
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "who": "Claude 1, worker W8",
-    "state": "building",
-    "since": "2027-01-01T11:24:35Z",
-    "alive": "2027-01-01T11:59:35Z",
-    "delivered": "2027-01-01T08:14:06Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
     "job": "Open lot edges: 22 in Hoshino-ku of the trial city (lot_edge_check), no fence, hedge or wall where the rule wants one. FIRST count again on the new layout, all 16 wards: what the new plan has closed by itself needs no work. Then find which rule leaves the rest out since the fence rule came in and mend the rule",
     "who": "Claude 1, worker W8",
     "state": "building",
     "since": "2027-01-01T09:29:48Z",
-    "alive": "2027-01-01T11:59:35Z",
+    "alive": "2027-01-01T12:11:49Z",
     "delivered": "2027-01-01T08:14:06Z",
     "until": null,
     "tools": [
@@ -2188,7 +2174,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T12:10:31Z",
+  "at": "2027-01-01T12:13:41Z",
   "to_check": 0,
   "accounts": [
    {
@@ -2716,21 +2702,20 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W8",
     "state": "working",
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "more": 1,
-    "sign": "2027-01-01T11:59:35Z",
+    "job": "Open lot edges: 22 in Hoshino-ku of the trial city (lot_edge_check), no fence, hedge or wall where the rule wants one. FIRST count again on the new layout, all 16 wards: what the new plan has closed by itself needs no work. Then find which rule leaves the rest out since the fence rule came in and mend the rule",
+    "more": 0,
+    "sign": "2027-01-01T12:11:49Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T11:24:35Z",
+    "since": "2027-01-01T09:29:48Z",
     "engine": "City engine",
     "tools": [
      "City engine",
-     "Test script",
-     "Game code"
+     "Test script"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3840,33 +3825,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T12:10:31Z",
-  "newest": "2027-01-01T12:03:09Z",
+  "at": "2027-01-01T12:13:41Z",
+  "newest": "2027-01-01T12:10:54Z",
   "rows": [
-   {
-    "at": "2027-01-01T10:21:21Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "11 new jobs are on the board",
-    "job": null,
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T10:22:18Z",
-    "who": "Claude 1 · CHK3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "answers": []
-   },
    {
     "at": "2027-01-01T10:22:48Z",
     "who": "Gemini · art chat 1",
@@ -4932,6 +4893,60 @@
       "at": null,
       "read": null,
       "sign": "2027-01-01T12:05:42Z"
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T12:10:54Z",
+    "who": "An agent",
+    "ai": "Another account",
+    "to": [
+     "Claude 1 · SUP",
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "SILENT: CHATS to look at, no word and no push from Claude 1 · W11",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T12:10:54Z",
+    "who": "An agent",
+    "ai": "Another account",
+    "to": [
+     "Claude 1 · SUP",
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     },
+     {
+      "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
      }
     ]
    }
