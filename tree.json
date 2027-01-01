@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:41:22Z",
+ "updated": "2027-01-01T06:44:33Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T06:41:15Z",
+   "last_seen": "2027-01-01T06:44:25Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T06:41:22Z"
+   "2027-01-01T06:44:32Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e526c130b754",
+ "mark": "0d892c2351ec",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,14 +1618,14 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T06:41:22Z",
+  "at": "2027-01-01T06:44:32Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Claude 1, worker CHECK1",
     "state": "checking",
     "since": "2027-01-01T05:55:20Z",
-    "alive": "2027-01-01T06:32:12Z",
+    "alive": "2027-01-01T06:42:14Z",
     "delivered": "2027-01-01T05:27:02Z",
     "until": null,
     "tools": [
@@ -1638,7 +1638,7 @@
     "who": "Claude 1, worker CHECK1",
     "state": "building",
     "since": "2027-01-01T05:38:15Z",
-    "alive": "2027-01-01T06:32:12Z",
+    "alive": "2027-01-01T06:42:14Z",
     "delivered": "2027-01-01T05:27:02Z",
     "until": null,
     "tools": [
@@ -1700,7 +1700,7 @@
     "who": "Claude 1, worker W2",
     "state": "building",
     "since": "2027-01-01T06:40:43Z",
-    "alive": "2027-01-01T06:40:51Z",
+    "alive": "2027-01-01T06:43:19Z",
     "delivered": "2027-01-01T06:38:35Z",
     "until": null,
     "tools": [
@@ -1713,7 +1713,7 @@
     "who": "Claude 1, worker W3",
     "state": "testing",
     "since": "2027-01-01T01:51:25Z",
-    "alive": "2027-01-01T06:04:23Z",
+    "alive": "2027-01-01T06:42:25Z",
     "delivered": "2027-01-01T06:04:23Z",
     "until": "2027-01-01T07:55:00Z",
     "tools": [
@@ -2220,7 +2220,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T06:41:22Z",
+  "at": "2027-01-01T06:44:32Z",
   "to_check": 4,
   "accounts": [
    {
@@ -2284,7 +2284,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T06:32:12Z",
+    "sign": "2027-01-01T06:42:14Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2505,7 +2505,7 @@
     "state": "working",
     "job": "The letters on shop signs can be read: today they are broken blocks in the running game, also close up (seen in the coin shop picture). Same names, same colours, one rule for every shop sign; before and after picture of one street at two distances",
     "more": 0,
-    "sign": "2027-01-01T06:40:51Z",
+    "sign": "2027-01-01T06:43:19Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2526,7 +2526,7 @@
     "state": "testing",
     "job": "Pace, rent one can see, statistics app. First take in what vice head 1 joins of the fair rent (LAND-1B, USE-2), so the same code isn't changed twice",
     "more": 0,
-    "sign": "2027-01-01T06:04:23Z",
+    "sign": "2027-01-01T06:42:25Z",
     "until": "2027-01-01T07:55:00Z",
     "helpers": [],
     "role": "worker",
@@ -3749,22 +3749,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T06:41:22Z",
-  "newest": "2027-01-01T06:40:43Z",
+  "at": "2027-01-01T06:44:33Z",
+  "newest": "2027-01-01T06:42:25Z",
   "rows": [
-   {
-    "at": "2027-01-01T03:35:52Z",
-    "who": "Claude 1 · CHK2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "pass",
-    "text": "Checked and passed",
-    "job": "One look for every screen",
-    "answers": []
-   },
    {
     "at": "2027-01-01T03:36:57Z",
     "who": "Head",
@@ -4788,6 +4775,26 @@
     "text": "I take this job",
     "job": "The letters on shop signs can be read",
     "answers": []
+   },
+   {
+    "at": "2027-01-01T06:42:25Z",
+    "who": "Claude 1 · W3",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Asks for something",
+    "job": "Pace, rent one can see, statistics app. First take in what vice head…",
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
    }
   ]
  }
