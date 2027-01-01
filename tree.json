@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:16:04Z",
+ "updated": "2027-01-01T09:19:13Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T09:15:56Z",
+   "last_seen": "2027-01-01T09:19:06Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T09:16:04Z"
+   "2027-01-01T09:19:13Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ed4427ae8bd8",
+ "mark": "8bf5ef841057",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T09:16:04Z",
+  "at": "2027-01-01T09:19:13Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1657,20 +1657,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W10",
-    "state": "building",
-    "since": "2027-01-01T06:20:45Z",
-    "alive": "2027-01-01T08:32:14Z",
-    "delivered": "2027-01-01T08:31:33Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W12",
     "state": "building",
     "since": "2026-12-31T18:15:52Z",
@@ -1696,34 +1682,6 @@
     ]
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
-    "state": "building",
-    "since": "2026-12-31T22:22:49Z",
-    "alive": "2027-01-01T08:31:07Z",
-    "delivered": "2027-01-01T08:31:07Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
-    "state": "building",
-    "since": "2026-12-31T22:22:49Z",
-    "alive": "2027-01-01T08:31:07Z",
-    "delivered": "2027-01-01T08:31:07Z",
-    "until": null,
-    "tools": [
-     "Blender",
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "Every built house has the floors its lot has in the layout: 89 of 333 houses in Chuo-Sky don't (an office with 2 instead of 8). Two causes: 65 lots too small for their planned kind became 2-floor homes, 24 are held down by the recipe's own floor limit. One rule: where no recipe fits, a shell with the plan's floors. Nobody builds all 16 wards before the test shows 0, or a written reason for each house left",
     "who": "Claude 1, worker W5",
     "state": "building",
@@ -1742,7 +1700,7 @@
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2027-01-01T07:55:56Z",
-    "alive": "2027-01-01T08:49:43Z",
+    "alive": "2027-01-01T09:19:01Z",
     "delivered": "2027-01-01T08:49:38Z",
     "until": null,
     "tools": [
@@ -1772,6 +1730,20 @@
     "delivered": "2026-12-31T17:21:56Z",
     "until": null,
     "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W10",
+    "state": "silent",
+    "since": "2027-01-01T06:20:45Z",
+    "alive": "2027-01-01T08:32:14Z",
+    "delivered": "2027-01-01T08:31:33Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Game code",
      "Test script"
     ]
    },
@@ -1810,6 +1782,34 @@
     "until": null,
     "tools": [
      "Landlord"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W4",
+    "state": "silent",
+    "since": "2026-12-31T22:22:49Z",
+    "alive": "2027-01-01T08:31:07Z",
+    "delivered": "2027-01-01T08:31:07Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W4",
+    "state": "silent",
+    "since": "2026-12-31T22:22:49Z",
+    "alive": "2027-01-01T08:31:07Z",
+    "delivered": "2027-01-01T08:31:07Z",
+    "until": null,
+    "tools": [
+     "Blender",
+     "City engine",
+     "Test script"
     ]
    },
    {
@@ -2189,7 +2189,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T09:16:04Z",
+  "at": "2027-01-01T09:19:13Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2561,7 +2561,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T08:49:43Z",
+    "sign": "2027-01-01T09:19:01Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3725,7 +3725,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T09:16:04Z",
+  "at": "2027-01-01T09:19:13Z",
   "newest": "2027-01-01T09:14:25Z",
   "rows": [
    {
