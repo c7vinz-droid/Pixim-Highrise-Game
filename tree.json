@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:54:10Z",
+ "updated": "2027-01-01T16:00:23Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T15:54:02Z",
+   "last_seen": "2027-01-01T16:00:14Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T15:54:09Z"
+   "2027-01-01T16:00:22Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e29e3109bedc",
+ "mark": "6fe84c3ef5e7",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,7 +1626,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T15:54:09Z",
+  "at": "2027-01-01T16:00:22Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1655,38 +1655,11 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W10",
-    "state": "building",
-    "since": "2027-01-01T06:20:45Z",
-    "alive": "2027-01-01T15:11:27Z",
-    "delivered": "2027-01-01T15:11:17Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W16",
     "state": "building",
     "since": "2027-01-01T15:17:34Z",
     "alive": "2027-01-01T15:17:54Z",
     "delivered": "2027-01-01T15:17:54Z",
-    "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "The sixteen small painted boards high on the walls of Chuo-Sky go out of today's game: the line that hangs them, their script, picture and place list, and the step in the ward build that writes them. Few very big ones come later with BIG-ADS; shop signs at street level stay",
-    "who": "Claude 1, worker W17",
-    "state": "building",
-    "since": "2027-01-01T15:11:23Z",
-    "alive": "2027-01-01T15:11:49Z",
-    "delivered": null,
     "until": null,
     "tools": [
      "Game code",
@@ -1733,6 +1706,20 @@
    },
    {
     "job": "A part of the game",
+    "who": "Claude 1, worker W10",
+    "state": "silent",
+    "since": "2027-01-01T06:20:45Z",
+    "alive": "2027-01-01T15:11:27Z",
+    "delivered": "2027-01-01T15:11:17Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Game code",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 1, worker W11",
     "state": "silent",
     "since": "2027-01-01T00:42:52Z",
@@ -1766,6 +1753,19 @@
     "delivered": "2027-01-01T13:59:11Z",
     "until": null,
     "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "The sixteen small painted boards high on the walls of Chuo-Sky go out of today's game: the line that hangs them, their script, picture and place list, and the step in the ward build that writes them. Few very big ones come later with BIG-ADS; shop signs at street level stay",
+    "who": "Claude 1, worker W17",
+    "state": "silent",
+    "since": "2027-01-01T15:11:23Z",
+    "alive": "2027-01-01T15:11:49Z",
+    "delivered": null,
+    "until": null,
+    "tools": [
+     "Game code",
      "Test script"
     ]
    },
@@ -2209,7 +2209,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T15:54:09Z",
+  "at": "2027-01-01T16:00:22Z",
   "to_check": 1,
   "accounts": [
    {
@@ -3867,7 +3867,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T15:54:10Z",
+  "at": "2027-01-01T16:00:22Z",
   "newest": "2027-01-01T15:37:19Z",
   "rows": [
    {
