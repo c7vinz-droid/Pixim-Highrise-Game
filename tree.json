@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:57:12Z",
+ "updated": "2027-01-01T04:00:21Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T03:57:05Z",
+   "last_seen": "2027-01-01T04:00:14Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T03:57:11Z"
+   "2027-01-01T04:00:21Z"
   ]
  ],
  "by": "AUTO",
- "mark": "3e6457d55e79",
+ "mark": "4daa28014e95",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T03:57:11Z",
+  "at": "2027-01-01T04:00:21Z",
   "rows": [
    {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
@@ -1701,7 +1701,7 @@
     "who": "Claude 1, worker W2",
     "state": "testing",
     "since": "2027-01-01T02:31:17Z",
-    "alive": "2027-01-01T03:54:37Z",
+    "alive": "2027-01-01T03:58:13Z",
     "delivered": "2026-12-31T19:40:35Z",
     "until": "2027-01-01T05:30:00Z",
     "tools": [
@@ -1715,7 +1715,7 @@
     "who": "Claude 1, worker W2",
     "state": "building",
     "since": "2027-01-01T03:54:37Z",
-    "alive": "2027-01-01T03:54:37Z",
+    "alive": "2027-01-01T03:58:13Z",
     "delivered": "2026-12-31T19:40:35Z",
     "until": null,
     "tools": [
@@ -2257,7 +2257,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T03:57:12Z",
+  "at": "2027-01-01T04:00:21Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2545,7 +2545,7 @@
     "state": "testing",
     "job": "Lease with a number of its own, a \"!\" for every painted use, soft tenant group floor by floor, notice, giving a floor back",
     "more": 1,
-    "sign": "2027-01-01T03:54:37Z",
+    "sign": "2027-01-01T03:58:13Z",
     "until": "2027-01-01T05:30:00Z",
     "helpers": [],
     "role": "worker",
@@ -3798,7 +3798,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T03:57:12Z",
+  "at": "2027-01-01T04:00:21Z",
   "newest": "2027-01-01T03:54:29Z",
   "rows": [
    {
