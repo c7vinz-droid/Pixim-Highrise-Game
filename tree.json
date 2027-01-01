@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:29:34Z",
+ "updated": "2027-01-01T14:31:38Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T14:29:26Z",
+   "last_seen": "2027-01-01T14:31:31Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T14:29:33Z"
+   "2027-01-01T14:31:37Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e4f635990062",
+ "mark": "d907f6280094",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,14 +1618,14 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T14:29:33Z",
+  "at": "2027-01-01T14:31:37Z",
   "rows": [
    {
     "job": "Joining the removals of dropped things, each as its own small bundle, the brush first. Nothing else rides along. Goes in during the lock",
     "who": "Claude 1, worker VICE1",
     "state": "building",
     "since": "2027-01-01T14:11:29Z",
-    "alive": "2027-01-01T14:16:33Z",
+    "alive": "2027-01-01T14:30:56Z",
     "delivered": "2026-12-31T17:21:56Z",
     "until": null,
     "tools": [
@@ -1727,7 +1727,7 @@
     "who": "Claude 1, worker W8",
     "state": "building",
     "since": "2027-01-01T09:29:48Z",
-    "alive": "2027-01-01T14:19:50Z",
+    "alive": "2027-01-01T14:31:20Z",
     "delivered": "2027-01-01T12:10:51Z",
     "until": null,
     "tools": [
@@ -1925,12 +1925,12 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2027-01-01T13:47:39Z",
+   "read": "2027-01-01T14:16:19Z",
    "stop_at": 95,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 13,
+    "used": 14,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
@@ -2136,7 +2136,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T14:29:33Z",
+  "at": "2027-01-01T14:31:37Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2241,7 +2241,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T14:29:22Z",
+    "sign": "2027-01-01T14:29:33Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2259,7 +2259,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T14:28:17Z",
+    "sign": "2027-01-01T14:29:46Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2316,7 +2316,7 @@
     "state": "working",
     "job": "Joining the removals of dropped things, each as its own small bundle, the brush first. Nothing else rides along. Goes in during the lock",
     "more": 0,
-    "sign": "2027-01-01T14:16:33Z",
+    "sign": "2027-01-01T14:30:56Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2667,7 +2667,7 @@
     "state": "working",
     "job": "Open lot edges: 22 in Hoshino-ku of the trial city (lot_edge_check), no fence, hedge or wall where the rule wants one. FIRST count again on the new layout, all 16 wards: what the new plan has closed by itself needs no work. Then find which rule leaves the rest out since the fence rule came in and mend the rule",
     "more": 0,
-    "sign": "2027-01-01T14:19:50Z",
+    "sign": "2027-01-01T14:31:20Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3788,42 +3788,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T14:29:33Z",
-  "newest": "2027-01-01T14:29:22Z",
+  "at": "2027-01-01T14:31:38Z",
+  "newest": "2027-01-01T14:30:56Z",
   "rows": [
-   {
-    "at": "2027-01-01T10:44:10Z",
-    "who": "Claude 1 · CHK4",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "The side streets are as full as before",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T12:27:19Z",
-    "who": "Claude 1 · W9",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 3 · W2"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Asks for something",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 3 · W2",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
    {
     "at": "2027-01-01T12:29:14Z",
     "who": "Head",
@@ -3941,67 +3908,6 @@
     "text": "1 new job is on the board",
     "job": null,
     "answers": []
-   },
-   {
-    "at": "2027-01-01T13:29:11Z",
-    "who": "Claude 1 · W14",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T13:40:50Z",
-      "read": null,
-      "sign": "2027-01-01T14:27:55Z"
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T13:29:45Z",
-    "who": "Claude 1 · CHK3",
-    "ai": "Claude 1",
-    "to": [
-     "Head",
-     "Claude 1 · RULES"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "The board holds OUT-PHONE against me, so it gives me neither OUT-BRUSH nor OUT-LOOKPAGE",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T13:40:50Z",
-      "read": null,
-      "sign": "2027-01-01T14:27:55Z"
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T13:34:07Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T13:40:50Z",
-      "read": null,
-      "sign": "2027-01-01T14:27:55Z"
-     }
-    ]
    },
    {
     "at": "2027-01-01T13:36:50Z",
@@ -4620,7 +4526,7 @@
      {
       "who": "Head",
       "at": null,
-      "read": null,
+      "read": "2027-01-01T14:30:19Z",
       "sign": "2027-01-01T14:27:55Z"
      }
     ]
@@ -4894,6 +4800,92 @@
      },
      {
       "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T14:29:33Z",
+    "who": "Claude 1 · CHK3",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · VICE1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": "2027-01-01T14:30:23Z",
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T14:30:19Z",
+    "who": "Claude 1 · VICE1",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W2"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Vice head 1: read",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T14:30:23Z",
+    "who": "Claude 1 · VICE1",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · CHK3"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Vice head 1: read",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T14:30:51Z",
+    "who": "Claude 1 · VICE1",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · CHECK1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Director: please give me the exact commit of worker 15's Hoshino House pieces mend that you passed, and of worker 14's story crash and runner once…",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T14:30:56Z",
+    "who": "Claude 1 · VICE1",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W2"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
       "at": null,
       "read": null,
       "sign": null
