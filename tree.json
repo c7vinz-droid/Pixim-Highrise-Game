@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:37:37Z",
+ "updated": "2027-01-01T01:40:45Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T01:37:30Z",
+   "last_seen": "2027-01-01T01:40:39Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T01:37:37Z"
+   "2027-01-01T01:40:45Z"
   ]
  ],
  "by": "AUTO",
- "mark": "47bd75b2f592",
+ "mark": "8e80d1ae2806",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T01:37:37Z",
+  "at": "2027-01-01T01:40:45Z",
   "rows": [
    {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
@@ -1632,16 +1632,6 @@
      "City engine",
      "Test script"
     ]
-   },
-   {
-    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Claude 1, worker CHK2",
-    "state": "checking",
-    "since": "2027-01-01T00:36:42Z",
-    "alive": "2027-01-01T01:37:19Z",
-    "delivered": "2027-01-01T01:36:54Z",
-    "until": null,
-    "tools": null
    },
    {
     "job": "A part of the game",
@@ -1679,18 +1669,6 @@
     "until": null,
     "tools": [
      "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W14",
-    "state": "building",
-    "since": "2026-12-31T21:52:30Z",
-    "alive": "2027-01-01T00:52:53Z",
-    "delivered": "2026-12-31T11:23:37Z",
-    "until": null,
-    "tools": [
      "Test script"
     ]
    },
@@ -1827,6 +1805,18 @@
    },
    {
     "job": "A part of the game",
+    "who": "Claude 1, worker W14",
+    "state": "silent",
+    "since": "2026-12-31T21:52:30Z",
+    "alive": "2027-01-01T00:52:53Z",
+    "delivered": "2026-12-31T11:23:37Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 1, worker W3",
     "state": "silent",
     "since": "2027-01-01T00:19:39Z",
@@ -1901,14 +1891,6 @@
   ],
   "built": [
    {
-    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "checking",
-    "tools": null,
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
     "who": "Claude 1, worker W7",
     "state": "checking",
@@ -1920,7 +1902,7 @@
     "why": "not readable"
    },
    {
-    "job": "One drawing sheet of the roofed market street: roof, gate, inside by day and in the evening",
+    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "check",
     "tools": null,
@@ -2014,6 +1996,17 @@
    {
     "job": "City engine: checks on the written plan, in seconds",
     "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: a ward is loaded from a list of things",
+    "who": "Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -2238,7 +2231,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T01:37:37Z",
+  "at": "2027-01-01T01:40:45Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2320,18 +2313,18 @@
     "id": "CLAUDE-A1-CHK2",
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
-    "state": "checking",
-    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "state": "none",
+    "job": null,
     "more": 0,
-    "sign": "2027-01-01T01:37:19Z",
+    "sign": "2027-01-01T01:37:55Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T00:36:42Z",
-    "engine": "City engine",
+    "since": null,
+    "engine": null,
     "tools": null,
     "tokens": null,
-    "why": "not readable",
+    "why": null,
     "runs": "model and effort not reported"
    },
    {
@@ -3684,14 +3677,14 @@
     "account": "Gemini",
     "who": "Gemini, art chat 1",
     "state": "waits",
-    "job": "One drawing sheet of the roofed market street: roof, gate, inside by day and in the evening",
-    "more": 1,
+    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "more": 0,
     "sign": "2027-01-01T01:18:38Z",
     "until": null,
     "helpers": [],
     "role": "worker",
     "since": null,
-    "engine": null,
+    "engine": "City engine",
     "tools": null,
     "tokens": null,
     "why": "not readable",
@@ -3772,22 +3765,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T01:37:37Z",
-  "newest": "2027-01-01T01:31:50Z",
+  "at": "2027-01-01T01:40:45Z",
+  "newest": "2027-01-01T01:37:39Z",
   "rows": [
-   {
-    "at": "2026-12-31T22:20:22Z",
-    "who": "Claude 1 · W7",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Ready FOR CHECK, second version",
-    "job": "30 % more big lots out of small ones, from Chuo-Sky outward",
-    "answers": []
-   },
    {
     "at": "2026-12-31T22:22:22Z",
     "who": "Head",
@@ -4792,6 +4772,19 @@
     "kind": "news",
     "text": "Supervisor: which 5 tests did checker 1 find red on UI-STD, and on which commit? I see no list here",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T01:37:39Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "pass",
+    "text": "Checked and passed",
+    "job": "One drawing sheet of the roofed market street",
     "answers": []
    }
   ]
