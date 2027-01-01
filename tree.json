@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:47:06Z",
+ "updated": "2027-01-01T01:50:16Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T01:47:00Z",
+   "last_seen": "2027-01-01T01:50:09Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T01:47:06Z"
+   "2027-01-01T01:50:16Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a3835330db23",
+ "mark": "891722407c84",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T01:47:06Z",
+  "at": "2027-01-01T01:50:16Z",
   "rows": [
    {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
@@ -1728,19 +1728,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W5",
-    "state": "building",
-    "since": "2026-12-31T21:40:54Z",
-    "alive": "2027-01-01T01:03:22Z",
-    "delivered": "2027-01-01T00:43:50Z",
-    "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W7",
     "state": "building",
     "since": "2027-01-01T01:00:49Z",
@@ -1825,6 +1812,19 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W5",
+    "state": "silent",
+    "since": "2026-12-31T21:40:54Z",
+    "alive": "2027-01-01T01:03:22Z",
+    "delivered": "2027-01-01T00:43:50Z",
+    "until": null,
+    "tools": [
+     "Game code",
+     "Test script"
     ]
    },
    {
@@ -2231,7 +2231,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T01:47:06Z",
+  "at": "2027-01-01T01:50:16Z",
   "to_check": 1,
   "accounts": [
    {
@@ -3765,7 +3765,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T01:47:06Z",
+  "at": "2027-01-01T01:50:16Z",
   "newest": "2027-01-01T01:41:27Z",
   "rows": [
    {
