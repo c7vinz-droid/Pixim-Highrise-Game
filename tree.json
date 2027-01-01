@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:56:11Z",
+ "updated": "2027-01-01T09:00:08Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T08:56:04Z",
+   "last_seen": "2027-01-01T09:00:00Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T08:56:11Z"
+   "2027-01-01T09:00:07Z"
   ]
  ],
  "by": "AUTO",
- "mark": "a79194532a46",
+ "mark": "886796402c1c",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T08:56:11Z",
+  "at": "2027-01-01T09:00:07Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1657,6 +1657,18 @@
    },
    {
     "job": "A part of the game",
+    "who": "Claude 1, worker W1",
+    "state": "building",
+    "since": "2027-01-01T03:45:52Z",
+    "alive": "2027-01-01T08:44:44Z",
+    "delivered": "2027-01-01T08:44:44Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 1, worker W10",
     "state": "building",
     "since": "2027-01-01T06:20:45Z",
@@ -1675,7 +1687,7 @@
     "state": "building",
     "since": "2026-12-31T18:15:52Z",
     "alive": "2027-01-01T08:46:29Z",
-    "delivered": "2027-01-01T08:01:17Z",
+    "delivered": "2027-01-01T08:46:24Z",
     "until": null,
     "tools": [
      "City engine",
@@ -1687,8 +1699,8 @@
     "who": "Claude 1, worker W2",
     "state": "building",
     "since": "2027-01-01T07:27:46Z",
-    "alive": "2027-01-01T08:54:44Z",
-    "delivered": "2027-01-01T07:27:40Z",
+    "alive": "2027-01-01T08:54:54Z",
+    "delivered": "2027-01-01T08:54:54Z",
     "until": null,
     "tools": [
      "Building engine",
@@ -1709,11 +1721,53 @@
    },
    {
     "job": "A part of the game",
+    "who": "Claude 1, worker W4",
+    "state": "building",
+    "since": "2026-12-31T22:22:49Z",
+    "alive": "2027-01-01T08:31:07Z",
+    "delivered": "2027-01-01T08:31:07Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W4",
+    "state": "building",
+    "since": "2026-12-31T22:22:49Z",
+    "alive": "2027-01-01T08:31:07Z",
+    "delivered": "2027-01-01T08:31:07Z",
+    "until": null,
+    "tools": [
+     "Blender",
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Every built house has the floors its lot has in the layout: 89 of 333 houses in Chuo-Sky don't (an office with 2 instead of 8). Two causes: 65 lots too small for their planned kind became 2-floor homes, 24 are held down by the recipe's own floor limit. One rule: where no recipe fits, a shell with the plan's floors. Nobody builds all 16 wards before the test shows 0, or a written reason for each house left",
+    "who": "Claude 1, worker W5",
+    "state": "building",
+    "since": "2027-01-01T07:46:12Z",
+    "alive": "2027-01-01T08:58:01Z",
+    "delivered": "2026-12-31T21:40:07Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Building engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2027-01-01T07:55:56Z",
     "alive": "2027-01-01T08:49:43Z",
-    "delivered": "2027-01-01T07:55:51Z",
+    "delivered": "2027-01-01T08:49:38Z",
     "until": null,
     "tools": [
      "Game code",
@@ -1721,27 +1775,41 @@
     ]
    },
    {
-    "job": "The letters on shop signs can be read: today they are broken blocks in the running game, also close up (seen in the coin shop picture). Same names, same colours, one rule for every shop sign; before and after picture of one street at two distances",
-    "who": "Claude 1, worker W9",
+    "job": "A part of the game",
+    "who": "Claude 1, worker W7",
     "state": "building",
-    "since": "2027-01-01T07:55:13Z",
-    "alive": "2027-01-01T08:55:56Z",
-    "delivered": "2027-01-01T08:11:13Z",
+    "since": "2027-01-01T01:00:49Z",
+    "alive": "2027-01-01T08:24:03Z",
+    "delivered": "2027-01-01T08:24:03Z",
     "until": null,
     "tools": [
+     "City engine",
      "Test script",
      "Game code"
     ]
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W1",
-    "state": "silent",
-    "since": "2027-01-01T03:45:52Z",
-    "alive": "2027-01-01T07:53:22Z",
-    "delivered": "2027-01-01T07:53:22Z",
+    "job": "The bigger lots never get a front door nobody can reach: today 58 more doors stand more than 35 cm above or under their street without room for steps (22 > 80), nearly all at the 128 joined lots. Rule, in this order: the house's ground floor takes the height of the street at its door; the house steps back until the steps fit",
+    "who": "Claude 1, worker W7",
+    "state": "building",
+    "since": "2027-01-01T04:52:20Z",
+    "alive": "2027-01-01T08:24:03Z",
+    "delivered": "2027-01-01T06:51:24Z",
     "until": null,
     "tools": [
+     "City engine"
+    ]
+   },
+   {
+    "job": "The numbers behind the reviews of a property, 0 to 5, out of the happiness of everybody who lives or works in it. A bad one brings fewer people, never none, a good one more. A bad one names its reason; this job puts the real numbers into it",
+    "who": "Claude 1, worker W9",
+    "state": "building",
+    "since": "2027-01-01T08:56:13Z",
+    "alive": "2027-01-01T08:59:31Z",
+    "delivered": "2027-01-01T07:11:47Z",
+    "until": null,
+    "tools": [
+     "Landlord",
      "Test script"
     ]
    },
@@ -1768,74 +1836,6 @@
     "until": null,
     "tools": [
      "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
-    "state": "silent",
-    "since": "2026-12-31T22:22:49Z",
-    "alive": "2027-01-01T07:27:18Z",
-    "delivered": "2027-01-01T07:27:18Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
-    "state": "silent",
-    "since": "2026-12-31T22:22:49Z",
-    "alive": "2027-01-01T07:27:18Z",
-    "delivered": "2027-01-01T07:27:18Z",
-    "until": null,
-    "tools": [
-     "Blender",
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "Every built house has the floors its lot has in the layout: 89 of 333 houses in Chuo-Sky don't (an office with 2 instead of 8). Two causes: 65 lots too small for their planned kind became 2-floor homes, 24 are held down by the recipe's own floor limit. One rule: where no recipe fits, a shell with the plan's floors. Nobody builds all 16 wards before the test shows 0, or a written reason for each house left",
-    "who": "Claude 1, worker W5",
-    "state": "silent",
-    "since": "2027-01-01T07:46:12Z",
-    "alive": "2027-01-01T07:59:10Z",
-    "delivered": "2026-12-31T21:40:07Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Building engine",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W7",
-    "state": "silent",
-    "since": "2027-01-01T01:00:49Z",
-    "alive": "2027-01-01T07:59:46Z",
-    "delivered": "2027-01-01T07:59:46Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "The bigger lots never get a front door nobody can reach: today 58 more doors stand more than 35 cm above or under their street without room for steps (22 > 80), nearly all at the 128 joined lots. Rule, in this order: the house's ground floor takes the height of the street at its door; the house steps back until the steps fit",
-    "who": "Claude 1, worker W7",
-    "state": "silent",
-    "since": "2027-01-01T04:52:20Z",
-    "alive": "2027-01-01T07:59:46Z",
-    "delivered": "2027-01-01T06:51:24Z",
-    "until": null,
-    "tools": [
-     "City engine"
     ]
    }
   ],
@@ -2189,7 +2189,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T08:56:11Z",
+  "at": "2027-01-01T09:00:07Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2351,7 +2351,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:53:22Z",
+    "sign": "2027-01-01T08:44:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2476,7 +2476,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T08:54:44Z",
+    "sign": "2027-01-01T08:54:54Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2517,7 +2517,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2027-01-01T07:27:18Z",
+    "sign": "2027-01-01T08:31:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2539,7 +2539,7 @@
     "state": "working",
     "job": "Every built house has the floors its lot has in the layout: 89 of 333 houses in Chuo-Sky don't (an office with 2 instead of 8). Two causes: 65 lots too small for their planned kind became 2-floor homes, 24 are held down by the recipe's own floor limit. One rule: where no recipe fits, a shell with the plan's floors. Nobody builds all 16 wards before the test shows 0, or a written reason for each house left",
     "more": 0,
-    "sign": "2027-01-01T07:59:10Z",
+    "sign": "2027-01-01T08:58:01Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2582,7 +2582,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2027-01-01T07:59:46Z",
+    "sign": "2027-01-01T08:24:03Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2623,17 +2623,17 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W9",
     "state": "working",
-    "job": "The letters on shop signs can be read: today they are broken blocks in the running game, also close up (seen in the coin shop picture). Same names, same colours, one rule for every shop sign; before and after picture of one street at two distances",
+    "job": "The numbers behind the reviews of a property, 0 to 5, out of the happiness of everybody who lives or works in it. A bad one brings fewer people, never none, a good one more. A bad one names its reason; this job puts the real numbers into it",
     "more": 0,
-    "sign": "2027-01-01T08:55:56Z",
+    "sign": "2027-01-01T08:59:31Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T07:55:13Z",
+    "since": "2027-01-01T08:56:13Z",
     "engine": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Landlord",
+     "Test script"
     ],
     "tokens": null,
     "why": "not counted",
@@ -3725,22 +3725,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T08:56:11Z",
-  "newest": "2027-01-01T08:51:52Z",
+  "at": "2027-01-01T09:00:08Z",
+  "newest": "2027-01-01T08:58:01Z",
   "rows": [
-   {
-    "at": "2027-01-01T05:26:05Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "news",
-    "text": "Writes about this job",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2027-01-01T05:27:02Z",
     "who": "Claude 1 · CHECK1",
@@ -3766,26 +3753,6 @@
     "text": "Checked and passed",
     "job": "Ten checks an hour, second half",
     "answers": []
-   },
-   {
-    "at": "2027-01-01T06:40:37Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "KAORI-MUSIC needs your licence look before any sample is loaded",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T06:54:50Z",
-      "read": "2027-01-01T07:47:03Z",
-      "sign": "2027-01-01T08:53:23Z"
-     }
-    ]
    },
    {
     "at": "2027-01-01T06:40:43Z",
@@ -4761,6 +4728,40 @@
       "at": "2027-01-01T08:53:23Z",
       "read": null,
       "sign": "2027-01-01T08:53:23Z"
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T08:56:11Z",
+    "who": "Claude 1 · W9",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Writes about this job",
+    "job": "The numbers behind the reviews of a property, 0 to 5, out of the…",
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T08:58:01Z",
+    "who": "Claude 1 · W5",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · W12"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
      }
     ]
    }
