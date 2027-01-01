@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:02:26Z",
+ "updated": "2027-01-01T02:05:54Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T02:02:20Z",
+   "last_seen": "2027-01-01T02:05:47Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T02:02:26Z"
+   "2027-01-01T02:05:54Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e2ac0b769ac6",
+ "mark": "557898e67efb",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T02:02:26Z",
+  "at": "2027-01-01T02:05:54Z",
   "rows": [
    {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
@@ -1730,6 +1730,18 @@
     "alive": "2027-01-01T01:51:25Z",
     "delivered": "2027-01-01T01:51:23Z",
     "until": "2027-01-01T03:21:25Z",
+    "tools": [
+     "City engine"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W6",
+    "state": "building",
+    "since": "2027-01-01T02:02:46Z",
+    "alive": "2027-01-01T02:02:46Z",
+    "delivered": "2026-12-31T16:57:56Z",
+    "until": null,
     "tools": [
      "City engine"
     ]
@@ -2231,7 +2243,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T02:02:26Z",
+  "at": "2027-01-01T02:05:54Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2598,21 +2610,20 @@
     "id": "CLAUDE-A1-W6",
     "account": "Claude 1",
     "who": "Claude 1, worker W6",
-    "state": "finished",
-    "job": "A changed picture or colour reaches everything by one command: walls, flat and tiled roofs, floors, Blender parts, signs; an old ward says so; the bible lists every texture",
+    "state": "working",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T02:02:09Z",
+    "sign": "2027-01-01T02:02:46Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": null,
+    "since": "2027-01-01T02:02:46Z",
     "engine": "City engine",
     "tools": [
-     "City engine",
-     "Test script"
+     "City engine"
     ],
     "tokens": null,
-    "why": "not readable",
+    "why": "not counted",
     "runs": "model and effort not reported"
    },
    {
@@ -3766,7 +3777,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T02:02:26Z",
+  "at": "2027-01-01T02:05:54Z",
   "newest": "2027-01-01T02:02:16Z",
   "rows": [
    {
