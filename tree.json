@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:04:06Z",
+ "updated": "2027-01-01T13:07:16Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T13:03:59Z",
+   "last_seen": "2027-01-01T13:07:09Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T13:04:06Z"
+   "2027-01-01T13:07:15Z"
   ]
  ],
  "by": "AUTO",
- "mark": "06e93b1475e1",
+ "mark": "2b3a5c16c685",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,14 +1594,14 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T13:04:06Z",
+  "at": "2027-01-01T13:07:15Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Claude 1, worker CHK3",
     "state": "checking",
     "since": "2027-01-01T12:45:26Z",
-    "alive": "2027-01-01T12:51:49Z",
+    "alive": "2027-01-01T13:05:25Z",
     "delivered": "2027-01-01T12:01:48Z",
     "until": null,
     "tools": [
@@ -1689,8 +1689,8 @@
     "who": "Claude 1, worker W18",
     "state": "building",
     "since": "2027-01-01T12:49:34Z",
-    "alive": "2027-01-01T12:52:46Z",
-    "delivered": null,
+    "alive": "2027-01-01T13:04:10Z",
+    "delivered": "2027-01-01T13:04:10Z",
     "until": null,
     "tools": [
      "Blender",
@@ -1702,11 +1702,23 @@
     "who": "Claude 1, worker W2",
     "state": "testing",
     "since": "2027-01-01T07:27:46Z",
-    "alive": "2027-01-01T12:05:32Z",
-    "delivered": "2027-01-01T11:41:35Z",
+    "alive": "2027-01-01T13:04:41Z",
+    "delivered": "2027-01-01T13:04:32Z",
     "until": "2027-01-01T13:10:00Z",
     "tools": [
      "Building engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "Three tests are red in the trial city and green in today's game: arrow (one shows the wrong way), crossing_cars (a scooter stands), crowd (too few people). One cause each, mended in the trial city, no test line changed",
+    "who": "Claude 1, worker W2",
+    "state": "building",
+    "since": "2027-01-01T13:04:41Z",
+    "alive": "2027-01-01T13:04:41Z",
+    "delivered": "2027-01-01T13:04:32Z",
+    "until": null,
+    "tools": [
      "Test script"
     ]
    },
@@ -1805,19 +1817,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W2",
-    "state": "silent",
-    "since": "2027-01-01T12:05:07Z",
-    "alive": "2027-01-01T12:05:32Z",
-    "delivered": "2027-01-01T07:27:40Z",
-    "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W7",
     "state": "silent",
     "since": "2027-01-01T01:00:49Z",
@@ -1836,6 +1835,17 @@
     "job": "A part of the game",
     "who": "Claude 1, worker W16",
     "state": "checking",
+    "tools": [
+     "Game code",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W2",
+    "state": "check",
     "tools": [
      "Game code",
      "Test script"
@@ -1941,17 +1951,6 @@
    {
     "job": "City engine, core: Hoshino-ku baked once with all of it, whole sidewalk corners (code is finished, only bake and checks left)",
     "who": "Head, Claude 3, worker C",
-    "state": "passed",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "City engine: checks on the written plan, in seconds",
-    "who": "Claude 3, worker W3",
     "state": "passed",
     "tools": [
      "City engine",
@@ -2176,8 +2175,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T13:04:06Z",
-  "to_check": 1,
+  "at": "2027-01-01T13:07:15Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2281,7 +2280,7 @@
     "state": "checking",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T12:51:49Z",
+    "sign": "2027-01-01T13:05:25Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2561,7 +2560,7 @@
     "state": "working",
     "job": "Landmark: cherry river of Hoshino-ku, what the drawing has more, copied exactly from the approved drawing, a script in Blender, day and night, near and far",
     "more": 0,
-    "sign": "2027-01-01T12:52:46Z",
+    "sign": "2027-01-01T13:04:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2582,14 +2581,14 @@
     "state": "testing",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2027-01-01T12:05:32Z",
+    "sign": "2027-01-01T13:04:41Z",
     "until": "2027-01-01T13:10:00Z",
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T12:05:07Z",
-    "engine": "Build engine",
+    "since": "2027-01-01T07:27:46Z",
+    "engine": "Building engine",
     "tools": [
-     "Game code",
+     "Building engine",
      "Test script"
     ],
     "tokens": null,
@@ -2730,7 +2729,7 @@
     "state": "waits",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T13:03:45Z",
+    "sign": "2027-01-01T13:04:00Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3830,33 +3829,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T13:04:06Z",
-  "newest": "2027-01-01T13:03:36Z",
+  "at": "2027-01-01T13:07:16Z",
+  "newest": "2027-01-01T13:04:41Z",
   "rows": [
-   {
-    "at": "2027-01-01T11:16:45Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "start",
-    "text": "I take this job",
-    "job": "Lakes and the sea are drawn in every ward that has them",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T11:19:34Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "6 new jobs are on the board",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2027-01-01T11:21:50Z",
     "who": "Claude 1 · W16",
@@ -4965,6 +4940,39 @@
       "sign": null
      }
     ]
+   },
+   {
+    "at": "2027-01-01T13:04:00Z",
+    "who": "Claude 1 · W9",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W14"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Why a half-run test could pass: a script error inside one test function aborts only that function",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T13:04:41Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Three tests are red in the trial city and green in today's game",
+    "answers": []
    }
   ]
  }
