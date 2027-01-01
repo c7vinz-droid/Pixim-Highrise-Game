@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:31:26Z",
+ "updated": "2027-01-01T07:34:53Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T07:31:19Z",
+   "last_seen": "2027-01-01T07:34:46Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T07:31:26Z"
+   "2027-01-01T07:34:53Z"
   ]
  ],
  "by": "AUTO",
- "mark": "95e4b0ad50ce",
+ "mark": "446a39de6cbb",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,19 +1618,19 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T07:31:26Z",
+  "at": "2027-01-01T07:34:53Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Claude 1, worker CHECK1",
     "state": "checking",
-    "since": "2027-01-01T07:29:55Z",
-    "alive": "2027-01-01T07:29:55Z",
-    "delivered": "2027-01-01T07:24:07Z",
+    "since": "2027-01-01T07:31:25Z",
+    "alive": "2027-01-01T07:32:51Z",
+    "delivered": "2027-01-01T07:31:21Z",
     "until": null,
     "tools": [
-     "Landlord",
-     "Test script"
+     "Test script",
+     "Game code"
     ]
    },
    {
@@ -1638,7 +1638,7 @@
     "who": "Claude 1, worker W1",
     "state": "building",
     "since": "2027-01-01T03:45:52Z",
-    "alive": "2027-01-01T07:31:07Z",
+    "alive": "2027-01-01T07:32:12Z",
     "delivered": "2027-01-01T07:26:26Z",
     "until": null,
     "tools": [
@@ -1841,19 +1841,8 @@
   "built": [
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W2",
-    "state": "checking",
-    "tools": [
-     "Landlord",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W2, Claude 1, worker W6, Claude 1, worker W8",
-    "state": "check",
+    "state": "checking",
     "tools": [
      "Test script",
      "Game code"
@@ -1965,6 +1954,14 @@
    {
     "job": "Bushes stand still at the foot",
     "who": "Claude 3, lead",
+    "state": "passed",
+    "tools": null,
+    "tokens": null,
+    "why": "not counted"
+   },
+   {
+    "job": "Limit test 3: second check, then the packed file",
+    "who": "Claude 1, speed builder",
     "state": "passed",
     "tools": null,
     "tokens": null,
@@ -2186,8 +2183,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T07:31:26Z",
-  "to_check": 7,
+  "at": "2027-01-01T07:34:53Z",
+  "to_check": 6,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2250,15 +2247,15 @@
     "state": "checking",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:29:55Z",
+    "sign": "2027-01-01T07:32:51Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T07:29:55Z",
+    "since": "2027-01-01T07:31:25Z",
     "engine": null,
     "tools": [
-     "Landlord",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
     "why": "not readable",
@@ -2348,7 +2345,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:31:07Z",
+    "sign": "2027-01-01T07:32:12Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3716,30 +3713,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T07:31:26Z",
-  "newest": "2027-01-01T07:30:21Z",
+  "at": "2027-01-01T07:34:53Z",
+  "newest": "2027-01-01T07:32:12Z",
   "rows": [
-   {
-    "at": "2027-01-01T04:43:29Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Head",
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
    {
     "at": "2027-01-01T04:52:29Z",
     "who": "Claude 1 · CHECK1",
@@ -4744,6 +4720,28 @@
     "to": [
      "Head",
      "Claude 1 · W13",
+     "Claude 1 · W4"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T07:32:12Z",
+    "who": "Claude 1 · W1",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · W2",
      "Claude 1 · W4"
     ],
     "all": false,
