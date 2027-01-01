@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:12:53Z",
+ "updated": "2027-01-01T10:16:09Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T10:12:46Z",
+   "last_seen": "2027-01-01T10:16:02Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -136,7 +136,7 @@
    "account": "Gemini",
    "name": "Gemini, chat 1",
    "state": "working",
-   "last_seen": "2027-01-01T10:00:59Z",
+   "last_seen": "2027-01-01T10:13:25Z",
    "job": "Rests until Monday 21:15, week used up. Then: City map, sidewalks and checks go on",
    "branch": "",
    "helpers": null,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2027-01-01T09:44:19Z",
+ "counted": "2027-01-01T10:15:56Z",
  "ages": [
   [
    "Game parts",
@@ -1512,7 +1512,7 @@
   ],
   [
    "Gemini",
-   "2027-01-01T10:06:58Z"
+   "2027-01-01T10:13:25Z"
   ],
   [
    "Log",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T10:12:53Z"
+   "2027-01-01T10:16:08Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6c6e8e1754ba",
+ "mark": "50b4857e5f00",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T10:12:53Z",
+  "at": "2027-01-01T10:16:08Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1703,7 +1703,7 @@
     "who": "Claude 1, worker W15",
     "state": "building",
     "since": "2027-01-01T09:51:19Z",
-    "alive": "2027-01-01T09:51:24Z",
+    "alive": "2027-01-01T10:12:53Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1858,19 +1858,6 @@
     ]
    },
    {
-    "job": "Open lot edges: 22 in Hoshino-ku of the trial city (lot_edge_check), no fence, hedge or wall where the rule wants one. FIRST count again on the new layout, all 16 wards: what the new plan has closed by itself needs no work. Then find which rule leaves the rest out since the fence rule came in and mend the rule",
-    "who": "Claude 1, worker W8",
-    "state": "building",
-    "since": "2027-01-01T09:29:48Z",
-    "alive": "2027-01-01T09:29:48Z",
-    "delivered": "2027-01-01T08:14:06Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "The numbers behind the reviews of a property, 0 to 5, out of the happiness of everybody who lives or works in it. A bad one brings fewer people, never none, a good one more. A bad one names its reason; this job puts the real numbers into it",
     "who": "Claude 1, worker W9",
     "state": "building",
@@ -1945,6 +1932,19 @@
     "until": null,
     "tools": [
      "Landlord"
+    ]
+   },
+   {
+    "job": "Open lot edges: 22 in Hoshino-ku of the trial city (lot_edge_check), no fence, hedge or wall where the rule wants one. FIRST count again on the new layout, all 16 wards: what the new plan has closed by itself needs no work. Then find which rule leaves the rest out since the fence rule came in and mend the rule",
+    "who": "Claude 1, worker W8",
+    "state": "silent",
+    "since": "2027-01-01T09:29:48Z",
+    "alive": "2027-01-01T09:29:48Z",
+    "delivered": "2027-01-01T08:14:06Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script"
     ]
    }
   ],
@@ -2292,7 +2292,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T10:12:53Z",
+  "at": "2027-01-01T10:16:08Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2626,7 +2626,7 @@
     "state": "working",
     "job": "The letters on shop signs can be read: today they are broken blocks in the running game, also close up (seen in the coin shop picture). Same names, same colours, one rule for every shop sign; before and after picture of one street at two distances",
     "more": 0,
-    "sign": "2027-01-01T09:51:24Z",
+    "sign": "2027-01-01T10:12:53Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3959,7 +3959,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T10:12:53Z",
+  "at": "2027-01-01T10:16:09Z",
   "newest": "2027-01-01T10:05:38Z",
   "rows": [
    {
