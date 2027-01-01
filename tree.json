@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:06:33Z",
+ "updated": "2027-01-01T07:09:44Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T07:06:27Z",
+   "last_seen": "2027-01-01T07:09:36Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T07:06:33Z"
+   "2027-01-01T07:09:43Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ef4a849dfed3",
+ "mark": "05555043a2d6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T07:06:33Z",
+  "at": "2027-01-01T07:09:43Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1626,7 +1626,7 @@
     "state": "building",
     "since": "2027-01-01T03:45:52Z",
     "alive": "2027-01-01T06:55:26Z",
-    "delivered": "2027-01-01T05:48:22Z",
+    "delivered": "2027-01-01T06:28:58Z",
     "until": null,
     "tools": [
      "Test script"
@@ -1671,6 +1671,34 @@
    },
    {
     "job": "A part of the game",
+    "who": "Claude 1, worker W4",
+    "state": "building",
+    "since": "2026-12-31T22:22:49Z",
+    "alive": "2027-01-01T07:02:29Z",
+    "delivered": "2027-01-01T07:02:29Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W4",
+    "state": "building",
+    "since": "2026-12-31T22:22:49Z",
+    "alive": "2027-01-01T07:02:29Z",
+    "delivered": "2027-01-01T07:02:29Z",
+    "until": null,
+    "tools": [
+     "Blender",
+     "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2027-01-01T07:02:11Z",
@@ -1679,6 +1707,32 @@
     "until": null,
     "tools": [
      "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W7",
+    "state": "building",
+    "since": "2027-01-01T01:00:49Z",
+    "alive": "2027-01-01T06:51:24Z",
+    "delivered": "2027-01-01T03:48:36Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Test script",
+     "Game code"
+    ]
+   },
+   {
+    "job": "The bigger lots never get a front door nobody can reach: today 58 more doors stand more than 35 cm above or under their street without room for steps (22 > 80), nearly all at the 128 joined lots. Rule, in this order: the house's ground floor takes the height of the street at its door; the house steps back until the steps fit",
+    "who": "Claude 1, worker W7",
+    "state": "building",
+    "since": "2027-01-01T04:52:20Z",
+    "alive": "2027-01-01T06:51:24Z",
+    "delivered": "2027-01-01T06:51:24Z",
+    "until": null,
+    "tools": [
+     "City engine"
     ]
    },
    {
@@ -1759,34 +1813,6 @@
     ]
    },
    {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
-    "state": "silent",
-    "since": "2026-12-31T22:22:49Z",
-    "alive": "2027-01-01T05:24:10Z",
-    "delivered": "2027-01-01T05:24:10Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W4",
-    "state": "silent",
-    "since": "2026-12-31T22:22:49Z",
-    "alive": "2027-01-01T05:24:10Z",
-    "delivered": "2027-01-01T05:24:10Z",
-    "until": null,
-    "tools": [
-     "Blender",
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "A test that compares the floors of every built house with the floors its lot has in the layout, all wards, in every finished ward file. Allowed to differ: only the lots named in one list with the reason (the crossing lots 129, 102, 351, story houses, what the player built). Green on the trial city, and red with one house raised by a script",
     "who": "Claude 1, worker W5",
     "state": "silent",
@@ -1796,32 +1822,6 @@
     "until": null,
     "tools": [
      "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W7",
-    "state": "silent",
-    "since": "2027-01-01T01:00:49Z",
-    "alive": "2027-01-01T06:21:26Z",
-    "delivered": "2027-01-01T03:48:36Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script",
-     "Game code"
-    ]
-   },
-   {
-    "job": "The bigger lots never get a front door nobody can reach: today 58 more doors stand more than 35 cm above or under their street without room for steps (22 > 80), nearly all at the 128 joined lots. Rule, in this order: the house's ground floor takes the height of the street at its door; the house steps back until the steps fit",
-    "who": "Claude 1, worker W7",
-    "state": "silent",
-    "since": "2027-01-01T04:52:20Z",
-    "alive": "2027-01-01T06:21:26Z",
-    "delivered": "2027-01-01T05:37:29Z",
-    "until": null,
-    "tools": [
-     "City engine"
     ]
    },
    {
@@ -1841,8 +1841,8 @@
     "who": "Claude 1, worker W9",
     "state": "silent",
     "since": "2027-01-01T05:14:45Z",
-    "alive": "2027-01-01T05:16:53Z",
-    "delivered": "2027-01-01T05:16:53Z",
+    "alive": "2027-01-01T06:24:04Z",
+    "delivered": "2027-01-01T06:24:04Z",
     "until": null,
     "tools": [
      "Test script"
@@ -2196,7 +2196,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T07:06:33Z",
+  "at": "2027-01-01T07:09:43Z",
   "to_check": 7,
   "accounts": [
    {
@@ -2520,7 +2520,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2027-01-01T05:24:10Z",
+    "sign": "2027-01-01T07:02:29Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2582,7 +2582,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2027-01-01T06:21:26Z",
+    "sign": "2027-01-01T06:51:24Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2624,7 +2624,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T05:16:53Z",
+    "sign": "2027-01-01T06:24:04Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3723,7 +3723,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T07:06:33Z",
+  "at": "2027-01-01T07:09:43Z",
   "newest": "2027-01-01T07:05:17Z",
   "rows": [
    {
@@ -3755,7 +3755,7 @@
       "who": "Claude 1 · W9",
       "at": "2027-01-01T05:14:45Z",
       "read": null,
-      "sign": "2027-01-01T05:16:53Z"
+      "sign": "2027-01-01T06:24:04Z"
      }
     ]
    },
