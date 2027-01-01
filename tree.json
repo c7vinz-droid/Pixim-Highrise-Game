@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:32:33Z",
+ "updated": "2027-01-01T12:35:44Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T12:32:26Z",
+   "last_seen": "2027-01-01T12:35:37Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T12:32:33Z"
+   "2027-01-01T12:35:43Z"
   ]
  ],
  "by": "AUTO",
- "mark": "f58847b7036a",
+ "mark": "5afc94065cee",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,7 +1594,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T12:32:33Z",
+  "at": "2027-01-01T12:35:43Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1730,7 +1730,7 @@
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2027-01-01T11:28:13Z",
-    "alive": "2027-01-01T12:09:12Z",
+    "alive": "2027-01-01T12:35:07Z",
     "delivered": "2027-01-01T11:24:15Z",
     "until": null,
     "tools": [
@@ -2175,7 +2175,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T12:32:33Z",
+  "at": "2027-01-01T12:35:43Z",
   "to_check": 0,
   "accounts": [
    {
@@ -2203,7 +2203,7 @@
     "state": "working",
     "job": "Gave out 4 new jobs",
     "more": 0,
-    "sign": "2027-01-01T12:30:35Z",
+    "sign": "2027-01-01T12:34:49Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2280,7 +2280,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T12:22:11Z",
+    "sign": "2027-01-01T12:35:03Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2660,7 +2660,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T12:09:12Z",
+    "sign": "2027-01-01T12:35:07Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3823,9 +3823,33 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T12:32:33Z",
-  "newest": "2027-01-01T12:31:42Z",
+  "at": "2027-01-01T12:35:43Z",
+  "newest": "2027-01-01T12:35:07Z",
   "rows": [
+   {
+    "at": "2027-01-01T10:56:38Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": true,
+    "kind": "news",
+    "text": "2 new jobs are on the board",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T11:03:10Z",
+    "who": "Claude 1 · W15",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "A test that compares the floors of every built house with the floors…",
+    "answers": []
+   },
    {
     "at": "2027-01-01T11:07:46Z",
     "who": "Head",
@@ -3836,87 +3860,6 @@
     "text": "1 new job is on the board",
     "job": null,
     "answers": []
-   },
-   {
-    "at": "2027-01-01T11:08:12Z",
-    "who": "An agent",
-    "ai": "Another account",
-    "to": [
-     "Claude 1 · SUP",
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "SILENT: Claude 1 · W3 169 minutes, holds one job. The chat is quiet too: wake it, or free the job",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T11:19:34Z",
-      "read": "2027-01-01T11:08:26Z",
-      "sign": "2027-01-01T12:30:35Z"
-     },
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T11:08:12Z",
-    "who": "An agent",
-    "ai": "Another account",
-    "to": [
-     "Claude 1 · SUP",
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "SILENT: Claude 1 · W10 155 minutes, holds one job. The chat is quiet too: wake it, or free the job",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T11:19:34Z",
-      "read": "2027-01-01T11:08:36Z",
-      "sign": "2027-01-01T12:30:35Z"
-     },
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T11:08:12Z",
-    "who": "An agent",
-    "ai": "Another account",
-    "to": [
-     "Claude 1 · SUP",
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "SILENT: Claude 1 · W4 95 minutes, holds one job, one job-REST. The chat is quiet too: wake it, or free the job",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T11:19:34Z",
-      "read": null,
-      "sign": "2027-01-01T12:30:35Z"
-     },
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
    },
    {
     "at": "2027-01-01T11:08:46Z",
@@ -3935,7 +3878,7 @@
       "who": "Head",
       "at": "2027-01-01T11:19:34Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -3978,7 +3921,7 @@
       "who": "Head",
       "at": "2027-01-01T11:19:34Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4054,7 +3997,7 @@
       "who": "Head",
       "at": "2027-01-01T11:19:34Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4076,7 +4019,7 @@
       "who": "Head",
       "at": "2027-01-01T11:19:34Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4151,7 +4094,7 @@
       "who": "Head",
       "at": "2027-01-01T11:19:34Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4174,7 +4117,7 @@
       "who": "Head",
       "at": "2027-01-01T11:29:14Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4207,7 +4150,7 @@
       "who": "Head",
       "at": "2027-01-01T11:29:14Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4228,7 +4171,7 @@
       "who": "Head",
       "at": "2027-01-01T11:29:14Z",
       "read": "2027-01-01T11:44:35Z",
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4249,7 +4192,7 @@
       "who": "Head",
       "at": "2027-01-01T11:29:14Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4269,7 +4212,7 @@
       "who": "Head",
       "at": "2027-01-01T11:29:14Z",
       "read": "2027-01-01T11:27:16Z",
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4291,7 +4234,7 @@
       "who": "Head",
       "at": "2027-01-01T11:29:14Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4324,7 +4267,7 @@
       "who": "Head",
       "at": "2027-01-01T11:29:14Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4345,7 +4288,7 @@
       "who": "Head",
       "at": "2027-01-01T11:56:26Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      },
      {
       "who": "Claude 1 · SUP",
@@ -4415,7 +4358,7 @@
       "who": "Head",
       "at": "2027-01-01T11:56:26Z",
       "read": "2027-01-01T11:56:57Z",
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4459,7 +4402,7 @@
       "who": "Head",
       "at": "2027-01-01T11:56:26Z",
       "read": "2027-01-01T11:38:46Z",
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4479,7 +4422,7 @@
       "who": "Head",
       "at": "2027-01-01T11:56:26Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4499,7 +4442,7 @@
       "who": "Head",
       "at": "2027-01-01T11:56:26Z",
       "read": "2027-01-01T11:48:43Z",
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4519,7 +4462,7 @@
       "who": "Head",
       "at": "2027-01-01T11:56:26Z",
       "read": "2027-01-01T11:55:38Z",
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4552,7 +4495,7 @@
       "who": "Head",
       "at": "2027-01-01T11:56:26Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4616,7 +4559,7 @@
       "who": "Head",
       "at": "2027-01-01T12:29:14Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4651,7 +4594,7 @@
       "who": "Head",
       "at": "2027-01-01T12:29:14Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4672,7 +4615,7 @@
       "who": "Head",
       "at": "2027-01-01T12:29:14Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4693,7 +4636,7 @@
       "who": "Head",
       "at": "2027-01-01T12:29:14Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      },
      {
       "who": "Claude 1 · SUP",
@@ -4720,7 +4663,7 @@
       "who": "Head",
       "at": "2027-01-01T12:29:14Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      },
      {
       "who": "Claude 1 · SUP",
@@ -4746,7 +4689,7 @@
       "who": "Head",
       "at": "2027-01-01T12:29:14Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4786,7 +4729,7 @@
       "who": "Head",
       "at": "2027-01-01T12:29:14Z",
       "read": null,
-      "sign": "2027-01-01T12:30:35Z"
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4892,7 +4835,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4913,7 +4856,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4933,7 +4876,7 @@
       "who": "Head",
       "at": null,
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4952,8 +4895,8 @@
      {
       "who": "Head",
       "at": null,
-      "read": null,
-      "sign": null
+      "read": "2027-01-01T12:34:35Z",
+      "sign": "2027-01-01T12:34:49Z"
      }
     ]
    },
@@ -4967,6 +4910,26 @@
     "all": false,
     "kind": "ask",
     "text": "OUT-PHONE: the board refuses commits 1 and 2 without 3",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": "2027-01-01T12:34:49Z"
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T12:35:07Z",
+    "who": "Claude 1 · W6",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W12"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "T643: not one job. The relief is not in the game yet and is off at night",
     "job": null,
     "answers": [
      {
