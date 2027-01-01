@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:34:47Z",
+ "updated": "2027-01-01T00:37:56Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T00:34:41Z",
+   "last_seen": "2027-01-01T00:37:50Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T00:34:47Z"
+   "2027-01-01T00:37:56Z"
   ]
  ],
  "by": "AUTO",
- "mark": "2c911a597119",
+ "mark": "f4ffc5bf9383",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,15 +1618,15 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T00:34:47Z",
+  "at": "2027-01-01T00:37:56Z",
   "rows": [
    {
-    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "since": "2027-01-01T00:10:44Z",
-    "alive": "2027-01-01T00:10:56Z",
-    "delivered": "2027-01-01T00:10:39Z",
+    "since": "2027-01-01T00:36:42Z",
+    "alive": "2027-01-01T00:36:42Z",
+    "delivered": "2027-01-01T00:36:27Z",
     "until": null,
     "tools": null
    },
@@ -1641,18 +1641,6 @@
     "tools": [
      "Test script",
      "Game code"
-    ]
-   },
-   {
-    "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
-    "who": "Claude 1, worker W11",
-    "state": "building",
-    "since": "2026-12-31T19:04:08Z",
-    "alive": "2027-01-01T00:07:53Z",
-    "delivered": "2026-12-31T19:16:07Z",
-    "until": null,
-    "tools": [
-     "City engine"
     ]
    },
    {
@@ -1770,7 +1758,7 @@
     ]
    },
    {
-    "job": "A part of the game",
+    "job": "Bundle: AUTO-1 (a house with a manager or assistant runs by itself) and USE-1 (painted floor use, core). Fair rent and rent by size stay out until the first star is settled: JOIN-8",
     "who": "Claude 1, worker VICE1",
     "state": "silent",
     "since": "2026-12-31T21:36:52Z",
@@ -1886,7 +1874,7 @@
   ],
   "built": [
    {
-    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "who": "Gemini, art chat 1",
     "state": "checking",
     "tools": null,
@@ -1901,14 +1889,6 @@
      "Test script",
      "Game code"
     ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "who": "Gemini, art chat 1",
-    "state": "check",
-    "tools": null,
     "tokens": null,
     "why": "not readable"
    },
@@ -1999,6 +1979,17 @@
    {
     "job": "City engine: checks on the written plan, in seconds",
     "who": "Claude 3, worker W3",
+    "state": "passed",
+    "tools": [
+     "City engine",
+     "Test script"
+    ],
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "City engine: a ward is loaded from a list of things",
+    "who": "Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -2223,8 +2214,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T00:34:47Z",
-  "to_check": 1,
+  "at": "2027-01-01T00:37:56Z",
+  "to_check": 0,
   "accounts": [
    {
     "name": "Claude 1",
@@ -2251,7 +2242,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2027-01-01T00:17:23Z",
+    "sign": "2027-01-01T00:37:12Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2303,13 +2294,13 @@
     "account": "Claude 1",
     "who": "Claude 1, worker CHK2",
     "state": "checking",
-    "job": "Akane-machi built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
+    "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
     "more": 0,
-    "sign": "2027-01-01T00:10:56Z",
+    "sign": "2027-01-01T00:36:42Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T00:10:44Z",
+    "since": "2027-01-01T00:36:42Z",
     "engine": "City engine",
     "tools": null,
     "tokens": null,
@@ -2363,7 +2354,7 @@
     "account": "Claude 1",
     "who": "Claude 1, worker VICE1",
     "state": "working",
-    "job": "A part of the game",
+    "job": "Bundle: AUTO-1 (a house with a manager or assistant runs by itself) and USE-1 (painted floor use, core). Fair rent and rent by size stay out until the first star is settled: JOIN-8",
     "more": 0,
     "sign": "2026-12-31T22:56:01Z",
     "until": null,
@@ -2423,20 +2414,21 @@
     "id": "CLAUDE-A1-W11",
     "account": "Claude 1",
     "who": "Claude 1, worker W11",
-    "state": "working",
-    "job": "Main roads are lit at night in all wards, and the young cherry trees are no black shapes",
+    "state": "waits",
+    "job": "One look for every screen: no white outline, one corner of 12, small buttons 60 %, boxes 70 %, floor switch 30 %, a very faint shadow, a lighter dark colour; all numbers in one file, a test asks every box and button",
     "more": 0,
     "sign": "2027-01-01T00:07:53Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T19:04:08Z",
-    "engine": "City engine",
+    "since": null,
+    "engine": null,
     "tools": [
-     "City engine"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3668,7 +3660,7 @@
     "who": "Gemini, art chat 1",
     "state": "waits",
     "job": "Momiji-ga-oka built whole in 3D with the building engine: every house and floor of its plan, what stands wrong set right by rule, decorated by rule, looked at by day and night",
-    "more": 1,
+    "more": 0,
     "sign": "2026-12-31T23:48:31Z",
     "until": null,
     "helpers": [],
@@ -3755,8 +3747,8 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T00:34:47Z",
-  "newest": "2027-01-01T00:20:57Z",
+  "at": "2027-01-01T00:37:56Z",
+  "newest": "2027-01-01T00:36:27Z",
   "rows": [
    {
     "at": "2026-12-31T21:49:33Z",
@@ -3774,7 +3766,7 @@
       "who": "Head",
       "at": "2026-12-31T21:50:57Z",
       "read": null,
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -3788,7 +3780,7 @@
     "all": false,
     "kind": "start",
     "text": "I take this job",
-    "job": "Pace, rent one can see, statistics app",
+    "job": "Pace, rent one can see, statistics app. First take in what vice head…",
     "answers": []
    },
    {
@@ -3799,7 +3791,7 @@
     "all": false,
     "kind": "news",
     "text": "The coordinator told me to take CAR-OVER next",
-    "job": "Pace, rent one can see, statistics app",
+    "job": "Pace, rent one can see, statistics app. First take in what vice head…",
     "answers": []
    },
    {
@@ -3818,7 +3810,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": "2026-12-31T22:00:08Z",
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -3832,7 +3824,7 @@
     "all": false,
     "kind": "start",
     "text": "I take this job",
-    "job": "Pace, rent one can see, statistics app",
+    "job": "Pace, rent one can see, statistics app. First take in what vice head…",
     "answers": []
    },
    {
@@ -3851,7 +3843,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": "2027-01-01T00:07:14Z",
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -3872,7 +3864,7 @@
       "who": "Head",
       "at": "2026-12-31T21:55:58Z",
       "read": null,
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -3958,7 +3950,7 @@
       "who": "Head",
       "at": "2026-12-31T22:09:22Z",
       "read": null,
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -3978,7 +3970,7 @@
       "who": "Head",
       "at": "2026-12-31T22:09:22Z",
       "read": null,
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -4059,19 +4051,6 @@
     "answers": []
    },
    {
-    "at": "2026-12-31T22:22:18Z",
-    "who": "Claude 1 · SUP",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "back",
-    "text": "Checked, sent back for fixes",
-    "job": "The camera behind the shoulder goes in with the view button",
-    "answers": []
-   },
-   {
     "at": "2026-12-31T22:22:22Z",
     "who": "Head",
     "ai": "Head",
@@ -4120,7 +4099,7 @@
       "who": "Head",
       "at": "2026-12-31T22:51:30Z",
       "read": null,
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -4173,7 +4152,7 @@
       "who": "Head",
       "at": "2026-12-31T22:59:55Z",
       "read": "2026-12-31T22:55:48Z",
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -4224,7 +4203,7 @@
       "who": "Head",
       "at": "2026-12-31T23:36:07Z",
       "read": null,
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -4301,7 +4280,7 @@
       "who": "Head",
       "at": "2026-12-31T23:36:07Z",
       "read": null,
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -4376,7 +4355,7 @@
       "who": "Head",
       "at": "2026-12-31T23:36:07Z",
       "read": "2026-12-31T23:29:41Z",
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -4453,7 +4432,7 @@
       "who": "Head",
       "at": "2026-12-31T23:42:36Z",
       "read": null,
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -4570,9 +4549,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T00:36:52Z",
       "read": null,
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -4636,9 +4615,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T00:36:52Z",
       "read": null,
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -4709,9 +4688,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T00:36:52Z",
       "read": null,
-      "sign": "2027-01-01T00:17:23Z"
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
    },
@@ -4766,11 +4745,24 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T00:36:52Z",
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T00:37:12Z"
      }
     ]
+   },
+   {
+    "at": "2027-01-01T00:36:27Z",
+    "who": "Claude 1 · CHK2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "back",
+    "text": "Checked, sent back for fixes",
+    "job": "Akane-machi built whole in 3D with the building engine",
+    "answers": []
    }
   ]
  }
