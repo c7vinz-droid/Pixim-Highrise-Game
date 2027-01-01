@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:31:38Z",
+ "updated": "2027-01-01T14:35:45Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T14:31:31Z",
+   "last_seen": "2027-01-01T14:35:38Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T14:31:37Z"
+   "2027-01-01T14:35:44Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d907f6280094",
+ "mark": "48793c6df8f7",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T14:31:37Z",
+  "at": "2027-01-01T14:35:44Z",
   "rows": [
    {
     "job": "Joining the removals of dropped things, each as its own small bundle, the brush first. Nothing else rides along. Goes in during the lock",
@@ -1674,7 +1674,7 @@
     "who": "Claude 1, worker W16",
     "state": "building",
     "since": "2027-01-01T14:16:00Z",
-    "alive": "2027-01-01T14:27:19Z",
+    "alive": "2027-01-01T14:33:30Z",
     "delivered": "2027-01-01T12:42:07Z",
     "until": null,
     "tools": [
@@ -1687,7 +1687,7 @@
     "who": "Claude 1, worker W18",
     "state": "building",
     "since": "2027-01-01T13:47:27Z",
-    "alive": "2027-01-01T13:47:27Z",
+    "alive": "2027-01-01T14:35:20Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -2136,7 +2136,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T14:31:37Z",
+  "at": "2027-01-01T14:35:44Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2479,7 +2479,7 @@
     "state": "working",
     "job": "The side streets are as full as before: the trial city lost 1 of 9 things beside its small streets (6.25 on 10 m on 30 December, 5.56 now); find which rule or merge took them away and bring them back by rule, never by lowering the test",
     "more": 0,
-    "sign": "2027-01-01T14:27:19Z",
+    "sign": "2027-01-01T14:33:30Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2518,7 +2518,7 @@
     "state": "working",
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
     "more": 0,
-    "sign": "2027-01-01T13:47:27Z",
+    "sign": "2027-01-01T14:35:20Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2688,7 +2688,7 @@
     "state": "finished",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T14:20:14Z",
+    "sign": "2027-01-01T14:34:01Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3774,7 +3774,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T13:40:08Z",
+    "sign": "2026-12-31T13:42:54Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3788,20 +3788,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T14:31:38Z",
-  "newest": "2027-01-01T14:30:56Z",
+  "at": "2027-01-01T14:35:45Z",
+  "newest": "2027-01-01T14:33:30Z",
   "rows": [
-   {
-    "at": "2027-01-01T12:29:14Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "4 new jobs are on the board",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2027-01-01T12:29:28Z",
     "who": "Claude 1 · W3",
@@ -4878,6 +4867,26 @@
     "ai": "Claude 1",
     "to": [
      "Claude 1 · W2"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T14:33:30Z",
+    "who": "Claude 1 · W16",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · CHK3"
     ],
     "all": false,
     "kind": "ask",
