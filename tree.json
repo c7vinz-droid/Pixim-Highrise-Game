@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:14:58Z",
+ "updated": "2027-01-01T19:06:31Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T17:14:51Z",
+   "last_seen": "2027-01-01T19:06:23Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2027-01-01T17:09:21Z",
+ "counted": "2027-01-01T19:06:21Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T17:14:58Z"
+   "2027-01-01T19:06:28Z"
   ]
  ],
  "by": "AUTO",
- "mark": "751be441c221",
+ "mark": "f2c5bdfb2700",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1557,40 +1557,16 @@
    "how": "only pieces were played"
   },
   {
-   "part": "Walking against everything that stands",
-   "why": "changed 1 times since its check",
-   "last": "2026-12-27T06:20:00Z",
-   "how": "61 holes found, being mended"
-  },
-  {
-   "part": "Train ride and train scene",
-   "why": "changed 1 times since its check",
-   "last": "2026-12-27T06:20:00Z",
-   "how": "78 looked at, 0 wrong"
-  },
-  {
-   "part": "Sitting and standing up",
-   "why": "changed 1 times since its check",
-   "last": "2026-12-27T06:20:00Z",
-   "how": "833 looked at, 0 wrong"
-  },
-  {
    "part": "Love stories",
-   "why": "changed 1 times since its check",
+   "why": "changed 2 times since its check",
    "last": "2026-12-27T06:40:00Z",
    "how": "one whole story in the real app, the others by data"
   },
   {
    "part": "Build from above",
-   "why": "changed 1 times since its check",
+   "why": "changed 4 times since its check",
    "last": "2026-12-27T06:49:00Z",
    "how": "script and picture"
-  },
-  {
-   "part": "Rain, snow, clouds",
-   "why": "changed 1 times since its check",
-   "last": "2026-12-27T06:55:00Z",
-   "how": "scripts green, cloud shadows too hard, being mended"
   },
   {
    "part": "Shops one walks into",
@@ -1600,25 +1576,25 @@
   },
   {
    "part": "Cars, buses and bikes of the city in Hoshino-ku",
-   "why": "changed 1 times since its check",
+   "why": "changed 3 times since its check",
    "last": "2026-12-27T07:30:00Z",
    "how": "one whole day by script, faults found, being mended"
   },
   {
    "part": "Landlord round with homes",
-   "why": "changed 1 times since its check",
+   "why": "changed 8 times since its check",
    "last": "2026-12-27T07:58:00Z",
    "how": "by script, first tenant to the tenth, faults found"
   },
   {
    "part": "Cars, buses and bikes in Chuo-Sky",
-   "why": "changed 1 times since its check",
+   "why": "changed 3 times since its check",
    "last": "2026-12-27T08:38:04Z",
    "how": "one whole day by script, faults found, being mended"
   }
  ],
  "now": {
-  "at": "2027-01-01T17:14:58Z",
+  "at": "2027-01-01T19:06:28Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -2175,7 +2151,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T17:14:58Z",
+  "at": "2027-01-01T19:06:29Z",
   "to_check": 1,
   "accounts": [
    {
@@ -3816,7 +3792,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2026-12-31T17:13:28Z",
+    "sign": "2026-12-31T18:00:28Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3830,7 +3806,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T17:14:58Z",
+  "at": "2027-01-01T19:06:31Z",
   "newest": "2027-01-01T16:13:48Z",
   "rows": [
    {
