@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:38:07Z",
+ "updated": "2027-01-01T07:41:17Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T07:38:00Z",
+   "last_seen": "2027-01-01T07:41:11Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T07:38:07Z"
+   "2027-01-01T07:41:17Z"
   ]
  ],
  "by": "AUTO",
- "mark": "7f6523943dd6",
+ "mark": "31e609bc26bd",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T07:38:07Z",
+  "at": "2027-01-01T07:41:17Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1741,7 +1741,7 @@
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2027-01-01T07:02:11Z",
-    "alive": "2027-01-01T07:05:17Z",
+    "alive": "2027-01-01T07:40:23Z",
     "delivered": "2027-01-01T07:02:07Z",
     "until": null,
     "tools": [
@@ -2172,7 +2172,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T07:38:07Z",
+  "at": "2027-01-01T07:41:17Z",
   "to_check": 6,
   "accounts": [
    {
@@ -2200,7 +2200,7 @@
     "state": "working",
     "job": "Gave out 1 new job",
     "more": 0,
-    "sign": "2027-01-01T07:37:42Z",
+    "sign": "2027-01-01T07:39:47Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2542,7 +2542,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:05:17Z",
+    "sign": "2027-01-01T07:40:23Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3704,29 +3704,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T07:38:07Z",
-  "newest": "2027-01-01T07:37:45Z",
+  "at": "2027-01-01T07:41:17Z",
+  "newest": "2027-01-01T07:39:47Z",
   "rows": [
-   {
-    "at": "2027-01-01T05:02:33Z",
-    "who": "Claude 1 · CHECK1",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · W12"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "One line please: is your Chuo-Sky on the new layout built, and where is it stored? I count doors on that one instead of building my own",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T05:16:56Z",
-      "read": "2027-01-01T07:30:16Z",
-      "sign": "2027-01-01T07:37:42Z"
-     }
-    ]
-   },
    {
     "at": "2027-01-01T05:07:02Z",
     "who": "Head",
@@ -3774,7 +3754,7 @@
       "who": "Head",
       "at": "2027-01-01T05:30:04Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -3853,7 +3833,7 @@
       "who": "Head",
       "at": "2027-01-01T05:30:04Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -3884,7 +3864,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -3904,7 +3884,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": "2027-01-01T06:38:51Z",
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -3925,7 +3905,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -3945,7 +3925,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": "2027-01-01T07:30:23Z",
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -3986,7 +3966,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4019,7 +3999,7 @@
       "who": "Head",
       "at": "2027-01-01T06:04:11Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4070,7 +4050,7 @@
       "who": "Head",
       "at": "2027-01-01T06:17:10Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4103,7 +4083,7 @@
       "who": "Head",
       "at": "2027-01-01T06:41:00Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4134,7 +4114,7 @@
       "who": "Head",
       "at": "2027-01-01T06:41:00Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4154,7 +4134,7 @@
       "who": "Head",
       "at": "2027-01-01T06:41:00Z",
       "read": "2027-01-01T07:30:30Z",
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4246,7 +4226,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4266,7 +4246,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4299,7 +4279,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4320,7 +4300,7 @@
       "who": "Head",
       "at": "2027-01-01T06:54:50Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4338,9 +4318,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4359,9 +4339,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4425,9 +4405,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4471,9 +4451,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4504,9 +4484,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4537,9 +4517,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4604,9 +4584,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4624,9 +4604,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4657,9 +4637,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4678,9 +4658,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4700,9 +4680,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4722,9 +4702,9 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": "2027-01-01T07:37:42Z"
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
    },
@@ -4742,11 +4722,22 @@
     "answers": [
      {
       "who": "Head",
-      "at": null,
+      "at": "2027-01-01T07:39:47Z",
       "read": null,
-      "sign": null
+      "sign": "2027-01-01T07:39:47Z"
      }
     ]
+   },
+   {
+    "at": "2027-01-01T07:39:47Z",
+    "who": "Head",
+    "ai": "Head",
+    "to": [],
+    "all": false,
+    "kind": "news",
+    "text": "A short note",
+    "job": null,
+    "answers": []
    }
   ]
  }
