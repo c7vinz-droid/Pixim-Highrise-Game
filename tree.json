@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:38:55Z",
+ "updated": "2027-01-01T14:42:04Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T14:38:48Z",
+   "last_seen": "2027-01-01T14:41:57Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T14:38:54Z"
+   "2027-01-01T14:42:03Z"
   ]
  ],
  "by": "AUTO",
- "mark": "87642c594970",
+ "mark": "8761b412d246",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T14:38:54Z",
+  "at": "2027-01-01T14:42:03Z",
   "rows": [
    {
     "job": "Joining the removals of dropped things, each as its own small bundle, the brush first. Nothing else rides along. Goes in during the lock",
@@ -2136,7 +2136,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T14:38:54Z",
+  "at": "2027-01-01T14:42:03Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2241,7 +2241,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T14:38:23Z",
+    "sign": "2027-01-01T14:40:06Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2539,7 +2539,7 @@
     "state": "finished",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T14:37:47Z",
+    "sign": "2027-01-01T14:39:41Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3788,20 +3788,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T14:38:55Z",
-  "newest": "2027-01-01T14:38:23Z",
+  "at": "2027-01-01T14:42:04Z",
+  "newest": "2027-01-01T14:40:06Z",
   "rows": [
-   {
-    "at": "2027-01-01T12:48:24Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": true,
-    "kind": "news",
-    "text": "1 new job is on the board",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2027-01-01T12:49:34Z",
     "who": "Claude 1 · W18",
@@ -3886,28 +3875,6 @@
     "answers": []
    },
    {
-    "at": "2027-01-01T13:38:13Z",
-    "who": "Claude 1 · CHK4",
-    "ai": "Claude 1",
-    "to": [
-     "Claude 1 · W14",
-     "Head",
-     "Claude 1 · VICE1"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T13:40:50Z",
-      "read": "2027-01-01T13:40:42Z",
-      "sign": "2027-01-01T14:27:55Z"
-     }
-    ]
-   },
-   {
     "at": "2027-01-01T13:40:32Z",
     "who": "Claude 1 · W18",
     "ai": "Claude 1",
@@ -3919,27 +3886,6 @@
     "text": "I take this job",
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward",
     "answers": []
-   },
-   {
-    "at": "2027-01-01T13:41:09Z",
-    "who": "Claude 1 · CHK4",
-    "ai": "Claude 1",
-    "to": [
-     "Head",
-     "Claude 1 · W16"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "PORTRAIT-FRAMES: my verdict is PASS, 9, all six like the drawing at 120, 40 and 24 points",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T13:45:13Z",
-      "read": null,
-      "sign": "2027-01-01T14:27:55Z"
-     }
-    ]
    },
    {
     "at": "2027-01-01T13:42:10Z",
@@ -4859,7 +4805,7 @@
      {
       "who": "Head",
       "at": null,
-      "read": null,
+      "read": "2027-01-01T14:39:08Z",
       "sign": null
      }
     ]
@@ -4891,6 +4837,60 @@
     "to": [
      "Claude 1 · W13",
      "Claude 1 · W2",
+     "Head"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Looked at under the lock",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T14:39:08Z",
+    "who": "Claude 1 · CHK3",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W16"
+    ],
+    "all": false,
+    "kind": "news",
+    "text": "Good, green alone",
+    "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T14:39:41Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · RULES"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Director sends me to run missing tests from the shared queue",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T14:40:06Z",
+    "who": "Claude 1 · CHK3",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W3",
      "Head"
     ],
     "all": false,
