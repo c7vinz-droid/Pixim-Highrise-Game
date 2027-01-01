@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:12:53Z",
+ "updated": "2027-01-01T07:16:04Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T07:12:46Z",
+   "last_seen": "2027-01-01T07:15:56Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T07:12:53Z"
+   "2027-01-01T07:16:03Z"
   ]
  ],
  "by": "AUTO",
- "mark": "ddb32dd6ed52",
+ "mark": "d4062d2b3bb6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T07:12:53Z",
+  "at": "2027-01-01T07:16:03Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1634,6 +1634,18 @@
    },
    {
     "job": "A part of the game",
+    "who": "Claude 1, worker W13",
+    "state": "building",
+    "since": "2027-01-01T04:52:20Z",
+    "alive": "2027-01-01T07:13:41Z",
+    "delivered": "2027-01-01T06:15:30Z",
+    "until": null,
+    "tools": [
+     "City engine"
+    ]
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 1, worker W14",
     "state": "building",
     "since": "2027-01-01T06:41:00Z",
@@ -1645,16 +1657,15 @@
     ]
    },
    {
-    "job": "The letters on shop signs can be read: today they are broken blocks in the running game, also close up (seen in the coin shop picture). Same names, same colours, one rule for every shop sign; before and after picture of one street at two distances",
+    "job": "Two own violin pieces, slow and fast, four single notes, the squeaking bow and a toy violin; the slow one can stop in the middle of a phrase",
     "who": "Claude 1, worker W2",
     "state": "building",
-    "since": "2027-01-01T06:40:43Z",
-    "alive": "2027-01-01T06:55:00Z",
+    "since": "2027-01-01T07:15:39Z",
+    "alive": "2027-01-01T07:15:43Z",
     "delivered": "2027-01-01T06:38:35Z",
     "until": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ]
    },
    {
@@ -1736,19 +1747,6 @@
     ]
    },
    {
-    "job": "After every part that goes into the trial city one call builds a small square of each of the 16 wards, three at a time, and says in minutes which ward doesn't build and which part broke it; when the computer is free it builds the whole wards the part touches, most touched first, and looks for the start and the doors",
-    "who": "Claude 1, worker W9",
-    "state": "building",
-    "since": "2027-01-01T07:12:05Z",
-    "alive": "2027-01-01T07:12:05Z",
-    "delivered": "2027-01-01T07:11:47Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Test script"
-    ]
-   },
-   {
     "job": "A part of the game",
     "who": "Claude 1, worker W10",
     "state": "silent",
@@ -1799,18 +1797,6 @@
     "tools": [
      "City engine",
      "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W13",
-    "state": "silent",
-    "since": "2027-01-01T04:52:20Z",
-    "alive": "2027-01-01T06:17:22Z",
-    "delivered": "2027-01-01T06:15:30Z",
-    "until": null,
-    "tools": [
-     "City engine"
     ]
    },
    {
@@ -2188,7 +2174,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T07:12:53Z",
+  "at": "2027-01-01T07:16:03Z",
   "to_check": 8,
   "accounts": [
    {
@@ -2431,7 +2417,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T06:17:22Z",
+    "sign": "2027-01-01T07:13:41Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2469,17 +2455,16 @@
     "account": "Claude 1",
     "who": "Claude 1, worker W2",
     "state": "working",
-    "job": "The letters on shop signs can be read: today they are broken blocks in the running game, also close up (seen in the coin shop picture). Same names, same colours, one rule for every shop sign; before and after picture of one street at two distances",
+    "job": "Two own violin pieces, slow and fast, four single notes, the squeaking bow and a toy violin; the slow one can stop in the middle of a phrase",
     "more": 0,
-    "sign": "2027-01-01T06:55:00Z",
+    "sign": "2027-01-01T07:15:43Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T06:40:43Z",
+    "since": "2027-01-01T07:15:39Z",
     "engine": null,
     "tools": [
-     "Test script",
-     "Game code"
+     "Test script"
     ],
     "tokens": null,
     "why": "not counted",
@@ -2613,21 +2598,21 @@
     "id": "CLAUDE-A1-W9",
     "account": "Claude 1",
     "who": "Claude 1, worker W9",
-    "state": "working",
-    "job": "After every part that goes into the trial city one call builds a small square of each of the 16 wards, three at a time, and says in minutes which ward doesn't build and which part broke it; when the computer is free it builds the whole wards the part touches, most touched first, and looks for the start and the doors",
+    "state": "waits",
+    "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T07:12:05Z",
+    "sign": "2027-01-01T07:13:27Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-01T07:12:05Z",
-    "engine": "City engine",
+    "since": null,
+    "engine": null,
     "tools": [
-     "City engine",
-     "Test script"
+     "Test script",
+     "Game code"
     ],
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3716,53 +3701,9 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T07:12:53Z",
-  "newest": "2027-01-01T07:12:05Z",
+  "at": "2027-01-01T07:16:04Z",
+  "newest": "2027-01-01T07:15:39Z",
   "rows": [
-   {
-    "at": "2027-01-01T03:51:12Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · W9"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "Please take one job off my name and give it to worker 2",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · W9",
-      "at": "2027-01-01T05:14:45Z",
-      "read": null,
-      "sign": "2027-01-01T07:12:05Z"
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T03:52:26Z",
-    "who": "Claude 1 · CHK2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "done",
-    "text": "Finished, waits for a check",
-    "job": "The hand-in check stops a test that writes without end",
-    "answers": []
-   },
-   {
-    "at": "2027-01-01T03:52:50Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [],
-    "all": false,
-    "kind": "news",
-    "text": "A short note",
-    "job": null,
-    "answers": []
-   },
    {
     "at": "2027-01-01T04:05:21Z",
     "who": "Claude 1 · W13",
@@ -4766,6 +4707,52 @@
     "kind": "start",
     "text": "I take this job",
     "job": "After every part that goes into the trial city one call builds a…",
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T07:13:16Z",
+    "who": "Claude 1 · W9",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "After every part that goes into the trial city one call builds a…",
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T07:13:37Z",
+    "who": "Claude 1 · W13",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T07:15:39Z",
+    "who": "Claude 1 · W2",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Two own violin pieces, slow and fast, four single notes, the…",
     "answers": []
    }
   ]
