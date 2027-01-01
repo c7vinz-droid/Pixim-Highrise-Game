@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:36:56Z",
+ "updated": "2027-01-01T05:38:21Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T05:36:50Z",
+   "last_seen": "2027-01-01T05:38:15Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1528,11 +1528,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T05:36:56Z"
+   "2027-01-01T05:38:20Z"
   ]
  ],
  "by": "AUTO",
- "mark": "6828f4b0b9a5",
+ "mark": "1d6b702b0ee2",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1626,7 +1626,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T05:36:56Z",
+  "at": "2027-01-01T05:38:20Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1731,19 +1731,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W5",
-    "state": "building",
-    "since": "2026-12-31T21:40:54Z",
-    "alive": "2027-01-01T04:52:23Z",
-    "delivered": "2027-01-01T02:58:04Z",
-    "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2027-01-01T03:40:07Z",
@@ -1759,7 +1746,7 @@
     "who": "Claude 1, worker W7",
     "state": "building",
     "since": "2027-01-01T01:00:49Z",
-    "alive": "2027-01-01T05:05:22Z",
+    "alive": "2027-01-01T05:38:10Z",
     "delivered": "2027-01-01T03:48:36Z",
     "until": null,
     "tools": [
@@ -1773,7 +1760,7 @@
     "who": "Claude 1, worker W7",
     "state": "building",
     "since": "2027-01-01T04:52:20Z",
-    "alive": "2027-01-01T05:05:22Z",
+    "alive": "2027-01-01T05:38:10Z",
     "delivered": "2027-01-01T01:00:35Z",
     "until": null,
     "tools": [
@@ -1869,6 +1856,19 @@
     "until": null,
     "tools": [
      "Building engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W5",
+    "state": "silent",
+    "since": "2026-12-31T21:40:54Z",
+    "alive": "2027-01-01T04:52:23Z",
+    "delivered": "2027-01-01T02:58:04Z",
+    "until": null,
+    "tools": [
+     "Game code",
      "Test script"
     ]
    }
@@ -2215,7 +2215,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T05:36:56Z",
+  "at": "2027-01-01T05:38:20Z",
   "to_check": 2,
   "accounts": [
    {
@@ -2279,7 +2279,7 @@
     "state": "waits",
     "job": "Ten checks an hour, second half: built cities are fetched instead of built, and nobody looks again at a test that was red before",
     "more": 0,
-    "sign": "2027-01-01T05:32:20Z",
+    "sign": "2027-01-01T05:38:04Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -2601,7 +2601,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 1,
-    "sign": "2027-01-01T05:05:22Z",
+    "sign": "2027-01-01T05:38:10Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3742,8 +3742,8 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T05:36:56Z",
-  "newest": "2027-01-01T05:33:45Z",
+  "at": "2027-01-01T05:38:21Z",
+  "newest": "2027-01-01T05:38:10Z",
   "rows": [
    {
     "at": "2027-01-01T01:23:21Z",
@@ -3829,46 +3829,6 @@
     "text": "I take this job",
     "job": "Lease with a number of its own, a \"!\" for every painted use, soft…",
     "answers": []
-   },
-   {
-    "at": "2027-01-01T02:38:50Z",
-    "who": "Claude 1 · W6",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "A short message",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T02:50:41Z",
-      "read": null,
-      "sign": "2027-01-01T05:36:41Z"
-     }
-    ]
-   },
-   {
-    "at": "2027-01-01T02:40:26Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "HOLDS NO JOB ON THE BOARD, look at the chat before you call anybody idle",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": null,
-      "read": null,
-      "sign": null
-     }
-    ]
    },
    {
     "at": "2027-01-01T02:40:50Z",
@@ -4743,6 +4703,47 @@
       "at": null,
       "read": null,
       "sign": "2027-01-01T05:36:41Z"
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T05:37:48Z",
+    "who": "Claude 1 · CHECK1",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · CHK2"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T05:38:10Z",
+    "who": "Claude 1 · W7",
+    "ai": "Claude 1",
+    "to": [
+     "Claude 1 · W12"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
      }
     ]
    }
