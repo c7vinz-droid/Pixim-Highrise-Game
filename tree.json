@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:34:50Z",
+ "updated": "2027-01-01T04:37:59Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T04:34:44Z",
+   "last_seen": "2027-01-01T04:37:53Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T04:34:50Z"
+   "2027-01-01T04:37:59Z"
   ]
  ],
  "by": "AUTO",
- "mark": "0405615e05a2",
+ "mark": "96b5f7208200",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T04:34:50Z",
+  "at": "2027-01-01T04:37:59Z",
   "rows": [
    {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
@@ -1705,6 +1705,18 @@
     "since": "2027-01-01T02:27:52Z",
     "alive": "2027-01-01T04:05:21Z",
     "delivered": "2026-12-31T19:25:05Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W14",
+    "state": "building",
+    "since": "2027-01-01T02:37:06Z",
+    "alive": "2027-01-01T04:36:12Z",
+    "delivered": "2026-12-31T11:23:37Z",
     "until": null,
     "tools": [
      "Test script"
@@ -1835,18 +1847,6 @@
     "since": "2027-01-01T03:43:44Z",
     "alive": "2027-01-01T03:43:44Z",
     "delivered": "2026-12-31T17:21:56Z",
-    "until": null,
-    "tools": [
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
-    "who": "Claude 1, worker W14",
-    "state": "silent",
-    "since": "2027-01-01T02:37:06Z",
-    "alive": "2027-01-01T02:37:06Z",
-    "delivered": "2026-12-31T11:23:37Z",
     "until": null,
     "tools": [
      "Test script"
@@ -2232,7 +2232,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T04:34:50Z",
+  "at": "2027-01-01T04:37:59Z",
   "to_check": 3,
   "accounts": [
    {
@@ -2500,7 +2500,7 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-01T02:37:06Z",
+    "sign": "2027-01-01T04:36:12Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3770,8 +3770,8 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T04:34:50Z",
-  "newest": "2027-01-01T04:34:23Z",
+  "at": "2027-01-01T04:37:59Z",
+  "newest": "2027-01-01T04:35:12Z",
   "rows": [
    {
     "at": "2027-01-01T00:42:15Z",
@@ -3857,26 +3857,6 @@
     "text": "1 new job is on the board",
     "job": null,
     "answers": []
-   },
-   {
-    "at": "2027-01-01T01:24:18Z",
-    "who": "Claude 1 · W2",
-    "ai": "Claude 1",
-    "to": [
-     "Head"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "Lease with a number of its own mended but not takable",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T01:26:11Z",
-      "read": "2027-01-01T01:41:30Z",
-      "sign": "2027-01-01T04:34:23Z"
-     }
-    ]
    },
    {
     "at": "2027-01-01T01:26:11Z",
@@ -4762,6 +4742,27 @@
     "answers": [
      {
       "who": "Claude 1 · SUP",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T04:35:12Z",
+    "who": "Claude 1 · W14",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · VICE1"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
       "at": null,
       "read": null,
       "sign": null
