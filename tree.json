@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:54:38Z",
+ "updated": "2027-01-01T12:57:46Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T12:54:31Z",
+   "last_seen": "2027-01-01T12:57:40Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T12:54:38Z"
+   "2027-01-01T12:57:46Z"
   ]
  ],
  "by": "AUTO",
- "mark": "b34d1b143daa",
+ "mark": "fd8641ba0be1",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,7 +1594,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T12:54:38Z",
+  "at": "2027-01-01T12:57:46Z",
   "rows": [
    {
     "job": "A part of the game",
@@ -1635,20 +1635,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W10",
-    "state": "building",
-    "since": "2027-01-01T06:20:45Z",
-    "alive": "2027-01-01T12:10:28Z",
-    "delivered": "2027-01-01T12:10:28Z",
-    "until": null,
-    "tools": [
-     "City engine",
-     "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W11",
     "state": "building",
     "since": "2027-01-01T00:42:52Z",
@@ -1678,7 +1664,7 @@
     "who": "Claude 1, worker W15",
     "state": "building",
     "since": "2027-01-01T11:03:10Z",
-    "alive": "2027-01-01T12:50:24Z",
+    "alive": "2027-01-01T12:55:02Z",
     "delivered": null,
     "until": null,
     "tools": [
@@ -1800,6 +1786,20 @@
     "until": null,
     "tools": [
      "City engine",
+     "Test script"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W10",
+    "state": "silent",
+    "since": "2027-01-01T06:20:45Z",
+    "alive": "2027-01-01T12:10:28Z",
+    "delivered": "2027-01-01T12:10:28Z",
+    "until": null,
+    "tools": [
+     "City engine",
+     "Game code",
      "Test script"
     ]
    },
@@ -2176,7 +2176,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T12:54:38Z",
+  "at": "2027-01-01T12:57:46Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2502,7 +2502,7 @@
     "state": "working",
     "job": "A test that compares the floors of every built house with the floors its lot has in the layout, all wards, in every finished ward file. Allowed to differ: only the lots named in one list with the reason (the crossing lots 129, 102, 351, story houses, what the player built). Green on the trial city, and red with one house raised by a script",
     "more": 0,
-    "sign": "2027-01-01T12:50:24Z",
+    "sign": "2027-01-01T12:55:02Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3830,8 +3830,8 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T12:54:38Z",
-  "newest": "2027-01-01T12:52:57Z",
+  "at": "2027-01-01T12:57:46Z",
+  "newest": "2027-01-01T12:55:02Z",
   "rows": [
    {
     "at": "2027-01-01T11:10:51Z",
@@ -3908,28 +3908,6 @@
     "text": "6 new jobs are on the board",
     "job": null,
     "answers": []
-   },
-   {
-    "at": "2027-01-01T11:20:02Z",
-    "who": "Claude 1 · W3",
-    "ai": "Claude 1",
-    "to": [
-     "Head",
-     "Claude 1 · W2",
-     "Claude 1 · W8"
-    ],
-    "all": false,
-    "kind": "ask",
-    "text": "One job-REST is kept for W2, open, nobody on it",
-    "job": null,
-    "answers": [
-     {
-      "who": "Head",
-      "at": "2027-01-01T11:29:14Z",
-      "read": null,
-      "sign": "2027-01-01T12:48:46Z"
-     }
-    ]
    },
    {
     "at": "2027-01-01T11:20:15Z",
@@ -4940,6 +4918,28 @@
     "all": false,
     "kind": "ask",
     "text": "A short message",
+    "job": null,
+    "answers": [
+     {
+      "who": "Head",
+      "at": null,
+      "read": null,
+      "sign": null
+     }
+    ]
+   },
+   {
+    "at": "2027-01-01T12:55:02Z",
+    "who": "Claude 1 · W15",
+    "ai": "Claude 1",
+    "to": [
+     "Head",
+     "Claude 1 · W10",
+     "Claude 1 · W4"
+    ],
+    "all": false,
+    "kind": "ask",
+    "text": "Correction to T654: SIGN-TEXT is fine, its record still holds ready",
     "job": null,
     "answers": [
      {
