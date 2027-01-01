@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:41:24Z",
+ "updated": "2027-01-01T03:44:32Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-01T03:41:17Z",
+   "last_seen": "2027-01-01T03:44:26Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -32,7 +32,7 @@
    "account": "Claude 1",
    "name": "Claude 1, builder 2",
    "state": "working",
-   "last_seen": "2027-01-01T02:20:01Z",
+   "last_seen": "2027-01-01T02:27:45Z",
    "job": "Joined into the game: parts of the behavior engine",
    "branch": "",
    "helpers": null,
@@ -1504,11 +1504,11 @@
  "ages": [
   [
    "Game parts",
-   "2027-01-01T01:51:21Z"
+   "2027-01-01T03:41:05Z"
   ],
   [
    "Builders",
-   "2027-01-01T02:20:01Z"
+   "2027-01-01T02:27:45Z"
   ],
   [
    "Gemini",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-01T03:41:23Z"
+   "2027-01-01T03:44:32Z"
   ]
  ],
  "by": "AUTO",
- "mark": "3dbe2d090de2",
+ "mark": "a4c6b0c31580",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1618,7 +1618,7 @@
   }
  ],
  "now": {
-  "at": "2027-01-01T03:41:23Z",
+  "at": "2027-01-01T03:44:32Z",
   "rows": [
    {
     "job": "30 % more big lots out of small ones, from Chuo-Sky outward: the 128 joined lots of the map go into the city plan, high buildings on them, new layout number. All new plan files go into plan/city/grow/ first, so it stops no ward that is being built; the head moves them into the city in one step",
@@ -1640,6 +1640,18 @@
     "since": "2027-01-01T03:40:07Z",
     "alive": "2027-01-01T03:40:07Z",
     "delivered": "2027-01-01T03:35:52Z",
+    "until": null,
+    "tools": [
+     "Test script"
+    ]
+   },
+   {
+    "job": "Bundle: UI-STD, one look for every screen, alone. 15 jobs build on it, so it goes in front of every other bundle as soon as its check has passed",
+    "who": "Claude 1, worker VICE1",
+    "state": "building",
+    "since": "2027-01-01T03:43:44Z",
+    "alive": "2027-01-01T03:43:44Z",
+    "delivered": "2026-12-31T17:21:56Z",
     "until": null,
     "tools": [
      "Test script"
@@ -1714,19 +1726,6 @@
    },
    {
     "job": "A part of the game",
-    "who": "Claude 1, worker W5",
-    "state": "building",
-    "since": "2026-12-31T21:40:54Z",
-    "alive": "2027-01-01T02:58:04Z",
-    "delivered": "2027-01-01T02:58:04Z",
-    "until": null,
-    "tools": [
-     "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "A part of the game",
     "who": "Claude 1, worker W6",
     "state": "building",
     "since": "2027-01-01T02:34:56Z",
@@ -1760,18 +1759,6 @@
     "until": null,
     "tools": [
      "Game code",
-     "Test script"
-    ]
-   },
-   {
-    "job": "Bundle: AUTO-1 (a house with a manager or assistant runs by itself) and USE-1 (painted floor use, core). Fair rent and rent by size stay out until the first star is settled: JOIN-8",
-    "who": "Claude 1, worker VICE1",
-    "state": "silent",
-    "since": "2026-12-31T21:36:52Z",
-    "alive": "2027-01-01T02:37:06Z",
-    "delivered": "2027-01-01T02:27:45Z",
-    "until": null,
-    "tools": [
      "Test script"
     ]
    },
@@ -1862,6 +1849,19 @@
     "until": null,
     "tools": [
      "City engine"
+    ]
+   },
+   {
+    "job": "A part of the game",
+    "who": "Claude 1, worker W5",
+    "state": "silent",
+    "since": "2026-12-31T21:40:54Z",
+    "alive": "2027-01-01T02:58:04Z",
+    "delivered": "2027-01-01T02:58:04Z",
+    "until": null,
+    "tools": [
+     "Game code",
+     "Test script"
     ]
    },
    {
@@ -2034,16 +2034,16 @@
  "tokens": [
   {
    "ai": "Claude 1",
-   "read": "2027-01-01T02:19:18Z",
+   "read": "2027-01-01T03:41:52Z",
    "stop_at": 90,
    "stopped": false,
    "rests": null,
    "week": {
-    "used": 52,
+    "used": 56,
     "full": "2027-01-06T08:00:00Z"
    },
    "five": {
-    "used": 26,
+    "used": 49,
     "full": "2027-01-01T05:40:00Z"
    }
   },
@@ -2245,7 +2245,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-01T03:41:23Z",
+  "at": "2027-01-01T03:44:32Z",
   "to_check": 1,
   "accounts": [
    {
@@ -2273,7 +2273,7 @@
     "state": "working",
     "job": "Gave out 2 new jobs",
     "more": 0,
-    "sign": "2027-01-01T03:40:22Z",
+    "sign": "2027-01-01T03:43:53Z",
     "until": null,
     "helpers": [],
     "role": "head",
@@ -2387,13 +2387,13 @@
     "account": "Claude 1",
     "who": "Claude 1, worker VICE1",
     "state": "working",
-    "job": "Bundle: AUTO-1 (a house with a manager or assistant runs by itself) and USE-1 (painted floor use, core). Fair rent and rent by size stay out until the first star is settled: JOIN-8",
+    "job": "Bundle: UI-STD, one look for every screen, alone. 15 jobs build on it, so it goes in front of every other bundle as soon as its check has passed",
     "more": 0,
-    "sign": "2027-01-01T02:37:06Z",
+    "sign": "2027-01-01T03:43:44Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2026-12-31T21:36:52Z",
+    "since": "2027-01-01T03:43:44Z",
     "engine": null,
     "tools": [
      "Test script"
@@ -3787,8 +3787,8 @@
   ]
  },
  "chat": {
-  "at": "2027-01-01T03:41:23Z",
-  "newest": "2027-01-01T03:40:12Z",
+  "at": "2027-01-01T03:44:32Z",
+  "newest": "2027-01-01T03:43:44Z",
   "rows": [
    {
     "at": "2026-12-31T23:48:31Z",
@@ -3856,30 +3856,6 @@
     "answers": []
    },
    {
-    "at": "2027-01-01T00:17:23Z",
-    "who": "Head",
-    "ai": "Head",
-    "to": [
-     "Claude 1 · VICE1",
-     "Claude 1 · W14",
-     "Claude 1 · W12",
-     "Claude 1 · lead",
-     "Claude 1 · SUP"
-    ],
-    "all": false,
-    "kind": "order",
-    "text": "Hoshino-ku of the game's files is built and stored",
-    "job": null,
-    "answers": [
-     {
-      "who": "Claude 1 · SUP",
-      "at": "2027-01-01T00:43:23Z",
-      "read": null,
-      "sign": "2027-01-01T00:43:23Z"
-     }
-    ]
-   },
-   {
     "at": "2027-01-01T00:20:57Z",
     "who": "Claude 1 · W13",
     "ai": "Claude 1",
@@ -3895,7 +3871,7 @@
       "who": "Head",
       "at": "2027-01-01T00:36:52Z",
       "read": null,
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -3974,7 +3950,7 @@
       "who": "Head",
       "at": "2027-01-01T01:12:43Z",
       "read": "2027-01-01T01:24:50Z",
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -3995,7 +3971,7 @@
       "who": "Head",
       "at": "2027-01-01T01:12:43Z",
       "read": "2027-01-01T01:12:52Z",
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      },
      {
       "who": "Claude 1 · SUP",
@@ -4163,7 +4139,7 @@
       "who": "Head",
       "at": "2027-01-01T01:26:11Z",
       "read": "2027-01-01T01:41:30Z",
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -4261,7 +4237,7 @@
       "who": "Head",
       "at": "2027-01-01T02:19:44Z",
       "read": null,
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -4302,7 +4278,7 @@
       "who": "Head",
       "at": "2027-01-01T02:19:44Z",
       "read": "2027-01-01T02:20:03Z",
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -4322,7 +4298,7 @@
       "who": "Head",
       "at": "2027-01-01T02:19:44Z",
       "read": "2027-01-01T02:20:44Z",
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -4366,7 +4342,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -4386,7 +4362,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -4406,7 +4382,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -4440,7 +4416,7 @@
       "who": "Head",
       "at": "2027-01-01T02:37:06Z",
       "read": null,
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -4493,7 +4469,7 @@
       "who": "Head",
       "at": "2027-01-01T02:50:41Z",
       "read": null,
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -4513,7 +4489,7 @@
       "who": "Head",
       "at": "2027-01-01T02:50:41Z",
       "read": null,
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -4553,7 +4529,7 @@
       "who": "Head",
       "at": "2027-01-01T02:50:41Z",
       "read": "2027-01-01T03:40:12Z",
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -4610,7 +4586,7 @@
       "who": "Head",
       "at": "2027-01-01T03:24:07Z",
       "read": null,
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -4630,7 +4606,7 @@
       "who": "Head",
       "at": "2027-01-01T03:24:07Z",
       "read": "2027-01-01T03:12:35Z",
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -4696,7 +4672,7 @@
       "who": "Head",
       "at": "2027-01-01T03:31:45Z",
       "read": "2027-01-01T03:31:51Z",
-      "sign": "2027-01-01T03:40:22Z"
+      "sign": "2027-01-01T03:43:53Z"
      }
     ]
    },
@@ -4777,6 +4753,19 @@
     "kind": "news",
     "text": "W10 has one job, DECOR-ONE is open for W1 and W5",
     "job": null,
+    "answers": []
+   },
+   {
+    "at": "2027-01-01T03:43:44Z",
+    "who": "Claude 1 · VICE1",
+    "ai": "Claude 1",
+    "to": [
+     "Head"
+    ],
+    "all": false,
+    "kind": "start",
+    "text": "I take this job",
+    "job": "Bundle",
     "answers": []
    }
   ]
