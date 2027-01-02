@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:23:04Z",
+ "updated": "2027-01-02T03:33:17Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-02T03:22:58Z",
+   "last_seen": "2027-01-02T03:33:10Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-02T03:23:04Z"
+   "2027-01-02T03:33:17Z"
   ]
  ],
  "by": "AUTO",
- "mark": "53e7530981c4",
+ "mark": "57dcf1127604",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,20 +1594,8 @@
   }
  ],
  "now": {
-  "at": "2027-01-02T03:23:04Z",
+  "at": "2027-01-02T03:33:17Z",
   "rows": [
-   {
-    "job": "A part of the game",
-    "who": "Gemini, art chat 1",
-    "state": "building",
-    "since": "2027-01-02T03:22:59Z",
-    "alive": "2027-01-02T03:22:59Z",
-    "delivered": "2027-01-01T10:22:48Z",
-    "until": null,
-    "tools": [
-     "Drawing"
-    ]
-   },
    {
     "job": "A part of the game",
     "who": "Claude 1, worker W1",
@@ -1732,6 +1720,14 @@
   "built": [
    {
     "job": "A part of the game",
+    "who": "Gemini, art chat 1",
+    "state": "check",
+    "tools": null,
+    "tokens": null,
+    "why": "not readable"
+   },
+   {
+    "job": "A part of the game",
     "who": "Claude 1, worker W16",
     "state": "check",
     "tools": [
@@ -1839,17 +1835,6 @@
    {
     "job": "City engine: checks on the written plan, in seconds",
     "who": "Claude 3, worker W3",
-    "state": "passed",
-    "tools": [
-     "City engine",
-     "Test script"
-    ],
-    "tokens": null,
-    "why": "not readable"
-   },
-   {
-    "job": "City engine: a ward is loaded from a list of things",
-    "who": "Claude 3, worker C",
     "state": "passed",
     "tools": [
      "City engine",
@@ -2074,8 +2059,8 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-02T03:23:04Z",
-  "to_check": 1,
+  "at": "2027-01-02T03:33:17Z",
+  "to_check": 2,
   "accounts": [
    {
     "name": "Claude 1",
@@ -3663,20 +3648,18 @@
     "id": "GOOGLE",
     "account": "Gemini",
     "who": "Gemini, art chat 1",
-    "state": "working",
+    "state": "waits",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-02T03:22:59Z",
+    "sign": "2027-01-02T03:33:12Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-02T03:22:59Z",
+    "since": null,
     "engine": null,
-    "tools": [
-     "Drawing"
-    ],
+    "tools": null,
     "tokens": null,
-    "why": "not counted",
+    "why": "not readable",
     "runs": "model and effort not reported"
    },
    {
@@ -3754,7 +3737,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-02T03:23:04Z",
+  "at": "2027-01-02T03:33:17Z",
   "newest": "2027-01-01T21:09:59Z",
   "rows": [
    {
