@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:48:16Z",
+ "updated": "2027-01-02T14:42:00Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-02T12:48:09Z",
+   "last_seen": "2027-01-02T14:41:52Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,11 +1500,11 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2027-01-02T12:44:01Z",
+ "counted": "2027-01-02T14:41:49Z",
  "ages": [
   [
    "Game parts",
-   "2027-01-02T12:23:14Z"
+   "2027-01-01T01:51:21Z"
   ],
   [
    "Builders",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-02T12:48:16Z"
+   "2027-01-02T14:42:00Z"
   ]
  ],
  "by": "AUTO",
- "mark": "150c981bafa4",
+ "mark": "d2c3b1e7c7a3",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,14 +1594,14 @@
   }
  ],
  "now": {
-  "at": "2027-01-02T12:48:16Z",
+  "at": "2027-01-02T14:42:00Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Gemini, art chat 1",
     "state": "building",
-    "since": "2027-01-02T12:48:10Z",
-    "alive": "2027-01-02T12:48:10Z",
+    "since": "2027-01-02T14:41:53Z",
+    "alive": "2027-01-02T14:41:53Z",
     "delivered": "2027-01-01T10:22:48Z",
     "until": null,
     "tools": [
@@ -2074,7 +2074,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-02T12:48:16Z",
+  "at": "2027-01-02T14:42:00Z",
   "to_check": 1,
   "accounts": [
    {
@@ -3666,11 +3666,11 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-02T12:48:10Z",
+    "sign": "2027-01-02T14:41:53Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-02T12:48:10Z",
+    "since": "2027-01-02T14:41:53Z",
     "engine": null,
     "tools": [
      "Drawing"
@@ -3754,7 +3754,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-02T12:48:16Z",
+  "at": "2027-01-02T14:42:00Z",
   "newest": "2027-01-01T21:09:59Z",
   "rows": [
    {
