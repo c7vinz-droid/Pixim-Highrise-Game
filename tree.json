@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:44:33Z",
+ "updated": "2027-01-02T07:53:46Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-02T07:44:26Z",
+   "last_seen": "2027-01-02T07:53:39Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2027-01-02T07:16:33Z",
+ "counted": "2027-01-02T07:53:37Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-02T07:44:33Z"
+   "2027-01-02T07:53:46Z"
   ]
  ],
  "by": "AUTO",
- "mark": "e014049f9d9a",
+ "mark": "bc67037e1cd6",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,14 +1594,14 @@
   }
  ],
  "now": {
-  "at": "2027-01-02T07:44:33Z",
+  "at": "2027-01-02T07:53:46Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Gemini, art chat 1",
     "state": "building",
-    "since": "2027-01-02T07:44:27Z",
-    "alive": "2027-01-02T07:44:27Z",
+    "since": "2027-01-02T07:53:40Z",
+    "alive": "2027-01-02T07:53:40Z",
     "delivered": "2027-01-01T10:22:48Z",
     "until": null,
     "tools": [
@@ -2074,7 +2074,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-02T07:44:33Z",
+  "at": "2027-01-02T07:53:46Z",
   "to_check": 1,
   "accounts": [
    {
@@ -3666,11 +3666,11 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-02T07:44:27Z",
+    "sign": "2027-01-02T07:53:40Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-02T07:44:27Z",
+    "since": "2027-01-02T07:53:40Z",
     "engine": null,
     "tools": [
      "Drawing"
@@ -3754,7 +3754,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-02T07:44:33Z",
+  "at": "2027-01-02T07:53:46Z",
   "newest": "2027-01-01T21:09:59Z",
   "rows": [
    {
