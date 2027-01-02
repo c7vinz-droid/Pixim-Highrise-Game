@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:29:07Z",
+ "updated": "2027-01-02T01:36:21Z",
  "note": "helpers = null: nobody outside that session can see the number",
  "workers": [
   {
@@ -7,7 +7,7 @@
    "account": "Claude 1 (Duet)",
    "name": "Head",
    "state": "working",
-   "last_seen": "2027-01-02T01:29:01Z",
+   "last_seen": "2027-01-02T01:36:14Z",
    "job": "That list is the standard for every agent",
    "branch": "",
    "helpers": 0,
@@ -1500,7 +1500,7 @@
  "github": {},
  "director": "Your ideas, the story, sounds, pictures and choices",
  "waiting": [],
- "counted": "2027-01-02T01:05:15Z",
+ "counted": "2027-01-02T01:36:12Z",
  "ages": [
   [
    "Game parts",
@@ -1520,11 +1520,11 @@
   ],
   [
    "Working now",
-   "2027-01-02T01:29:07Z"
+   "2027-01-02T01:36:20Z"
   ]
  ],
  "by": "AUTO",
- "mark": "d4e7074b14f5",
+ "mark": "abcc0445670f",
  "unchecked": [
   {
    "part": "His own car out of every lot, there, home, parked",
@@ -1594,14 +1594,14 @@
   }
  ],
  "now": {
-  "at": "2027-01-02T01:29:07Z",
+  "at": "2027-01-02T01:36:20Z",
   "rows": [
    {
     "job": "A part of the game",
     "who": "Gemini, art chat 1",
     "state": "building",
-    "since": "2027-01-02T01:29:02Z",
-    "alive": "2027-01-02T01:29:02Z",
+    "since": "2027-01-02T01:36:15Z",
+    "alive": "2027-01-02T01:36:15Z",
     "delivered": "2027-01-01T10:22:48Z",
     "until": null,
     "tools": [
@@ -2074,7 +2074,7 @@
   "unread": 0
  },
  "crew": {
-  "at": "2027-01-02T01:29:07Z",
+  "at": "2027-01-02T01:36:20Z",
   "to_check": 1,
   "accounts": [
    {
@@ -3666,11 +3666,11 @@
     "state": "working",
     "job": "A part of the game",
     "more": 0,
-    "sign": "2027-01-02T01:29:02Z",
+    "sign": "2027-01-02T01:36:15Z",
     "until": null,
     "helpers": [],
     "role": "worker",
-    "since": "2027-01-02T01:29:02Z",
+    "since": "2027-01-02T01:36:15Z",
     "engine": null,
     "tools": [
      "Drawing"
@@ -3722,7 +3722,7 @@
     "state": "none",
     "job": null,
     "more": 0,
-    "sign": "2027-01-01T10:00:59Z",
+    "sign": "2027-01-01T10:06:58Z",
     "until": null,
     "helpers": [],
     "role": "worker",
@@ -3754,7 +3754,7 @@
   ]
  },
  "chat": {
-  "at": "2027-01-02T01:29:07Z",
+  "at": "2027-01-02T01:36:20Z",
   "newest": "2027-01-01T21:09:59Z",
   "rows": [
    {
